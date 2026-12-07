@@ -6,7 +6,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 45 = { NOT = { is_owned_by = AUS } } }
   available = { 45 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }   45 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 45 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_45 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_45 days = 45 } 45 = { controller = { country_event = { id = sp39.10135 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_45 days = 45 } log = "SP41: AUS demand 45 dispatched" 45 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10135 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_764 = {
@@ -16,7 +16,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 764 = { NOT = { is_owned_by = AUS } } }
   available = { 764 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 45 = { is_owned_by = AUS is_controlled_by = AUS }  764 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 764 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_764 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_764 days = 45 } 764 = { controller = { country_event = { id = sp39.12292 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_764 days = 45 } log = "SP41: AUS demand 764 dispatched" 764 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.12292 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_82 = {
@@ -26,7 +26,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 82 = { NOT = { is_owned_by = AUS } } }
   available = { 82 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 764 = { is_owned_by = AUS is_controlled_by = AUS }  82 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 82 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_82 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_82 days = 45 } 82 = { controller = { country_event = { id = sp39.10246 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_82 days = 45 } log = "SP41: AUS demand 82 dispatched" 82 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10246 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_83 = {
@@ -36,7 +36,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 83 = { NOT = { is_owned_by = AUS } } }
   available = { 83 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 82 = { is_owned_by = AUS is_controlled_by = AUS }  83 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 83 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_83 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_83 days = 45 } 83 = { controller = { country_event = { id = sp39.10249 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_83 days = 45 } log = "SP41: AUS demand 83 dispatched" 83 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10249 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_84 = {
@@ -46,7 +46,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 84 = { NOT = { is_owned_by = AUS } } }
   available = { 84 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 83 = { is_owned_by = AUS is_controlled_by = AUS }  84 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 84 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_84 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_84 days = 45 } 84 = { controller = { country_event = { id = sp39.10252 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_84 days = 45 } log = "SP41: AUS demand 84 dispatched" 84 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10252 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_76 = {
@@ -56,7 +56,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 76 = { NOT = { is_owned_by = AUS } } }
   available = { 76 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }   76 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 76 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_76 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_76 days = 45 } 76 = { controller = { country_event = { id = sp39.10228 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_76 days = 45 } log = "SP41: AUS demand 76 dispatched" 76 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10228 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_109 = {
@@ -66,7 +66,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 109 = { NOT = { is_owned_by = AUS } } }
   available = { 109 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 45 = { is_owned_by = AUS is_controlled_by = AUS }  109 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 109 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_109 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_109 days = 45 } 109 = { controller = { country_event = { id = sp39.10327 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_109 days = 45 } log = "SP41: AUS demand 109 dispatched" 109 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10327 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_104 = {
@@ -76,7 +76,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 104 = { NOT = { is_owned_by = AUS } } }
   available = { 104 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 109 = { is_owned_by = AUS is_controlled_by = AUS }  104 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 104 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_104 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_104 days = 45 } 104 = { controller = { country_event = { id = sp39.10312 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_104 days = 45 } log = "SP41: AUS demand 104 dispatched" 104 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10312 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_804 = {
@@ -86,7 +86,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 804 = { NOT = { is_owned_by = AUS } } }
   available = { 804 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 104 = { is_owned_by = AUS is_controlled_by = AUS }  804 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 804 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_804 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_804 days = 45 } 804 = { controller = { country_event = { id = sp39.12412 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_804 days = 45 } log = "SP41: AUS demand 804 dispatched" 804 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.12412 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_102 = {
@@ -96,7 +96,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 102 = { NOT = { is_owned_by = AUS } } }
   available = { 102 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }   102 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 102 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_102 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_102 days = 45 } 102 = { controller = { country_event = { id = sp39.10306 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_102 days = 45 } log = "SP41: AUS demand 102 dispatched" 102 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10306 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_853 = {
@@ -106,7 +106,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 853 = { NOT = { is_owned_by = AUS } } }
   available = { 853 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }   853 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 853 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_853 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_853 days = 45 } 853 = { controller = { country_event = { id = sp39.12559 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_853 days = 45 } log = "SP41: AUS demand 853 dispatched" 853 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.12559 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_736 = {
@@ -116,7 +116,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 736 = { NOT = { is_owned_by = AUS } } }
   available = { 736 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }   736 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 736 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_736 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_736 days = 45 } 736 = { controller = { country_event = { id = sp39.12208 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_736 days = 45 } log = "SP41: AUS demand 736 dispatched" 736 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.12208 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_852 = {
@@ -126,7 +126,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 852 = { NOT = { is_owned_by = AUS } } }
   available = { 852 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 736 = { is_owned_by = AUS is_controlled_by = AUS }  852 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 852 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_852 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_852 days = 45 } 852 = { controller = { country_event = { id = sp39.12556 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_852 days = 45 } log = "SP41: AUS demand 852 dispatched" 852 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.12556 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_103 = {
@@ -136,7 +136,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 103 = { NOT = { is_owned_by = AUS } } }
   available = { 103 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }   103 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 103 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_103 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_103 days = 45 } 103 = { controller = { country_event = { id = sp39.10309 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_103 days = 45 } log = "SP41: AUS demand 103 dispatched" 103 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10309 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_163 = {
@@ -146,7 +146,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 163 = { NOT = { is_owned_by = AUS } } }
   available = { 163 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 103 = { is_owned_by = AUS is_controlled_by = AUS }  163 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 163 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_163 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_163 days = 45 } 163 = { controller = { country_event = { id = sp39.10489 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_163 days = 45 } log = "SP41: AUS demand 163 dispatched" 163 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10489 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_39 = {
@@ -156,7 +156,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 39 = { NOT = { is_owned_by = AUS } } }
   available = { 39 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }   39 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 39 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_39 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_39 days = 45 } 39 = { controller = { country_event = { id = sp39.10117 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_39 days = 45 } log = "SP41: AUS demand 39 dispatched" 39 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10117 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_88 = {
@@ -166,7 +166,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 88 = { NOT = { is_owned_by = AUS } } }
   available = { 88 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }   88 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 88 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_88 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_88 days = 45 } 88 = { controller = { country_event = { id = sp39.10264 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_88 days = 45 } log = "SP41: AUS demand 88 dispatched" 88 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10264 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_89 = {
@@ -176,7 +176,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 89 = { NOT = { is_owned_by = AUS } } }
   available = { 89 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }   89 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 89 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_89 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_89 days = 45 } 89 = { controller = { country_event = { id = sp39.10267 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_89 days = 45 } log = "SP41: AUS demand 89 dispatched" 89 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10267 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_91 = {
@@ -186,7 +186,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 91 = { NOT = { is_owned_by = AUS } } }
   available = { 91 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 89 = { is_owned_by = AUS is_controlled_by = AUS }  91 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 91 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_91 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_91 days = 45 } 91 = { controller = { country_event = { id = sp39.10273 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_91 days = 45 } log = "SP41: AUS demand 91 dispatched" 91 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10273 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_AUS_demand_80 = {
@@ -196,7 +196,7 @@ SP38_AUS_ultimata = {
   days_re_enable = 90
   visible = { has_completed_focus = SP38_AUS_claims 80 = { NOT = { is_owned_by = AUS } } }
   available = { 80 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 89 = { is_owned_by = AUS is_controlled_by = AUS }  80 = { NOT = { is_owned_by = AUS } owner = { NOT = { has_war_with = AUS } 80 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_AUS_pending_80 } }
-  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_80 days = 45 } 80 = { controller = { country_event = { id = sp39.10240 } } } }
+  complete_effect = { set_country_flag = { flag = SP39_AUS_pending_80 days = 45 } log = "SP41: AUS demand 80 dispatched" 80 = { controller = { save_event_target_as = SP41_recipient country_event = { id = sp39.10240 hours = 1 } } } }
   ai_will_do = { factor = 0 }
  }
 }
