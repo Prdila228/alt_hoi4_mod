@@ -1,1 +1,0 @@
-v0.32: Removes incomplete country and cosmetic color overrides, restoring original game colors. Successor invitations use explicit country tags. New follow-up focus after invitations supplies war goals against remaining independent successors. Existing borders and deadline unchanged. Engine testing unavailable.

@@ -1,1 +1,0 @@
-47 territorial ultimatum chains revised. Explicit saved recipient, scoped division comparisons, state-scoped transfer, delayed callbacks, cancelled-demand notification and refund, diagnostic logs. Engine not tested. No map changes.

@@ -1,6 +1,0 @@
-Portrait sources located; binary downloads failed in this environment. No photograph files or unverified portrait paths are bundled.
-Karl I: https://commons.wikimedia.org/wiki/File:Karl_of_Austria_LCCN2014711078.jpg
-Kurt von Schleicher: https://commons.wikimedia.org/wiki/File:KurtVonScheleicherEn1932.jpeg
-Alexander Kerensky: https://commons.wikimedia.org/wiki/File:Alexander_Kerensky_1917.jpg
-Victor Emmanuel III: https://commons.wikimedia.org/wiki/File:Portrait_of_Victor_Emmanuel_III_of_Italy.jpg
-Konrad Adenauer: https://commons.wikimedia.org/wiki/File:Konrad_Adenauer_1952_Portrait_(3x4_cropped_b).jpg (Bundesarchiv, Katherine Young, CC BY-SA 3.0 DE)

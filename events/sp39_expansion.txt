@@ -2,7 +2,7 @@ add_namespace = sp39
 
 
 country_event = { id = sp39.10117 title = sp39.10117.t desc = sp39.10117.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 39 received" }
+ immediate = { log = "SP41: AUS demand 39 received" }
  option = { name = SP39_accept trigger = { 39 = { is_owned_by = ROOT is_controlled_by = ROOT } 39 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_39 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -15,7 +15,8 @@ country_event = { id = sp39.10117 title = sp39.10117.t desc = sp39.10117.d is_tr
  option = { name = SP39_reject trigger = { 39 = { is_owned_by = ROOT is_controlled_by = ROOT } 39 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_39 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 39 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_39 country_event = { id = sp39.10119 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_39
+  AUS = { clr_country_flag = SP39_AUS_pending_39 set_country_flag = SP43_AUS_refused_39 country_event = { id = sp39.10119 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 39 = { is_owned_by = ROOT is_controlled_by = ROOT } 39 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_39 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 39 cancelled (ownership, control or eligibility changed)"
@@ -30,16 +31,23 @@ country_event = { id = sp39.10118 title = sp39.10118.t desc = sp39.10118.d is_tr
 
 country_event = { id = sp39.10119 title = sp39.10119.t desc = sp39.10119.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 39 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 39 } }
-  log = "SP41: AUS demand 39 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_39 39 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_39 NOT = { has_war_with = AUS } 39 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  39 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 39 } } } clr_country_flag = SP43_AUS_rejector_39 } }
+  clr_country_flag = SP43_AUS_refused_39
+  log = "SP43: AUS demand 39 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_39 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_39 } clr_country_flag = SP43_AUS_rejector_39 }
+  clr_country_flag = SP43_AUS_refused_39
+  add_political_power = -25
+  log = "SP43: AUS demand 39 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_39 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.10228 title = sp39.10228.t desc = sp39.10228.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 76 received" }
+ immediate = { log = "SP41: AUS demand 76 received" }
  option = { name = SP39_accept trigger = { 76 = { is_owned_by = ROOT is_controlled_by = ROOT } 76 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_76 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -52,7 +60,8 @@ country_event = { id = sp39.10228 title = sp39.10228.t desc = sp39.10228.d is_tr
  option = { name = SP39_reject trigger = { 76 = { is_owned_by = ROOT is_controlled_by = ROOT } 76 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_76 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 76 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_76 country_event = { id = sp39.10230 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_76
+  AUS = { clr_country_flag = SP39_AUS_pending_76 set_country_flag = SP43_AUS_refused_76 country_event = { id = sp39.10230 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 76 = { is_owned_by = ROOT is_controlled_by = ROOT } 76 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_76 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 76 cancelled (ownership, control or eligibility changed)"
@@ -67,16 +76,23 @@ country_event = { id = sp39.10229 title = sp39.10229.t desc = sp39.10229.d is_tr
 
 country_event = { id = sp39.10230 title = sp39.10230.t desc = sp39.10230.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 76 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 76 } }
-  log = "SP41: AUS demand 76 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_76 76 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_76 NOT = { has_war_with = AUS } 76 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  76 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 76 } } } clr_country_flag = SP43_AUS_rejector_76 } }
+  clr_country_flag = SP43_AUS_refused_76
+  log = "SP43: AUS demand 76 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_76 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_76 } clr_country_flag = SP43_AUS_rejector_76 }
+  clr_country_flag = SP43_AUS_refused_76
+  add_political_power = -25
+  log = "SP43: AUS demand 76 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_76 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.10240 title = sp39.10240.t desc = sp39.10240.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 80 received" }
+ immediate = { log = "SP41: AUS demand 80 received" }
  option = { name = SP39_accept trigger = { 80 = { is_owned_by = ROOT is_controlled_by = ROOT } 80 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 89 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_80 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -89,7 +105,8 @@ country_event = { id = sp39.10240 title = sp39.10240.t desc = sp39.10240.d is_tr
  option = { name = SP39_reject trigger = { 80 = { is_owned_by = ROOT is_controlled_by = ROOT } 80 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 89 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_80 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 80 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_80 country_event = { id = sp39.10242 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_80
+  AUS = { clr_country_flag = SP39_AUS_pending_80 set_country_flag = SP43_AUS_refused_80 country_event = { id = sp39.10242 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 80 = { is_owned_by = ROOT is_controlled_by = ROOT } 80 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 89 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_80 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 80 cancelled (ownership, control or eligibility changed)"
@@ -104,16 +121,23 @@ country_event = { id = sp39.10241 title = sp39.10241.t desc = sp39.10241.d is_tr
 
 country_event = { id = sp39.10242 title = sp39.10242.t desc = sp39.10242.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 80 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 80 } }
-  log = "SP41: AUS demand 80 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_80 80 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_80 NOT = { has_war_with = AUS } 80 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  80 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 80 } } } clr_country_flag = SP43_AUS_rejector_80 } }
+  clr_country_flag = SP43_AUS_refused_80
+  log = "SP43: AUS demand 80 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_80 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_80 } clr_country_flag = SP43_AUS_rejector_80 }
+  clr_country_flag = SP43_AUS_refused_80
+  add_political_power = -25
+  log = "SP43: AUS demand 80 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_80 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.10246 title = sp39.10246.t desc = sp39.10246.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 82 received" }
+ immediate = { log = "SP41: AUS demand 82 received" }
  option = { name = SP39_accept trigger = { 82 = { is_owned_by = ROOT is_controlled_by = ROOT } 82 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 764 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_82 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -126,7 +150,8 @@ country_event = { id = sp39.10246 title = sp39.10246.t desc = sp39.10246.d is_tr
  option = { name = SP39_reject trigger = { 82 = { is_owned_by = ROOT is_controlled_by = ROOT } 82 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 764 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_82 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 82 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_82 country_event = { id = sp39.10248 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_82
+  AUS = { clr_country_flag = SP39_AUS_pending_82 set_country_flag = SP43_AUS_refused_82 country_event = { id = sp39.10248 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 82 = { is_owned_by = ROOT is_controlled_by = ROOT } 82 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 764 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_82 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 82 cancelled (ownership, control or eligibility changed)"
@@ -141,16 +166,23 @@ country_event = { id = sp39.10247 title = sp39.10247.t desc = sp39.10247.d is_tr
 
 country_event = { id = sp39.10248 title = sp39.10248.t desc = sp39.10248.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 82 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 82 } }
-  log = "SP41: AUS demand 82 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_82 82 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_82 NOT = { has_war_with = AUS } 82 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  82 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 82 } } } clr_country_flag = SP43_AUS_rejector_82 } }
+  clr_country_flag = SP43_AUS_refused_82
+  log = "SP43: AUS demand 82 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_82 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_82 } clr_country_flag = SP43_AUS_rejector_82 }
+  clr_country_flag = SP43_AUS_refused_82
+  add_political_power = -25
+  log = "SP43: AUS demand 82 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_82 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.10249 title = sp39.10249.t desc = sp39.10249.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 83 received" }
+ immediate = { log = "SP41: AUS demand 83 received" }
  option = { name = SP39_accept trigger = { 83 = { is_owned_by = ROOT is_controlled_by = ROOT } 83 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 82 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_83 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -163,7 +195,8 @@ country_event = { id = sp39.10249 title = sp39.10249.t desc = sp39.10249.d is_tr
  option = { name = SP39_reject trigger = { 83 = { is_owned_by = ROOT is_controlled_by = ROOT } 83 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 82 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_83 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 83 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_83 country_event = { id = sp39.10251 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_83
+  AUS = { clr_country_flag = SP39_AUS_pending_83 set_country_flag = SP43_AUS_refused_83 country_event = { id = sp39.10251 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 83 = { is_owned_by = ROOT is_controlled_by = ROOT } 83 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 82 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_83 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 83 cancelled (ownership, control or eligibility changed)"
@@ -178,16 +211,23 @@ country_event = { id = sp39.10250 title = sp39.10250.t desc = sp39.10250.d is_tr
 
 country_event = { id = sp39.10251 title = sp39.10251.t desc = sp39.10251.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 83 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 83 } }
-  log = "SP41: AUS demand 83 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_83 83 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_83 NOT = { has_war_with = AUS } 83 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  83 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 83 } } } clr_country_flag = SP43_AUS_rejector_83 } }
+  clr_country_flag = SP43_AUS_refused_83
+  log = "SP43: AUS demand 83 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_83 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_83 } clr_country_flag = SP43_AUS_rejector_83 }
+  clr_country_flag = SP43_AUS_refused_83
+  add_political_power = -25
+  log = "SP43: AUS demand 83 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_83 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.10252 title = sp39.10252.t desc = sp39.10252.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 84 received" }
+ immediate = { log = "SP41: AUS demand 84 received" }
  option = { name = SP39_accept trigger = { 84 = { is_owned_by = ROOT is_controlled_by = ROOT } 84 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 83 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_84 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -200,7 +240,8 @@ country_event = { id = sp39.10252 title = sp39.10252.t desc = sp39.10252.d is_tr
  option = { name = SP39_reject trigger = { 84 = { is_owned_by = ROOT is_controlled_by = ROOT } 84 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 83 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_84 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 84 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_84 country_event = { id = sp39.10254 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_84
+  AUS = { clr_country_flag = SP39_AUS_pending_84 set_country_flag = SP43_AUS_refused_84 country_event = { id = sp39.10254 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 84 = { is_owned_by = ROOT is_controlled_by = ROOT } 84 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 83 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_84 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 84 cancelled (ownership, control or eligibility changed)"
@@ -215,16 +256,23 @@ country_event = { id = sp39.10253 title = sp39.10253.t desc = sp39.10253.d is_tr
 
 country_event = { id = sp39.10254 title = sp39.10254.t desc = sp39.10254.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 84 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 84 } }
-  log = "SP41: AUS demand 84 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_84 84 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_84 NOT = { has_war_with = AUS } 84 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  84 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 84 } } } clr_country_flag = SP43_AUS_rejector_84 } }
+  clr_country_flag = SP43_AUS_refused_84
+  log = "SP43: AUS demand 84 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_84 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_84 } clr_country_flag = SP43_AUS_rejector_84 }
+  clr_country_flag = SP43_AUS_refused_84
+  add_political_power = -25
+  log = "SP43: AUS demand 84 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_84 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.10264 title = sp39.10264.t desc = sp39.10264.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 88 received" }
+ immediate = { log = "SP41: AUS demand 88 received" }
  option = { name = SP39_accept trigger = { 88 = { is_owned_by = ROOT is_controlled_by = ROOT } 88 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_88 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -237,7 +285,8 @@ country_event = { id = sp39.10264 title = sp39.10264.t desc = sp39.10264.d is_tr
  option = { name = SP39_reject trigger = { 88 = { is_owned_by = ROOT is_controlled_by = ROOT } 88 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_88 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 88 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_88 country_event = { id = sp39.10266 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_88
+  AUS = { clr_country_flag = SP39_AUS_pending_88 set_country_flag = SP43_AUS_refused_88 country_event = { id = sp39.10266 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 88 = { is_owned_by = ROOT is_controlled_by = ROOT } 88 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_88 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 88 cancelled (ownership, control or eligibility changed)"
@@ -252,16 +301,23 @@ country_event = { id = sp39.10265 title = sp39.10265.t desc = sp39.10265.d is_tr
 
 country_event = { id = sp39.10266 title = sp39.10266.t desc = sp39.10266.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 88 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 88 } }
-  log = "SP41: AUS demand 88 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_88 88 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_88 NOT = { has_war_with = AUS } 88 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  88 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 88 } } } clr_country_flag = SP43_AUS_rejector_88 } }
+  clr_country_flag = SP43_AUS_refused_88
+  log = "SP43: AUS demand 88 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_88 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_88 } clr_country_flag = SP43_AUS_rejector_88 }
+  clr_country_flag = SP43_AUS_refused_88
+  add_political_power = -25
+  log = "SP43: AUS demand 88 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_88 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.10267 title = sp39.10267.t desc = sp39.10267.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 89 received" }
+ immediate = { log = "SP41: AUS demand 89 received" }
  option = { name = SP39_accept trigger = { 89 = { is_owned_by = ROOT is_controlled_by = ROOT } 89 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_89 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -274,7 +330,8 @@ country_event = { id = sp39.10267 title = sp39.10267.t desc = sp39.10267.d is_tr
  option = { name = SP39_reject trigger = { 89 = { is_owned_by = ROOT is_controlled_by = ROOT } 89 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_89 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 89 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_89 country_event = { id = sp39.10269 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_89
+  AUS = { clr_country_flag = SP39_AUS_pending_89 set_country_flag = SP43_AUS_refused_89 country_event = { id = sp39.10269 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 89 = { is_owned_by = ROOT is_controlled_by = ROOT } 89 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_89 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 89 cancelled (ownership, control or eligibility changed)"
@@ -289,16 +346,23 @@ country_event = { id = sp39.10268 title = sp39.10268.t desc = sp39.10268.d is_tr
 
 country_event = { id = sp39.10269 title = sp39.10269.t desc = sp39.10269.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 89 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 89 } }
-  log = "SP41: AUS demand 89 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_89 89 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_89 NOT = { has_war_with = AUS } 89 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  89 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 89 } } } clr_country_flag = SP43_AUS_rejector_89 } }
+  clr_country_flag = SP43_AUS_refused_89
+  log = "SP43: AUS demand 89 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_89 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_89 } clr_country_flag = SP43_AUS_rejector_89 }
+  clr_country_flag = SP43_AUS_refused_89
+  add_political_power = -25
+  log = "SP43: AUS demand 89 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_89 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.10273 title = sp39.10273.t desc = sp39.10273.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 91 received" }
+ immediate = { log = "SP41: AUS demand 91 received" }
  option = { name = SP39_accept trigger = { 91 = { is_owned_by = ROOT is_controlled_by = ROOT } 91 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 89 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_91 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -311,7 +375,8 @@ country_event = { id = sp39.10273 title = sp39.10273.t desc = sp39.10273.d is_tr
  option = { name = SP39_reject trigger = { 91 = { is_owned_by = ROOT is_controlled_by = ROOT } 91 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 89 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_91 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 91 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_91 country_event = { id = sp39.10275 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_91
+  AUS = { clr_country_flag = SP39_AUS_pending_91 set_country_flag = SP43_AUS_refused_91 country_event = { id = sp39.10275 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 91 = { is_owned_by = ROOT is_controlled_by = ROOT } 91 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 89 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_91 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 91 cancelled (ownership, control or eligibility changed)"
@@ -326,16 +391,23 @@ country_event = { id = sp39.10274 title = sp39.10274.t desc = sp39.10274.d is_tr
 
 country_event = { id = sp39.10275 title = sp39.10275.t desc = sp39.10275.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 91 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 91 } }
-  log = "SP41: AUS demand 91 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_91 91 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_91 NOT = { has_war_with = AUS } 91 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  91 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 91 } } } clr_country_flag = SP43_AUS_rejector_91 } }
+  clr_country_flag = SP43_AUS_refused_91
+  log = "SP43: AUS demand 91 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_91 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_91 } clr_country_flag = SP43_AUS_rejector_91 }
+  clr_country_flag = SP43_AUS_refused_91
+  add_political_power = -25
+  log = "SP43: AUS demand 91 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_91 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.10306 title = sp39.10306.t desc = sp39.10306.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 102 received" }
+ immediate = { log = "SP41: AUS demand 102 received" }
  option = { name = SP39_accept trigger = { 102 = { is_owned_by = ROOT is_controlled_by = ROOT } 102 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_102 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -348,7 +420,8 @@ country_event = { id = sp39.10306 title = sp39.10306.t desc = sp39.10306.d is_tr
  option = { name = SP39_reject trigger = { 102 = { is_owned_by = ROOT is_controlled_by = ROOT } 102 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_102 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 102 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_102 country_event = { id = sp39.10308 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_102
+  AUS = { clr_country_flag = SP39_AUS_pending_102 set_country_flag = SP43_AUS_refused_102 country_event = { id = sp39.10308 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 102 = { is_owned_by = ROOT is_controlled_by = ROOT } 102 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_102 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 102 cancelled (ownership, control or eligibility changed)"
@@ -363,16 +436,23 @@ country_event = { id = sp39.10307 title = sp39.10307.t desc = sp39.10307.d is_tr
 
 country_event = { id = sp39.10308 title = sp39.10308.t desc = sp39.10308.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 102 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 102 } }
-  log = "SP41: AUS demand 102 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_102 102 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_102 NOT = { has_war_with = AUS } 102 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  102 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 102 } } } clr_country_flag = SP43_AUS_rejector_102 } }
+  clr_country_flag = SP43_AUS_refused_102
+  log = "SP43: AUS demand 102 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_102 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_102 } clr_country_flag = SP43_AUS_rejector_102 }
+  clr_country_flag = SP43_AUS_refused_102
+  add_political_power = -25
+  log = "SP43: AUS demand 102 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_102 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.10309 title = sp39.10309.t desc = sp39.10309.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 103 received" }
+ immediate = { log = "SP41: AUS demand 103 received" }
  option = { name = SP39_accept trigger = { 103 = { is_owned_by = ROOT is_controlled_by = ROOT } 103 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_103 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -385,7 +465,8 @@ country_event = { id = sp39.10309 title = sp39.10309.t desc = sp39.10309.d is_tr
  option = { name = SP39_reject trigger = { 103 = { is_owned_by = ROOT is_controlled_by = ROOT } 103 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_103 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 103 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_103 country_event = { id = sp39.10311 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_103
+  AUS = { clr_country_flag = SP39_AUS_pending_103 set_country_flag = SP43_AUS_refused_103 country_event = { id = sp39.10311 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 103 = { is_owned_by = ROOT is_controlled_by = ROOT } 103 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_103 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 103 cancelled (ownership, control or eligibility changed)"
@@ -400,16 +481,23 @@ country_event = { id = sp39.10310 title = sp39.10310.t desc = sp39.10310.d is_tr
 
 country_event = { id = sp39.10311 title = sp39.10311.t desc = sp39.10311.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 103 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 103 } }
-  log = "SP41: AUS demand 103 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_103 103 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_103 NOT = { has_war_with = AUS } 103 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  103 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 103 } } } clr_country_flag = SP43_AUS_rejector_103 } }
+  clr_country_flag = SP43_AUS_refused_103
+  log = "SP43: AUS demand 103 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_103 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_103 } clr_country_flag = SP43_AUS_rejector_103 }
+  clr_country_flag = SP43_AUS_refused_103
+  add_political_power = -25
+  log = "SP43: AUS demand 103 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_103 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.10312 title = sp39.10312.t desc = sp39.10312.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 104 received" }
+ immediate = { log = "SP41: AUS demand 104 received" }
  option = { name = SP39_accept trigger = { 104 = { is_owned_by = ROOT is_controlled_by = ROOT } 104 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 109 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_104 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -422,7 +510,8 @@ country_event = { id = sp39.10312 title = sp39.10312.t desc = sp39.10312.d is_tr
  option = { name = SP39_reject trigger = { 104 = { is_owned_by = ROOT is_controlled_by = ROOT } 104 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 109 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_104 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 104 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_104 country_event = { id = sp39.10314 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_104
+  AUS = { clr_country_flag = SP39_AUS_pending_104 set_country_flag = SP43_AUS_refused_104 country_event = { id = sp39.10314 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 104 = { is_owned_by = ROOT is_controlled_by = ROOT } 104 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 109 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_104 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 104 cancelled (ownership, control or eligibility changed)"
@@ -437,16 +526,23 @@ country_event = { id = sp39.10313 title = sp39.10313.t desc = sp39.10313.d is_tr
 
 country_event = { id = sp39.10314 title = sp39.10314.t desc = sp39.10314.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 104 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 104 } }
-  log = "SP41: AUS demand 104 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_104 104 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_104 NOT = { has_war_with = AUS } 104 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  104 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 104 } } } clr_country_flag = SP43_AUS_rejector_104 } }
+  clr_country_flag = SP43_AUS_refused_104
+  log = "SP43: AUS demand 104 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_104 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_104 } clr_country_flag = SP43_AUS_rejector_104 }
+  clr_country_flag = SP43_AUS_refused_104
+  add_political_power = -25
+  log = "SP43: AUS demand 104 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_104 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.10327 title = sp39.10327.t desc = sp39.10327.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 109 received" }
+ immediate = { log = "SP41: AUS demand 109 received" }
  option = { name = SP39_accept trigger = { 109 = { is_owned_by = ROOT is_controlled_by = ROOT } 109 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 45 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_109 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -459,7 +555,8 @@ country_event = { id = sp39.10327 title = sp39.10327.t desc = sp39.10327.d is_tr
  option = { name = SP39_reject trigger = { 109 = { is_owned_by = ROOT is_controlled_by = ROOT } 109 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 45 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_109 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 109 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_109 country_event = { id = sp39.10329 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_109
+  AUS = { clr_country_flag = SP39_AUS_pending_109 set_country_flag = SP43_AUS_refused_109 country_event = { id = sp39.10329 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 109 = { is_owned_by = ROOT is_controlled_by = ROOT } 109 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 45 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_109 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 109 cancelled (ownership, control or eligibility changed)"
@@ -474,16 +571,23 @@ country_event = { id = sp39.10328 title = sp39.10328.t desc = sp39.10328.d is_tr
 
 country_event = { id = sp39.10329 title = sp39.10329.t desc = sp39.10329.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 109 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 109 } }
-  log = "SP41: AUS demand 109 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_109 109 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_109 NOT = { has_war_with = AUS } 109 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  109 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 109 } } } clr_country_flag = SP43_AUS_rejector_109 } }
+  clr_country_flag = SP43_AUS_refused_109
+  log = "SP43: AUS demand 109 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_109 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_109 } clr_country_flag = SP43_AUS_rejector_109 }
+  clr_country_flag = SP43_AUS_refused_109
+  add_political_power = -25
+  log = "SP43: AUS demand 109 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_109 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.10489 title = sp39.10489.t desc = sp39.10489.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 163 received" }
+ immediate = { log = "SP41: AUS demand 163 received" }
  option = { name = SP39_accept trigger = { 163 = { is_owned_by = ROOT is_controlled_by = ROOT } 163 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 103 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_163 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -496,7 +600,8 @@ country_event = { id = sp39.10489 title = sp39.10489.t desc = sp39.10489.d is_tr
  option = { name = SP39_reject trigger = { 163 = { is_owned_by = ROOT is_controlled_by = ROOT } 163 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 103 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_163 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 163 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_163 country_event = { id = sp39.10491 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_163
+  AUS = { clr_country_flag = SP39_AUS_pending_163 set_country_flag = SP43_AUS_refused_163 country_event = { id = sp39.10491 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 163 = { is_owned_by = ROOT is_controlled_by = ROOT } 163 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 103 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_163 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 163 cancelled (ownership, control or eligibility changed)"
@@ -511,16 +616,23 @@ country_event = { id = sp39.10490 title = sp39.10490.t desc = sp39.10490.d is_tr
 
 country_event = { id = sp39.10491 title = sp39.10491.t desc = sp39.10491.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 163 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 163 } }
-  log = "SP41: AUS demand 163 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_163 163 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_163 NOT = { has_war_with = AUS } 163 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  163 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 163 } } } clr_country_flag = SP43_AUS_rejector_163 } }
+  clr_country_flag = SP43_AUS_refused_163
+  log = "SP43: AUS demand 163 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_163 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_163 } clr_country_flag = SP43_AUS_rejector_163 }
+  clr_country_flag = SP43_AUS_refused_163
+  add_political_power = -25
+  log = "SP43: AUS demand 163 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_163 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.12208 title = sp39.12208.t desc = sp39.12208.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 736 received" }
+ immediate = { log = "SP41: AUS demand 736 received" }
  option = { name = SP39_accept trigger = { 736 = { is_owned_by = ROOT is_controlled_by = ROOT } 736 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_736 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -533,7 +645,8 @@ country_event = { id = sp39.12208 title = sp39.12208.t desc = sp39.12208.d is_tr
  option = { name = SP39_reject trigger = { 736 = { is_owned_by = ROOT is_controlled_by = ROOT } 736 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_736 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 736 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_736 country_event = { id = sp39.12210 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_736
+  AUS = { clr_country_flag = SP39_AUS_pending_736 set_country_flag = SP43_AUS_refused_736 country_event = { id = sp39.12210 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 736 = { is_owned_by = ROOT is_controlled_by = ROOT } 736 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_736 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 736 cancelled (ownership, control or eligibility changed)"
@@ -548,16 +661,23 @@ country_event = { id = sp39.12209 title = sp39.12209.t desc = sp39.12209.d is_tr
 
 country_event = { id = sp39.12210 title = sp39.12210.t desc = sp39.12210.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 736 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 736 } }
-  log = "SP41: AUS demand 736 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_736 736 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_736 NOT = { has_war_with = AUS } 736 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  736 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 736 } } } clr_country_flag = SP43_AUS_rejector_736 } }
+  clr_country_flag = SP43_AUS_refused_736
+  log = "SP43: AUS demand 736 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_736 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_736 } clr_country_flag = SP43_AUS_rejector_736 }
+  clr_country_flag = SP43_AUS_refused_736
+  add_political_power = -25
+  log = "SP43: AUS demand 736 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_736 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.12292 title = sp39.12292.t desc = sp39.12292.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 764 received" }
+ immediate = { log = "SP41: AUS demand 764 received" }
  option = { name = SP39_accept trigger = { 764 = { is_owned_by = ROOT is_controlled_by = ROOT } 764 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 45 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_764 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -570,7 +690,8 @@ country_event = { id = sp39.12292 title = sp39.12292.t desc = sp39.12292.d is_tr
  option = { name = SP39_reject trigger = { 764 = { is_owned_by = ROOT is_controlled_by = ROOT } 764 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 45 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_764 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 764 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_764 country_event = { id = sp39.12294 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_764
+  AUS = { clr_country_flag = SP39_AUS_pending_764 set_country_flag = SP43_AUS_refused_764 country_event = { id = sp39.12294 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 764 = { is_owned_by = ROOT is_controlled_by = ROOT } 764 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 45 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_764 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 764 cancelled (ownership, control or eligibility changed)"
@@ -585,16 +706,23 @@ country_event = { id = sp39.12293 title = sp39.12293.t desc = sp39.12293.d is_tr
 
 country_event = { id = sp39.12294 title = sp39.12294.t desc = sp39.12294.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 764 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 764 } }
-  log = "SP41: AUS demand 764 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_764 764 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_764 NOT = { has_war_with = AUS } 764 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  764 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 764 } } } clr_country_flag = SP43_AUS_rejector_764 } }
+  clr_country_flag = SP43_AUS_refused_764
+  log = "SP43: AUS demand 764 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_764 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_764 } clr_country_flag = SP43_AUS_rejector_764 }
+  clr_country_flag = SP43_AUS_refused_764
+  add_political_power = -25
+  log = "SP43: AUS demand 764 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_764 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.12556 title = sp39.12556.t desc = sp39.12556.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 852 received" }
+ immediate = { log = "SP41: AUS demand 852 received" }
  option = { name = SP39_accept trigger = { 852 = { is_owned_by = ROOT is_controlled_by = ROOT } 852 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 736 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_852 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -607,7 +735,8 @@ country_event = { id = sp39.12556 title = sp39.12556.t desc = sp39.12556.d is_tr
  option = { name = SP39_reject trigger = { 852 = { is_owned_by = ROOT is_controlled_by = ROOT } 852 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 736 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_852 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 852 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_852 country_event = { id = sp39.12558 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_852
+  AUS = { clr_country_flag = SP39_AUS_pending_852 set_country_flag = SP43_AUS_refused_852 country_event = { id = sp39.12558 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 852 = { is_owned_by = ROOT is_controlled_by = ROOT } 852 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 736 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_852 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 852 cancelled (ownership, control or eligibility changed)"
@@ -622,16 +751,23 @@ country_event = { id = sp39.12557 title = sp39.12557.t desc = sp39.12557.d is_tr
 
 country_event = { id = sp39.12558 title = sp39.12558.t desc = sp39.12558.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 852 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 852 } }
-  log = "SP41: AUS demand 852 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_852 852 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_852 NOT = { has_war_with = AUS } 852 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  852 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 852 } } } clr_country_flag = SP43_AUS_rejector_852 } }
+  clr_country_flag = SP43_AUS_refused_852
+  log = "SP43: AUS demand 852 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_852 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_852 } clr_country_flag = SP43_AUS_rejector_852 }
+  clr_country_flag = SP43_AUS_refused_852
+  add_political_power = -25
+  log = "SP43: AUS demand 852 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_852 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.12559 title = sp39.12559.t desc = sp39.12559.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 853 received" }
+ immediate = { log = "SP41: AUS demand 853 received" }
  option = { name = SP39_accept trigger = { 853 = { is_owned_by = ROOT is_controlled_by = ROOT } 853 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_853 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -644,7 +780,8 @@ country_event = { id = sp39.12559 title = sp39.12559.t desc = sp39.12559.d is_tr
  option = { name = SP39_reject trigger = { 853 = { is_owned_by = ROOT is_controlled_by = ROOT } 853 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_853 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 853 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_853 country_event = { id = sp39.12561 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_853
+  AUS = { clr_country_flag = SP39_AUS_pending_853 set_country_flag = SP43_AUS_refused_853 country_event = { id = sp39.12561 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 853 = { is_owned_by = ROOT is_controlled_by = ROOT } 853 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_853 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 853 cancelled (ownership, control or eligibility changed)"
@@ -659,16 +796,23 @@ country_event = { id = sp39.12560 title = sp39.12560.t desc = sp39.12560.d is_tr
 
 country_event = { id = sp39.12561 title = sp39.12561.t desc = sp39.12561.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 853 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 853 } }
-  log = "SP41: AUS demand 853 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_853 853 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_853 NOT = { has_war_with = AUS } 853 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  853 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 853 } } } clr_country_flag = SP43_AUS_rejector_853 } }
+  clr_country_flag = SP43_AUS_refused_853
+  log = "SP43: AUS demand 853 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_853 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_853 } clr_country_flag = SP43_AUS_rejector_853 }
+  clr_country_flag = SP43_AUS_refused_853
+  add_political_power = -25
+  log = "SP43: AUS demand 853 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_853 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.17391 title = sp39.17391.t desc = sp39.17391.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 797 received" }
+ immediate = { log = "SP41: TUR demand 797 received" }
  option = { name = SP39_accept trigger = { 797 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_797 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -681,7 +825,8 @@ country_event = { id = sp39.17391 title = sp39.17391.t desc = sp39.17391.d is_tr
  option = { name = SP39_reject trigger = { 797 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_797 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 797 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_797 country_event = { id = sp39.17393 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_797
+  TUR = { clr_country_flag = SP39_TUR_pending_797 set_country_flag = SP43_TUR_refused_797 country_event = { id = sp39.17393 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 797 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_797 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 797 cancelled (ownership, control or eligibility changed)"
@@ -696,16 +841,23 @@ country_event = { id = sp39.17392 title = sp39.17392.t desc = sp39.17392.d is_tr
 
 country_event = { id = sp39.17393 title = sp39.17393.t desc = sp39.17393.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 797 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 797 } }
-  log = "SP41: TUR demand 797 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_797 797 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_797 NOT = { has_war_with = TUR } 797 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  797 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 797 } } } clr_country_flag = SP43_TUR_rejector_797 } }
+  clr_country_flag = SP43_TUR_refused_797
+  log = "SP43: TUR demand 797 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_797 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_797 } clr_country_flag = SP43_TUR_rejector_797 }
+  clr_country_flag = SP43_TUR_refused_797
+  add_political_power = -25
+  log = "SP43: TUR demand 797 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_797 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.18246 title = sp39.18246.t desc = sp39.18246.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 1082 received" }
+ immediate = { log = "SP41: TUR demand 1082 received" }
  option = { name = SP39_accept trigger = { 1082 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_1082 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -718,7 +870,8 @@ country_event = { id = sp39.18246 title = sp39.18246.t desc = sp39.18246.d is_tr
  option = { name = SP39_reject trigger = { 1082 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_1082 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 1082 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_1082 country_event = { id = sp39.18248 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_1082
+  TUR = { clr_country_flag = SP39_TUR_pending_1082 set_country_flag = SP43_TUR_refused_1082 country_event = { id = sp39.18248 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 1082 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_1082 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 1082 cancelled (ownership, control or eligibility changed)"
@@ -733,16 +886,23 @@ country_event = { id = sp39.18247 title = sp39.18247.t desc = sp39.18247.d is_tr
 
 country_event = { id = sp39.18248 title = sp39.18248.t desc = sp39.18248.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 1082 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 1082 } }
-  log = "SP41: TUR demand 1082 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_1082 1082 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_1082 NOT = { has_war_with = TUR } 1082 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  1082 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 1082 } } } clr_country_flag = SP43_TUR_rejector_1082 } }
+  clr_country_flag = SP43_TUR_refused_1082
+  log = "SP43: TUR demand 1082 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_1082 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_1082 } clr_country_flag = SP43_TUR_rejector_1082 }
+  clr_country_flag = SP43_TUR_refused_1082
+  add_political_power = -25
+  log = "SP43: TUR demand 1082 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_1082 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.16032 title = sp39.16032.t desc = sp39.16032.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 344 received" }
+ immediate = { log = "SP41: TUR demand 344 received" }
  option = { name = SP39_accept trigger = { 344 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_344 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -755,7 +915,8 @@ country_event = { id = sp39.16032 title = sp39.16032.t desc = sp39.16032.d is_tr
  option = { name = SP39_reject trigger = { 344 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_344 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 344 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_344 country_event = { id = sp39.16034 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_344
+  TUR = { clr_country_flag = SP39_TUR_pending_344 set_country_flag = SP43_TUR_refused_344 country_event = { id = sp39.16034 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 344 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_344 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 344 cancelled (ownership, control or eligibility changed)"
@@ -770,16 +931,23 @@ country_event = { id = sp39.16033 title = sp39.16033.t desc = sp39.16033.d is_tr
 
 country_event = { id = sp39.16034 title = sp39.16034.t desc = sp39.16034.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 344 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 344 } }
-  log = "SP41: TUR demand 344 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_344 344 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_344 NOT = { has_war_with = TUR } 344 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  344 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 344 } } } clr_country_flag = SP43_TUR_rejector_344 } }
+  clr_country_flag = SP43_TUR_refused_344
+  log = "SP43: TUR demand 344 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_344 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_344 } clr_country_flag = SP43_TUR_rejector_344 }
+  clr_country_flag = SP43_TUR_refused_344
+  add_political_power = -25
+  log = "SP43: TUR demand 344 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_344 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.16017 title = sp39.16017.t desc = sp39.16017.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 339 received" }
+ immediate = { log = "SP41: TUR demand 339 received" }
  option = { name = SP39_accept trigger = { 339 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_339 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -792,7 +960,8 @@ country_event = { id = sp39.16017 title = sp39.16017.t desc = sp39.16017.d is_tr
  option = { name = SP39_reject trigger = { 339 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_339 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 339 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_339 country_event = { id = sp39.16019 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_339
+  TUR = { clr_country_flag = SP39_TUR_pending_339 set_country_flag = SP43_TUR_refused_339 country_event = { id = sp39.16019 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 339 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_339 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 339 cancelled (ownership, control or eligibility changed)"
@@ -807,16 +976,23 @@ country_event = { id = sp39.16018 title = sp39.16018.t desc = sp39.16018.d is_tr
 
 country_event = { id = sp39.16019 title = sp39.16019.t desc = sp39.16019.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 339 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 339 } }
-  log = "SP41: TUR demand 339 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_339 339 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_339 NOT = { has_war_with = TUR } 339 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  339 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 339 } } } clr_country_flag = SP43_TUR_rejector_339 } }
+  clr_country_flag = SP43_TUR_refused_339
+  log = "SP43: TUR demand 339 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_339 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_339 } clr_country_flag = SP43_TUR_rejector_339 }
+  clr_country_flag = SP43_TUR_refused_339
+  add_political_power = -25
+  log = "SP43: TUR demand 339 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_339 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.16023 title = sp39.16023.t desc = sp39.16023.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 341 received" }
+ immediate = { log = "SP41: TUR demand 341 received" }
  option = { name = SP39_accept trigger = { 341 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_341 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -829,7 +1005,8 @@ country_event = { id = sp39.16023 title = sp39.16023.t desc = sp39.16023.d is_tr
  option = { name = SP39_reject trigger = { 341 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_341 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 341 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_341 country_event = { id = sp39.16025 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_341
+  TUR = { clr_country_flag = SP39_TUR_pending_341 set_country_flag = SP43_TUR_refused_341 country_event = { id = sp39.16025 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 341 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_341 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 341 cancelled (ownership, control or eligibility changed)"
@@ -844,16 +1021,23 @@ country_event = { id = sp39.16024 title = sp39.16024.t desc = sp39.16024.d is_tr
 
 country_event = { id = sp39.16025 title = sp39.16025.t desc = sp39.16025.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 341 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 341 } }
-  log = "SP41: TUR demand 341 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_341 341 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_341 NOT = { has_war_with = TUR } 341 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  341 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 341 } } } clr_country_flag = SP43_TUR_rejector_341 } }
+  clr_country_flag = SP43_TUR_refused_341
+  log = "SP43: TUR demand 341 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_341 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_341 } clr_country_flag = SP43_TUR_rejector_341 }
+  clr_country_flag = SP43_TUR_refused_341
+  add_political_power = -25
+  log = "SP43: TUR demand 341 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_341 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.15552 title = sp39.15552.t desc = sp39.15552.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 184 received" }
+ immediate = { log = "SP41: TUR demand 184 received" }
  option = { name = SP39_accept trigger = { 184 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_184 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -866,7 +1050,8 @@ country_event = { id = sp39.15552 title = sp39.15552.t desc = sp39.15552.d is_tr
  option = { name = SP39_reject trigger = { 184 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_184 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 184 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_184 country_event = { id = sp39.15554 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_184
+  TUR = { clr_country_flag = SP39_TUR_pending_184 set_country_flag = SP43_TUR_refused_184 country_event = { id = sp39.15554 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 184 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_184 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 184 cancelled (ownership, control or eligibility changed)"
@@ -881,16 +1066,23 @@ country_event = { id = sp39.15553 title = sp39.15553.t desc = sp39.15553.d is_tr
 
 country_event = { id = sp39.15554 title = sp39.15554.t desc = sp39.15554.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 184 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 184 } }
-  log = "SP41: TUR demand 184 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_184 184 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_184 NOT = { has_war_with = TUR } 184 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  184 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 184 } } } clr_country_flag = SP43_TUR_rejector_184 } }
+  clr_country_flag = SP43_TUR_refused_184
+  log = "SP43: TUR demand 184 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_184 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_184 } clr_country_flag = SP43_TUR_rejector_184 }
+  clr_country_flag = SP43_TUR_refused_184
+  add_political_power = -25
+  log = "SP43: TUR demand 184 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_184 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.15561 title = sp39.15561.t desc = sp39.15561.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 187 received" }
+ immediate = { log = "SP41: TUR demand 187 received" }
  option = { name = SP39_accept trigger = { 187 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_187 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -903,7 +1095,8 @@ country_event = { id = sp39.15561 title = sp39.15561.t desc = sp39.15561.d is_tr
  option = { name = SP39_reject trigger = { 187 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_187 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 187 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_187 country_event = { id = sp39.15563 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_187
+  TUR = { clr_country_flag = SP39_TUR_pending_187 set_country_flag = SP43_TUR_refused_187 country_event = { id = sp39.15563 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 187 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_187 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 187 cancelled (ownership, control or eligibility changed)"
@@ -918,16 +1111,23 @@ country_event = { id = sp39.15562 title = sp39.15562.t desc = sp39.15562.d is_tr
 
 country_event = { id = sp39.15563 title = sp39.15563.t desc = sp39.15563.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 187 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 187 } }
-  log = "SP41: TUR demand 187 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_187 187 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_187 NOT = { has_war_with = TUR } 187 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  187 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 187 } } } clr_country_flag = SP43_TUR_rejector_187 } }
+  clr_country_flag = SP43_TUR_refused_187
+  log = "SP43: TUR demand 187 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_187 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_187 } clr_country_flag = SP43_TUR_rejector_187 }
+  clr_country_flag = SP43_TUR_refused_187
+  add_political_power = -25
+  log = "SP43: TUR demand 187 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_187 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.16062 title = sp39.16062.t desc = sp39.16062.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 354 received" }
+ immediate = { log = "SP41: TUR demand 354 received" }
  option = { name = SP39_accept trigger = { 354 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_354 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -940,7 +1140,8 @@ country_event = { id = sp39.16062 title = sp39.16062.t desc = sp39.16062.d is_tr
  option = { name = SP39_reject trigger = { 354 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_354 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 354 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_354 country_event = { id = sp39.16064 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_354
+  TUR = { clr_country_flag = SP39_TUR_pending_354 set_country_flag = SP43_TUR_refused_354 country_event = { id = sp39.16064 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 354 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_354 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 354 cancelled (ownership, control or eligibility changed)"
@@ -955,16 +1156,23 @@ country_event = { id = sp39.16063 title = sp39.16063.t desc = sp39.16063.d is_tr
 
 country_event = { id = sp39.16064 title = sp39.16064.t desc = sp39.16064.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 354 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 354 } }
-  log = "SP41: TUR demand 354 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_354 354 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_354 NOT = { has_war_with = TUR } 354 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  354 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 354 } } } clr_country_flag = SP43_TUR_rejector_354 } }
+  clr_country_flag = SP43_TUR_refused_354
+  log = "SP43: TUR demand 354 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_354 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_354 } clr_country_flag = SP43_TUR_rejector_354 }
+  clr_country_flag = SP43_TUR_refused_354
+  add_political_power = -25
+  log = "SP43: TUR demand 354 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_354 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.17400 title = sp39.17400.t desc = sp39.17400.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 800 received" }
+ immediate = { log = "SP41: TUR demand 800 received" }
  option = { name = SP39_accept trigger = { 800 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_800 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -977,7 +1185,8 @@ country_event = { id = sp39.17400 title = sp39.17400.t desc = sp39.17400.d is_tr
  option = { name = SP39_reject trigger = { 800 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_800 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 800 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_800 country_event = { id = sp39.17402 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_800
+  TUR = { clr_country_flag = SP39_TUR_pending_800 set_country_flag = SP43_TUR_refused_800 country_event = { id = sp39.17402 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 800 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_800 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 800 cancelled (ownership, control or eligibility changed)"
@@ -992,16 +1201,23 @@ country_event = { id = sp39.17401 title = sp39.17401.t desc = sp39.17401.d is_tr
 
 country_event = { id = sp39.17402 title = sp39.17402.t desc = sp39.17402.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 800 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 800 } }
-  log = "SP41: TUR demand 800 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_800 800 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_800 NOT = { has_war_with = TUR } 800 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  800 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 800 } } } clr_country_flag = SP43_TUR_rejector_800 } }
+  clr_country_flag = SP43_TUR_refused_800
+  log = "SP43: TUR demand 800 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_800 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_800 } clr_country_flag = SP43_TUR_rejector_800 }
+  clr_country_flag = SP43_TUR_refused_800
+  add_political_power = -25
+  log = "SP43: TUR demand 800 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_800 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.16050 title = sp39.16050.t desc = sp39.16050.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 350 received" }
+ immediate = { log = "SP41: TUR demand 350 received" }
  option = { name = SP39_accept trigger = { 350 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_350 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1014,7 +1230,8 @@ country_event = { id = sp39.16050 title = sp39.16050.t desc = sp39.16050.d is_tr
  option = { name = SP39_reject trigger = { 350 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_350 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 350 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_350 country_event = { id = sp39.16052 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_350
+  TUR = { clr_country_flag = SP39_TUR_pending_350 set_country_flag = SP43_TUR_refused_350 country_event = { id = sp39.16052 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 350 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_350 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 350 cancelled (ownership, control or eligibility changed)"
@@ -1029,16 +1246,23 @@ country_event = { id = sp39.16051 title = sp39.16051.t desc = sp39.16051.d is_tr
 
 country_event = { id = sp39.16052 title = sp39.16052.t desc = sp39.16052.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 350 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 350 } }
-  log = "SP41: TUR demand 350 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_350 350 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_350 NOT = { has_war_with = TUR } 350 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  350 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 350 } } } clr_country_flag = SP43_TUR_rejector_350 } }
+  clr_country_flag = SP43_TUR_refused_350
+  log = "SP43: TUR demand 350 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_350 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_350 } clr_country_flag = SP43_TUR_rejector_350 }
+  clr_country_flag = SP43_TUR_refused_350
+  add_political_power = -25
+  log = "SP43: TUR demand 350 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_350 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.16056 title = sp39.16056.t desc = sp39.16056.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 352 received" }
+ immediate = { log = "SP41: TUR demand 352 received" }
  option = { name = SP39_accept trigger = { 352 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_352 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1051,7 +1275,8 @@ country_event = { id = sp39.16056 title = sp39.16056.t desc = sp39.16056.d is_tr
  option = { name = SP39_reject trigger = { 352 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_352 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 352 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_352 country_event = { id = sp39.16058 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_352
+  TUR = { clr_country_flag = SP39_TUR_pending_352 set_country_flag = SP43_TUR_refused_352 country_event = { id = sp39.16058 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 352 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_352 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 352 cancelled (ownership, control or eligibility changed)"
@@ -1066,16 +1291,23 @@ country_event = { id = sp39.16057 title = sp39.16057.t desc = sp39.16057.d is_tr
 
 country_event = { id = sp39.16058 title = sp39.16058.t desc = sp39.16058.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 352 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 352 } }
-  log = "SP41: TUR demand 352 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_352 352 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_352 NOT = { has_war_with = TUR } 352 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  352 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 352 } } } clr_country_flag = SP43_TUR_rejector_352 } }
+  clr_country_flag = SP43_TUR_refused_352
+  log = "SP43: TUR demand 352 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_352 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_352 } clr_country_flag = SP43_TUR_rejector_352 }
+  clr_country_flag = SP43_TUR_refused_352
+  add_political_power = -25
+  log = "SP43: TUR demand 352 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_352 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.16059 title = sp39.16059.t desc = sp39.16059.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 353 received" }
+ immediate = { log = "SP41: TUR demand 353 received" }
  option = { name = SP39_accept trigger = { 353 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_353 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1088,7 +1320,8 @@ country_event = { id = sp39.16059 title = sp39.16059.t desc = sp39.16059.d is_tr
  option = { name = SP39_reject trigger = { 353 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_353 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 353 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_353 country_event = { id = sp39.16061 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_353
+  TUR = { clr_country_flag = SP39_TUR_pending_353 set_country_flag = SP43_TUR_refused_353 country_event = { id = sp39.16061 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 353 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_353 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 353 cancelled (ownership, control or eligibility changed)"
@@ -1103,16 +1336,23 @@ country_event = { id = sp39.16060 title = sp39.16060.t desc = sp39.16060.d is_tr
 
 country_event = { id = sp39.16061 title = sp39.16061.t desc = sp39.16061.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 353 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 353 } }
-  log = "SP41: TUR demand 353 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_353 353 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_353 NOT = { has_war_with = TUR } 353 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  353 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 353 } } } clr_country_flag = SP43_TUR_rejector_353 } }
+  clr_country_flag = SP43_TUR_refused_353
+  log = "SP43: TUR demand 353 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_353 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_353 } clr_country_flag = SP43_TUR_rejector_353 }
+  clr_country_flag = SP43_TUR_refused_353
+  add_political_power = -25
+  log = "SP43: TUR demand 353 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_353 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.18252 title = sp39.18252.t desc = sp39.18252.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 1084 received" }
+ immediate = { log = "SP41: TUR demand 1084 received" }
  option = { name = SP39_accept trigger = { 1084 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_1084 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1125,7 +1365,8 @@ country_event = { id = sp39.18252 title = sp39.18252.t desc = sp39.18252.d is_tr
  option = { name = SP39_reject trigger = { 1084 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_1084 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 1084 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_1084 country_event = { id = sp39.18254 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_1084
+  TUR = { clr_country_flag = SP39_TUR_pending_1084 set_country_flag = SP43_TUR_refused_1084 country_event = { id = sp39.18254 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 1084 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_1084 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 1084 cancelled (ownership, control or eligibility changed)"
@@ -1140,16 +1381,23 @@ country_event = { id = sp39.18253 title = sp39.18253.t desc = sp39.18253.d is_tr
 
 country_event = { id = sp39.18254 title = sp39.18254.t desc = sp39.18254.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 1084 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 1084 } }
-  log = "SP41: TUR demand 1084 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_1084 1084 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_1084 NOT = { has_war_with = TUR } 1084 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  1084 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 1084 } } } clr_country_flag = SP43_TUR_rejector_1084 } }
+  clr_country_flag = SP43_TUR_refused_1084
+  log = "SP43: TUR demand 1084 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_1084 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_1084 } clr_country_flag = SP43_TUR_rejector_1084 }
+  clr_country_flag = SP43_TUR_refused_1084
+  add_political_power = -25
+  log = "SP43: TUR demand 1084 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_1084 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.18249 title = sp39.18249.t desc = sp39.18249.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 1083 received" }
+ immediate = { log = "SP41: TUR demand 1083 received" }
  option = { name = SP39_accept trigger = { 1083 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_1083 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1162,7 +1410,8 @@ country_event = { id = sp39.18249 title = sp39.18249.t desc = sp39.18249.d is_tr
  option = { name = SP39_reject trigger = { 1083 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_1083 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 1083 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_1083 country_event = { id = sp39.18251 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_1083
+  TUR = { clr_country_flag = SP39_TUR_pending_1083 set_country_flag = SP43_TUR_refused_1083 country_event = { id = sp39.18251 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 1083 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_1083 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 1083 cancelled (ownership, control or eligibility changed)"
@@ -1177,12 +1426,19 @@ country_event = { id = sp39.18250 title = sp39.18250.t desc = sp39.18250.d is_tr
 
 country_event = { id = sp39.18251 title = sp39.18251.t desc = sp39.18251.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 1083 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 1083 } }
-  log = "SP41: TUR demand 1083 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_1083 1083 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_1083 NOT = { has_war_with = TUR } 1083 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  1083 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 1083 } } } clr_country_flag = SP43_TUR_rejector_1083 } }
+  clr_country_flag = SP43_TUR_refused_1083
+  log = "SP43: TUR demand 1083 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_1083 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_1083 } clr_country_flag = SP43_TUR_rejector_1083 }
+  clr_country_flag = SP43_TUR_refused_1083
+  add_political_power = -25
+  log = "SP43: TUR demand 1083 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_1083 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.1 title = sp39.1.t desc = sp39.1.d is_triggered_only = yes
@@ -1243,7 +1499,7 @@ country_event = { id = sp39.14 title = sp39.14.t desc = sp39.14.d is_triggered_o
 
 
 country_event = { id = sp39.10135 title = sp39.10135.t desc = sp39.10135.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 45 received" }
+ immediate = { log = "SP41: AUS demand 45 received" }
  option = { name = SP39_accept trigger = { 45 = { is_owned_by = ROOT is_controlled_by = ROOT } 45 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_45 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -1256,7 +1512,8 @@ country_event = { id = sp39.10135 title = sp39.10135.t desc = sp39.10135.d is_tr
  option = { name = SP39_reject trigger = { 45 = { is_owned_by = ROOT is_controlled_by = ROOT } 45 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_45 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 45 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_45 country_event = { id = sp39.10137 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_45
+  AUS = { clr_country_flag = SP39_AUS_pending_45 set_country_flag = SP43_AUS_refused_45 country_event = { id = sp39.10137 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 45 = { is_owned_by = ROOT is_controlled_by = ROOT } 45 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } }  country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_45 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 45 cancelled (ownership, control or eligibility changed)"
@@ -1271,16 +1528,23 @@ country_event = { id = sp39.10136 title = sp39.10136.t desc = sp39.10136.d is_tr
 
 country_event = { id = sp39.10137 title = sp39.10137.t desc = sp39.10137.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 45 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 45 } }
-  log = "SP41: AUS demand 45 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_45 45 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_45 NOT = { has_war_with = AUS } 45 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  45 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 45 } } } clr_country_flag = SP43_AUS_rejector_45 } }
+  clr_country_flag = SP43_AUS_refused_45
+  log = "SP43: AUS demand 45 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_45 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_45 } clr_country_flag = SP43_AUS_rejector_45 }
+  clr_country_flag = SP43_AUS_refused_45
+  add_political_power = -25
+  log = "SP43: AUS demand 45 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_45 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.12412 title = sp39.12412.t desc = sp39.12412.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: AUS demand 804 received" }
+ immediate = { log = "SP41: AUS demand 804 received" }
  option = { name = SP39_accept trigger = { 804 = { is_owned_by = ROOT is_controlled_by = ROOT } 804 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 104 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_804 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@AUS } }
@@ -1293,7 +1557,8 @@ country_event = { id = sp39.12412 title = sp39.12412.t desc = sp39.12412.d is_tr
  option = { name = SP39_reject trigger = { 804 = { is_owned_by = ROOT is_controlled_by = ROOT } 804 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 104 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_804 } NOT = { has_war_with = AUS } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@AUS } } }
   log = "SP41: AUS demand 804 rejected"
-  AUS = { clr_country_flag = SP39_AUS_pending_804 country_event = { id = sp39.12414 hours = 1 } }
+  set_country_flag = SP43_AUS_rejector_804
+  AUS = { clr_country_flag = SP39_AUS_pending_804 set_country_flag = SP43_AUS_refused_804 country_event = { id = sp39.12414 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 804 = { is_owned_by = ROOT is_controlled_by = ROOT } 804 = { any_neighbor_state = { is_owned_by = AUS is_controlled_by = AUS } } 104 = { is_owned_by = AUS is_controlled_by = AUS } country_exists = AUS AUS = { has_country_flag = SP39_AUS_pending_804 } NOT = { has_war_with = AUS } } } } ai_chance = { factor = 100 }
   log = "SP41: AUS demand 804 cancelled (ownership, control or eligibility changed)"
@@ -1308,16 +1573,23 @@ country_event = { id = sp39.12413 title = sp39.12413.t desc = sp39.12413.d is_tr
 
 country_event = { id = sp39.12414 title = sp39.12414.t desc = sp39.12414.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 804 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 804 } }
-  log = "SP41: AUS demand 804 escalated"
+  trigger = { has_country_flag = SP43_AUS_refused_804 804 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_804 NOT = { has_war_with = AUS } 804 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  804 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 804 } } } clr_country_flag = SP43_AUS_rejector_804 } }
+  clr_country_flag = SP43_AUS_refused_804
+  log = "SP43: AUS demand 804 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_AUS_refused_804 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_AUS_rejector_804 } clr_country_flag = SP43_AUS_rejector_804 }
+  clr_country_flag = SP43_AUS_refused_804
+  add_political_power = -25
+  log = "SP43: AUS demand 804 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_AUS_refused_804 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.17397 title = sp39.17397.t desc = sp39.17397.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 799 received" }
+ immediate = { log = "SP41: TUR demand 799 received" }
  option = { name = SP39_accept trigger = { 799 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_799 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1330,7 +1602,8 @@ country_event = { id = sp39.17397 title = sp39.17397.t desc = sp39.17397.d is_tr
  option = { name = SP39_reject trigger = { 799 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_799 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 799 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_799 country_event = { id = sp39.17399 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_799
+  TUR = { clr_country_flag = SP39_TUR_pending_799 set_country_flag = SP43_TUR_refused_799 country_event = { id = sp39.17399 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 799 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_799 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 799 cancelled (ownership, control or eligibility changed)"
@@ -1345,16 +1618,23 @@ country_event = { id = sp39.17398 title = sp39.17398.t desc = sp39.17398.d is_tr
 
 country_event = { id = sp39.17399 title = sp39.17399.t desc = sp39.17399.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 799 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 799 } }
-  log = "SP41: TUR demand 799 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_799 799 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_799 NOT = { has_war_with = TUR } 799 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  799 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 799 } } } clr_country_flag = SP43_TUR_rejector_799 } }
+  clr_country_flag = SP43_TUR_refused_799
+  log = "SP43: TUR demand 799 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_799 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_799 } clr_country_flag = SP43_TUR_rejector_799 }
+  clr_country_flag = SP43_TUR_refused_799
+  add_political_power = -25
+  log = "SP43: TUR demand 799 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_799 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.16662 title = sp39.16662.t desc = sp39.16662.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 554 received" }
+ immediate = { log = "SP41: TUR demand 554 received" }
  option = { name = SP39_accept trigger = { 554 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_554 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1367,7 +1647,8 @@ country_event = { id = sp39.16662 title = sp39.16662.t desc = sp39.16662.d is_tr
  option = { name = SP39_reject trigger = { 554 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_554 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 554 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_554 country_event = { id = sp39.16664 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_554
+  TUR = { clr_country_flag = SP39_TUR_pending_554 set_country_flag = SP43_TUR_refused_554 country_event = { id = sp39.16664 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 554 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_554 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 554 cancelled (ownership, control or eligibility changed)"
@@ -1382,16 +1663,23 @@ country_event = { id = sp39.16663 title = sp39.16663.t desc = sp39.16663.d is_tr
 
 country_event = { id = sp39.16664 title = sp39.16664.t desc = sp39.16664.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 554 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 554 } }
-  log = "SP41: TUR demand 554 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_554 554 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_554 NOT = { has_war_with = TUR } 554 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  554 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 554 } } } clr_country_flag = SP43_TUR_rejector_554 } }
+  clr_country_flag = SP43_TUR_refused_554
+  log = "SP43: TUR demand 554 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_554 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_554 } clr_country_flag = SP43_TUR_rejector_554 }
+  clr_country_flag = SP43_TUR_refused_554
+  add_political_power = -25
+  log = "SP43: TUR demand 554 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_554 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.17031 title = sp39.17031.t desc = sp39.17031.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 677 received" }
+ immediate = { log = "SP41: TUR demand 677 received" }
  option = { name = SP39_accept trigger = { 677 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_677 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1404,7 +1692,8 @@ country_event = { id = sp39.17031 title = sp39.17031.t desc = sp39.17031.d is_tr
  option = { name = SP39_reject trigger = { 677 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_677 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 677 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_677 country_event = { id = sp39.17033 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_677
+  TUR = { clr_country_flag = SP39_TUR_pending_677 set_country_flag = SP43_TUR_refused_677 country_event = { id = sp39.17033 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 677 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_677 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 677 cancelled (ownership, control or eligibility changed)"
@@ -1419,16 +1708,23 @@ country_event = { id = sp39.17032 title = sp39.17032.t desc = sp39.17032.d is_tr
 
 country_event = { id = sp39.17033 title = sp39.17033.t desc = sp39.17033.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 677 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 677 } }
-  log = "SP41: TUR demand 677 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_677 677 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_677 NOT = { has_war_with = TUR } 677 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  677 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 677 } } } clr_country_flag = SP43_TUR_rejector_677 } }
+  clr_country_flag = SP43_TUR_refused_677
+  log = "SP43: TUR demand 677 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_677 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_677 } clr_country_flag = SP43_TUR_rejector_677 }
+  clr_country_flag = SP43_TUR_refused_677
+  add_political_power = -25
+  log = "SP43: TUR demand 677 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_677 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.17040 title = sp39.17040.t desc = sp39.17040.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 680 received" }
+ immediate = { log = "SP41: TUR demand 680 received" }
  option = { name = SP39_accept trigger = { 680 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_680 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1441,7 +1737,8 @@ country_event = { id = sp39.17040 title = sp39.17040.t desc = sp39.17040.d is_tr
  option = { name = SP39_reject trigger = { 680 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_680 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 680 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_680 country_event = { id = sp39.17042 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_680
+  TUR = { clr_country_flag = SP39_TUR_pending_680 set_country_flag = SP43_TUR_refused_680 country_event = { id = sp39.17042 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 680 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_680 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 680 cancelled (ownership, control or eligibility changed)"
@@ -1456,16 +1753,23 @@ country_event = { id = sp39.17041 title = sp39.17041.t desc = sp39.17041.d is_tr
 
 country_event = { id = sp39.17042 title = sp39.17042.t desc = sp39.17042.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 680 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 680 } }
-  log = "SP41: TUR demand 680 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_680 680 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_680 NOT = { has_war_with = TUR } 680 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  680 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 680 } } } clr_country_flag = SP43_TUR_rejector_680 } }
+  clr_country_flag = SP43_TUR_refused_680
+  log = "SP43: TUR demand 680 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_680 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_680 } clr_country_flag = SP43_TUR_rejector_680 }
+  clr_country_flag = SP43_TUR_refused_680
+  add_political_power = -25
+  log = "SP43: TUR demand 680 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_680 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.16659 title = sp39.16659.t desc = sp39.16659.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 553 received" }
+ immediate = { log = "SP41: TUR demand 553 received" }
  option = { name = SP39_accept trigger = { 553 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_553 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1478,7 +1782,8 @@ country_event = { id = sp39.16659 title = sp39.16659.t desc = sp39.16659.d is_tr
  option = { name = SP39_reject trigger = { 553 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_553 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 553 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_553 country_event = { id = sp39.16661 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_553
+  TUR = { clr_country_flag = SP39_TUR_pending_553 set_country_flag = SP43_TUR_refused_553 country_event = { id = sp39.16661 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 553 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_553 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 553 cancelled (ownership, control or eligibility changed)"
@@ -1493,16 +1798,23 @@ country_event = { id = sp39.16660 title = sp39.16660.t desc = sp39.16660.d is_tr
 
 country_event = { id = sp39.16661 title = sp39.16661.t desc = sp39.16661.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 553 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 553 } }
-  log = "SP41: TUR demand 553 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_553 553 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_553 NOT = { has_war_with = TUR } 553 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  553 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 553 } } } clr_country_flag = SP43_TUR_rejector_553 } }
+  clr_country_flag = SP43_TUR_refused_553
+  log = "SP43: TUR demand 553 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_553 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_553 } clr_country_flag = SP43_TUR_rejector_553 }
+  clr_country_flag = SP43_TUR_refused_553
+  add_political_power = -25
+  log = "SP43: TUR demand 553 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_553 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.16362 title = sp39.16362.t desc = sp39.16362.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 454 received" }
+ immediate = { log = "SP41: TUR demand 454 received" }
  option = { name = SP39_accept trigger = { 454 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_454 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1515,7 +1827,8 @@ country_event = { id = sp39.16362 title = sp39.16362.t desc = sp39.16362.d is_tr
  option = { name = SP39_reject trigger = { 454 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_454 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 454 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_454 country_event = { id = sp39.16364 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_454
+  TUR = { clr_country_flag = SP39_TUR_pending_454 set_country_flag = SP43_TUR_refused_454 country_event = { id = sp39.16364 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 454 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_454 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 454 cancelled (ownership, control or eligibility changed)"
@@ -1530,16 +1843,23 @@ country_event = { id = sp39.16363 title = sp39.16363.t desc = sp39.16363.d is_tr
 
 country_event = { id = sp39.16364 title = sp39.16364.t desc = sp39.16364.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 454 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 454 } }
-  log = "SP41: TUR demand 454 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_454 454 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_454 NOT = { has_war_with = TUR } 454 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  454 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 454 } } } clr_country_flag = SP43_TUR_rejector_454 } }
+  clr_country_flag = SP43_TUR_refused_454
+  log = "SP43: TUR demand 454 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_454 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_454 } clr_country_flag = SP43_TUR_rejector_454 }
+  clr_country_flag = SP43_TUR_refused_454
+  add_political_power = -25
+  log = "SP43: TUR demand 454 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_454 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.16365 title = sp39.16365.t desc = sp39.16365.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 455 received" }
+ immediate = { log = "SP41: TUR demand 455 received" }
  option = { name = SP39_accept trigger = { 455 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_455 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1552,7 +1872,8 @@ country_event = { id = sp39.16365 title = sp39.16365.t desc = sp39.16365.d is_tr
  option = { name = SP39_reject trigger = { 455 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_455 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 455 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_455 country_event = { id = sp39.16367 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_455
+  TUR = { clr_country_flag = SP39_TUR_pending_455 set_country_flag = SP43_TUR_refused_455 country_event = { id = sp39.16367 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 455 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_455 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 455 cancelled (ownership, control or eligibility changed)"
@@ -1567,16 +1888,23 @@ country_event = { id = sp39.16366 title = sp39.16366.t desc = sp39.16366.d is_tr
 
 country_event = { id = sp39.16367 title = sp39.16367.t desc = sp39.16367.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 455 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 455 } }
-  log = "SP41: TUR demand 455 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_455 455 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_455 NOT = { has_war_with = TUR } 455 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  455 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 455 } } } clr_country_flag = SP43_TUR_rejector_455 } }
+  clr_country_flag = SP43_TUR_refused_455
+  log = "SP43: TUR demand 455 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_455 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_455 } clr_country_flag = SP43_TUR_rejector_455 }
+  clr_country_flag = SP43_TUR_refused_455
+  add_political_power = -25
+  log = "SP43: TUR demand 455 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_455 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.17037 title = sp39.17037.t desc = sp39.17037.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 679 received" }
+ immediate = { log = "SP41: TUR demand 679 received" }
  option = { name = SP39_accept trigger = { 679 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_679 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1589,7 +1917,8 @@ country_event = { id = sp39.17037 title = sp39.17037.t desc = sp39.17037.d is_tr
  option = { name = SP39_reject trigger = { 679 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_679 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 679 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_679 country_event = { id = sp39.17039 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_679
+  TUR = { clr_country_flag = SP39_TUR_pending_679 set_country_flag = SP43_TUR_refused_679 country_event = { id = sp39.17039 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 679 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_679 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 679 cancelled (ownership, control or eligibility changed)"
@@ -1604,16 +1933,23 @@ country_event = { id = sp39.17038 title = sp39.17038.t desc = sp39.17038.d is_tr
 
 country_event = { id = sp39.17039 title = sp39.17039.t desc = sp39.17039.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 679 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 679 } }
-  log = "SP41: TUR demand 679 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_679 679 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_679 NOT = { has_war_with = TUR } 679 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  679 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 679 } } } clr_country_flag = SP43_TUR_rejector_679 } }
+  clr_country_flag = SP43_TUR_refused_679
+  log = "SP43: TUR demand 679 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_679 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_679 } clr_country_flag = SP43_TUR_rejector_679 }
+  clr_country_flag = SP43_TUR_refused_679
+  add_political_power = -25
+  log = "SP43: TUR demand 679 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_679 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.17565 title = sp39.17565.t desc = sp39.17565.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 855 received" }
+ immediate = { log = "SP41: TUR demand 855 received" }
  option = { name = SP39_accept trigger = { 855 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_855 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1626,7 +1962,8 @@ country_event = { id = sp39.17565 title = sp39.17565.t desc = sp39.17565.d is_tr
  option = { name = SP39_reject trigger = { 855 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_855 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 855 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_855 country_event = { id = sp39.17567 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_855
+  TUR = { clr_country_flag = SP39_TUR_pending_855 set_country_flag = SP43_TUR_refused_855 country_event = { id = sp39.17567 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 855 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_855 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 855 cancelled (ownership, control or eligibility changed)"
@@ -1641,16 +1978,23 @@ country_event = { id = sp39.17566 title = sp39.17566.t desc = sp39.17566.d is_tr
 
 country_event = { id = sp39.17567 title = sp39.17567.t desc = sp39.17567.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 855 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 855 } }
-  log = "SP41: TUR demand 855 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_855 855 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_855 NOT = { has_war_with = TUR } 855 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  855 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 855 } } } clr_country_flag = SP43_TUR_rejector_855 } }
+  clr_country_flag = SP43_TUR_refused_855
+  log = "SP43: TUR demand 855 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_855 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_855 } clr_country_flag = SP43_TUR_rejector_855 }
+  clr_country_flag = SP43_TUR_refused_855
+  add_political_power = -25
+  log = "SP43: TUR demand 855 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_855 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.17568 title = sp39.17568.t desc = sp39.17568.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 856 received" }
+ immediate = { log = "SP41: TUR demand 856 received" }
  option = { name = SP39_accept trigger = { 856 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_856 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1663,7 +2007,8 @@ country_event = { id = sp39.17568 title = sp39.17568.t desc = sp39.17568.d is_tr
  option = { name = SP39_reject trigger = { 856 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_856 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 856 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_856 country_event = { id = sp39.17570 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_856
+  TUR = { clr_country_flag = SP39_TUR_pending_856 set_country_flag = SP43_TUR_refused_856 country_event = { id = sp39.17570 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 856 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_856 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 856 cancelled (ownership, control or eligibility changed)"
@@ -1678,16 +2023,23 @@ country_event = { id = sp39.17569 title = sp39.17569.t desc = sp39.17569.d is_tr
 
 country_event = { id = sp39.17570 title = sp39.17570.t desc = sp39.17570.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 856 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 856 } }
-  log = "SP41: TUR demand 856 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_856 856 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_856 NOT = { has_war_with = TUR } 856 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  856 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 856 } } } clr_country_flag = SP43_TUR_rejector_856 } }
+  clr_country_flag = SP43_TUR_refused_856
+  log = "SP43: TUR demand 856 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_856 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_856 } clr_country_flag = SP43_TUR_rejector_856 }
+  clr_country_flag = SP43_TUR_refused_856
+  add_political_power = -25
+  log = "SP43: TUR demand 856 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_856 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.16968 title = sp39.16968.t desc = sp39.16968.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 656 received" }
+ immediate = { log = "SP41: TUR demand 656 received" }
  option = { name = SP39_accept trigger = { 656 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_656 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1700,7 +2052,8 @@ country_event = { id = sp39.16968 title = sp39.16968.t desc = sp39.16968.d is_tr
  option = { name = SP39_reject trigger = { 656 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_656 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 656 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_656 country_event = { id = sp39.16970 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_656
+  TUR = { clr_country_flag = SP39_TUR_pending_656 set_country_flag = SP43_TUR_refused_656 country_event = { id = sp39.16970 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 656 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_656 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 656 cancelled (ownership, control or eligibility changed)"
@@ -1715,16 +2068,23 @@ country_event = { id = sp39.16969 title = sp39.16969.t desc = sp39.16969.d is_tr
 
 country_event = { id = sp39.16970 title = sp39.16970.t desc = sp39.16970.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 656 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 656 } }
-  log = "SP41: TUR demand 656 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_656 656 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_656 NOT = { has_war_with = TUR } 656 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  656 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 656 } } } clr_country_flag = SP43_TUR_rejector_656 } }
+  clr_country_flag = SP43_TUR_refused_656
+  log = "SP43: TUR demand 656 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_656 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_656 } clr_country_flag = SP43_TUR_rejector_656 }
+  clr_country_flag = SP43_TUR_refused_656
+  add_political_power = -25
+  log = "SP43: TUR demand 656 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_656 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.15879 title = sp39.15879.t desc = sp39.15879.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 293 received" }
+ immediate = { log = "SP41: TUR demand 293 received" }
  option = { name = SP39_accept trigger = { 293 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_293 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1737,7 +2097,8 @@ country_event = { id = sp39.15879 title = sp39.15879.t desc = sp39.15879.d is_tr
  option = { name = SP39_reject trigger = { 293 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_293 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 293 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_293 country_event = { id = sp39.15881 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_293
+  TUR = { clr_country_flag = SP39_TUR_pending_293 set_country_flag = SP43_TUR_refused_293 country_event = { id = sp39.15881 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 293 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_293 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 293 cancelled (ownership, control or eligibility changed)"
@@ -1752,16 +2113,23 @@ country_event = { id = sp39.15880 title = sp39.15880.t desc = sp39.15880.d is_tr
 
 country_event = { id = sp39.15881 title = sp39.15881.t desc = sp39.15881.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 293 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 293 } }
-  log = "SP41: TUR demand 293 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_293 293 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_293 NOT = { has_war_with = TUR } 293 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  293 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 293 } } } clr_country_flag = SP43_TUR_rejector_293 } }
+  clr_country_flag = SP43_TUR_refused_293
+  log = "SP43: TUR demand 293 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_293 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_293 } clr_country_flag = SP43_TUR_rejector_293 }
+  clr_country_flag = SP43_TUR_refused_293
+  add_political_power = -25
+  log = "SP43: TUR demand 293 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_293 } } ai_chance = { factor = 100 } }
 }
 
 country_event = { id = sp39.15549 title = sp39.15549.t desc = sp39.15549.d is_triggered_only = yes
- immediate = { save_event_target_as = SP41_recipient log = "SP41: TUR demand 183 received" }
+ immediate = { log = "SP41: TUR demand 183 received" }
  option = { name = SP39_accept trigger = { 183 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_183 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 25
    modifier = { factor = 3 check_variable = { num_divisions < num_divisions@TUR } }
@@ -1774,7 +2142,8 @@ country_event = { id = sp39.15549 title = sp39.15549.t desc = sp39.15549.d is_tr
  option = { name = SP39_reject trigger = { 183 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_183 } NOT = { has_war_with = TUR } }
   ai_chance = { factor = 75 modifier = { factor = 0.25 check_variable = { num_divisions < num_divisions@TUR } } }
   log = "SP41: TUR demand 183 rejected"
-  TUR = { clr_country_flag = SP39_TUR_pending_183 country_event = { id = sp39.15551 hours = 1 } }
+  set_country_flag = SP43_TUR_rejector_183
+  TUR = { clr_country_flag = SP39_TUR_pending_183 set_country_flag = SP43_TUR_refused_183 country_event = { id = sp39.15551 hours = 1 } }
  }
  option = { name = SP39_stale trigger = { NOT = { AND = { 183 = { is_owned_by = ROOT is_controlled_by = ROOT } country_exists = TUR TUR = { has_country_flag = SP39_TUR_pending_183 } NOT = { has_war_with = TUR } } } } ai_chance = { factor = 100 }
   log = "SP41: TUR demand 183 cancelled (ownership, control or eligibility changed)"
@@ -1789,11 +2158,18 @@ country_event = { id = sp39.15550 title = sp39.15550.t desc = sp39.15550.d is_tr
 
 country_event = { id = sp39.15551 title = sp39.15551.t desc = sp39.15551.d is_triggered_only = yes
  option = { name = SP39_escalate
-  trigger = { 183 = { is_owned_by = event_target:SP41_recipient is_controlled_by = event_target:SP41_recipient } event_target:SP41_recipient = { exists = yes NOT = { has_war_with = ROOT } } }
-  ai_chance = { factor = 20 modifier = { factor = 4 check_variable = { num_divisions > num_divisions@event_target:SP41_recipient } } modifier = { factor = 0.1 check_variable = { num_divisions < num_divisions@event_target:SP41_recipient } } }
-  create_wargoal = { type = take_state_focus target = event_target:SP41_recipient generator = { 183 } }
-  log = "SP41: TUR demand 183 escalated"
+  trigger = { has_country_flag = SP43_TUR_refused_183 183 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_183 NOT = { has_war_with = TUR } 183 = { is_controlled_by = PREV } } } }
+  ai_chance = { factor = 20 }
+  183 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 183 } } } clr_country_flag = SP43_TUR_rejector_183 } }
+  clr_country_flag = SP43_TUR_refused_183
+  log = "SP43: TUR demand 183 resolved with war goal"
  }
- option = { name = SP39_backdown ai_chance = { factor = 80 } add_political_power = -25 }
+ option = { name = SP39_backdown trigger = { has_country_flag = SP43_TUR_refused_183 } ai_chance = { factor = 80 }
+  every_country = { limit = { has_country_flag = SP43_TUR_rejector_183 } clr_country_flag = SP43_TUR_rejector_183 }
+  clr_country_flag = SP43_TUR_refused_183
+  add_political_power = -25
+  log = "SP43: TUR demand 183 withdrawn"
+ }
+ option = { name = SP39_ack trigger = { NOT = { has_country_flag = SP43_TUR_refused_183 } } ai_chance = { factor = 100 } }
 }
 

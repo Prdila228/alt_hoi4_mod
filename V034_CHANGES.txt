@@ -1,2 +1,0 @@
-All focus icons use native game sprites. Replaced 206 custom references. Native shine sprites are supplied by the game.
-25 custom characters reference corresponding vanilla portrait sprite IDs; exact availability is not verified for 1.20.1. No imported portraits. Existing leaders and political roles remain unchanged.

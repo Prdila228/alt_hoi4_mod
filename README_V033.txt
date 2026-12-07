@@ -1,1 +1,0 @@
-v0.33: Native HOI4 icons for standard focuses, custom political icons retained and shaded, animated shine sprites for all custom focus icons. Palette proposal is inactive because the complete vanilla color database for 1.20.1 was not supplied. No history, gameplay effects, or event changes.

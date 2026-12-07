@@ -1,1 +1,0 @@
-16 new Austrian focuses: 16 actually added. Six progressive spirits, 26 rebalanced legacy spirits. Rhine guarantees removed from mod history and events. Russian localization: 306/2981 entries translated; remaining entries retain English fallback. Not tested in game.

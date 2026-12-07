@@ -1,8 +1,0 @@
-Built from the user-edited archive, preserving map and custom states.
-BSM: 797,1082; FOZ: 344 (French puppet); Italy: 853.
-24 additional Austrian infantry divisions registered separately from original land OOB. Successor armies spawn 2 divisions per transferred state.
-New state and ultimatum localisation: English and Russian.
-Ultimata: [["AUS", "ITA", [852, 853, 163], "Adriatic territories", "Адриатические территории"], ["AUS", "POL", [88], "Kraków", "Краков"], ["AUS", "SOV", [89, 91, 80], "Galicia and Bukovina", "Галиция и Буковина"], ["AUS", "ROM", [82, 83, 84], "Banat and Transylvania", "Банат и Трансильвания"], ["AUS", "YUG", [104, 109, 764], "Southern crownlands", "Южные коронные земли"], ["TUR", "BSM", [797, 1082], "the Straits", "Проливы"], ["TUR", "FOZ", [344], "Cilicia", "Киликия"], ["TUR", "GRE", [339, 341, 184, 187], "Aegean and Thracian territories", "Эгейские и фракийские территории"], ["TUR", "ARM", [354, 800], "Eastern Anatolia", "Восточная Анатолия"], ["TUR", "KUR", [350, 352, 353], "Kurdish frontier", "Курдское пограничье"], ["TUR", "SOV", [1084], "Kars", "Карс"], ["TUR", "SYR", [1083], "the Bec-de-Canard", "Бек-де-Канар"]]
-AI initiation disabled for new demands for balance; recipients can accept/refuse. Engine not tested.
-
-Static checks: new state ownership, new OOB deployment ownership, new script brace balance, 36 distinct event IDs and decision references.

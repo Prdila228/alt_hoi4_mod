@@ -5,208 +5,68 @@ SP39_SOV_reintegration = {
   complete_effect = { set_country_flag = SP39_SOV_campaign_POL declare_war_on = { target = POL type = annex_everything } }
   ai_will_do = { factor = 1 modifier = { factor = 0 OR = { has_war = yes check_variable = { num_divisions < POL.num_divisions } check_variable = { num_divisions = POL.num_divisions } } } }
  }
- SP39_SOV_integrate_10 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 10 NOT = { 10 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 10 controls_state = 10 NOT = { 10 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 10 controls_state = 10 NOT = { 10 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 10 controls_state = 10 NOT = { 10 = { is_core_of = SOV } } } add_state_core = 10 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_11 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 11 NOT = { 11 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 11 controls_state = 11 NOT = { 11 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 11 controls_state = 11 NOT = { 11 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 11 controls_state = 11 NOT = { 11 = { is_core_of = SOV } } } add_state_core = 11 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_87 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 87 NOT = { 87 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 87 controls_state = 87 NOT = { 87 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 87 controls_state = 87 NOT = { 87 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 87 controls_state = 87 NOT = { 87 = { is_core_of = SOV } } } add_state_core = 87 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_88 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 88 NOT = { 88 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 88 controls_state = 88 NOT = { 88 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 88 controls_state = 88 NOT = { 88 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 88 controls_state = 88 NOT = { 88 = { is_core_of = SOV } } } add_state_core = 88 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_90 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 90 NOT = { 90 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 90 controls_state = 90 NOT = { 90 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 90 controls_state = 90 NOT = { 90 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 90 controls_state = 90 NOT = { 90 = { is_core_of = SOV } } } add_state_core = 90 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_92 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 92 NOT = { 92 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 92 controls_state = 92 NOT = { 92 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 92 controls_state = 92 NOT = { 92 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 92 controls_state = 92 NOT = { 92 = { is_core_of = SOV } } } add_state_core = 92 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_97 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 97 NOT = { 97 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 97 controls_state = 97 NOT = { 97 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 97 controls_state = 97 NOT = { 97 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 97 controls_state = 97 NOT = { 97 = { is_core_of = SOV } } } add_state_core = 97 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_98 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 98 NOT = { 98 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 98 controls_state = 98 NOT = { 98 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 98 controls_state = 98 NOT = { 98 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 98 controls_state = 98 NOT = { 98 = { is_core_of = SOV } } } add_state_core = 98 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_188 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 188 NOT = { 188 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 188 controls_state = 188 NOT = { 188 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 188 controls_state = 188 NOT = { 188 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 188 controls_state = 188 NOT = { 188 = { is_core_of = SOV } } } add_state_core = 188 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_189 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 189 NOT = { 189 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 189 controls_state = 189 NOT = { 189 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 189 controls_state = 189 NOT = { 189 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 189 controls_state = 189 NOT = { 189 = { is_core_of = SOV } } } add_state_core = 189 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_190 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 190 NOT = { 190 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 190 controls_state = 190 NOT = { 190 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 190 controls_state = 190 NOT = { 190 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 190 controls_state = 190 NOT = { 190 = { is_core_of = SOV } } } add_state_core = 190 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_784 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 784 NOT = { 784 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 784 controls_state = 784 NOT = { 784 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 784 controls_state = 784 NOT = { 784 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 784 controls_state = 784 NOT = { 784 = { is_core_of = SOV } } } add_state_core = 784 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_809 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 809 NOT = { 809 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 809 controls_state = 809 NOT = { 809 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 809 controls_state = 809 NOT = { 809 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 809 controls_state = 809 NOT = { 809 = { is_core_of = SOV } } } add_state_core = 809 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_814 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 814 NOT = { 814 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 814 controls_state = 814 NOT = { 814 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 814 controls_state = 814 NOT = { 814 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 814 controls_state = 814 NOT = { 814 = { is_core_of = SOV } } } add_state_core = 814 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_815 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 815 NOT = { 815 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 815 controls_state = 815 NOT = { 815 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 815 controls_state = 815 NOT = { 815 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 815 controls_state = 815 NOT = { 815 = { is_core_of = SOV } } } add_state_core = 815 } }
-  ai_will_do = { factor = 2 }
- }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
  SP39_SOV_war_FIN = { icon = generic_political_discourse cost = 100 fire_only_once = no days_re_enable = 180
   visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality country_exists = FIN }
   available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality OR = { 111 = { is_owned_by = FIN } 145 = { is_owned_by = FIN } 146 = { is_owned_by = FIN } 147 = { is_owned_by = FIN } 148 = { is_owned_by = FIN } 149 = { is_owned_by = FIN } 150 = { is_owned_by = FIN } 722 = { is_owned_by = FIN } 926 = { is_owned_by = FIN } 927 = { is_owned_by = FIN } 928 = { is_owned_by = FIN } 929 = { is_owned_by = FIN } 930 = { is_owned_by = FIN } } NOT = { has_war_with = FIN } NOT = { has_truce_with = FIN } NOT = { is_in_faction_with = FIN } }
   complete_effect = { set_country_flag = SP39_SOV_campaign_FIN declare_war_on = { target = FIN type = annex_everything } }
   ai_will_do = { factor = 1 modifier = { factor = 0 OR = { has_war = yes check_variable = { num_divisions < FIN.num_divisions } check_variable = { num_divisions = FIN.num_divisions } } } }
  }
- SP39_SOV_integrate_111 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 111 NOT = { 111 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 111 controls_state = 111 NOT = { 111 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 111 controls_state = 111 NOT = { 111 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 111 controls_state = 111 NOT = { 111 = { is_core_of = SOV } } } add_state_core = 111 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_145 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 145 NOT = { 145 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 145 controls_state = 145 NOT = { 145 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 145 controls_state = 145 NOT = { 145 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 145 controls_state = 145 NOT = { 145 = { is_core_of = SOV } } } add_state_core = 145 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_146 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 146 NOT = { 146 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 146 controls_state = 146 NOT = { 146 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 146 controls_state = 146 NOT = { 146 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 146 controls_state = 146 NOT = { 146 = { is_core_of = SOV } } } add_state_core = 146 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_147 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 147 NOT = { 147 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 147 controls_state = 147 NOT = { 147 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 147 controls_state = 147 NOT = { 147 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 147 controls_state = 147 NOT = { 147 = { is_core_of = SOV } } } add_state_core = 147 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_148 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 148 NOT = { 148 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 148 controls_state = 148 NOT = { 148 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 148 controls_state = 148 NOT = { 148 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 148 controls_state = 148 NOT = { 148 = { is_core_of = SOV } } } add_state_core = 148 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_149 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 149 NOT = { 149 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 149 controls_state = 149 NOT = { 149 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 149 controls_state = 149 NOT = { 149 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 149 controls_state = 149 NOT = { 149 = { is_core_of = SOV } } } add_state_core = 149 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_150 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 150 NOT = { 150 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 150 controls_state = 150 NOT = { 150 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 150 controls_state = 150 NOT = { 150 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 150 controls_state = 150 NOT = { 150 = { is_core_of = SOV } } } add_state_core = 150 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_722 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 722 NOT = { 722 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 722 controls_state = 722 NOT = { 722 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 722 controls_state = 722 NOT = { 722 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 722 controls_state = 722 NOT = { 722 = { is_core_of = SOV } } } add_state_core = 722 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_926 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 926 NOT = { 926 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 926 controls_state = 926 NOT = { 926 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 926 controls_state = 926 NOT = { 926 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 926 controls_state = 926 NOT = { 926 = { is_core_of = SOV } } } add_state_core = 926 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_927 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 927 NOT = { 927 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 927 controls_state = 927 NOT = { 927 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 927 controls_state = 927 NOT = { 927 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 927 controls_state = 927 NOT = { 927 = { is_core_of = SOV } } } add_state_core = 927 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_928 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 928 NOT = { 928 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 928 controls_state = 928 NOT = { 928 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 928 controls_state = 928 NOT = { 928 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 928 controls_state = 928 NOT = { 928 = { is_core_of = SOV } } } add_state_core = 928 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_929 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 929 NOT = { 929 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 929 controls_state = 929 NOT = { 929 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 929 controls_state = 929 NOT = { 929 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 929 controls_state = 929 NOT = { 929 = { is_core_of = SOV } } } add_state_core = 929 } }
-  ai_will_do = { factor = 2 }
- }
- SP39_SOV_integrate_930 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 930 NOT = { 930 = { is_core_of = SOV } } }
-  available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 930 controls_state = 930 NOT = { 930 = { is_core_of = SOV } } }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 930 controls_state = 930 NOT = { 930 = { is_core_of = SOV } } } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 930 controls_state = 930 NOT = { 930 = { is_core_of = SOV } } } add_state_core = 930 } }
-  ai_will_do = { factor = 2 }
- }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
  SP39_SOV_integrate_all_POL = { icon = generic_political_discourse cost = 125 days_remove = 60
   visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality owns_state = 10 controls_state = 10 owns_state = 11 controls_state = 11 owns_state = 87 controls_state = 87 owns_state = 88 controls_state = 88 owns_state = 90 controls_state = 90 owns_state = 92 controls_state = 92 owns_state = 97 controls_state = 97 owns_state = 98 controls_state = 98 owns_state = 188 controls_state = 188 owns_state = 189 controls_state = 189 owns_state = 190 controls_state = 190 owns_state = 784 controls_state = 784 owns_state = 809 controls_state = 809 owns_state = 814 controls_state = 814 owns_state = 815 controls_state = 815 OR = { 10 = { NOT = { is_core_of = SOV } } 11 = { NOT = { is_core_of = SOV } } 87 = { NOT = { is_core_of = SOV } } 88 = { NOT = { is_core_of = SOV } } 90 = { NOT = { is_core_of = SOV } } 92 = { NOT = { is_core_of = SOV } } 97 = { NOT = { is_core_of = SOV } } 98 = { NOT = { is_core_of = SOV } } 188 = { NOT = { is_core_of = SOV } } 189 = { NOT = { is_core_of = SOV } } 190 = { NOT = { is_core_of = SOV } } 784 = { NOT = { is_core_of = SOV } } 809 = { NOT = { is_core_of = SOV } } 814 = { NOT = { is_core_of = SOV } } 815 = { NOT = { is_core_of = SOV } } } }

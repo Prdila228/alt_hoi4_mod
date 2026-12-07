@@ -1,9 +1,0 @@
-Version 0.39 — The Unfinished Peace
-
-32 state-specific ultimatums (18 Austrian, 14 Ottoman); AI odds 80% stronger, 25% equal, approximately 7.7% weaker. Only controller that also owns the state can receive a territorial cession request. No third-party occupation cessions. Austrian recovered lands use 90-day coring decisions; Ottoman concessions grant immediate cores.
-Austrian integration options: 39. German post-unification focuses: 17. German spirits: 7. Russian focus: 1. Russian war decisions: 2; 60-day integration decisions: 30 (28 individual and 2 whole-frontier).
-Hungary: automatic one-time secession after 30% surrender progress while at war and at least one of the Hungarian heartland states still owned and controlled by Austria. Transfers controlled Hungarian heartland (43,154,155,973,974), up to 10 divisions, no automatic faction or war.
-Russia: Poland/Commonwealth states [10, 11, 87, 88, 90, 92, 97, 98, 188, 189, 190, 784, 809, 814, 815]; Finland states [111, 145, 146, 147, 148, 149, 150, 722, 926, 927, 928, 929, 930]. Core only owned and controlled territories after integration.
-New events: 109; new localisation keys per language: 503.
-Static checks: braces, unique event IDs, focus coordinates, prerequisites, all new event references, unchanged history and map. No engine test.
-Install: disable previous edition and extract normally.
