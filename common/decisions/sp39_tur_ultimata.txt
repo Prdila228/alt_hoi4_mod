@@ -1,0 +1,128 @@
+SP38_TUR_ultimata = {
+ SP39_TUR_demand_797 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 797 = { NOT = { is_owned_by = TUR } } }
+  available = { 797 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 797 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_797 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_797 797 = { controller = { country_event = { id = sp39.17391 } } } }
+  ai_will_do = { factor = 0 }
+ }
+ SP39_TUR_demand_1082 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 1082 = { NOT = { is_owned_by = TUR } } }
+  available = { 1082 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 1082 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_1082 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_1082 1082 = { controller = { country_event = { id = sp39.18246 } } } }
+  ai_will_do = { factor = 0 }
+ }
+ SP39_TUR_demand_344 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 344 = { NOT = { is_owned_by = TUR } } }
+  available = { 344 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 344 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_344 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_344 344 = { controller = { country_event = { id = sp39.16032 } } } }
+  ai_will_do = { factor = 0 }
+ }
+ SP39_TUR_demand_339 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 339 = { NOT = { is_owned_by = TUR } } }
+  available = { 339 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 339 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_339 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_339 339 = { controller = { country_event = { id = sp39.16017 } } } }
+  ai_will_do = { factor = 0 }
+ }
+ SP39_TUR_demand_341 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 341 = { NOT = { is_owned_by = TUR } } }
+  available = { 341 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 341 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_341 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_341 341 = { controller = { country_event = { id = sp39.16023 } } } }
+  ai_will_do = { factor = 0 }
+ }
+ SP39_TUR_demand_184 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 184 = { NOT = { is_owned_by = TUR } } }
+  available = { 184 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 184 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_184 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_184 184 = { controller = { country_event = { id = sp39.15552 } } } }
+  ai_will_do = { factor = 0 }
+ }
+ SP39_TUR_demand_187 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 187 = { NOT = { is_owned_by = TUR } } }
+  available = { 187 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 187 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_187 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_187 187 = { controller = { country_event = { id = sp39.15561 } } } }
+  ai_will_do = { factor = 0 }
+ }
+ SP39_TUR_demand_354 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 354 = { NOT = { is_owned_by = TUR } } }
+  available = { 354 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 354 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_354 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_354 354 = { controller = { country_event = { id = sp39.16062 } } } }
+  ai_will_do = { factor = 0 }
+ }
+ SP39_TUR_demand_800 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 800 = { NOT = { is_owned_by = TUR } } }
+  available = { 800 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 800 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_800 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_800 800 = { controller = { country_event = { id = sp39.17400 } } } }
+  ai_will_do = { factor = 0 }
+ }
+ SP39_TUR_demand_350 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 350 = { NOT = { is_owned_by = TUR } } }
+  available = { 350 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 350 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_350 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_350 350 = { controller = { country_event = { id = sp39.16050 } } } }
+  ai_will_do = { factor = 0 }
+ }
+ SP39_TUR_demand_352 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 352 = { NOT = { is_owned_by = TUR } } }
+  available = { 352 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 352 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_352 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_352 352 = { controller = { country_event = { id = sp39.16056 } } } }
+  ai_will_do = { factor = 0 }
+ }
+ SP39_TUR_demand_353 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 353 = { NOT = { is_owned_by = TUR } } }
+  available = { 353 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 353 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_353 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_353 353 = { controller = { country_event = { id = sp39.16059 } } } }
+  ai_will_do = { factor = 0 }
+ }
+ SP39_TUR_demand_1084 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 1084 = { NOT = { is_owned_by = TUR } } }
+  available = { 1084 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 1084 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_1084 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_1084 1084 = { controller = { country_event = { id = sp39.18252 } } } }
+  ai_will_do = { factor = 0 }
+ }
+ SP39_TUR_demand_1083 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_completed_focus = SP38_TUR_claims 1083 = { NOT = { is_owned_by = TUR } } }
+  available = { 1083 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 1083 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_1083 } }
+  complete_effect = { set_country_flag = SP39_TUR_pending_1083 1083 = { controller = { country_event = { id = sp39.18249 } } } }
+  ai_will_do = { factor = 0 }
+ }
+}

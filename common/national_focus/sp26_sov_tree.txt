@@ -492,4 +492,16 @@ focus_tree = {
  ai_will_do = { factor = 5 }
  completion_reward = { add_ideas = SP26_SOV_revolution_legacy add_stability = 0.04 country_event = { id = sp26_story.1142 days = 7 }  }
     }
+
+ focus = {
+  id = SP39_SOV_imperial_frontiers
+  icon = GFX_goal_generic_major_war
+  x = 34 y = 10 cost = 5
+  prerequisite = { focus = SP26_SOV_romanov_3 }
+  available = { has_government = neutrality has_completed_focus = GM_russian_monarchy }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 4 }
+  completion_reward = { add_political_power = 75 country_event = { id = sp39.12 } }
+ }
+
 }

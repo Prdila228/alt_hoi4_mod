@@ -261,4 +261,170 @@ focus_tree = {
  prerequisite = { focus = SP29_GER_staff focus = SP29_GER_supply }
  completion_reward = { add_ideas = GM_conscription_drive }
  }
+
+ focus = {
+  id = SP39_GER_reckoning
+  icon = GFX_goal_generic_propaganda
+  x = 12 y = 9 cost = 5
+  prerequisite = { focus = SP29_GER_union }
+  ai_will_do = { factor = 5 }
+  completion_reward = { add_war_support = 0.08 add_political_power = 50 country_event = { id = sp39.1 } }
+ }
+
+ focus = {
+  id = SP39_GER_armaments
+  icon = GFX_goal_generic_major_war
+  x = 8 y = 10 cost = 7
+  prerequisite = { focus = SP39_GER_reckoning }
+  ai_will_do = { factor = 5 }
+  completion_reward = { add_offsite_building = { type = arms_factory level = 3 } add_ideas = SP39_GER_war_industry }
+ }
+
+ focus = {
+  id = SP39_GER_staff
+  icon = GFX_goal_generic_army_doctrines
+  x = 12 y = 10 cost = 5
+  prerequisite = { focus = SP39_GER_reckoning }
+  ai_will_do = { factor = 5 }
+  completion_reward = { army_experience = 50 add_ideas = SP39_GER_joint_staff }
+ }
+
+ focus = {
+  id = SP39_GER_rome
+  icon = GFX_goal_generic_major_war
+  x = 16 y = 10 cost = 5
+  prerequisite = { focus = SP39_GER_reckoning }
+  available = { country_exists = ITA country_exists = AUS NOT = { has_war_with = ITA } ITA = { NOT = { has_government = democratic } } NOT = { has_war_with = AUS } }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 5 }
+  completion_reward = { ITA = { country_event = { id = sp39.3 } } }
+ }
+
+ focus = {
+  id = SP39_GER_reserves
+  icon = GFX_goal_generic_army_doctrines
+  x = 8 y = 11 cost = 5
+  prerequisite = { focus = SP39_GER_armaments }
+  ai_will_do = { factor = 5 }
+  completion_reward = { add_manpower = 80000 add_war_support = 0.05 add_stability = -0.02 }
+ }
+
+ focus = {
+  id = SP39_GER_logistics
+  icon = GFX_goal_generic_construction
+  x = 12 y = 11 cost = 5
+  prerequisite = { focus = SP39_GER_staff }
+  ai_will_do = { factor = 5 }
+  completion_reward = { add_ideas = SP39_GER_logistics_spirit add_equipment_to_stockpile = { type = infantry_equipment amount = 5000 producer = GER } }
+ }
+
+ focus = {
+  id = SP39_GER_pact
+  icon = GFX_goal_generic_major_war
+  x = 16 y = 11 cost = 5
+  prerequisite = { focus = SP39_GER_rome }
+  available = { has_country_flag = SP39_italian_pact ITA = { NOT = { has_government = democratic } } }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 5 }
+  completion_reward = { add_ideas = SP39_GER_axis_planning add_political_power = 40 }
+ }
+
+ focus = {
+  id = SP39_GER_aviation
+  icon = GFX_goal_generic_air_doctrine
+  x = 8 y = 12 cost = 5
+  prerequisite = { focus = SP39_GER_reserves }
+  ai_will_do = { factor = 5 }
+  completion_reward = { air_experience = 50 add_offsite_building = { type = arms_factory level = 2 } }
+ }
+
+ focus = {
+  id = SP39_GER_indictment
+  icon = GFX_goal_generic_political_pressure
+  x = 12 y = 12 cost = 5
+  prerequisite = { focus = SP39_GER_logistics }
+  available = { country_exists = AUS }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 5 }
+  completion_reward = { add_war_support = 0.08 add_ideas = SP39_GER_revenge country_event = { id = sp39.6 } }
+ }
+
+ focus = {
+  id = SP39_GER_war
+  icon = GFX_goal_generic_major_war
+  x = 12 y = 13 cost = 5
+  prerequisite = { focus = SP39_GER_indictment }
+  prerequisite = { focus = SP39_GER_aviation }
+  available = { country_exists = AUS NOT = { is_in_faction_with = AUS } }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 5 }
+  completion_reward = { if = { limit = { NOT = { has_war_with = AUS } } create_wargoal = { type = annex_everything target = AUS } } }
+ }
+
+ focus = {
+  id = SP39_GER_jointwar
+  icon = GFX_goal_generic_major_war
+  x = 16 y = 13 cost = 5
+  prerequisite = { focus = SP39_GER_pact }
+  available = { has_war_with = AUS has_country_flag = SP39_italian_pact ITA = { NOT = { has_government = democratic } NOT = { has_war_with = AUS } NOT = { is_in_faction_with = AUS } } }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 5 }
+  completion_reward = { ITA = { country_event = { id = sp39.7 } } }
+ }
+
+ focus = {
+  id = SP39_GER_fracture
+  icon = GFX_goal_generic_political_pressure
+  x = 12 y = 14 cost = 5
+  prerequisite = { focus = SP39_GER_war }
+  available = { has_global_flag = SP39_hungarian_secession }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 5 }
+  completion_reward = { add_political_power = 75 add_stability = 0.03 }
+ }
+
+ focus = {
+  id = SP39_GER_settlement
+  icon = GFX_goal_generic_major_war
+  x = 12 y = 15 cost = 7
+  prerequisite = { focus = SP39_GER_war }
+  available = { OR = { NOT = { country_exists = AUS } AUS = { has_capitulated = yes } } }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 5 }
+  completion_reward = { add_stability = 0.05 remove_ideas = SP39_GER_revenge add_ideas = SP39_GER_reconstruction }
+ }
+
+
+ focus = { id = SP39_GER_wartime_economy icon = GFX_goal_generic_construct_mil_factory
+ x = 8 y = 14 cost = 5
+ prerequisite = { focus = SP39_GER_war }
+ available = { country_exists = AUS has_war_with = AUS }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_offsite_building = { type = arms_factory level = 2 } add_stability = -0.02 add_war_support = 0.03 }
+ }
+ focus = { id = SP39_GER_mountain_command icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 10 y = 14 cost = 5
+ prerequisite = { focus = SP39_GER_war }
+ available = { country_exists = AUS has_war_with = AUS }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 5 }
+ completion_reward = { army_experience = 40 add_ideas = SP39_GER_alpine_command country_event = { id = sp39.13 } }
+ }
+ focus = { id = SP39_GER_home_front icon = GFX_goal_generic_propaganda
+ x = 8 y = 15 cost = 5
+ prerequisite = { focus = SP39_GER_wartime_economy }
+ available = { country_exists = AUS has_war_with = AUS }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 5 }
+ completion_reward = { country_event = { id = sp39.14 } }
+ }
+ focus = { id = SP39_GER_winter_supply icon = GFX_goal_generic_construction
+ x = 10 y = 15 cost = 5
+ prerequisite = { focus = SP39_GER_mountain_command }
+ available = { country_exists = AUS has_war_with = AUS }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_manpower = 35000 add_equipment_to_stockpile = { type = infantry_equipment amount = 3500 producer = GER } army_experience = 15 }
+ }
 }
