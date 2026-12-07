@@ -5,8 +5,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 797 = { NOT = { is_owned_by = TUR } } }
-  available = { 797 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 797 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_797 } NOT = { has_country_flag = SP43_TUR_refused_797 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_797 days = 45 } log = "SP41: TUR demand 797 dispatched" 797 = { controller = { country_event = { id = sp39.17391 hours = 1 } } } }
+  available = { 797 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 797 } } NOT = { has_country_flag = SP39_TUR_pending_797 } NOT = { has_country_flag = SP43_TUR_refused_797 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_797 days = 45 } log = "SP44: TUR demand 797 dispatched" 797 = { owner = { country_event = { id = sp39.17391 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_TUR_demand_1082 = {
@@ -15,8 +15,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 1082 = { NOT = { is_owned_by = TUR } } }
-  available = { 1082 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 1082 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_1082 } NOT = { has_country_flag = SP43_TUR_refused_1082 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_1082 days = 45 } log = "SP41: TUR demand 1082 dispatched" 1082 = { controller = { country_event = { id = sp39.18246 hours = 1 } } } }
+  available = { 1082 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 1082 } } NOT = { has_country_flag = SP39_TUR_pending_1082 } NOT = { has_country_flag = SP43_TUR_refused_1082 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_1082 days = 45 } log = "SP44: TUR demand 1082 dispatched" 1082 = { owner = { country_event = { id = sp39.18246 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_TUR_demand_344 = {
@@ -25,8 +25,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 344 = { NOT = { is_owned_by = TUR } } }
-  available = { 344 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 344 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_344 } NOT = { has_country_flag = SP43_TUR_refused_344 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_344 days = 45 } log = "SP41: TUR demand 344 dispatched" 344 = { controller = { country_event = { id = sp39.16032 hours = 1 } } } }
+  available = { 344 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 344 } } NOT = { has_country_flag = SP39_TUR_pending_344 } NOT = { has_country_flag = SP43_TUR_refused_344 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_344 days = 45 } log = "SP44: TUR demand 344 dispatched" 344 = { owner = { country_event = { id = sp39.16032 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_TUR_demand_339 = {
@@ -35,8 +35,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 339 = { NOT = { is_owned_by = TUR } } }
-  available = { 339 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 339 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_339 } NOT = { has_country_flag = SP43_TUR_refused_339 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_339 days = 45 } log = "SP41: TUR demand 339 dispatched" 339 = { controller = { country_event = { id = sp39.16017 hours = 1 } } } }
+  available = { 339 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 339 } } NOT = { has_country_flag = SP39_TUR_pending_339 } NOT = { has_country_flag = SP43_TUR_refused_339 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_339 days = 45 } log = "SP44: TUR demand 339 dispatched" 339 = { owner = { country_event = { id = sp39.16017 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_TUR_demand_341 = {
@@ -45,8 +45,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 341 = { NOT = { is_owned_by = TUR } } }
-  available = { 341 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 341 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_341 } NOT = { has_country_flag = SP43_TUR_refused_341 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_341 days = 45 } log = "SP41: TUR demand 341 dispatched" 341 = { controller = { country_event = { id = sp39.16023 hours = 1 } } } }
+  available = { 341 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 341 } } NOT = { has_country_flag = SP39_TUR_pending_341 } NOT = { has_country_flag = SP43_TUR_refused_341 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_341 days = 45 } log = "SP44: TUR demand 341 dispatched" 341 = { owner = { country_event = { id = sp39.16023 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_TUR_demand_184 = {
@@ -55,8 +55,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 184 = { NOT = { is_owned_by = TUR } } }
-  available = { 184 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 184 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_184 } NOT = { has_country_flag = SP43_TUR_refused_184 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_184 days = 45 } log = "SP41: TUR demand 184 dispatched" 184 = { controller = { country_event = { id = sp39.15552 hours = 1 } } } }
+  available = { 184 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 184 } } NOT = { has_country_flag = SP39_TUR_pending_184 } NOT = { has_country_flag = SP43_TUR_refused_184 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_184 days = 45 } log = "SP44: TUR demand 184 dispatched" 184 = { owner = { country_event = { id = sp39.15552 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_TUR_demand_187 = {
@@ -65,8 +65,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 187 = { NOT = { is_owned_by = TUR } } }
-  available = { 187 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 187 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_187 } NOT = { has_country_flag = SP43_TUR_refused_187 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_187 days = 45 } log = "SP41: TUR demand 187 dispatched" 187 = { controller = { country_event = { id = sp39.15561 hours = 1 } } } }
+  available = { 187 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 187 } } NOT = { has_country_flag = SP39_TUR_pending_187 } NOT = { has_country_flag = SP43_TUR_refused_187 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_187 days = 45 } log = "SP44: TUR demand 187 dispatched" 187 = { owner = { country_event = { id = sp39.15561 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_TUR_demand_354 = {
@@ -75,8 +75,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 354 = { NOT = { is_owned_by = TUR } } }
-  available = { 354 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 354 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_354 } NOT = { has_country_flag = SP43_TUR_refused_354 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_354 days = 45 } log = "SP41: TUR demand 354 dispatched" 354 = { controller = { country_event = { id = sp39.16062 hours = 1 } } } }
+  available = { 354 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 354 } } NOT = { has_country_flag = SP39_TUR_pending_354 } NOT = { has_country_flag = SP43_TUR_refused_354 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_354 days = 45 } log = "SP44: TUR demand 354 dispatched" 354 = { owner = { country_event = { id = sp39.16062 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_TUR_demand_800 = {
@@ -85,8 +85,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 800 = { NOT = { is_owned_by = TUR } } }
-  available = { 800 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 800 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_800 } NOT = { has_country_flag = SP43_TUR_refused_800 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_800 days = 45 } log = "SP41: TUR demand 800 dispatched" 800 = { controller = { country_event = { id = sp39.17400 hours = 1 } } } }
+  available = { 800 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 800 } } NOT = { has_country_flag = SP39_TUR_pending_800 } NOT = { has_country_flag = SP43_TUR_refused_800 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_800 days = 45 } log = "SP44: TUR demand 800 dispatched" 800 = { owner = { country_event = { id = sp39.17400 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_TUR_demand_350 = {
@@ -95,8 +95,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 350 = { NOT = { is_owned_by = TUR } } }
-  available = { 350 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 350 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_350 } NOT = { has_country_flag = SP43_TUR_refused_350 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_350 days = 45 } log = "SP41: TUR demand 350 dispatched" 350 = { controller = { country_event = { id = sp39.16050 hours = 1 } } } }
+  available = { 350 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 350 } } NOT = { has_country_flag = SP39_TUR_pending_350 } NOT = { has_country_flag = SP43_TUR_refused_350 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_350 days = 45 } log = "SP44: TUR demand 350 dispatched" 350 = { owner = { country_event = { id = sp39.16050 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_TUR_demand_352 = {
@@ -105,8 +105,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 352 = { NOT = { is_owned_by = TUR } } }
-  available = { 352 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 352 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_352 } NOT = { has_country_flag = SP43_TUR_refused_352 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_352 days = 45 } log = "SP41: TUR demand 352 dispatched" 352 = { controller = { country_event = { id = sp39.16056 hours = 1 } } } }
+  available = { 352 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 352 } } NOT = { has_country_flag = SP39_TUR_pending_352 } NOT = { has_country_flag = SP43_TUR_refused_352 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_352 days = 45 } log = "SP44: TUR demand 352 dispatched" 352 = { owner = { country_event = { id = sp39.16056 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_TUR_demand_353 = {
@@ -115,8 +115,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 353 = { NOT = { is_owned_by = TUR } } }
-  available = { 353 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 353 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_353 } NOT = { has_country_flag = SP43_TUR_refused_353 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_353 days = 45 } log = "SP41: TUR demand 353 dispatched" 353 = { controller = { country_event = { id = sp39.16059 hours = 1 } } } }
+  available = { 353 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 353 } } NOT = { has_country_flag = SP39_TUR_pending_353 } NOT = { has_country_flag = SP43_TUR_refused_353 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_353 days = 45 } log = "SP44: TUR demand 353 dispatched" 353 = { owner = { country_event = { id = sp39.16059 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_TUR_demand_1084 = {
@@ -125,8 +125,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 1084 = { NOT = { is_owned_by = TUR } } }
-  available = { 1084 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 1084 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_1084 } NOT = { has_country_flag = SP43_TUR_refused_1084 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_1084 days = 45 } log = "SP41: TUR demand 1084 dispatched" 1084 = { controller = { country_event = { id = sp39.18252 hours = 1 } } } }
+  available = { 1084 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 1084 } } NOT = { has_country_flag = SP39_TUR_pending_1084 } NOT = { has_country_flag = SP43_TUR_refused_1084 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_1084 days = 45 } log = "SP44: TUR demand 1084 dispatched" 1084 = { owner = { country_event = { id = sp39.18252 } } } }
   ai_will_do = { factor = 0 }
  }
  SP39_TUR_demand_1083 = {
@@ -135,8 +135,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 1083 = { NOT = { is_owned_by = TUR } } }
-  available = { 1083 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 1083 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_1083 } NOT = { has_country_flag = SP43_TUR_refused_1083 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_1083 days = 45 } log = "SP41: TUR demand 1083 dispatched" 1083 = { controller = { country_event = { id = sp39.18249 hours = 1 } } } }
+  available = { 1083 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 1083 } } NOT = { has_country_flag = SP39_TUR_pending_1083 } NOT = { has_country_flag = SP43_TUR_refused_1083 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_1083 days = 45 } log = "SP44: TUR demand 1083 dispatched" 1083 = { owner = { country_event = { id = sp39.18249 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -146,8 +146,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP38_TUR_claims 799 = { NOT = { is_owned_by = TUR } } }
-  available = { has_completed_focus = SP38_TUR_claims  799 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 799 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_799 } NOT = { has_country_flag = SP43_TUR_refused_799 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_799 days = 45 } log = "SP41: TUR demand 799 dispatched" 799 = { controller = { country_event = { id = sp39.17397 hours = 1 } } } }
+  available = { has_completed_focus = SP38_TUR_claims  799 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 799 } } NOT = { has_country_flag = SP39_TUR_pending_799 } NOT = { has_country_flag = SP43_TUR_refused_799 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_799 days = 45 } log = "SP44: TUR demand 799 dispatched" 799 = { owner = { country_event = { id = sp39.17397 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -157,8 +157,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP40_TUR_damascus 554 = { NOT = { is_owned_by = TUR } } }
-  available = { has_completed_focus = SP40_TUR_damascus  554 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 554 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_554 } NOT = { has_country_flag = SP43_TUR_refused_554 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_554 days = 45 } log = "SP41: TUR demand 554 dispatched" 554 = { controller = { country_event = { id = sp39.16662 hours = 1 } } } }
+  available = { has_completed_focus = SP40_TUR_damascus  554 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 554 } } NOT = { has_country_flag = SP39_TUR_pending_554 } NOT = { has_country_flag = SP43_TUR_refused_554 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_554 days = 45 } log = "SP44: TUR demand 554 dispatched" 554 = { owner = { country_event = { id = sp39.16662 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -168,8 +168,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP40_TUR_damascus 677 = { NOT = { is_owned_by = TUR } } }
-  available = { has_completed_focus = SP40_TUR_damascus  677 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 677 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_677 } NOT = { has_country_flag = SP43_TUR_refused_677 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_677 days = 45 } log = "SP41: TUR demand 677 dispatched" 677 = { controller = { country_event = { id = sp39.17031 hours = 1 } } } }
+  available = { has_completed_focus = SP40_TUR_damascus  677 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 677 } } NOT = { has_country_flag = SP39_TUR_pending_677 } NOT = { has_country_flag = SP43_TUR_refused_677 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_677 days = 45 } log = "SP44: TUR demand 677 dispatched" 677 = { owner = { country_event = { id = sp39.17031 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -179,8 +179,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP40_TUR_damascus 680 = { NOT = { is_owned_by = TUR } } }
-  available = { has_completed_focus = SP40_TUR_damascus  680 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 680 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_680 } NOT = { has_country_flag = SP43_TUR_refused_680 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_680 days = 45 } log = "SP41: TUR demand 680 dispatched" 680 = { controller = { country_event = { id = sp39.17040 hours = 1 } } } }
+  available = { has_completed_focus = SP40_TUR_damascus  680 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 680 } } NOT = { has_country_flag = SP39_TUR_pending_680 } NOT = { has_country_flag = SP43_TUR_refused_680 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_680 days = 45 } log = "SP44: TUR demand 680 dispatched" 680 = { owner = { country_event = { id = sp39.17040 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -190,8 +190,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP40_TUR_beirut 553 = { NOT = { is_owned_by = TUR } } }
-  available = { has_completed_focus = SP40_TUR_beirut  553 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 553 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_553 } NOT = { has_country_flag = SP43_TUR_refused_553 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_553 days = 45 } log = "SP41: TUR demand 553 dispatched" 553 = { controller = { country_event = { id = sp39.16659 hours = 1 } } } }
+  available = { has_completed_focus = SP40_TUR_beirut  553 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 553 } } NOT = { has_country_flag = SP39_TUR_pending_553 } NOT = { has_country_flag = SP43_TUR_refused_553 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_553 days = 45 } log = "SP44: TUR demand 553 dispatched" 553 = { owner = { country_event = { id = sp39.16659 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -201,8 +201,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP40_TUR_southern_levant 454 = { NOT = { is_owned_by = TUR } } }
-  available = { has_completed_focus = SP40_TUR_southern_levant  454 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 454 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_454 } NOT = { has_country_flag = SP43_TUR_refused_454 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_454 days = 45 } log = "SP41: TUR demand 454 dispatched" 454 = { controller = { country_event = { id = sp39.16362 hours = 1 } } } }
+  available = { has_completed_focus = SP40_TUR_southern_levant  454 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 454 } } NOT = { has_country_flag = SP39_TUR_pending_454 } NOT = { has_country_flag = SP43_TUR_refused_454 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_454 days = 45 } log = "SP44: TUR demand 454 dispatched" 454 = { owner = { country_event = { id = sp39.16362 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -212,8 +212,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP40_TUR_southern_levant 455 = { NOT = { is_owned_by = TUR } } }
-  available = { has_completed_focus = SP40_TUR_southern_levant  455 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 455 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_455 } NOT = { has_country_flag = SP43_TUR_refused_455 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_455 days = 45 } log = "SP41: TUR demand 455 dispatched" 455 = { controller = { country_event = { id = sp39.16365 hours = 1 } } } }
+  available = { has_completed_focus = SP40_TUR_southern_levant  455 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 455 } } NOT = { has_country_flag = SP39_TUR_pending_455 } NOT = { has_country_flag = SP43_TUR_refused_455 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_455 days = 45 } log = "SP44: TUR demand 455 dispatched" 455 = { owner = { country_event = { id = sp39.16365 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -223,8 +223,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP40_TUR_hejaz 679 = { NOT = { is_owned_by = TUR } } }
-  available = { has_completed_focus = SP40_TUR_hejaz  679 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 679 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_679 } NOT = { has_country_flag = SP43_TUR_refused_679 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_679 days = 45 } log = "SP41: TUR demand 679 dispatched" 679 = { controller = { country_event = { id = sp39.17037 hours = 1 } } } }
+  available = { has_completed_focus = SP40_TUR_hejaz  679 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 679 } } NOT = { has_country_flag = SP39_TUR_pending_679 } NOT = { has_country_flag = SP43_TUR_refused_679 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_679 days = 45 } log = "SP44: TUR demand 679 dispatched" 679 = { owner = { country_event = { id = sp39.17037 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -234,8 +234,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP40_TUR_hejaz 855 = { NOT = { is_owned_by = TUR } } }
-  available = { has_completed_focus = SP40_TUR_hejaz  855 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 855 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_855 } NOT = { has_country_flag = SP43_TUR_refused_855 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_855 days = 45 } log = "SP41: TUR demand 855 dispatched" 855 = { controller = { country_event = { id = sp39.17565 hours = 1 } } } }
+  available = { has_completed_focus = SP40_TUR_hejaz  855 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 855 } } NOT = { has_country_flag = SP39_TUR_pending_855 } NOT = { has_country_flag = SP43_TUR_refused_855 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_855 days = 45 } log = "SP44: TUR demand 855 dispatched" 855 = { owner = { country_event = { id = sp39.17565 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -245,8 +245,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP40_TUR_hejaz 856 = { NOT = { is_owned_by = TUR } } }
-  available = { has_completed_focus = SP40_TUR_hejaz  856 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 856 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_856 } NOT = { has_country_flag = SP43_TUR_refused_856 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_856 days = 45 } log = "SP41: TUR demand 856 dispatched" 856 = { controller = { country_event = { id = sp39.17568 hours = 1 } } } }
+  available = { has_completed_focus = SP40_TUR_hejaz  856 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 856 } } NOT = { has_country_flag = SP39_TUR_pending_856 } NOT = { has_country_flag = SP43_TUR_refused_856 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_856 days = 45 } log = "SP44: TUR demand 856 dispatched" 856 = { owner = { country_event = { id = sp39.17568 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -256,8 +256,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP40_TUR_gulf 656 = { NOT = { is_owned_by = TUR } } }
-  available = { has_completed_focus = SP40_TUR_gulf  656 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 656 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_656 } NOT = { has_country_flag = SP43_TUR_refused_656 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_656 days = 45 } log = "SP41: TUR demand 656 dispatched" 656 = { controller = { country_event = { id = sp39.16968 hours = 1 } } } }
+  available = { has_completed_focus = SP40_TUR_gulf  656 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 656 } } NOT = { has_country_flag = SP39_TUR_pending_656 } NOT = { has_country_flag = SP43_TUR_refused_656 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_656 days = 45 } log = "SP44: TUR demand 656 dispatched" 656 = { owner = { country_event = { id = sp39.16968 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -267,8 +267,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP40_TUR_yemen 293 = { NOT = { is_owned_by = TUR } } }
-  available = { has_completed_focus = SP40_TUR_yemen  293 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 293 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_293 } NOT = { has_country_flag = SP43_TUR_refused_293 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_293 days = 45 } log = "SP41: TUR demand 293 dispatched" 293 = { controller = { country_event = { id = sp39.15879 hours = 1 } } } }
+  available = { has_completed_focus = SP40_TUR_yemen  293 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 293 } } NOT = { has_country_flag = SP39_TUR_pending_293 } NOT = { has_country_flag = SP43_TUR_refused_293 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_293 days = 45 } log = "SP44: TUR demand 293 dispatched" 293 = { owner = { country_event = { id = sp39.15879 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -278,8 +278,8 @@ SP38_TUR_ultimata = {
   fire_only_once = no
   days_re_enable = 90
   visible = { has_completed_focus = SP40_TUR_cyprus 183 = { NOT = { is_owned_by = TUR } } }
-  available = { has_completed_focus = SP40_TUR_cyprus  183 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } 183 = { is_controlled_by = PREV } } } NOT = { has_country_flag = SP39_TUR_pending_183 } NOT = { has_country_flag = SP43_TUR_refused_183 } }
-  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_183 days = 45 } log = "SP41: TUR demand 183 dispatched" 183 = { controller = { country_event = { id = sp39.15549 hours = 1 } } } }
+  available = { has_completed_focus = SP40_TUR_cyprus  183 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 183 } } NOT = { has_country_flag = SP39_TUR_pending_183 } NOT = { has_country_flag = SP43_TUR_refused_183 } }
+  complete_effect = { set_country_flag = { flag = SP39_TUR_pending_183 days = 45 } log = "SP44: TUR demand 183 dispatched" 183 = { owner = { country_event = { id = sp39.15549 } } } }
   ai_will_do = { factor = 0 }
  }
 
@@ -288,8 +288,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_797 }
-  available = { has_country_flag = SP43_TUR_refused_797 797 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_797 NOT = { has_war_with = TUR } 797 = { is_controlled_by = PREV } } } }
-  complete_effect = { 797 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 797 } } } clr_country_flag = SP43_TUR_rejector_797 } }
+  available = { has_country_flag = SP43_TUR_refused_797 797 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_797 NOT = { has_war_with = TUR } controls_state = 797 } } }
+  complete_effect = { 797 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 797 } } } clr_country_flag = SP43_TUR_rejector_797 } }
   clr_country_flag = SP43_TUR_refused_797
   log = "SP43: TUR demand 797 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -311,8 +311,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_1082 }
-  available = { has_country_flag = SP43_TUR_refused_1082 1082 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_1082 NOT = { has_war_with = TUR } 1082 = { is_controlled_by = PREV } } } }
-  complete_effect = { 1082 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 1082 } } } clr_country_flag = SP43_TUR_rejector_1082 } }
+  available = { has_country_flag = SP43_TUR_refused_1082 1082 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_1082 NOT = { has_war_with = TUR } controls_state = 1082 } } }
+  complete_effect = { 1082 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 1082 } } } clr_country_flag = SP43_TUR_rejector_1082 } }
   clr_country_flag = SP43_TUR_refused_1082
   log = "SP43: TUR demand 1082 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -334,8 +334,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_344 }
-  available = { has_country_flag = SP43_TUR_refused_344 344 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_344 NOT = { has_war_with = TUR } 344 = { is_controlled_by = PREV } } } }
-  complete_effect = { 344 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 344 } } } clr_country_flag = SP43_TUR_rejector_344 } }
+  available = { has_country_flag = SP43_TUR_refused_344 344 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_344 NOT = { has_war_with = TUR } controls_state = 344 } } }
+  complete_effect = { 344 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 344 } } } clr_country_flag = SP43_TUR_rejector_344 } }
   clr_country_flag = SP43_TUR_refused_344
   log = "SP43: TUR demand 344 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -357,8 +357,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_339 }
-  available = { has_country_flag = SP43_TUR_refused_339 339 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_339 NOT = { has_war_with = TUR } 339 = { is_controlled_by = PREV } } } }
-  complete_effect = { 339 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 339 } } } clr_country_flag = SP43_TUR_rejector_339 } }
+  available = { has_country_flag = SP43_TUR_refused_339 339 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_339 NOT = { has_war_with = TUR } controls_state = 339 } } }
+  complete_effect = { 339 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 339 } } } clr_country_flag = SP43_TUR_rejector_339 } }
   clr_country_flag = SP43_TUR_refused_339
   log = "SP43: TUR demand 339 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -380,8 +380,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_341 }
-  available = { has_country_flag = SP43_TUR_refused_341 341 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_341 NOT = { has_war_with = TUR } 341 = { is_controlled_by = PREV } } } }
-  complete_effect = { 341 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 341 } } } clr_country_flag = SP43_TUR_rejector_341 } }
+  available = { has_country_flag = SP43_TUR_refused_341 341 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_341 NOT = { has_war_with = TUR } controls_state = 341 } } }
+  complete_effect = { 341 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 341 } } } clr_country_flag = SP43_TUR_rejector_341 } }
   clr_country_flag = SP43_TUR_refused_341
   log = "SP43: TUR demand 341 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -403,8 +403,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_184 }
-  available = { has_country_flag = SP43_TUR_refused_184 184 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_184 NOT = { has_war_with = TUR } 184 = { is_controlled_by = PREV } } } }
-  complete_effect = { 184 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 184 } } } clr_country_flag = SP43_TUR_rejector_184 } }
+  available = { has_country_flag = SP43_TUR_refused_184 184 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_184 NOT = { has_war_with = TUR } controls_state = 184 } } }
+  complete_effect = { 184 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 184 } } } clr_country_flag = SP43_TUR_rejector_184 } }
   clr_country_flag = SP43_TUR_refused_184
   log = "SP43: TUR demand 184 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -426,8 +426,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_187 }
-  available = { has_country_flag = SP43_TUR_refused_187 187 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_187 NOT = { has_war_with = TUR } 187 = { is_controlled_by = PREV } } } }
-  complete_effect = { 187 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 187 } } } clr_country_flag = SP43_TUR_rejector_187 } }
+  available = { has_country_flag = SP43_TUR_refused_187 187 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_187 NOT = { has_war_with = TUR } controls_state = 187 } } }
+  complete_effect = { 187 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 187 } } } clr_country_flag = SP43_TUR_rejector_187 } }
   clr_country_flag = SP43_TUR_refused_187
   log = "SP43: TUR demand 187 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -449,8 +449,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_354 }
-  available = { has_country_flag = SP43_TUR_refused_354 354 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_354 NOT = { has_war_with = TUR } 354 = { is_controlled_by = PREV } } } }
-  complete_effect = { 354 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 354 } } } clr_country_flag = SP43_TUR_rejector_354 } }
+  available = { has_country_flag = SP43_TUR_refused_354 354 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_354 NOT = { has_war_with = TUR } controls_state = 354 } } }
+  complete_effect = { 354 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 354 } } } clr_country_flag = SP43_TUR_rejector_354 } }
   clr_country_flag = SP43_TUR_refused_354
   log = "SP43: TUR demand 354 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -472,8 +472,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_800 }
-  available = { has_country_flag = SP43_TUR_refused_800 800 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_800 NOT = { has_war_with = TUR } 800 = { is_controlled_by = PREV } } } }
-  complete_effect = { 800 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 800 } } } clr_country_flag = SP43_TUR_rejector_800 } }
+  available = { has_country_flag = SP43_TUR_refused_800 800 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_800 NOT = { has_war_with = TUR } controls_state = 800 } } }
+  complete_effect = { 800 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 800 } } } clr_country_flag = SP43_TUR_rejector_800 } }
   clr_country_flag = SP43_TUR_refused_800
   log = "SP43: TUR demand 800 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -495,8 +495,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_350 }
-  available = { has_country_flag = SP43_TUR_refused_350 350 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_350 NOT = { has_war_with = TUR } 350 = { is_controlled_by = PREV } } } }
-  complete_effect = { 350 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 350 } } } clr_country_flag = SP43_TUR_rejector_350 } }
+  available = { has_country_flag = SP43_TUR_refused_350 350 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_350 NOT = { has_war_with = TUR } controls_state = 350 } } }
+  complete_effect = { 350 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 350 } } } clr_country_flag = SP43_TUR_rejector_350 } }
   clr_country_flag = SP43_TUR_refused_350
   log = "SP43: TUR demand 350 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -518,8 +518,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_352 }
-  available = { has_country_flag = SP43_TUR_refused_352 352 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_352 NOT = { has_war_with = TUR } 352 = { is_controlled_by = PREV } } } }
-  complete_effect = { 352 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 352 } } } clr_country_flag = SP43_TUR_rejector_352 } }
+  available = { has_country_flag = SP43_TUR_refused_352 352 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_352 NOT = { has_war_with = TUR } controls_state = 352 } } }
+  complete_effect = { 352 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 352 } } } clr_country_flag = SP43_TUR_rejector_352 } }
   clr_country_flag = SP43_TUR_refused_352
   log = "SP43: TUR demand 352 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -541,8 +541,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_353 }
-  available = { has_country_flag = SP43_TUR_refused_353 353 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_353 NOT = { has_war_with = TUR } 353 = { is_controlled_by = PREV } } } }
-  complete_effect = { 353 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 353 } } } clr_country_flag = SP43_TUR_rejector_353 } }
+  available = { has_country_flag = SP43_TUR_refused_353 353 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_353 NOT = { has_war_with = TUR } controls_state = 353 } } }
+  complete_effect = { 353 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 353 } } } clr_country_flag = SP43_TUR_rejector_353 } }
   clr_country_flag = SP43_TUR_refused_353
   log = "SP43: TUR demand 353 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -564,8 +564,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_1084 }
-  available = { has_country_flag = SP43_TUR_refused_1084 1084 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_1084 NOT = { has_war_with = TUR } 1084 = { is_controlled_by = PREV } } } }
-  complete_effect = { 1084 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 1084 } } } clr_country_flag = SP43_TUR_rejector_1084 } }
+  available = { has_country_flag = SP43_TUR_refused_1084 1084 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_1084 NOT = { has_war_with = TUR } controls_state = 1084 } } }
+  complete_effect = { 1084 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 1084 } } } clr_country_flag = SP43_TUR_rejector_1084 } }
   clr_country_flag = SP43_TUR_refused_1084
   log = "SP43: TUR demand 1084 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -587,8 +587,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_1083 }
-  available = { has_country_flag = SP43_TUR_refused_1083 1083 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_1083 NOT = { has_war_with = TUR } 1083 = { is_controlled_by = PREV } } } }
-  complete_effect = { 1083 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 1083 } } } clr_country_flag = SP43_TUR_rejector_1083 } }
+  available = { has_country_flag = SP43_TUR_refused_1083 1083 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_1083 NOT = { has_war_with = TUR } controls_state = 1083 } } }
+  complete_effect = { 1083 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 1083 } } } clr_country_flag = SP43_TUR_rejector_1083 } }
   clr_country_flag = SP43_TUR_refused_1083
   log = "SP43: TUR demand 1083 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -610,8 +610,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_799 }
-  available = { has_country_flag = SP43_TUR_refused_799 799 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_799 NOT = { has_war_with = TUR } 799 = { is_controlled_by = PREV } } } }
-  complete_effect = { 799 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 799 } } } clr_country_flag = SP43_TUR_rejector_799 } }
+  available = { has_country_flag = SP43_TUR_refused_799 799 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_799 NOT = { has_war_with = TUR } controls_state = 799 } } }
+  complete_effect = { 799 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 799 } } } clr_country_flag = SP43_TUR_rejector_799 } }
   clr_country_flag = SP43_TUR_refused_799
   log = "SP43: TUR demand 799 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -633,8 +633,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_554 }
-  available = { has_country_flag = SP43_TUR_refused_554 554 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_554 NOT = { has_war_with = TUR } 554 = { is_controlled_by = PREV } } } }
-  complete_effect = { 554 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 554 } } } clr_country_flag = SP43_TUR_rejector_554 } }
+  available = { has_country_flag = SP43_TUR_refused_554 554 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_554 NOT = { has_war_with = TUR } controls_state = 554 } } }
+  complete_effect = { 554 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 554 } } } clr_country_flag = SP43_TUR_rejector_554 } }
   clr_country_flag = SP43_TUR_refused_554
   log = "SP43: TUR demand 554 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -656,8 +656,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_677 }
-  available = { has_country_flag = SP43_TUR_refused_677 677 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_677 NOT = { has_war_with = TUR } 677 = { is_controlled_by = PREV } } } }
-  complete_effect = { 677 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 677 } } } clr_country_flag = SP43_TUR_rejector_677 } }
+  available = { has_country_flag = SP43_TUR_refused_677 677 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_677 NOT = { has_war_with = TUR } controls_state = 677 } } }
+  complete_effect = { 677 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 677 } } } clr_country_flag = SP43_TUR_rejector_677 } }
   clr_country_flag = SP43_TUR_refused_677
   log = "SP43: TUR demand 677 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -679,8 +679,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_680 }
-  available = { has_country_flag = SP43_TUR_refused_680 680 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_680 NOT = { has_war_with = TUR } 680 = { is_controlled_by = PREV } } } }
-  complete_effect = { 680 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 680 } } } clr_country_flag = SP43_TUR_rejector_680 } }
+  available = { has_country_flag = SP43_TUR_refused_680 680 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_680 NOT = { has_war_with = TUR } controls_state = 680 } } }
+  complete_effect = { 680 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 680 } } } clr_country_flag = SP43_TUR_rejector_680 } }
   clr_country_flag = SP43_TUR_refused_680
   log = "SP43: TUR demand 680 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -702,8 +702,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_553 }
-  available = { has_country_flag = SP43_TUR_refused_553 553 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_553 NOT = { has_war_with = TUR } 553 = { is_controlled_by = PREV } } } }
-  complete_effect = { 553 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 553 } } } clr_country_flag = SP43_TUR_rejector_553 } }
+  available = { has_country_flag = SP43_TUR_refused_553 553 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_553 NOT = { has_war_with = TUR } controls_state = 553 } } }
+  complete_effect = { 553 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 553 } } } clr_country_flag = SP43_TUR_rejector_553 } }
   clr_country_flag = SP43_TUR_refused_553
   log = "SP43: TUR demand 553 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -725,8 +725,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_454 }
-  available = { has_country_flag = SP43_TUR_refused_454 454 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_454 NOT = { has_war_with = TUR } 454 = { is_controlled_by = PREV } } } }
-  complete_effect = { 454 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 454 } } } clr_country_flag = SP43_TUR_rejector_454 } }
+  available = { has_country_flag = SP43_TUR_refused_454 454 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_454 NOT = { has_war_with = TUR } controls_state = 454 } } }
+  complete_effect = { 454 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 454 } } } clr_country_flag = SP43_TUR_rejector_454 } }
   clr_country_flag = SP43_TUR_refused_454
   log = "SP43: TUR demand 454 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -748,8 +748,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_455 }
-  available = { has_country_flag = SP43_TUR_refused_455 455 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_455 NOT = { has_war_with = TUR } 455 = { is_controlled_by = PREV } } } }
-  complete_effect = { 455 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 455 } } } clr_country_flag = SP43_TUR_rejector_455 } }
+  available = { has_country_flag = SP43_TUR_refused_455 455 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_455 NOT = { has_war_with = TUR } controls_state = 455 } } }
+  complete_effect = { 455 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 455 } } } clr_country_flag = SP43_TUR_rejector_455 } }
   clr_country_flag = SP43_TUR_refused_455
   log = "SP43: TUR demand 455 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -771,8 +771,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_679 }
-  available = { has_country_flag = SP43_TUR_refused_679 679 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_679 NOT = { has_war_with = TUR } 679 = { is_controlled_by = PREV } } } }
-  complete_effect = { 679 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 679 } } } clr_country_flag = SP43_TUR_rejector_679 } }
+  available = { has_country_flag = SP43_TUR_refused_679 679 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_679 NOT = { has_war_with = TUR } controls_state = 679 } } }
+  complete_effect = { 679 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 679 } } } clr_country_flag = SP43_TUR_rejector_679 } }
   clr_country_flag = SP43_TUR_refused_679
   log = "SP43: TUR demand 679 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -794,8 +794,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_855 }
-  available = { has_country_flag = SP43_TUR_refused_855 855 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_855 NOT = { has_war_with = TUR } 855 = { is_controlled_by = PREV } } } }
-  complete_effect = { 855 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 855 } } } clr_country_flag = SP43_TUR_rejector_855 } }
+  available = { has_country_flag = SP43_TUR_refused_855 855 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_855 NOT = { has_war_with = TUR } controls_state = 855 } } }
+  complete_effect = { 855 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 855 } } } clr_country_flag = SP43_TUR_rejector_855 } }
   clr_country_flag = SP43_TUR_refused_855
   log = "SP43: TUR demand 855 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -817,8 +817,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_856 }
-  available = { has_country_flag = SP43_TUR_refused_856 856 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_856 NOT = { has_war_with = TUR } 856 = { is_controlled_by = PREV } } } }
-  complete_effect = { 856 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 856 } } } clr_country_flag = SP43_TUR_rejector_856 } }
+  available = { has_country_flag = SP43_TUR_refused_856 856 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_856 NOT = { has_war_with = TUR } controls_state = 856 } } }
+  complete_effect = { 856 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 856 } } } clr_country_flag = SP43_TUR_rejector_856 } }
   clr_country_flag = SP43_TUR_refused_856
   log = "SP43: TUR demand 856 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -840,8 +840,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_656 }
-  available = { has_country_flag = SP43_TUR_refused_656 656 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_656 NOT = { has_war_with = TUR } 656 = { is_controlled_by = PREV } } } }
-  complete_effect = { 656 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 656 } } } clr_country_flag = SP43_TUR_rejector_656 } }
+  available = { has_country_flag = SP43_TUR_refused_656 656 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_656 NOT = { has_war_with = TUR } controls_state = 656 } } }
+  complete_effect = { 656 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 656 } } } clr_country_flag = SP43_TUR_rejector_656 } }
   clr_country_flag = SP43_TUR_refused_656
   log = "SP43: TUR demand 656 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -863,8 +863,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_293 }
-  available = { has_country_flag = SP43_TUR_refused_293 293 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_293 NOT = { has_war_with = TUR } 293 = { is_controlled_by = PREV } } } }
-  complete_effect = { 293 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 293 } } } clr_country_flag = SP43_TUR_rejector_293 } }
+  available = { has_country_flag = SP43_TUR_refused_293 293 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_293 NOT = { has_war_with = TUR } controls_state = 293 } } }
+  complete_effect = { 293 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 293 } } } clr_country_flag = SP43_TUR_rejector_293 } }
   clr_country_flag = SP43_TUR_refused_293
   log = "SP43: TUR demand 293 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -886,8 +886,8 @@ SP38_TUR_ultimata = {
   cost = 0
   fire_only_once = no
   visible = { has_country_flag = SP43_TUR_refused_183 }
-  available = { has_country_flag = SP43_TUR_refused_183 183 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_183 NOT = { has_war_with = TUR } 183 = { is_controlled_by = PREV } } } }
-  complete_effect = { 183 = { owner = { ROOT = { create_wargoal = { type = take_state_focus target = PREV generator = { 183 } } } clr_country_flag = SP43_TUR_rejector_183 } }
+  available = { has_country_flag = SP43_TUR_refused_183 183 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_183 NOT = { has_war_with = TUR } controls_state = 183 } } }
+  complete_effect = { 183 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 183 } } } clr_country_flag = SP43_TUR_rejector_183 } }
   clr_country_flag = SP43_TUR_refused_183
   log = "SP43: TUR demand 183 resolved with war goal" }
   ai_will_do = { factor = 0 }
