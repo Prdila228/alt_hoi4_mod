@@ -440,4 +440,14 @@ focus = {
  ai_will_do = { factor = 5 }
  completion_reward = { if = { limit = { country_exists = SOV NOT = { has_country_flag = SP26_POL_SOV_sent } } set_country_flag = SP26_POL_SOV_sent SOV = { country_event = { id = sp26_story.1039 days = 1 } } } else = { add_political_power = 20 } }
 }
+
+ focus = { id = SP45_POL_eastern_staff icon = GFX_goal_generic_major_war x = 56 y = 1 cost = 5
+ prerequisite = { focus = SP26_POL_opening } available = { NOT = { has_government = communism } } cancel_if_invalid = yes
+ ai_will_do = { factor = 5 } completion_reward = { army_experience = 20 add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = POL } }
+ }
+
+ focus = { id = SP45_POL_intervention icon = GFX_goal_generic_major_war x = 56 y = 2 cost = 2
+ prerequisite = { focus = SP45_POL_eastern_staff } available = { has_global_flag = SP40_second_russian_civil_war SOV = { has_civil_war = yes } NOT = { has_government = communism } } cancel_if_invalid = yes
+ ai_will_do = { factor = 5 } completion_reward = { add_political_power = 100 add_war_support = 0.05 }
+ }
 }

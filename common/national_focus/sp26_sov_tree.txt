@@ -690,4 +690,24 @@ focus_tree = {
   completion_reward = { add_offsite_building = { type = arms_factory level = 3 } add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 producer = SOV } }
  }
 
+
+ focus = { id = SP45_SOV_red_offensive icon = GFX_goal_generic_major_war x = 36 y = 16 cost = 5
+ prerequisite = { focus = SP40_SOV_reunite_republics } available = { has_government = communism has_country_flag = SP40_red_victory NOT = { has_civil_war = yes } } cancel_if_invalid = yes
+ ai_will_do = { factor = 5 } completion_reward = { army_experience = 30 add_war_support = 0.05 }
+ }
+
+ focus = { id = SP45_SOV_red_reserves icon = GFX_goal_generic_major_war x = 36 y = 17 cost = 5
+ prerequisite = { focus = SP45_SOV_red_offensive } available = { has_government = communism has_country_flag = SP40_red_victory NOT = { has_civil_war = yes } } cancel_if_invalid = yes
+ ai_will_do = { factor = 5 } completion_reward = { add_manpower = 75000 add_equipment_to_stockpile = { type = infantry_equipment amount = 4000 producer = SOV } }
+ }
+
+ focus = { id = SP45_SOV_international icon = GFX_goal_support_communism x = 40 y = 16 cost = 5
+ prerequisite = { focus = SP40_SOV_recognise_republics } available = { has_government = communism has_country_flag = SP40_red_victory NOT = { has_civil_war = yes } } cancel_if_invalid = yes
+ ai_will_do = { factor = 5 } completion_reward = { add_political_power = 100 }
+ }
+
+ focus = { id = SP45_SOV_solidarity icon = GFX_goal_generic_improve_relations x = 40 y = 17 cost = 5
+ prerequisite = { focus = SP45_SOV_international } available = { has_government = communism has_country_flag = SP40_red_victory NOT = { has_civil_war = yes } } cancel_if_invalid = yes
+ ai_will_do = { factor = 5 } completion_reward = { add_stability = 0.05 add_political_power = 50 }
+ }
 }
