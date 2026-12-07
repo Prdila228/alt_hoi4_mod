@@ -1414,3 +1414,7 @@ add_ideas = SP26_FRA_crisis
 recruit_character = SP26_FRA_front_leader
 recruit_character = SP26_FRA_order_leader
 recruit_character = SP26_FRA_commune_leader
+
+
+# French military administration in Cilicia
+puppet = FOZ

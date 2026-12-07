@@ -1,1 +1,4 @@
 # Uses vanilla tags GER, WGR, SOV, AUS and KUR. GM_RUSSIA is cosmetic only.
+
+BSM = "countries/Bosporus Mandate.txt"
+FOZ = "countries/French Occupation Zone.txt"

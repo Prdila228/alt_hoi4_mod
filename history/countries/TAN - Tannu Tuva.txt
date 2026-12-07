@@ -1,4 +1,4 @@
-﻿capital = 329
+capital = 329
 
 oob = "TAN_1936"
 
@@ -75,11 +75,15 @@ set_grand_doctrine = mass_assault
 }
 
 set_politics = {
-	ruling_party = communism
+	ruling_party = neutrality
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
-set_popularities = {
-	communism = 100
-}
+set_popularities = { neutrality = 75 democratic = 10 communism = 10 fascism = 5 }
+
+recruit_character = SP38_TAN_administrator
+promote_character = SP38_TAN_administrator
+
+set_politics = { ruling_party = neutrality elections_allowed = no }
+set_popularities = { neutrality = 75 democratic = 10 communism = 10 fascism = 5 }

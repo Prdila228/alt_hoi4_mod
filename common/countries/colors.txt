@@ -1263,3 +1263,7 @@ GAL = {
 }
 
 
+
+BSM = { color = rgb { 96 145 151 } color_ui = rgb { 121 170 176 } }
+
+FOZ = { color = rgb { 103 135 181 } color_ui = rgb { 128 160 206 } }

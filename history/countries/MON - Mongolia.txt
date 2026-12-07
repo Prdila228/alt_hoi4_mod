@@ -1,4 +1,4 @@
-﻿capital = 330
+capital = 330
 
 oob = "MON_1936"
 
@@ -85,14 +85,12 @@ set_grand_doctrine = new_strategic_destruction
 }
 
 set_politics = {
-	ruling_party = communism
+	ruling_party = neutrality
 	last_election = "1936.1.1"
 	election_frequency = 48
 	elections_allowed = no
 }
-set_popularities = {
-	communism = 100
-}
+set_popularities = { neutrality = 75 democratic = 10 communism = 10 fascism = 5 }
 
 1939.1.1 = {
 	add_ideas = {
@@ -113,3 +111,9 @@ set_popularities = {
 	set_global_flag = MON_choibalsan_ascended_flag 
 	
 }
+
+recruit_character = SP38_MON_administrator
+promote_character = SP38_MON_administrator
+
+set_politics = { ruling_party = neutrality elections_allowed = no }
+set_popularities = { neutrality = 75 democratic = 10 communism = 10 fascism = 5 }

@@ -1,0 +1,27 @@
+division_template = { name = "Imperial Infantry" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } } }
+units = {
+ division = { name = "1. Imperial Infantry Division" location = 11666 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "2. Imperial Infantry Division" location = 11666 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "3. Imperial Infantry Division" location = 9660 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "4. Imperial Infantry Division" location = 9660 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "5. Imperial Infantry Division" location = 11542 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "6. Imperial Infantry Division" location = 11542 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "7. Imperial Infantry Division" location = 3569 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "8. Imperial Infantry Division" location = 9692 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "9. Imperial Infantry Division" location = 3581 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "10. Imperial Infantry Division" location = 3548 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "11. Imperial Infantry Division" location = 3585 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "12. Imperial Infantry Division" location = 3583 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "13. Imperial Infantry Division" location = 6711 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "14. Imperial Infantry Division" location = 665 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "15. Imperial Infantry Division" location = 9648 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "16. Imperial Infantry Division" location = 11610 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "17. Imperial Infantry Division" location = 3700 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "18. Imperial Infantry Division" location = 656 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "19. Imperial Infantry Division" location = 6678 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "20. Imperial Infantry Division" location = 557 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "21. Imperial Infantry Division" location = 6670 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "22. Imperial Infantry Division" location = 9551 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "23. Imperial Infantry Division" location = 11666 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "24. Imperial Infantry Division" location = 9660 division_template = "Imperial Infantry" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+}

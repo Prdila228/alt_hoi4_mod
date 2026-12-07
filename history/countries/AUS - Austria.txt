@@ -259,3 +259,5 @@ set_global_flag = form_austria_hungary_flag
 # SP26 alternative political characters (history-only recruitment)
 recruit_character = SP26_AUS_federal_leader
 recruit_character = SP26_AUS_councils_leader
+
+set_keyed_oob = { key = sp38_imperial_reserves name = "SP38_AUS_1936" }

@@ -556,4 +556,6 @@ focus_tree = {
  focus = { id = SP37_AUS_air icon = GFX_goal_generic_air_doctrine x = 9 y = 9 cost = 5 prerequisite = { focus = SP37_AUS_modern_army }  ai_will_do = { factor = 6 } completion_reward = { 4 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } air_experience = 40 } }
 
  focus = { id = SP37_AUS_logistics icon = GFX_SP36_goal_f4296a417ac699 x = 13 y = 9 cost = 5 prerequisite = { focus = SP37_AUS_modern_army }  ai_will_do = { factor = 6 } completion_reward = { army_experience = 25 add_equipment_to_stockpile = { type = support_equipment amount = 300 producer = AUS } } }
+
+ focus = { id = SP38_AUS_claims icon = GFX_goal_generic_major_war x = 50 y = 1 cost = 5 prerequisite = { focus = SP26_AUS_national_unity } ai_will_do = { factor = 2 } completion_reward = { add_political_power = 50 set_country_flag = SP38_claims_open } }
 }

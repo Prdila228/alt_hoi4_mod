@@ -1,0 +1,4 @@
+
+SP38_AUS_ultimata = { allowed = { original_tag = AUS } visible = { has_completed_focus = SP38_AUS_claims } }
+
+SP38_TUR_ultimata = { allowed = { original_tag = TUR } visible = { has_completed_focus = SP38_TUR_claims } }
