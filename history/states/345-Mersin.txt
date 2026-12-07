@@ -2,8 +2,7 @@ state = {
 	id = 345
 	name = "STATE_345"
 	history = {
-		owner = FRA
-		add_core_of = FRA
+		owner = TUR
 		victory_points = {
 			10056
 			1
@@ -12,8 +11,15 @@ state = {
 			11810
 			5
 		}
+		victory_points = {
+			11746
+			5
+		}
 		buildings = {
 			infrastructure = 2
+			11746 = {
+				naval_base = 3
+			}
 		}
 		add_core_of = TUR
 	}
@@ -26,6 +32,7 @@ state = {
 		7143
 		10056
 		11810
+		11746
 	}
 	manpower = 411798
 	buildings_max_level_factor = 1.000

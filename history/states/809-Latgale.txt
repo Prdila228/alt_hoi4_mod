@@ -5,6 +5,7 @@ state={
 
 	history={
 		owner = POL
+		add_core_of = LAT
 		add_core_of = POL
 		
 		victory_points = {

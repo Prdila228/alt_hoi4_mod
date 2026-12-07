@@ -8,8 +8,7 @@ state = {
 	state_category = rural
 	history = {
 		owner = ITA
-		add_core_of = ITA
-		victory_points = {
+victory_points = {
 			1005
 			5
 		}
@@ -26,6 +25,8 @@ state = {
 		1005
 		1119
 		9941
+		9929
+		10038
 		10122
 		11917
 		12013
