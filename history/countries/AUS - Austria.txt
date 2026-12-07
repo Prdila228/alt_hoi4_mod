@@ -1,4 +1,4 @@
-﻿capital = 4
+capital = 4
 IF = {
 	limit = {
 		has_dlc = "Gotterdammerung"
@@ -245,6 +245,8 @@ add_ideas = {
 	GM_imperial_compromise
 	GM_emperor_peace
 	GM_divided_administration
+	SP37_army_0
+	SP37_industry_0
 }
 
 # Sixtus scenario

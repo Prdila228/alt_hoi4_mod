@@ -196,7 +196,7 @@ country_event = {
  option = {
   name = sp26_story.1015.a
   ai_chance = { factor = 65 }
-  add_opinion_modifier = { target = FRA modifier = SP26_mutual_recognition } FRA = { add_opinion_modifier = { target = WGR modifier = SP26_mutual_recognition } set_country_flag = SP26_FRA_WGR_accepted country_event = { id = sp26_story.1013 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } FRA = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } FRA = { give_guarantee = WGR }
+  add_opinion_modifier = { target = FRA modifier = SP26_mutual_recognition } FRA = { add_opinion_modifier = { target = WGR modifier = SP26_mutual_recognition } set_country_flag = SP26_FRA_WGR_accepted country_event = { id = sp26_story.1013 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } FRA = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } 
  }
  option = {
   name = sp26_story.1015.b
@@ -319,7 +319,7 @@ country_event = {
  option = {
   name = sp26_story.1024.a
   ai_chance = { factor = 65 }
-  add_opinion_modifier = { target = ENG modifier = SP26_mutual_recognition } ENG = { add_opinion_modifier = { target = WGR modifier = SP26_mutual_recognition } set_country_flag = SP26_ENG_WGR_accepted country_event = { id = sp26_story.1022 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } ENG = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } ENG = { give_guarantee = WGR }
+  add_opinion_modifier = { target = ENG modifier = SP26_mutual_recognition } ENG = { add_opinion_modifier = { target = WGR modifier = SP26_mutual_recognition } set_country_flag = SP26_ENG_WGR_accepted country_event = { id = sp26_story.1022 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } ENG = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } 
  }
  option = {
   name = sp26_story.1024.b
@@ -729,7 +729,7 @@ country_event = {
  option = {
   name = sp26_story.1054.a
   ai_chance = { factor = 65 }
-  add_opinion_modifier = { target = WGR modifier = SP26_mutual_recognition } WGR = { add_opinion_modifier = { target = FRA modifier = SP26_mutual_recognition } set_country_flag = SP26_WGR_FRA_accepted country_event = { id = sp26_story.1052 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } WGR = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } give_guarantee = WGR
+  add_opinion_modifier = { target = WGR modifier = SP26_mutual_recognition } WGR = { add_opinion_modifier = { target = FRA modifier = SP26_mutual_recognition } set_country_flag = SP26_WGR_FRA_accepted country_event = { id = sp26_story.1052 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } WGR = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } 
  }
  option = {
   name = sp26_story.1054.b

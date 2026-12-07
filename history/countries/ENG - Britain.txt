@@ -1,4 +1,4 @@
-﻿capital = 126
+capital = 126
 
 if = {
 	limit = {
@@ -2140,7 +2140,7 @@ if = {
 }
 
 # Sixtus scenario
-give_guarantee = WGR
+
 
 
 # SP26 starting national crisis

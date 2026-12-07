@@ -99,7 +99,7 @@ country_event = {
  title = sp29.24.t
  desc = sp29.24.d
  is_triggered_only = yes
- option = { name = sp29.24.a0 ai_chance = { factor = 80 } give_guarantee = WGR }
+ option = { name = sp29.24.a0 ai_chance = { factor = 80 } add_political_power = 15 }
  option = { name = sp29.24.a1 ai_chance = { factor = 20 } add_political_power = 25 }
 }
 country_event = {

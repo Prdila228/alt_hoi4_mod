@@ -45,7 +45,7 @@ focus_tree = {
  prerequisite = { focus = SP29_WGR_representation }
  available = { has_stability > 0.60 has_political_power > 49  NOT = { has_global_flag = SP29_rhine_collapsed } NOT = { has_global_flag = SP29_rhine_saved } }
  cancel_if_invalid = yes
- completion_reward = { add_political_power = -50 set_global_flag = SP29_rhine_saved remove_ideas = SP29_fragile_rhine add_ideas = SP29_federal_rhine add_stability = 0.08 country_event = { id = sp29.23 } }
+ completion_reward = { add_political_power = -50 set_global_flag = SP29_rhine_saved remove_ideas = SP29_fragile_rhine remove_ideas = GM_western_guarantees add_ideas = SP29_federal_rhine add_stability = 0.08 country_event = { id = sp29.23 } }
  }
  focus = {
  id = SP29_WGR_independence icon = GFX_goal_generic_improve_relations
@@ -68,7 +68,7 @@ focus_tree = {
  prerequisite = { focus = SP29_WGR_independence }
  available = { has_global_flag = SP29_rhine_saved }
  cancel_if_invalid = yes
- completion_reward = { FRA = { country_event = { id = sp29.24 } } }
+ completion_reward = { add_ideas = SP25_rhine_forts army_experience = 20 }
  }
  focus = {
  id = SP29_WGR_neutral icon = GFX_SP36_goal_67136cb7d770d4

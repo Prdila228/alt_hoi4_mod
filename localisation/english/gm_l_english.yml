@@ -85,8 +85,8 @@
  GM_resolve_rhenish_question:0 "Rebuild the Eastern Economy"
  GM_resolve_rhenish_question_desc:0 "Reduce dependence on the industrial regions lost in the peace settlement."
 
- GM_western_guarantees:0 "The Western Guarantees"
- GM_western_guarantees_desc:0 "The Confederation owes its independence to the postwar settlement, but its citizens disagree about its future."
+ GM_western_guarantees:0 "An Unprotected Confederation"
+ GM_western_guarantees_desc:0 "The western powers no longer guarantee the Confederation. Its defence depends on agreement between the constituent states."
  GM_resolve_western_guarantees:0 "Consolidate the Confederation"
  GM_resolve_western_guarantees_desc:0 "Strengthen common institutions and build a Rhenish civic identity."
 

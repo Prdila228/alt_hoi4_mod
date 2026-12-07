@@ -59,52 +59,35 @@ ideas = {
 		GM_separate_peace = { picture = SP31_GEN_flag_idea 
 			allowed = { always = no }
 			removal_cost = -1
-			modifier = {
-				stability_factor = 0.05
-				war_support_factor = -0.1
-			}
+			modifier = { stability_factor = 0.06 war_support_factor = -0.12 political_power_gain = 0.03 }
 		}
 		GM_betrayed_1917 = { picture = SP31_GEN_crisis_idea 
 			allowed = { always = no }
 			removal_cost = -1
-			modifier = {
-				war_support_factor = 0.1
-				political_power_gain = -0.1
-			}
+			modifier = { war_support_factor = 0.08 political_power_gain = -0.08 stability_factor = -0.04 }
 		}
 		GM_partitioned_turkey = { picture = SP31_GEN_people_idea 
 			allowed = { always = no }
 			removal_cost = -1
-			modifier = {
-				stability_factor = -0.15
-				war_support_factor = -0.1
-			}
+			modifier = { stability_factor = -0.10 war_support_factor = -0.08 production_speed_buildings_factor = -0.08 }
 		}
 		GM_unstable_republic = { picture = SP31_GEN_crisis_idea 
 			allowed = { always = no }
 			removal_cost = -1
-			modifier = {
-				stability_factor = -0.1
-				political_power_gain = -0.15
-				industrial_capacity_factory = -0.1
-			}
+			modifier = { stability_factor = -0.12 political_power_gain = -0.12 consumer_goods_factor = 0.08 }
 		}
- GM_imperial_compromise = { picture = SP36_idea_d62342cec0eaa5  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = -0.10
- political_power_gain = -0.10 } }
+ GM_imperial_compromise = { picture = SP36_idea_d62342cec0eaa5  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = -0.10 political_power_gain = -0.15 consumer_goods_factor = 0.05 } }
 
- GM_rhenish_question = { picture = SP31_GEN_book_idea  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = -0.05
- industrial_capacity_factory = -0.05 } }
+ GM_rhenish_question = { picture = SP31_GEN_book_idea  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = -0.04 industrial_capacity_factory = -0.08 production_factory_max_efficiency_factor = -0.05 } }
 
- GM_western_guarantees = { picture = SP36_idea_6b97e402502486  allowed = { always = no } removal_cost = -1 modifier = { war_support_factor = -0.10
- stability_factor = -0.05 } }
+ GM_western_guarantees = { picture = SP36_idea_6b97e402502486  allowed = { always = no } removal_cost = -1 modifier = { war_support_factor = -0.04 army_defence_factor = -0.03 } }
 
- GM_civil_war_legacy = { picture = SP31_GEN_army_idea  allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = -0.05
- stability_factor = -0.05 } }
+ GM_civil_war_legacy = { picture = SP31_GEN_army_idea  allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = -0.08 training_time_army_factor = 0.10 stability_factor = -0.04 } }
 
 	
- GM_divided_administration = { picture = SP36_idea_d62342cec0eaa5  allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = -0.05 political_power_gain = -0.05 } }
+ GM_divided_administration = { picture = SP36_idea_d62342cec0eaa5  allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = -0.08 production_efficiency_gain_factor = -0.08 political_power_gain = -0.05 } }
 
- GM_emperor_peace = { picture = SP36_idea_d62342cec0eaa5  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.05 } }
+ GM_emperor_peace = { picture = SP36_idea_d62342cec0eaa5  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.08 political_power_gain = 0.05 war_support_factor = -0.03 } }
 
  GM_rhine_defense = { picture = SP36_idea_660a53f83b2b19  allowed = { always = no } removal_cost = -1 modifier = { army_defence_factor = 0.10 } }
 

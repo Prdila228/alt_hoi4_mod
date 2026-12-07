@@ -1,4 +1,4 @@
-﻿capital = 16 # Paris/Ile de France
+capital = 16 # Paris/Ile de France
 
 if = {
 	limit = {
@@ -1404,7 +1404,7 @@ if = {
 }
 
 # Sixtus scenario
-give_guarantee = WGR
+
 
 
 # SP26 starting national crisis

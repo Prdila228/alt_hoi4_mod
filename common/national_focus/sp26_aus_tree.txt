@@ -524,4 +524,36 @@ focus_tree = {
  ai_will_do = { factor = 6 }
  completion_reward = { add_ideas = SP26_AUS_councils_legacy add_stability = 0.05 country_event = { id = sp26_story.1114 days = 7 } remove_ideas = GM_imperial_compromise remove_ideas = GM_separate_peace  }
     }
+
+ focus = { id = SP37_AUS_procurement icon = GFX_goal_generic_production x = 3 y = 5 cost = 5 prerequisite = { focus = SP26_AUS_economic_mobilization }  ai_will_do = { factor = 6 } completion_reward = { remove_ideas = SP37_industry_0 add_ideas = SP37_industry_1 add_political_power = 30 } }
+
+ focus = { id = SP37_AUS_vienna icon = GFX_SP36_goal_7e0922d710563e x = 1 y = 6 cost = 5 prerequisite = { focus = SP37_AUS_procurement }  ai_will_do = { factor = 6 } completion_reward = { 4 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } } }
+
+ focus = { id = SP37_AUS_skoda icon = GFX_SP36_goal_af75578ffde41b x = 5 y = 6 cost = 5 prerequisite = { focus = SP37_AUS_procurement }  ai_will_do = { factor = 6 } completion_reward = { 9 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } } }
+
+ focus = { id = SP37_AUS_moravia icon = GFX_goal_generic_production x = 1 y = 7 cost = 5 prerequisite = { focus = SP37_AUS_vienna }  ai_will_do = { factor = 6 } completion_reward = { 75 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } 75 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } } }
+
+ focus = { id = SP37_AUS_budapest icon = GFX_SP36_goal_af75578ffde41b x = 5 y = 7 cost = 5 prerequisite = { focus = SP37_AUS_skoda }  ai_will_do = { factor = 6 } completion_reward = { 43 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } } }
+
+ focus = { id = SP37_AUS_danube icon = GFX_goal_generic_production x = 3 y = 8 cost = 7 prerequisite = { focus = SP37_AUS_moravia } prerequisite = { focus = SP37_AUS_budapest }  ai_will_do = { factor = 6 } completion_reward = { remove_ideas = SP37_industry_1 add_ideas = SP37_industry_2 } }
+
+ focus = { id = SP37_AUS_linz icon = GFX_SP36_goal_af75578ffde41b x = 1 y = 9 cost = 5 prerequisite = { focus = SP37_AUS_danube }  ai_will_do = { factor = 6 } completion_reward = { 152 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } } }
+
+ focus = { id = SP37_AUS_research icon = GFX_focus_research x = 5 y = 9 cost = 7 prerequisite = { focus = SP37_AUS_danube }  ai_will_do = { factor = 6 } completion_reward = { add_research_slot = 1 } }
+
+ focus = { id = SP37_AUS_staff icon = GFX_SP36_goal_adb2a51a9fa5b9 x = 11 y = 5 cost = 5 prerequisite = { focus = SP26_AUS_joint_planning }  ai_will_do = { factor = 6 } completion_reward = { remove_ideas = SP37_army_0 add_ideas = SP37_army_1 army_experience = 25 } }
+
+ focus = { id = SP37_AUS_infantry icon = GFX_SP36_goal_adb2a51a9fa5b9 x = 9 y = 6 cost = 5 prerequisite = { focus = SP37_AUS_staff }  ai_will_do = { factor = 6 } completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = AUS } army_experience = 15 } }
+
+ focus = { id = SP37_AUS_artillery icon = GFX_SP36_goal_0b7dd143b64955 x = 13 y = 6 cost = 5 prerequisite = { focus = SP37_AUS_staff }  ai_will_do = { factor = 6 } completion_reward = { add_equipment_to_stockpile = { type = artillery_equipment amount = 250 producer = AUS } army_experience = 15 } }
+
+ focus = { id = SP37_AUS_mountains icon = GFX_SP36_goal_3cc959901f4811 x = 9 y = 7 cost = 5 prerequisite = { focus = SP37_AUS_infantry }  ai_will_do = { factor = 6 } completion_reward = { army_experience = 25 add_war_support = 0.03 } }
+
+ focus = { id = SP37_AUS_mobility icon = GFX_SP36_goal_0b7dd143b64955 x = 13 y = 7 cost = 5 prerequisite = { focus = SP37_AUS_artillery }  ai_will_do = { factor = 6 } completion_reward = { add_equipment_to_stockpile = { type = motorized_equipment amount = 300 producer = AUS } army_experience = 20 } }
+
+ focus = { id = SP37_AUS_modern_army icon = GFX_SP36_goal_adb2a51a9fa5b9 x = 11 y = 8 cost = 7 prerequisite = { focus = SP37_AUS_mountains } prerequisite = { focus = SP37_AUS_mobility }  ai_will_do = { factor = 6 } completion_reward = { remove_ideas = SP37_army_1 add_ideas = SP37_army_2 } }
+
+ focus = { id = SP37_AUS_air icon = GFX_goal_generic_air_doctrine x = 9 y = 9 cost = 5 prerequisite = { focus = SP37_AUS_modern_army }  ai_will_do = { factor = 6 } completion_reward = { 4 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } air_experience = 40 } }
+
+ focus = { id = SP37_AUS_logistics icon = GFX_SP36_goal_f4296a417ac699 x = 13 y = 9 cost = 5 prerequisite = { focus = SP37_AUS_modern_army }  ai_will_do = { factor = 6 } completion_reward = { army_experience = 25 add_equipment_to_stockpile = { type = support_equipment amount = 300 producer = AUS } } }
 }
