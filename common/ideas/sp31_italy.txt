@@ -1,0 +1,4 @@
+ideas = { country = {
+SP31_ITA_adriatic_settlement = { picture = SP36_idea_7f0a0e1b40cf4a  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = -0.03 political_power_gain = -0.04 dockyard_output = 0.05 } }
+SP31_ITA_royal_charter = { picture = SP36_idea_efd8479506e234  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.07 political_power_gain = 0.08 } }
+} }

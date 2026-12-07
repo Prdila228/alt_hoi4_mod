@@ -1,0 +1,1 @@
+# Uses vanilla tags GER, WGR, SOV, AUS and KUR. GM_RUSSIA is cosmetic only.

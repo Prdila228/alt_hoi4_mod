@@ -1,0 +1,195 @@
+{
+  "trees": {
+    "JAP": 41,
+    "USA": 41,
+    "FRA": 41,
+    "ENG": 41,
+    "ITA": 41,
+    "POL": 41,
+    "TUR": 41,
+    "AUS": 68,
+    "GER": 57,
+    "WGR": 65,
+    "SOV": 63,
+    "GEN": 30
+  },
+  "bespoke_focuses": {
+    "JAP": 20,
+    "USA": 20,
+    "FRA": 20,
+    "ENG": 20,
+    "ITA": 20,
+    "POL": 20,
+    "TUR": 20,
+    "AUS": 47,
+    "GER": 36,
+    "WGR": 44,
+    "SOV": 42
+  },
+  "total_focus_definitions": 570,
+  "new_sp26_focus_ids": 453,
+  "new_events": 142,
+  "old_events": 10,
+  "new_ideas": 130,
+  "new_characters": 32,
+  "state_changes": [
+    [
+      189,
+      "189-Kaunas.txt",
+      "LIT",
+      "POL"
+    ],
+    [
+      188,
+      "188-Memel.txt",
+      "LIT",
+      "POL"
+    ],
+    [
+      815,
+      "815-Aukstaitija.txt",
+      "LIT",
+      "POL"
+    ],
+    [
+      11,
+      "11-Kaunas.txt",
+      "LIT",
+      "POL"
+    ],
+    [
+      814,
+      "814-Suduva.txt",
+      "LIT",
+      "POL"
+    ],
+    [
+      93,
+      "93-Volhynian.txt",
+      "POL",
+      "SOV"
+    ],
+    [
+      94,
+      "94-Polesie.txt",
+      "POL",
+      "SOV"
+    ],
+    [
+      95,
+      "95-Nowogrodek.txt",
+      "POL",
+      "SOV"
+    ],
+    [
+      96,
+      "96-Wilejka.txt",
+      "POL",
+      "SOV"
+    ]
+  ],
+  "polish_divisions_relocated": [
+    [
+      277,
+      96
+    ],
+    [
+      406,
+      96
+    ],
+    [
+      9341,
+      96
+    ],
+    [
+      11543,
+      93
+    ],
+    [
+      6557,
+      93
+    ],
+    [
+      6520,
+      93
+    ],
+    [
+      11285,
+      94
+    ],
+    [
+      6579,
+      94
+    ]
+  ],
+  "removed_legacy_ideas": {
+    "FRA": [
+      "FRA_inefficient_economy_2",
+      "FRA_matignon_agreements",
+      "FRA_political_violence",
+      "FRA_disjointed_government",
+      "FRA_inefficient_economy_2",
+      "FRA_political_violence"
+    ],
+    "ENG": [
+      "ENG_the_war_to_end_all_wars"
+    ],
+    "JAP": [
+      "JAP_army_faction_tier_2_equal_navy",
+      "JAP_government_faction_tier_2",
+      "JAP_japanese_armor_doctrine",
+      "JAP_militarism",
+      "JAP_naval_faction_tier_2_equal_army",
+      "JAP_separate_air_services",
+      "JAP_zaibatsu_faction_tier_2",
+      "JAP_1936_fake_industrial_idea",
+      "JAP_1936_fake_state_shintoism_idea"
+    ],
+    "ITA": [
+      "vittoria_mutilata",
+      "ITA_hidden_research_penalties_ns",
+      "ITA_iri_fake_ns",
+      "ITA_re_fake_ns"
+    ],
+    "POL": [
+      "POL_april_constitution_1",
+      "POL_looming_peasants_strike",
+      "POL_sanation_left_opposition_1",
+      "POL_sanation_right_opposition_1",
+      "uncontrolled_exports",
+      "POL_the_polish_romanian_alliance"
+    ],
+    "USA": [
+      "USA_intervention_in_europe",
+      "great_depression_3",
+      "new_deal",
+      "USA_neutrality_act_aat",
+      "USA_neutrality_act",
+      "great_depression"
+    ],
+    "TUR": [
+      "TUR_debt_council",
+      "TUR_disorganised_armed_forces",
+      "TUR_kemalist_army_officers_limited_power_loyal",
+      "TUR_sectarian_woes",
+      "TUR_widespread_illiteracy_idea"
+    ]
+  },
+  "countries_with_custom_trees": [
+    "AUS",
+    "ENG",
+    "FRA",
+    "GER",
+    "ITA",
+    "JAP",
+    "POL",
+    "SOV",
+    "TUR",
+    "USA",
+    "WGR"
+  ],
+  "localization_keys": 2113
+}
+
+Static checks passed: focus IDs, positions, prerequisites, mutual exclusions, SP26 event/idea references, character recruitment, popularity totals, new localization, state province preservation and single bookmark.
+Game-engine testing has not been performed. Vanilla/DLC focus definitions remain loaded for old script references; the new focus tree scores are designed to override them on initial selection. Legacy events, decisions and scripted tree switches may still require compatibility patches.

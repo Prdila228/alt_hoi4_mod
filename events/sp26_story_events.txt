@@ -1,0 +1,2572 @@
+add_namespace = sp26_story
+
+country_event = {
+ id = sp26_story.1001
+ title = sp26_story.1001.t
+ desc = sp26_story.1001.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1001.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1002
+ title = sp26_story.1002.t
+ desc = sp26_story.1002.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1002.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1003
+ title = sp26_story.1003.t
+ desc = sp26_story.1003.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1003.a
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = JAP modifier = SP26_mutual_recognition } JAP = { add_opinion_modifier = { target = USA modifier = SP26_mutual_recognition } set_country_flag = SP26_JAP_USA_accepted country_event = { id = sp26_story.1001 days = 2 } } add_timed_idea = { idea = SP26_trade_protocol days = 240 } JAP = { add_timed_idea = { idea = SP26_trade_protocol days = 240 } } 
+ }
+ option = {
+  name = sp26_story.1003.b
+  ai_chance = { factor = 35 }
+  add_opinion_modifier = { target = JAP modifier = SP26_failed_talks } JAP = { add_opinion_modifier = { target = USA modifier = SP26_failed_talks } set_country_flag = SP26_JAP_USA_refused country_event = { id = sp26_story.1002 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1004
+ title = sp26_story.1004.t
+ desc = sp26_story.1004.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1004.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1005
+ title = sp26_story.1005.t
+ desc = sp26_story.1005.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1005.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1006
+ title = sp26_story.1006.t
+ desc = sp26_story.1006.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1006.a
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = USA modifier = SP26_mutual_recognition } USA = { add_opinion_modifier = { target = JAP modifier = SP26_mutual_recognition } set_country_flag = SP26_USA_JAP_accepted country_event = { id = sp26_story.1004 days = 2 } } add_timed_idea = { idea = SP26_trade_protocol days = 240 } USA = { add_timed_idea = { idea = SP26_trade_protocol days = 240 } } 
+ }
+ option = {
+  name = sp26_story.1006.b
+  ai_chance = { factor = 35 }
+  add_opinion_modifier = { target = USA modifier = SP26_failed_talks } USA = { add_opinion_modifier = { target = JAP modifier = SP26_failed_talks } set_country_flag = SP26_USA_JAP_refused country_event = { id = sp26_story.1005 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1007
+ title = sp26_story.1007.t
+ desc = sp26_story.1007.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1007.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1008
+ title = sp26_story.1008.t
+ desc = sp26_story.1008.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1008.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1009
+ title = sp26_story.1009.t
+ desc = sp26_story.1009.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1009.a
+  ai_chance = { factor = 35 }
+  add_opinion_modifier = { target = JAP modifier = SP26_mutual_recognition } JAP = { add_opinion_modifier = { target = CHI modifier = SP26_mutual_recognition } set_country_flag = SP26_JAP_CHI_accepted country_event = { id = sp26_story.1007 days = 2 } } add_timed_idea = { idea = SP26_trade_protocol days = 240 } JAP = { add_timed_idea = { idea = SP26_trade_protocol days = 240 } } 
+ }
+ option = {
+  name = sp26_story.1009.b
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = JAP modifier = SP26_failed_talks } JAP = { add_opinion_modifier = { target = CHI modifier = SP26_failed_talks } set_country_flag = SP26_JAP_CHI_refused country_event = { id = sp26_story.1008 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1010
+ title = sp26_story.1010.t
+ desc = sp26_story.1010.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1010.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1011
+ title = sp26_story.1011.t
+ desc = sp26_story.1011.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1011.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1012
+ title = sp26_story.1012.t
+ desc = sp26_story.1012.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1012.a
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = USA modifier = SP26_mutual_recognition } USA = { add_opinion_modifier = { target = ENG modifier = SP26_mutual_recognition } set_country_flag = SP26_USA_ENG_accepted country_event = { id = sp26_story.1010 days = 2 } } add_timed_idea = { idea = SP26_trade_protocol days = 240 } USA = { add_timed_idea = { idea = SP26_trade_protocol days = 240 } } 
+ }
+ option = {
+  name = sp26_story.1012.b
+  ai_chance = { factor = 35 }
+  add_opinion_modifier = { target = USA modifier = SP26_failed_talks } USA = { add_opinion_modifier = { target = ENG modifier = SP26_failed_talks } set_country_flag = SP26_USA_ENG_refused country_event = { id = sp26_story.1011 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1013
+ title = sp26_story.1013.t
+ desc = sp26_story.1013.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1013.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1014
+ title = sp26_story.1014.t
+ desc = sp26_story.1014.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1014.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1015
+ title = sp26_story.1015.t
+ desc = sp26_story.1015.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1015.a
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = FRA modifier = SP26_mutual_recognition } FRA = { add_opinion_modifier = { target = WGR modifier = SP26_mutual_recognition } set_country_flag = SP26_FRA_WGR_accepted country_event = { id = sp26_story.1013 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } FRA = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } FRA = { give_guarantee = WGR }
+ }
+ option = {
+  name = sp26_story.1015.b
+  ai_chance = { factor = 35 }
+  add_opinion_modifier = { target = FRA modifier = SP26_failed_talks } FRA = { add_opinion_modifier = { target = WGR modifier = SP26_failed_talks } set_country_flag = SP26_FRA_WGR_refused country_event = { id = sp26_story.1014 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1016
+ title = sp26_story.1016.t
+ desc = sp26_story.1016.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1016.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1017
+ title = sp26_story.1017.t
+ desc = sp26_story.1017.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1017.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1018
+ title = sp26_story.1018.t
+ desc = sp26_story.1018.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1018.a
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = FRA modifier = SP26_mutual_recognition } FRA = { add_opinion_modifier = { target = ENG modifier = SP26_mutual_recognition } set_country_flag = SP26_FRA_ENG_accepted country_event = { id = sp26_story.1016 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } FRA = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } 
+ }
+ option = {
+  name = sp26_story.1018.b
+  ai_chance = { factor = 35 }
+  add_opinion_modifier = { target = FRA modifier = SP26_failed_talks } FRA = { add_opinion_modifier = { target = ENG modifier = SP26_failed_talks } set_country_flag = SP26_FRA_ENG_refused country_event = { id = sp26_story.1017 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1019
+ title = sp26_story.1019.t
+ desc = sp26_story.1019.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1019.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1020
+ title = sp26_story.1020.t
+ desc = sp26_story.1020.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1020.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1021
+ title = sp26_story.1021.t
+ desc = sp26_story.1021.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1021.a
+  ai_chance = { factor = 45 }
+  add_opinion_modifier = { target = FRA modifier = SP26_mutual_recognition } FRA = { add_opinion_modifier = { target = SOV modifier = SP26_mutual_recognition } set_country_flag = SP26_FRA_SOV_accepted country_event = { id = sp26_story.1019 days = 2 } } add_timed_idea = { idea = SP26_trade_protocol days = 240 } FRA = { add_timed_idea = { idea = SP26_trade_protocol days = 240 } } 
+ }
+ option = {
+  name = sp26_story.1021.b
+  ai_chance = { factor = 55 }
+  add_opinion_modifier = { target = FRA modifier = SP26_failed_talks } FRA = { add_opinion_modifier = { target = SOV modifier = SP26_failed_talks } set_country_flag = SP26_FRA_SOV_refused country_event = { id = sp26_story.1020 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1022
+ title = sp26_story.1022.t
+ desc = sp26_story.1022.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1022.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1023
+ title = sp26_story.1023.t
+ desc = sp26_story.1023.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1023.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1024
+ title = sp26_story.1024.t
+ desc = sp26_story.1024.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1024.a
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = ENG modifier = SP26_mutual_recognition } ENG = { add_opinion_modifier = { target = WGR modifier = SP26_mutual_recognition } set_country_flag = SP26_ENG_WGR_accepted country_event = { id = sp26_story.1022 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } ENG = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } ENG = { give_guarantee = WGR }
+ }
+ option = {
+  name = sp26_story.1024.b
+  ai_chance = { factor = 35 }
+  add_opinion_modifier = { target = ENG modifier = SP26_failed_talks } ENG = { add_opinion_modifier = { target = WGR modifier = SP26_failed_talks } set_country_flag = SP26_ENG_WGR_refused country_event = { id = sp26_story.1023 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1025
+ title = sp26_story.1025.t
+ desc = sp26_story.1025.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1025.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1026
+ title = sp26_story.1026.t
+ desc = sp26_story.1026.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1026.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1027
+ title = sp26_story.1027.t
+ desc = sp26_story.1027.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1027.a
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = ENG modifier = SP26_mutual_recognition } ENG = { add_opinion_modifier = { target = FRA modifier = SP26_mutual_recognition } set_country_flag = SP26_ENG_FRA_accepted country_event = { id = sp26_story.1025 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } ENG = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } 
+ }
+ option = {
+  name = sp26_story.1027.b
+  ai_chance = { factor = 35 }
+  add_opinion_modifier = { target = ENG modifier = SP26_failed_talks } ENG = { add_opinion_modifier = { target = FRA modifier = SP26_failed_talks } set_country_flag = SP26_ENG_FRA_refused country_event = { id = sp26_story.1026 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1028
+ title = sp26_story.1028.t
+ desc = sp26_story.1028.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1028.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1029
+ title = sp26_story.1029.t
+ desc = sp26_story.1029.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1029.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1030
+ title = sp26_story.1030.t
+ desc = sp26_story.1030.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1030.a
+  ai_chance = { factor = 55 }
+  add_opinion_modifier = { target = ITA modifier = SP26_mutual_recognition } ITA = { add_opinion_modifier = { target = GER modifier = SP26_mutual_recognition } set_country_flag = SP26_ITA_GER_accepted country_event = { id = sp26_story.1028 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } ITA = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } if = { limit = { is_faction_leader = yes ITA = { is_in_faction = no } } add_to_faction = ITA }
+ }
+ option = {
+  name = sp26_story.1030.b
+  ai_chance = { factor = 45 }
+  add_opinion_modifier = { target = ITA modifier = SP26_failed_talks } ITA = { add_opinion_modifier = { target = GER modifier = SP26_failed_talks } set_country_flag = SP26_ITA_GER_refused country_event = { id = sp26_story.1029 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1031
+ title = sp26_story.1031.t
+ desc = sp26_story.1031.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1031.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1032
+ title = sp26_story.1032.t
+ desc = sp26_story.1032.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1032.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1033
+ title = sp26_story.1033.t
+ desc = sp26_story.1033.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1033.a
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = ITA modifier = SP26_mutual_recognition } ITA = { add_opinion_modifier = { target = AUS modifier = SP26_mutual_recognition } set_country_flag = SP26_ITA_AUS_accepted country_event = { id = sp26_story.1031 days = 2 } } diplomatic_relation = { country = ITA relation = non_aggression_pact active = yes } 
+ }
+ option = {
+  name = sp26_story.1033.b
+  ai_chance = { factor = 35 }
+  add_opinion_modifier = { target = ITA modifier = SP26_failed_talks } ITA = { add_opinion_modifier = { target = AUS modifier = SP26_failed_talks } set_country_flag = SP26_ITA_AUS_refused country_event = { id = sp26_story.1032 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1034
+ title = sp26_story.1034.t
+ desc = sp26_story.1034.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1034.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1035
+ title = sp26_story.1035.t
+ desc = sp26_story.1035.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1035.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1036
+ title = sp26_story.1036.t
+ desc = sp26_story.1036.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1036.a
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = POL modifier = SP26_mutual_recognition } POL = { add_opinion_modifier = { target = AUS modifier = SP26_mutual_recognition } set_country_flag = SP26_POL_AUS_accepted country_event = { id = sp26_story.1034 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } POL = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } give_guarantee = POL if = { limit = { is_faction_leader = yes POL = { is_in_faction = no } } add_to_faction = POL }
+ }
+ option = {
+  name = sp26_story.1036.b
+  ai_chance = { factor = 35 }
+  add_opinion_modifier = { target = POL modifier = SP26_failed_talks } POL = { add_opinion_modifier = { target = AUS modifier = SP26_failed_talks } set_country_flag = SP26_POL_AUS_refused country_event = { id = sp26_story.1035 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1037
+ title = sp26_story.1037.t
+ desc = sp26_story.1037.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1037.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1038
+ title = sp26_story.1038.t
+ desc = sp26_story.1038.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1038.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1039
+ title = sp26_story.1039.t
+ desc = sp26_story.1039.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1039.a
+  ai_chance = { factor = 70 }
+  add_opinion_modifier = { target = POL modifier = SP26_mutual_recognition } POL = { add_opinion_modifier = { target = SOV modifier = SP26_mutual_recognition } set_country_flag = SP26_POL_SOV_accepted country_event = { id = sp26_story.1037 days = 2 } } diplomatic_relation = { country = POL relation = non_aggression_pact active = yes } 
+ }
+ option = {
+  name = sp26_story.1039.b
+  ai_chance = { factor = 30 }
+  add_opinion_modifier = { target = POL modifier = SP26_failed_talks } POL = { add_opinion_modifier = { target = SOV modifier = SP26_failed_talks } set_country_flag = SP26_POL_SOV_refused country_event = { id = sp26_story.1038 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1040
+ title = sp26_story.1040.t
+ desc = sp26_story.1040.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1040.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1041
+ title = sp26_story.1041.t
+ desc = sp26_story.1041.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1041.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1042
+ title = sp26_story.1042.t
+ desc = sp26_story.1042.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1042.a
+  ai_chance = { factor = 60 }
+  add_opinion_modifier = { target = TUR modifier = SP26_mutual_recognition } TUR = { add_opinion_modifier = { target = ARM modifier = SP26_mutual_recognition } set_country_flag = SP26_TUR_ARM_accepted country_event = { id = sp26_story.1040 days = 2 } } diplomatic_relation = { country = TUR relation = non_aggression_pact active = yes } 
+ }
+ option = {
+  name = sp26_story.1042.b
+  ai_chance = { factor = 40 }
+  add_opinion_modifier = { target = TUR modifier = SP26_failed_talks } TUR = { add_opinion_modifier = { target = ARM modifier = SP26_failed_talks } set_country_flag = SP26_TUR_ARM_refused country_event = { id = sp26_story.1041 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1043
+ title = sp26_story.1043.t
+ desc = sp26_story.1043.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1043.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1044
+ title = sp26_story.1044.t
+ desc = sp26_story.1044.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1044.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1045
+ title = sp26_story.1045.t
+ desc = sp26_story.1045.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1045.a
+  ai_chance = { factor = 60 }
+  add_opinion_modifier = { target = TUR modifier = SP26_mutual_recognition } TUR = { add_opinion_modifier = { target = KUR modifier = SP26_mutual_recognition } set_country_flag = SP26_TUR_KUR_accepted country_event = { id = sp26_story.1043 days = 2 } } diplomatic_relation = { country = TUR relation = non_aggression_pact active = yes } 
+ }
+ option = {
+  name = sp26_story.1045.b
+  ai_chance = { factor = 40 }
+  add_opinion_modifier = { target = TUR modifier = SP26_failed_talks } TUR = { add_opinion_modifier = { target = KUR modifier = SP26_failed_talks } set_country_flag = SP26_TUR_KUR_refused country_event = { id = sp26_story.1044 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1046
+ title = sp26_story.1046.t
+ desc = sp26_story.1046.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1046.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1047
+ title = sp26_story.1047.t
+ desc = sp26_story.1047.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1047.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1048
+ title = sp26_story.1048.t
+ desc = sp26_story.1048.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1048.a
+  ai_chance = { factor = 30 }
+  add_opinion_modifier = { target = TUR modifier = SP26_mutual_recognition } TUR = { add_opinion_modifier = { target = KUR modifier = SP26_mutual_recognition } set_country_flag = SP26_TUR_pressure_accepted country_event = { id = sp26_story.1046 days = 2 } } add_timed_idea = { idea = SP26_trade_protocol days = 240 } TUR = { add_timed_idea = { idea = SP26_trade_protocol days = 240 } } 
+ }
+ option = {
+  name = sp26_story.1048.b
+  ai_chance = { factor = 70 }
+  add_opinion_modifier = { target = TUR modifier = SP26_failed_talks } TUR = { add_opinion_modifier = { target = KUR modifier = SP26_failed_talks } set_country_flag = SP26_TUR_pressure_refused country_event = { id = sp26_story.1047 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1049
+ title = sp26_story.1049.t
+ desc = sp26_story.1049.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1049.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1050
+ title = sp26_story.1050.t
+ desc = sp26_story.1050.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1050.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1051
+ title = sp26_story.1051.t
+ desc = sp26_story.1051.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1051.a
+  ai_chance = { factor = 25 }
+  add_opinion_modifier = { target = GER modifier = SP26_mutual_recognition } GER = { add_opinion_modifier = { target = AUS modifier = SP26_mutual_recognition } set_country_flag = SP26_GER_AUS_accepted country_event = { id = sp26_story.1049 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } GER = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } 
+ }
+ option = {
+  name = sp26_story.1051.b
+  ai_chance = { factor = 75 }
+  add_opinion_modifier = { target = GER modifier = SP26_failed_talks } GER = { add_opinion_modifier = { target = AUS modifier = SP26_failed_talks } set_country_flag = SP26_GER_AUS_refused country_event = { id = sp26_story.1050 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1052
+ title = sp26_story.1052.t
+ desc = sp26_story.1052.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1052.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1053
+ title = sp26_story.1053.t
+ desc = sp26_story.1053.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1053.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1054
+ title = sp26_story.1054.t
+ desc = sp26_story.1054.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1054.a
+  ai_chance = { factor = 65 }
+  add_opinion_modifier = { target = WGR modifier = SP26_mutual_recognition } WGR = { add_opinion_modifier = { target = FRA modifier = SP26_mutual_recognition } set_country_flag = SP26_WGR_FRA_accepted country_event = { id = sp26_story.1052 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } WGR = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } give_guarantee = WGR
+ }
+ option = {
+  name = sp26_story.1054.b
+  ai_chance = { factor = 35 }
+  add_opinion_modifier = { target = WGR modifier = SP26_failed_talks } WGR = { add_opinion_modifier = { target = FRA modifier = SP26_failed_talks } set_country_flag = SP26_WGR_FRA_refused country_event = { id = sp26_story.1053 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1055
+ title = sp26_story.1055.t
+ desc = sp26_story.1055.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1055.a
+  ai_chance = { factor = 50 }
+  add_political_power = 25 add_stability = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1056
+ title = sp26_story.1056.t
+ desc = sp26_story.1056.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1056.a
+  ai_chance = { factor = 50 }
+  add_political_power = 15 add_war_support = 0.02
+ }
+}
+
+country_event = {
+ id = sp26_story.1057
+ title = sp26_story.1057.t
+ desc = sp26_story.1057.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1057.a
+  ai_chance = { factor = 45 }
+  add_opinion_modifier = { target = WGR modifier = SP26_mutual_recognition } WGR = { add_opinion_modifier = { target = GER modifier = SP26_mutual_recognition } set_country_flag = SP26_WGR_GER_accepted country_event = { id = sp26_story.1055 days = 2 } } diplomatic_relation = { country = WGR relation = non_aggression_pact active = yes } 
+ }
+ option = {
+  name = sp26_story.1057.b
+  ai_chance = { factor = 55 }
+  add_opinion_modifier = { target = WGR modifier = SP26_failed_talks } WGR = { add_opinion_modifier = { target = GER modifier = SP26_failed_talks } set_country_flag = SP26_WGR_GER_refused country_event = { id = sp26_story.1056 days = 2 } } 
+ }
+}
+
+country_event = {
+ id = sp26_story.1058
+ title = sp26_story.1058.t
+ desc = sp26_story.1058.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1058.a
+  ai_chance = { factor = 55 }
+  set_country_flag = SP26_JAP_diet_mandate add_popularity = { ideology = democratic popularity = 0.05 } custom_effect_tooltip = SP26_JAP_diet_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1058.b
+  ai_chance = { factor = 30 }
+  set_country_flag = SP26_JAP_army_mandate add_popularity = { ideology = fascism popularity = 0.05 } custom_effect_tooltip = SP26_JAP_army_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1058.c
+  ai_chance = { factor = 15 }
+  set_country_flag = SP26_JAP_workers_mandate add_popularity = { ideology = communism popularity = 0.05 } custom_effect_tooltip = SP26_JAP_workers_selected_tt add_political_power = 25
+ }
+}
+
+country_event = {
+ id = sp26_story.1059
+ title = sp26_story.1059.t
+ desc = sp26_story.1059.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1059.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_JAP_diet_negotiated add_political_power = 65 add_stability = -0.02 add_timed_idea = { idea = SP26_JAP_diet_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1059.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_JAP_diet_centralized add_political_power = -45 add_stability = 0.05 add_timed_idea = { idea = SP26_JAP_diet_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1060
+ title = sp26_story.1060.t
+ desc = sp26_story.1060.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1060.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_JAP_diet_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_JAP_diet_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1060.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_JAP_diet_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_JAP_diet_completed_centralized
+ }
+ option = {
+  name = sp26_story.1060.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_JAP_diet_negotiated has_country_flag = SP26_JAP_diet_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1061
+ title = sp26_story.1061.t
+ desc = sp26_story.1061.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1061.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_JAP_army_negotiated army_experience = 25 add_stability = 0.03 add_timed_idea = { idea = SP26_JAP_army_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1061.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_JAP_army_centralized add_war_support = 0.06 add_stability = -0.06 add_timed_idea = { idea = SP26_JAP_army_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1062
+ title = sp26_story.1062.t
+ desc = sp26_story.1062.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1062.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_JAP_army_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_JAP_army_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1062.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_JAP_army_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_JAP_army_completed_centralized
+ }
+ option = {
+  name = sp26_story.1062.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_JAP_army_negotiated has_country_flag = SP26_JAP_army_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1063
+ title = sp26_story.1063.t
+ desc = sp26_story.1063.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1063.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_JAP_workers_negotiated add_stability = 0.06 add_political_power = -35 add_timed_idea = { idea = SP26_JAP_workers_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1063.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_JAP_workers_centralized add_popularity = { ideology = communism popularity = 0.08 } add_stability = -0.07 add_timed_idea = { idea = SP26_JAP_workers_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1064
+ title = sp26_story.1064.t
+ desc = sp26_story.1064.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1064.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_JAP_workers_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_JAP_workers_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1064.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_JAP_workers_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_JAP_workers_completed_centralized
+ }
+ option = {
+  name = sp26_story.1064.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_JAP_workers_negotiated has_country_flag = SP26_JAP_workers_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1065
+ title = sp26_story.1065.t
+ desc = sp26_story.1065.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1065.a
+  ai_chance = { factor = 55 }
+  set_country_flag = SP26_USA_deal_mandate add_popularity = { ideology = democratic popularity = 0.05 } custom_effect_tooltip = SP26_USA_deal_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1065.b
+  ai_chance = { factor = 30 }
+  set_country_flag = SP26_USA_fortress_mandate add_popularity = { ideology = neutrality popularity = 0.05 } custom_effect_tooltip = SP26_USA_fortress_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1065.c
+  ai_chance = { factor = 15 }
+  set_country_flag = SP26_USA_labour_mandate add_popularity = { ideology = communism popularity = 0.05 } custom_effect_tooltip = SP26_USA_labour_selected_tt add_political_power = 25
+ }
+}
+
+country_event = {
+ id = sp26_story.1066
+ title = sp26_story.1066.t
+ desc = sp26_story.1066.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1066.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_USA_deal_negotiated add_political_power = -50 add_stability = 0.06 add_timed_idea = { idea = SP26_USA_deal_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1066.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_USA_deal_centralized add_political_power = 80 add_stability = -0.06 add_timed_idea = { idea = SP26_USA_deal_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1067
+ title = sp26_story.1067.t
+ desc = sp26_story.1067.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1067.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_USA_deal_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_USA_deal_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1067.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_USA_deal_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_USA_deal_completed_centralized
+ }
+ option = {
+  name = sp26_story.1067.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_USA_deal_negotiated has_country_flag = SP26_USA_deal_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1068
+ title = sp26_story.1068.t
+ desc = sp26_story.1068.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1068.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_USA_fortress_negotiated add_stability = 0.04 add_political_power = -25 add_timed_idea = { idea = SP26_USA_fortress_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1068.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_USA_fortress_centralized add_political_power = 100 add_stability = -0.07 add_timed_idea = { idea = SP26_USA_fortress_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1069
+ title = sp26_story.1069.t
+ desc = sp26_story.1069.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1069.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_USA_fortress_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_USA_fortress_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1069.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_USA_fortress_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_USA_fortress_completed_centralized
+ }
+ option = {
+  name = sp26_story.1069.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_USA_fortress_negotiated has_country_flag = SP26_USA_fortress_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1070
+ title = sp26_story.1070.t
+ desc = sp26_story.1070.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1070.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_USA_labour_negotiated add_stability = 0.07 add_political_power = -50 add_timed_idea = { idea = SP26_USA_labour_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1070.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_USA_labour_centralized add_political_power = 65 add_stability = -0.05 add_timed_idea = { idea = SP26_USA_labour_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1071
+ title = sp26_story.1071.t
+ desc = sp26_story.1071.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1071.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_USA_labour_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_USA_labour_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1071.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_USA_labour_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_USA_labour_completed_centralized
+ }
+ option = {
+  name = sp26_story.1071.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_USA_labour_negotiated has_country_flag = SP26_USA_labour_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1072
+ title = sp26_story.1072.t
+ desc = sp26_story.1072.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1072.a
+  ai_chance = { factor = 55 }
+  set_country_flag = SP26_FRA_front_mandate add_popularity = { ideology = democratic popularity = 0.05 } custom_effect_tooltip = SP26_FRA_front_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1072.b
+  ai_chance = { factor = 30 }
+  set_country_flag = SP26_FRA_order_mandate add_popularity = { ideology = neutrality popularity = 0.05 } custom_effect_tooltip = SP26_FRA_order_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1072.c
+  ai_chance = { factor = 15 }
+  set_country_flag = SP26_FRA_commune_mandate add_popularity = { ideology = communism popularity = 0.05 } custom_effect_tooltip = SP26_FRA_commune_selected_tt add_political_power = 25
+ }
+}
+
+country_event = {
+ id = sp26_story.1073
+ title = sp26_story.1073.t
+ desc = sp26_story.1073.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1073.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_FRA_front_negotiated add_stability = 0.07 add_political_power = -40 add_timed_idea = { idea = SP26_FRA_front_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1073.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_FRA_front_centralized add_political_power = 70 add_stability = -0.03 add_timed_idea = { idea = SP26_FRA_front_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1074
+ title = sp26_story.1074.t
+ desc = sp26_story.1074.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1074.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_FRA_front_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_FRA_front_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1074.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_FRA_front_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_FRA_front_completed_centralized
+ }
+ option = {
+  name = sp26_story.1074.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_FRA_front_negotiated has_country_flag = SP26_FRA_front_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1075
+ title = sp26_story.1075.t
+ desc = sp26_story.1075.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1075.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_FRA_order_negotiated add_stability = 0.04 add_political_power = -25 add_timed_idea = { idea = SP26_FRA_order_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1075.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_FRA_order_centralized add_political_power = 90 add_stability = -0.06 add_timed_idea = { idea = SP26_FRA_order_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1076
+ title = sp26_story.1076.t
+ desc = sp26_story.1076.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1076.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_FRA_order_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_FRA_order_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1076.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_FRA_order_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_FRA_order_completed_centralized
+ }
+ option = {
+  name = sp26_story.1076.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_FRA_order_negotiated has_country_flag = SP26_FRA_order_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1077
+ title = sp26_story.1077.t
+ desc = sp26_story.1077.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1077.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_FRA_commune_negotiated add_stability = 0.06 add_political_power = -35 add_timed_idea = { idea = SP26_FRA_commune_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1077.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_FRA_commune_centralized add_political_power = 75 add_stability = -0.05 add_timed_idea = { idea = SP26_FRA_commune_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1078
+ title = sp26_story.1078.t
+ desc = sp26_story.1078.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1078.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_FRA_commune_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_FRA_commune_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1078.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_FRA_commune_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_FRA_commune_completed_centralized
+ }
+ option = {
+  name = sp26_story.1078.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_FRA_commune_negotiated has_country_flag = SP26_FRA_commune_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1079
+ title = sp26_story.1079.t
+ desc = sp26_story.1079.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1079.a
+  ai_chance = { factor = 55 }
+  set_country_flag = SP26_ENG_balance_mandate add_popularity = { ideology = democratic popularity = 0.05 } custom_effect_tooltip = SP26_ENG_balance_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1079.b
+  ai_chance = { factor = 30 }
+  set_country_flag = SP26_ENG_labour_mandate add_popularity = { ideology = democratic popularity = 0.05 } custom_effect_tooltip = SP26_ENG_labour_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1079.c
+  ai_chance = { factor = 15 }
+  set_country_flag = SP26_ENG_emergency_mandate add_popularity = { ideology = fascism popularity = 0.05 } custom_effect_tooltip = SP26_ENG_emergency_selected_tt add_political_power = 25
+ }
+}
+
+country_event = {
+ id = sp26_story.1080
+ title = sp26_story.1080.t
+ desc = sp26_story.1080.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1080.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_ENG_balance_negotiated add_stability = 0.05 add_political_power = -35 add_timed_idea = { idea = SP26_ENG_balance_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1080.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_ENG_balance_centralized add_political_power = 65 add_war_support = 0.02 add_stability = -0.03 add_timed_idea = { idea = SP26_ENG_balance_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1081
+ title = sp26_story.1081.t
+ desc = sp26_story.1081.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1081.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_ENG_balance_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_ENG_balance_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1081.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_ENG_balance_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_ENG_balance_completed_centralized
+ }
+ option = {
+  name = sp26_story.1081.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_ENG_balance_negotiated has_country_flag = SP26_ENG_balance_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1082
+ title = sp26_story.1082.t
+ desc = sp26_story.1082.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1082.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_ENG_labour_negotiated add_stability = 0.06 add_political_power = -30 add_timed_idea = { idea = SP26_ENG_labour_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1082.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_ENG_labour_centralized add_offsite_building = { type = industrial_complex level = 1 } add_stability = -0.04 add_timed_idea = { idea = SP26_ENG_labour_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1083
+ title = sp26_story.1083.t
+ desc = sp26_story.1083.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1083.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_ENG_labour_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_ENG_labour_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1083.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_ENG_labour_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_ENG_labour_completed_centralized
+ }
+ option = {
+  name = sp26_story.1083.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_ENG_labour_negotiated has_country_flag = SP26_ENG_labour_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1084
+ title = sp26_story.1084.t
+ desc = sp26_story.1084.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1084.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_ENG_emergency_negotiated add_stability = 0.04 add_political_power = -30 add_timed_idea = { idea = SP26_ENG_emergency_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1084.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_ENG_emergency_centralized add_political_power = 90 add_stability = -0.07 add_timed_idea = { idea = SP26_ENG_emergency_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1085
+ title = sp26_story.1085.t
+ desc = sp26_story.1085.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1085.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_ENG_emergency_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_ENG_emergency_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1085.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_ENG_emergency_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_ENG_emergency_completed_centralized
+ }
+ option = {
+  name = sp26_story.1085.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_ENG_emergency_negotiated has_country_flag = SP26_ENG_emergency_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1086
+ title = sp26_story.1086.t
+ desc = sp26_story.1086.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1086.a
+  ai_chance = { factor = 55 }
+  set_country_flag = SP26_ITA_revision_mandate add_popularity = { ideology = fascism popularity = 0.05 } custom_effect_tooltip = SP26_ITA_revision_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1086.b
+  ai_chance = { factor = 30 }
+  set_country_flag = SP26_ITA_crown_mandate add_popularity = { ideology = democratic popularity = 0.05 } custom_effect_tooltip = SP26_ITA_crown_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1086.c
+  ai_chance = { factor = 15 }
+  set_country_flag = SP26_ITA_social_mandate add_popularity = { ideology = communism popularity = 0.05 } custom_effect_tooltip = SP26_ITA_social_selected_tt add_political_power = 25
+ }
+}
+
+country_event = {
+ id = sp26_story.1087
+ title = sp26_story.1087.t
+ desc = sp26_story.1087.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1087.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_ITA_revision_negotiated add_stability = 0.04 army_experience = 15 add_timed_idea = { idea = SP26_ITA_revision_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1087.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_ITA_revision_centralized add_war_support = 0.07 add_stability = -0.06 add_timed_idea = { idea = SP26_ITA_revision_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1088
+ title = sp26_story.1088.t
+ desc = sp26_story.1088.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1088.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_ITA_revision_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_ITA_revision_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1088.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_ITA_revision_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_ITA_revision_completed_centralized
+ }
+ option = {
+  name = sp26_story.1088.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_ITA_revision_negotiated has_country_flag = SP26_ITA_revision_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1089
+ title = sp26_story.1089.t
+ desc = sp26_story.1089.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1089.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_ITA_crown_negotiated add_political_power = -40 add_stability = 0.06 add_timed_idea = { idea = SP26_ITA_crown_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1089.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_ITA_crown_centralized add_political_power = 60 add_stability = -0.04 add_timed_idea = { idea = SP26_ITA_crown_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1090
+ title = sp26_story.1090.t
+ desc = sp26_story.1090.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1090.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_ITA_crown_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_ITA_crown_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1090.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_ITA_crown_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_ITA_crown_completed_centralized
+ }
+ option = {
+  name = sp26_story.1090.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_ITA_crown_negotiated has_country_flag = SP26_ITA_crown_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1091
+ title = sp26_story.1091.t
+ desc = sp26_story.1091.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1091.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_ITA_social_negotiated add_stability = 0.07 add_political_power = -35 add_timed_idea = { idea = SP26_ITA_social_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1091.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_ITA_social_centralized add_offsite_building = { type = industrial_complex level = 1 } add_stability = -0.05 add_timed_idea = { idea = SP26_ITA_social_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1092
+ title = sp26_story.1092.t
+ desc = sp26_story.1092.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1092.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_ITA_social_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_ITA_social_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1092.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_ITA_social_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_ITA_social_completed_centralized
+ }
+ option = {
+  name = sp26_story.1092.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_ITA_social_negotiated has_country_flag = SP26_ITA_social_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1093
+ title = sp26_story.1093.t
+ desc = sp26_story.1093.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1093.a
+  ai_chance = { factor = 55 }
+  set_country_flag = SP26_POL_federal_mandate add_popularity = { ideology = democratic popularity = 0.05 } custom_effect_tooltip = SP26_POL_federal_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1093.b
+  ai_chance = { factor = 30 }
+  set_country_flag = SP26_POL_marshal_mandate add_popularity = { ideology = neutrality popularity = 0.05 } custom_effect_tooltip = SP26_POL_marshal_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1093.c
+  ai_chance = { factor = 15 }
+  set_country_flag = SP26_POL_social_mandate add_popularity = { ideology = communism popularity = 0.05 } custom_effect_tooltip = SP26_POL_social_selected_tt add_political_power = 25
+ }
+}
+
+country_event = {
+ id = sp26_story.1094
+ title = sp26_story.1094.t
+ desc = sp26_story.1094.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1094.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_POL_federal_negotiated add_stability = 0.07 add_political_power = -40 add_timed_idea = { idea = SP26_POL_federal_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1094.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_POL_federal_centralized add_political_power = 65 add_stability = -0.02 add_timed_idea = { idea = SP26_POL_federal_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1095
+ title = sp26_story.1095.t
+ desc = sp26_story.1095.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1095.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_POL_federal_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_POL_federal_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1095.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_POL_federal_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_POL_federal_completed_centralized
+ }
+ option = {
+  name = sp26_story.1095.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_POL_federal_negotiated has_country_flag = SP26_POL_federal_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1096
+ title = sp26_story.1096.t
+ desc = sp26_story.1096.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1096.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_POL_marshal_negotiated add_stability = 0.05 add_political_power = -30 add_timed_idea = { idea = SP26_POL_marshal_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1096.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_POL_marshal_centralized add_political_power = 80 add_stability = -0.07 add_timed_idea = { idea = SP26_POL_marshal_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1097
+ title = sp26_story.1097.t
+ desc = sp26_story.1097.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1097.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_POL_marshal_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_POL_marshal_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1097.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_POL_marshal_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_POL_marshal_completed_centralized
+ }
+ option = {
+  name = sp26_story.1097.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_POL_marshal_negotiated has_country_flag = SP26_POL_marshal_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1098
+ title = sp26_story.1098.t
+ desc = sp26_story.1098.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1098.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_POL_social_negotiated add_stability = 0.07 add_political_power = -40 add_timed_idea = { idea = SP26_POL_social_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1098.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_POL_social_centralized add_offsite_building = { type = industrial_complex level = 1 } add_stability = -0.05 add_timed_idea = { idea = SP26_POL_social_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1099
+ title = sp26_story.1099.t
+ desc = sp26_story.1099.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1099.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_POL_social_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_POL_social_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1099.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_POL_social_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_POL_social_completed_centralized
+ }
+ option = {
+  name = sp26_story.1099.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_POL_social_negotiated has_country_flag = SP26_POL_social_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1100
+ title = sp26_story.1100.t
+ desc = sp26_story.1100.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1100.a
+  ai_chance = { factor = 55 }
+  set_country_flag = SP26_TUR_sultan_mandate add_popularity = { ideology = neutrality popularity = 0.05 } custom_effect_tooltip = SP26_TUR_sultan_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1100.b
+  ai_chance = { factor = 30 }
+  set_country_flag = SP26_TUR_republic_mandate add_popularity = { ideology = democratic popularity = 0.05 } custom_effect_tooltip = SP26_TUR_republic_selected_tt add_political_power = 25
+ }
+ option = {
+  name = sp26_story.1100.c
+  ai_chance = { factor = 15 }
+  set_country_flag = SP26_TUR_revenge_mandate add_popularity = { ideology = fascism popularity = 0.05 } custom_effect_tooltip = SP26_TUR_revenge_selected_tt add_political_power = 25
+ }
+}
+
+country_event = {
+ id = sp26_story.1101
+ title = sp26_story.1101.t
+ desc = sp26_story.1101.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1101.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_TUR_sultan_negotiated add_stability = 0.08 add_political_power = -35 add_timed_idea = { idea = SP26_TUR_sultan_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1101.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_TUR_sultan_centralized add_political_power = 65 add_stability = -0.03 add_timed_idea = { idea = SP26_TUR_sultan_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1102
+ title = sp26_story.1102.t
+ desc = sp26_story.1102.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1102.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_TUR_sultan_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_TUR_sultan_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1102.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_TUR_sultan_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_TUR_sultan_completed_centralized
+ }
+ option = {
+  name = sp26_story.1102.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_TUR_sultan_negotiated has_country_flag = SP26_TUR_sultan_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1103
+ title = sp26_story.1103.t
+ desc = sp26_story.1103.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1103.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_TUR_republic_negotiated add_stability = 0.07 add_political_power = -35 add_timed_idea = { idea = SP26_TUR_republic_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1103.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_TUR_republic_centralized add_political_power = 75 add_stability = -0.06 add_timed_idea = { idea = SP26_TUR_republic_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1104
+ title = sp26_story.1104.t
+ desc = sp26_story.1104.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1104.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_TUR_republic_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_TUR_republic_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1104.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_TUR_republic_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_TUR_republic_completed_centralized
+ }
+ option = {
+  name = sp26_story.1104.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_TUR_republic_negotiated has_country_flag = SP26_TUR_republic_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1105
+ title = sp26_story.1105.t
+ desc = sp26_story.1105.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1105.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_TUR_revenge_negotiated add_stability = 0.04 add_political_power = -30 add_timed_idea = { idea = SP26_TUR_revenge_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1105.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_TUR_revenge_centralized add_war_support = 0.06 add_stability = -0.07 add_timed_idea = { idea = SP26_TUR_revenge_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1106
+ title = sp26_story.1106.t
+ desc = sp26_story.1106.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1106.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_TUR_revenge_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_TUR_revenge_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1106.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_TUR_revenge_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_TUR_revenge_completed_centralized
+ }
+ option = {
+  name = sp26_story.1106.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_TUR_revenge_negotiated has_country_flag = SP26_TUR_revenge_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1107
+ title = sp26_story.1107.t
+ desc = sp26_story.1107.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1107.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_AUS_federal_negotiated add_political_power = -45 add_stability = 0.07 add_timed_idea = { idea = SP26_AUS_federal_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1107.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_AUS_federal_centralized add_political_power = 65 add_stability = -0.02 add_timed_idea = { idea = SP26_AUS_federal_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1108
+ title = sp26_story.1108.t
+ desc = sp26_story.1108.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1108.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_AUS_federal_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_AUS_federal_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1108.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_AUS_federal_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_AUS_federal_completed_centralized
+ }
+ option = {
+  name = sp26_story.1108.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_AUS_federal_negotiated has_country_flag = SP26_AUS_federal_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1109
+ title = sp26_story.1109.t
+ desc = sp26_story.1109.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1109.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_AUS_dual_negotiated add_stability = 0.06 add_political_power = -35 add_timed_idea = { idea = SP26_AUS_dual_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1109.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_AUS_dual_centralized add_political_power = 75 add_war_support = 0.03 add_stability = -0.04 add_timed_idea = { idea = SP26_AUS_dual_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1110
+ title = sp26_story.1110.t
+ desc = sp26_story.1110.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1110.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_AUS_dual_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_AUS_dual_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1110.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_AUS_dual_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_AUS_dual_completed_centralized
+ }
+ option = {
+  name = sp26_story.1110.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_AUS_dual_negotiated has_country_flag = SP26_AUS_dual_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1111
+ title = sp26_story.1111.t
+ desc = sp26_story.1111.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1111.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_AUS_authority_negotiated add_stability = 0.04 add_political_power = -35 add_timed_idea = { idea = SP26_AUS_authority_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1111.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_AUS_authority_centralized add_political_power = 80 add_stability = -0.07 add_timed_idea = { idea = SP26_AUS_authority_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1112
+ title = sp26_story.1112.t
+ desc = sp26_story.1112.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1112.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_AUS_authority_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_AUS_authority_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1112.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_AUS_authority_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_AUS_authority_completed_centralized
+ }
+ option = {
+  name = sp26_story.1112.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_AUS_authority_negotiated has_country_flag = SP26_AUS_authority_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1113
+ title = sp26_story.1113.t
+ desc = sp26_story.1113.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1113.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_AUS_councils_negotiated add_stability = 0.06 add_political_power = -45 add_timed_idea = { idea = SP26_AUS_councils_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1113.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_AUS_councils_centralized add_political_power = 80 add_stability = -0.07 add_timed_idea = { idea = SP26_AUS_councils_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1114
+ title = sp26_story.1114.t
+ desc = sp26_story.1114.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1114.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_AUS_councils_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_AUS_councils_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1114.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_AUS_councils_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_AUS_councils_completed_centralized
+ }
+ option = {
+  name = sp26_story.1114.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_AUS_councils_negotiated has_country_flag = SP26_AUS_councils_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1115
+ title = sp26_story.1115.t
+ desc = sp26_story.1115.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1115.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_GER_revision_negotiated add_stability = 0.05 add_political_power = -35 add_timed_idea = { idea = SP26_GER_revision_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1115.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_GER_revision_centralized add_political_power = 75 add_stability = -0.05 add_timed_idea = { idea = SP26_GER_revision_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1116
+ title = sp26_story.1116.t
+ desc = sp26_story.1116.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1116.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_GER_revision_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_GER_revision_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1116.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_GER_revision_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_GER_revision_completed_centralized
+ }
+ option = {
+  name = sp26_story.1116.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_GER_revision_negotiated has_country_flag = SP26_GER_revision_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1117
+ title = sp26_story.1117.t
+ desc = sp26_story.1117.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1117.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_GER_reconcile_negotiated add_stability = 0.06 add_political_power = -40 add_timed_idea = { idea = SP26_GER_reconcile_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1117.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_GER_reconcile_centralized add_political_power = 60 add_stability = -0.02 add_timed_idea = { idea = SP26_GER_reconcile_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1118
+ title = sp26_story.1118.t
+ desc = sp26_story.1118.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1118.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_GER_reconcile_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_GER_reconcile_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1118.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_GER_reconcile_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_GER_reconcile_completed_centralized
+ }
+ option = {
+  name = sp26_story.1118.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_GER_reconcile_negotiated has_country_flag = SP26_GER_reconcile_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1119
+ title = sp26_story.1119.t
+ desc = sp26_story.1119.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1119.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_GER_crown_negotiated add_stability = 0.07 add_political_power = -40 add_timed_idea = { idea = SP26_GER_crown_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1119.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_GER_crown_centralized add_political_power = 75 add_stability = -0.05 add_timed_idea = { idea = SP26_GER_crown_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1120
+ title = sp26_story.1120.t
+ desc = sp26_story.1120.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1120.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_GER_crown_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_GER_crown_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1120.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_GER_crown_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_GER_crown_completed_centralized
+ }
+ option = {
+  name = sp26_story.1120.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_GER_crown_negotiated has_country_flag = SP26_GER_crown_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1121
+ title = sp26_story.1121.t
+ desc = sp26_story.1121.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1121.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_GER_workers_negotiated add_stability = 0.07 add_political_power = -45 add_timed_idea = { idea = SP26_GER_workers_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1121.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_GER_workers_centralized add_political_power = 85 add_stability = -0.06 add_timed_idea = { idea = SP26_GER_workers_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1122
+ title = sp26_story.1122.t
+ desc = sp26_story.1122.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1122.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_GER_workers_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_GER_workers_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1122.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_GER_workers_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_GER_workers_completed_centralized
+ }
+ option = {
+  name = sp26_story.1122.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_GER_workers_negotiated has_country_flag = SP26_GER_workers_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1123
+ title = sp26_story.1123.t
+ desc = sp26_story.1123.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1123.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_WGR_independence_negotiated add_stability = 0.06 add_political_power = -25 add_timed_idea = { idea = SP26_WGR_independence_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1123.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_WGR_independence_centralized add_political_power = 55 add_stability = -0.02 add_timed_idea = { idea = SP26_WGR_independence_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1124
+ title = sp26_story.1124.t
+ desc = sp26_story.1124.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1124.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_WGR_independence_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_WGR_independence_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1124.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_WGR_independence_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_WGR_independence_completed_centralized
+ }
+ option = {
+  name = sp26_story.1124.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_WGR_independence_negotiated has_country_flag = SP26_WGR_independence_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1125
+ title = sp26_story.1125.t
+ desc = sp26_story.1125.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1125.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_WGR_reunion_negotiated add_stability = 0.06 add_political_power = -30 add_timed_idea = { idea = SP26_WGR_reunion_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1125.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_WGR_reunion_centralized add_political_power = 75 add_stability = -0.04 add_timed_idea = { idea = SP26_WGR_reunion_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1126
+ title = sp26_story.1126.t
+ desc = sp26_story.1126.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1126.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_WGR_reunion_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_WGR_reunion_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1126.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_WGR_reunion_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_WGR_reunion_completed_centralized
+ }
+ option = {
+  name = sp26_story.1126.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_WGR_reunion_negotiated has_country_flag = SP26_WGR_reunion_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1127
+ title = sp26_story.1127.t
+ desc = sp26_story.1127.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1127.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_WGR_west_negotiated add_stability = 0.05 add_political_power = -25 add_timed_idea = { idea = SP26_WGR_west_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1127.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_WGR_west_centralized army_experience = 35 add_stability = -0.03 add_timed_idea = { idea = SP26_WGR_west_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1128
+ title = sp26_story.1128.t
+ desc = sp26_story.1128.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1128.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_WGR_west_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_WGR_west_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1128.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_WGR_west_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_WGR_west_completed_centralized
+ }
+ option = {
+  name = sp26_story.1128.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_WGR_west_negotiated has_country_flag = SP26_WGR_west_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1129
+ title = sp26_story.1129.t
+ desc = sp26_story.1129.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1129.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_WGR_neutral_negotiated add_stability = 0.05 add_political_power = -30 add_timed_idea = { idea = SP26_WGR_neutral_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1129.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_WGR_neutral_centralized army_experience = 25 add_war_support = 0.03 add_stability = -0.02 add_timed_idea = { idea = SP26_WGR_neutral_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1130
+ title = sp26_story.1130.t
+ desc = sp26_story.1130.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1130.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_WGR_neutral_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_WGR_neutral_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1130.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_WGR_neutral_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_WGR_neutral_completed_centralized
+ }
+ option = {
+  name = sp26_story.1130.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_WGR_neutral_negotiated has_country_flag = SP26_WGR_neutral_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1131
+ title = sp26_story.1131.t
+ desc = sp26_story.1131.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1131.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_WGR_labour_negotiated add_stability = 0.06 add_political_power = -35 add_timed_idea = { idea = SP26_WGR_labour_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1131.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_WGR_labour_centralized add_political_power = 65 add_stability = -0.04 add_timed_idea = { idea = SP26_WGR_labour_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1132
+ title = sp26_story.1132.t
+ desc = sp26_story.1132.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1132.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_WGR_labour_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_WGR_labour_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1132.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_WGR_labour_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_WGR_labour_completed_centralized
+ }
+ option = {
+  name = sp26_story.1132.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_WGR_labour_negotiated has_country_flag = SP26_WGR_labour_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1133
+ title = sp26_story.1133.t
+ desc = sp26_story.1133.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1133.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_WGR_directorate_negotiated add_stability = 0.05 add_political_power = -30 add_timed_idea = { idea = SP26_WGR_directorate_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1133.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_WGR_directorate_centralized add_political_power = 80 add_stability = -0.06 add_timed_idea = { idea = SP26_WGR_directorate_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1134
+ title = sp26_story.1134.t
+ desc = sp26_story.1134.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1134.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_WGR_directorate_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_WGR_directorate_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1134.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_WGR_directorate_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_WGR_directorate_completed_centralized
+ }
+ option = {
+  name = sp26_story.1134.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_WGR_directorate_negotiated has_country_flag = SP26_WGR_directorate_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1135
+ title = sp26_story.1135.t
+ desc = sp26_story.1135.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1135.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_SOV_republic_negotiated add_stability = 0.06 add_political_power = -40 add_timed_idea = { idea = SP26_SOV_republic_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1135.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_SOV_republic_centralized add_political_power = 65 add_stability = 0.02 add_timed_idea = { idea = SP26_SOV_republic_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1136
+ title = sp26_story.1136.t
+ desc = sp26_story.1136.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1136.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_SOV_republic_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_SOV_republic_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1136.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_SOV_republic_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_SOV_republic_completed_centralized
+ }
+ option = {
+  name = sp26_story.1136.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_SOV_republic_negotiated has_country_flag = SP26_SOV_republic_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1137
+ title = sp26_story.1137.t
+ desc = sp26_story.1137.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1137.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_SOV_directorate_negotiated add_stability = 0.05 add_political_power = -30 add_timed_idea = { idea = SP26_SOV_directorate_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1137.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_SOV_directorate_centralized add_political_power = 85 add_stability = -0.06 add_timed_idea = { idea = SP26_SOV_directorate_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1138
+ title = sp26_story.1138.t
+ desc = sp26_story.1138.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1138.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_SOV_directorate_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_SOV_directorate_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1138.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_SOV_directorate_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_SOV_directorate_completed_centralized
+ }
+ option = {
+  name = sp26_story.1138.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_SOV_directorate_negotiated has_country_flag = SP26_SOV_directorate_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1139
+ title = sp26_story.1139.t
+ desc = sp26_story.1139.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1139.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_SOV_romanov_negotiated add_stability = 0.07 add_political_power = -45 add_timed_idea = { idea = SP26_SOV_romanov_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1139.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_SOV_romanov_centralized add_political_power = 80 add_stability = -0.05 add_timed_idea = { idea = SP26_SOV_romanov_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1140
+ title = sp26_story.1140.t
+ desc = sp26_story.1140.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1140.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_SOV_romanov_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_SOV_romanov_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1140.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_SOV_romanov_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_SOV_romanov_completed_centralized
+ }
+ option = {
+  name = sp26_story.1140.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_SOV_romanov_negotiated has_country_flag = SP26_SOV_romanov_centralized } } }
+  add_political_power = 10
+ }
+}
+
+country_event = {
+ id = sp26_story.1141
+ title = sp26_story.1141.t
+ desc = sp26_story.1141.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1141.a
+  ai_chance = { factor = 60 }
+  set_country_flag = SP26_SOV_revolution_negotiated add_stability = 0.07 add_political_power = -35 add_timed_idea = { idea = SP26_SOV_revolution_negotiated_policy days = 180 }
+ }
+ option = {
+  name = sp26_story.1141.b
+  ai_chance = { factor = 40 }
+  set_country_flag = SP26_SOV_revolution_centralized add_offsite_building = { type = industrial_complex level = 1 } add_stability = -0.06 add_timed_idea = { idea = SP26_SOV_revolution_centralized_policy days = 180 }
+ }
+}
+
+country_event = {
+ id = sp26_story.1142
+ title = sp26_story.1142.t
+ desc = sp26_story.1142.d
+ is_triggered_only = yes
+ option = {
+  name = sp26_story.1142.a
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_SOV_revolution_negotiated }
+  add_stability = 0.02 add_political_power = 25 set_country_flag = SP26_SOV_revolution_completed_negotiated 
+ }
+ option = {
+  name = sp26_story.1142.b
+  ai_chance = { factor = 100 }
+  trigger = { has_country_flag = SP26_SOV_revolution_centralized }
+  add_political_power = 45 add_war_support = 0.02 set_country_flag = SP26_SOV_revolution_completed_centralized
+ }
+ option = {
+  name = sp26_story.1142.c
+  ai_chance = { factor = 1 }
+  trigger = { NOT = { OR = { has_country_flag = SP26_SOV_revolution_negotiated has_country_flag = SP26_SOV_revolution_centralized } } }
+  add_political_power = 10
+ }
+}

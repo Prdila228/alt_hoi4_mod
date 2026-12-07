@@ -1,0 +1,382 @@
+﻿type,id,title,source_asset
+focus,SP26_ENG_expand_industry,Expand Industry,Neuer Ordner/goals/generic_naval_industry.png
+focus,SP26_ENG_research_funding,Research Funding,Neuer Ordner/goals/ENG_Highland_Research_Towns.png
+focus,SP26_ENG_infrastructure_drive,Infrastructure Drive,Neuer Ordner/goals/generic_road_construction.png
+focus,SP26_ENG_economic_mobilization,Economic Mobilization,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP26_ENG_army_reform,Army Reform,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_ENG_conscription_drive,Conscription Drive,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_ENG_naval_program,Naval Program,Neuer Ordner/goals/ENG_britannia_naval_college.png
+focus,SP26_ENG_national_unity,National Unity,Neuer Ordner/goals/goal_ENG_unity.png
+focus,SP26_ENG_diplomatic_outreach,Diplomatic Outreach,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_ENG_staff_college,Staff College,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_ENG_supply_depots,Reserve Supply Depots,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_ENG_joint_planning,Joint Defence Planning,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP26_ENG_civil_defence,National Civil Defence,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP26_ENG_balance_1,A Debate on the Continent,Neuer Ordner/goals/generic_parliament.png
+focus,SP26_ENG_balance_2,The Dominion Conference,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_ENG_balance_4,Guarantee the Western Settlement,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_ENG_labour_2,"Coal, Wages and the Treasury",Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP26_ENG_emergency_2,The Constitution Under Pressure,Neuer Ordner/goals/generic_suspend_constitution.png
+focus,SP26_ENG_emergency_3,The End of the Old Parliament,Neuer Ordner/goals/generic_parliament2.png
+focus,SP26_ENG_economy_3,A Modern Air Defence,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP26_ENG_economy_4,The Paris Conference,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_FRA_expand_industry,Expand Industry,Neuer Ordner/goals/FRA_agro_industrial_federation.png
+focus,SP26_FRA_research_funding,Research Funding,Neuer Ordner/goals/generic_mend_university_divides.png
+focus,SP26_FRA_infrastructure_drive,Infrastructure Drive,Neuer Ordner/goals/generic_road_construction.png
+focus,SP26_FRA_economic_mobilization,Economic Mobilization,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP26_FRA_army_reform,Army Reform,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_FRA_conscription_drive,Conscription Drive,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_FRA_naval_program,Naval Program,Neuer Ordner/goals/FRA_navy.png
+focus,SP26_FRA_national_unity,National Unity,Neuer Ordner/goals/FRA_aesthetic_community.png
+focus,SP26_FRA_diplomatic_outreach,Diplomatic Outreach,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_FRA_staff_college,Staff College,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_FRA_supply_depots,Reserve Supply Depots,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_FRA_joint_planning,Joint Defence Planning,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP26_FRA_civil_defence,National Civil Defence,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP26_FRA_front_1,The Pact of the Republic,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_FRA_front_2,The Matignon Negotiations,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_FRA_front_3,A Durable Parliamentary Majority,Neuer Ordner/goals/generic_dissolve_parliament2.png
+focus,SP26_FRA_front_4,The Republic’s Rhenish Guarantee,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_FRA_order_2,The Chamber’s Last Debate,Neuer Ordner/goals/generic_parliament2.png
+focus,SP26_FRA_order_3,The National Directorate,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_FRA_order_4,The Continental Fortress,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP26_FRA_commune_3,A Republic of Councils,Neuer Ordner/goals/generic_dissolve_parliament1.png
+focus,SP26_FRA_commune_4,A Continental Workers’ Appeal,Neuer Ordner/goals/FRA_syndicalistmilitarism.png
+focus,SP26_FRA_economy_3,The Frontier Communications Plan,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP26_TUR_expand_industry,Expand Industry,Neuer Ordner/goals/generic_naval_industry.png
+focus,SP26_TUR_research_funding,Research Funding,Neuer Ordner/goals/generic_mend_university_divides.png
+focus,SP26_TUR_infrastructure_drive,Infrastructure Drive,Neuer Ordner/goals/generic_road_construction.png
+focus,SP26_TUR_economic_mobilization,Economic Mobilization,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP26_TUR_army_reform,Army Reform,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_TUR_conscription_drive,Conscription Drive,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_TUR_naval_program,Naval Program,Neuer Ordner/goals/TUR_navy.png
+focus,SP26_TUR_diplomatic_outreach,Diplomatic Outreach,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_TUR_staff_college,Staff College,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_TUR_supply_depots,Reserve Supply Depots,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_TUR_joint_planning,Joint Defence Planning,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP26_TUR_civil_defence,National Civil Defence,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP26_TUR_sultan_3,The Charter of Survival,Neuer Ordner/goals/OTT_Dawn_Ottoman_Constitutionalism.png
+focus,SP26_TUR_sultan_4,The Anatolian Peace Conference,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_TUR_republic_1,The Assembly in Anatolia,Neuer Ordner/goals/generic_parliament.png
+focus,SP26_TUR_republic_4,Schools Before Frontiers,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP26_TUR_republic_5,The New Anatolian Constitution,Neuer Ordner/goals/OTT_Dawn_Ottoman_Constitutionalism.png
+focus,SP26_TUR_revenge_1,The Officers’ Memorandum,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_TUR_revenge_4,The Eastern Frontier Crisis,Neuer Ordner/goals/generic_martial_law.png
+focus,SP26_TUR_economy_4,Letters Across the New Frontier,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,GM_research_funding,Research Funding,Neuer Ordner/goals/generic_mend_university_divides.png
+focus,GM_economic_mobilization,Economic Mobilization,Neuer Ordner/goals/generic_balanced_budget.png
+focus,GM_conscription_drive,Conscription Drive,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_GEN_staff_college,Staff College,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_GEN_joint_planning,Joint Defence Planning,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP26_GEN_civil_defence,National Civil Defence,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP26_GEN_political_debate,The National Debate,Neuer Ordner/goals/generic_dissolve_parliament2.png
+focus,SP26_GEN_settlement_democratic,Consolidate Constitutional Government,Neuer Ordner/goals/generic_suspend_constitution.png
+focus,SP26_GEN_settlement_communism,Consolidate Workers’ Government,Neuer Ordner/goals/generic_female_liberation_syndicalist.png
+focus,SP26_GEN_settlement_fascism,Consolidate Authoritarian Mobilisation,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_AUS_expand_industry,Expand Industry,Neuer Ordner/goals/AUS_industrial_life.png
+focus,SP26_AUS_research_funding,Research Funding,Neuer Ordner/goals/AUS_vienna_university.png
+focus,SP26_AUS_infrastructure_drive,Infrastructure Drive,Neuer Ordner/goals/generic_road_construction.png
+focus,SP26_AUS_economic_mobilization,Economic Mobilization,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP26_AUS_army_reform,Army Reform,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_AUS_conscription_drive,Conscription Drive,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_AUS_naval_program,Naval Program,Neuer Ordner/goals/generic_naval_submarine2.png
+focus,SP26_AUS_national_unity,National Unity,Neuer Ordner/goals/AUS_Federalism_Survives.png
+focus,SP26_AUS_diplomatic_outreach,Diplomatic Outreach,Neuer Ordner/goals/AUS_onethirds_agreement.png
+focus,SP26_AUS_staff_college,Staff College,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_AUS_supply_depots,Reserve Supply Depots,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_AUS_joint_planning,Joint Defence Planning,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP26_AUS_civil_defence,National Civil Defence,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,GM_resolve_imperial_compromise,Convene the Imperial Congress,Neuer Ordner/goals/AUS_Reject_Habsburgs.png
+focus,GM_federal_reform,Federal Reform,Neuer Ordner/goals/AUS_English_Parliamentarianism.png
+focus,GM_preserve_dualism,Preserve Dualism,Neuer Ordner/goals/generic_army_junta.png
+focus,GM_habsburg_continuity,Habsburg Continuity,Neuer Ordner/goals/AUS_Red_Habsburg_Legitimism.png
+focus,GM_imperial_authority,Imperial Authority,Neuer Ordner/goals/AUS_Renovate_Haus_Habsburg.png
+focus,GM_imperial_restoration,Imperial Restoration,Neuer Ordner/goals/AUS_Red_Habsburg_Legitimism.png
+focus,SP25_aus_languages,The Language Charter,Neuer Ordner/goals/AUS_Rewrite_Catastrophe_Constitution.png
+focus,SP25_aus_crownland_assemblies,Crownland Assemblies,Neuer Ordner/goals/AUS_carlist_confederalism.png
+focus,SP25_aus_federal_parliament,A Parliament of Nations,Neuer Ordner/goals/AUS_English_Parliamentarianism.png
+focus,SP25_aus_budapest,The Budapest Negotiations,Neuer Ordner/goals/AUS_vf_agreement.png
+focus,SP25_aus_common_market,Renew the Common Market,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP25_aus_crownland_guarantees,Guarantees for the Crownlands,Neuer Ordner/goals/AUS_Federalism_Survives.png
+focus,SP25_aus_dual_crown,The Crown Endures,Neuer Ordner/goals/AUS_Restore_Sanity_Habsburg_Empire.png
+focus,SP25_aus_unified_command,The Crown and the Army,Neuer Ordner/goals/AUS_Preserve_Habsburg_Institutions_Governance.png
+focus,SP25_aus_staff,An Imperial General Staff,Neuer Ordner/goals/AUS_Preserve_Habsburg_Institutions_Governance.png
+focus,SP25_aus_emergency_powers,Emergency Powers,Neuer Ordner/goals/AUS_Impose_Martial_Law.png
+focus,SP25_aus_imperial_security,The Imperial Security State,Neuer Ordner/goals/AUS_Renovate_Haus_Habsburg.png
+focus,SP25_aus_future,The Monarchy Reforged,Neuer Ordner/goals/AUS_Restore_Sanity_Habsburg_Empire_alt.png
+focus,SP25_aus_rail,The Danube Rail Plan,Neuer Ordner/goals/generic_road_construction.png
+focus,SP25_aus_skoda,The Skoda Contracts,Neuer Ordner/goals/AUS_industrial_populism.png
+focus,SP25_aus_alpine,Alpine Defence,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP25_aus_common_army,The Common Army,Neuer Ordner/goals/generic_army_junta.png
+focus,SP25_aus_western,Reassure the Entente,Neuer Ordner/goals/AUS_sarajevo_agreement.png
+focus,SP25_aus_pact,A Danubian Security Pact,Neuer Ordner/goals/AUS_sarajevo_agreement.png
+focus,SP26_AUS_federal_2,A Crown Above the Parties,Neuer Ordner/goals/AUS_Reject_Habsburgs.png
+focus,SP26_AUS_federal_3,The Danubian Constitutional Order,Neuer Ordner/goals/AUS_Scribe_Constitution_New_Security.png
+focus,SP26_AUS_dual_1,A Budget in Two Capitals,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP26_AUS_dual_2,Renew the Crownlands’ Guarantees,Neuer Ordner/goals/AUS_Federalism_Survives.png
+focus,SP26_AUS_dual_3,A Monarchy of Compromises,Neuer Ordner/goals/AUS_Reject_Habsburgs.png
+focus,SP26_AUS_authority_1,The Emergency Statute,Neuer Ordner/goals/AUS_Impose_Martial_Law.png
+focus,SP26_AUS_authority_2,One Common Command,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_AUS_authority_3,The Price of Imperial Unity,Neuer Ordner/goals/AUS_Red_Habsburg_Legitimism.png
+focus,SP26_AUS_councils_1,A Congress Outside the Palace,Neuer Ordner/goals/AUS_English_Parliamentarianism.png
+focus,SP26_AUS_councils_2,The Crown or the Councils,Neuer Ordner/goals/AUS_Restore_Sanity_Habsburg_Empire.png
+focus,SP26_AUS_councils_3,The Danubian Council Republic,Neuer Ordner/goals/AUS_English_Parliamentarianism.png
+focus,SP26_AUS_councils_4,The Common Industrial Plan,Neuer Ordner/goals/AUS_industry_for_austrian_nation.png
+focus,SP26_AUS_councils_5,A Federation Without a Dynasty,Neuer Ordner/goals/AUS_Restore_Sanity_Habsburg_Empire_alt.png
+focus,SP29_WGR_congress,The Emergency Congress,Neuer Ordner/goals/GER_Anti_Parliamentarian_Democratization.png
+focus,SP29_WGR_treasury,A Common Treasury,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP29_WGR_representation,The Representation Dispute,Neuer Ordner/goals/GER_Rhenish_Vanguard_Federalism.png
+focus,SP29_WGR_compact,Ratify the Federal Compact,Neuer Ordner/goals/GER_Constitution_Natural_Productive_Forces.png
+focus,SP29_WGR_guarantees,Renew the Western Guarantees,Neuer Ordner/goals/GER_Cross_Channel_Reconciliation.png
+focus,SP29_WGR_neutral,Armed Federal Neutrality,Neuer Ordner/goals/GER_Rhenish_Vanguard_Federalism.png
+focus,SP29_WGR_budget,The Reconstruction Budget,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP29_WGR_rail,Repair the Rail Network,Neuer Ordner/goals/generic_road_construction.png
+focus,SP29_WGR_mills,The Steel Contracts,Neuer Ordner/goals/GER_Hochindustrialisierung_Vorangetrieben.png
+focus,SP29_WGR_labour,The Labour Settlement,Neuer Ordner/goals/GER_Bell_Socialism_Rings.png
+focus,SP29_WGR_army,The Defence Review,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP29_WGR_staff,Professional Staff Colleges,Neuer Ordner/goals/generic_army_junta.png
+focus,SP29_WGR_reserve,The Reserve Question,Neuer Ordner/goals/generic_army_junta.png
+focus,SP35_WGR_hanover,Integrate Hanover,Neuer Ordner/goals/GER_Rhenish_Vanguard_Federalism.png
+focus,SP26_POL_expand_industry,Expand Industry,Neuer Ordner/goals/POL_New_Central_Industrial_Region.png
+focus,SP26_POL_research_funding,Research Funding,Neuer Ordner/goals/POL_Research_Cities.png
+focus,SP26_POL_infrastructure_drive,Infrastructure Drive,Neuer Ordner/goals/generic_road_construction.png
+focus,SP26_POL_economic_mobilization,Economic Mobilization,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP26_POL_army_reform,Army Reform,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_POL_conscription_drive,Conscription Drive,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_POL_naval_program,Naval Program,Neuer Ordner/goals/POL_navy.png
+focus,SP26_POL_national_unity,National Unity,Neuer Ordner/goals/POL_Unity_In_Christ.png
+focus,SP26_POL_diplomatic_outreach,Diplomatic Outreach,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_POL_staff_college,Staff College,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_POL_supply_depots,Reserve Supply Depots,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_POL_joint_planning,Joint Defence Planning,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP26_POL_civil_defence,National Civil Defence,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP26_POL_federal_1,The Congress of Warsaw and Kaunas,Neuer Ordner/goals/generic_parliament.png
+focus,SP26_POL_federal_2,"Two Languages, One Assembly",Neuer Ordner/goals/generic_dissolve_parliament2.png
+focus,SP26_POL_federal_3,The Federal Constitution,Neuer Ordner/goals/POL_Write_New_Constitution.png
+focus,SP26_POL_federal_4,The Baltic Security Treaty,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_POL_marshal_1,A Union Under Threat,Neuer Ordner/goals/POL_Unity_In_Christ.png
+focus,SP26_POL_marshal_4,The Fortified Frontier,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP26_POL_social_1,The Cooperative Congress,Neuer Ordner/goals/generic_parliament.png
+focus,SP26_POL_social_2,The Farm and the Railway,Neuer Ordner/goals/generic_road_construction.png
+focus,SP26_POL_social_3,The Federal Workers’ Government,Neuer Ordner/goals/generic_dissolve_parliament2.png
+focus,SP26_POL_economy_1,The Warsaw–Kaunas Railway,Neuer Ordner/goals/generic_road_construction.png
+focus,SP26_POL_economy_4,Recognition of the Eastern Frontier,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP26_USA_expand_industry,Expand Industry,Neuer Ordner/goals/goal_USA_assure_titans_of_industry.png
+focus,SP26_USA_research_funding,Research Funding,Neuer Ordner/goals/generic_mend_university_divides.png
+focus,SP26_USA_infrastructure_drive,Infrastructure Drive,Neuer Ordner/goals/generic_road_construction.png
+focus,SP26_USA_economic_mobilization,Economic Mobilization,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP26_USA_army_reform,Army Reform,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_USA_conscription_drive,Conscription Drive,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_USA_naval_program,Naval Program,Neuer Ordner/goals/USA_Form_Bureau_Naval_Weapons.png
+focus,SP26_USA_diplomatic_outreach,Diplomatic Outreach,Neuer Ordner/goals/USA_Reconciliation_With_Canada.png
+focus,SP26_USA_staff_college,Staff College,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_USA_supply_depots,Reserve Supply Depots,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_USA_joint_planning,Joint Defence Planning,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP26_USA_civil_defence,National Civil Defence,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP26_USA_deal_2,The Court and the Constitution,Neuer Ordner/goals/goal_USA_Second_Constitutional_Convention.png
+focus,SP26_USA_deal_4,The Atlantic Debate,Neuer Ordner/goals/generic_dissolve_parliament2.png
+focus,SP26_USA_fortress_1,No More European Guarantees,Neuer Ordner/goals/USA_Rockies_Reconciliation.png
+focus,SP26_USA_fortress_2,Emergency Authority,Neuer Ordner/goals/generic_martial_law.png
+focus,SP26_USA_fortress_3,The National Emergency Government,Neuer Ordner/goals/generic_martial_law.png
+focus,SP26_USA_labour_3,A Government of Workers’ Councils,Neuer Ordner/goals/generic_parliament.png
+focus,SP26_USA_labour_4,The Steel and Power Act,Neuer Ordner/goals/goal_USA_assure_titans_of_industry.png
+focus,SP26_USA_labour_5,The American Social Compact,Neuer Ordner/goals/goal_USA_Second_Constitutional_Convention.png
+focus,SP26_USA_economy_3,Reopen the Industrial Belt,Neuer Ordner/goals/USA_New_Industrial_Act.png
+focus,SP26_USA_economy_4,The Pacific Trade Hearings,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP26_JAP_expand_industry,Expand Industry,Neuer Ordner/goals/goal_generic_industrial_planning.png
+focus,SP26_JAP_research_funding,Research Funding,Neuer Ordner/goals/generic_mend_university_divides.png
+focus,SP26_JAP_infrastructure_drive,Infrastructure Drive,Neuer Ordner/goals/generic_road_construction.png
+focus,SP26_JAP_economic_mobilization,Economic Mobilization,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP26_JAP_army_reform,Army Reform,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_JAP_conscription_drive,Conscription Drive,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_JAP_naval_program,Naval Program,Neuer Ordner/goals/JAP_Future_Naval_Warfare.png
+focus,SP26_JAP_diplomatic_outreach,Diplomatic Outreach,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_JAP_staff_college,Staff College,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_JAP_supply_depots,Reserve Supply Depots,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_JAP_joint_planning,Joint Defence Planning,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP26_JAP_civil_defence,National Civil Defence,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP26_JAP_diet_1,The Diet Demands an Answer,Neuer Ordner/goals/generic_parliament2.png
+focus,SP26_JAP_army_1,A Petition from the Barracks,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_JAP_army_3,The National Defence Cabinet,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP26_JAP_army_5,The State of Mobilisation,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_JAP_workers_1,The Silk Workers’ Congress,Neuer Ordner/goals/generic_dissolve_parliament2.png
+focus,SP26_JAP_workers_3,The Workers’ Government,Neuer Ordner/goals/goal_generic_Syndicalist_Marines.png
+focus,SP26_JAP_economy_4,The Pacific Shipping Conference,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_SOV_expand_industry,Expand Industry,Neuer Ordner/goals/RUS_Striking_Industrialization.png
+focus,SP26_SOV_research_funding,Research Funding,Neuer Ordner/goals/generic_mend_university_divides.png
+focus,SP26_SOV_infrastructure_drive,Infrastructure Drive,Neuer Ordner/goals/generic_road_construction.png
+focus,SP26_SOV_economic_mobilization,Economic Mobilization,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP26_SOV_army_reform,Army Reform,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_SOV_conscription_drive,Conscription Drive,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_SOV_naval_program,Naval Program,Neuer Ordner/goals/SOV_navy.png
+focus,SP26_SOV_national_unity,National Unity,Neuer Ordner/goals/RUS_Councilism_Federalism.png
+focus,SP26_SOV_diplomatic_outreach,Diplomatic Outreach,Neuer Ordner/goals/RUS_Russo_German_Diplomacy.png
+focus,SP26_SOV_staff_college,Staff College,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_SOV_supply_depots,Reserve Supply Depots,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_SOV_joint_planning,Joint Defence Planning,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP26_SOV_civil_defence,National Civil Defence,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,GM_resolve_civil_war_legacy,Reconcile the Officer Corps,Neuer Ordner/goals/generic_army_junta.png
+focus,GM_russian_recovery,Parliamentary Reconstruction,Neuer Ordner/goals/RUS_Lower_Local_Parliaments.png
+focus,GM_russian_military,Military Directorate,Neuer Ordner/goals/generic_army_junta.png
+focus,GM_russian_monarchy,Restore the Romanovs,Neuer Ordner/goals/RUS_Stabs_Captains_Popular_Monarchy.png
+focus,GM_russian_crown,Rebuild the Imperial State,Neuer Ordner/goals/RUS_question_of_monarchy.png
+focus,GM_russian_revolution,The Second Revolution,Neuer Ordner/goals/SOV_soviet_syndicalist_system.png
+focus,GM_russian_soviets,Consolidate Soviet Power,Neuer Ordner/goals/RUS_Patriotic_Socialism.png
+focus,SP25_rus_elections,Restore Parliamentary Confidence,Neuer Ordner/goals/RUS_Reinforce_Local_Parliaments.png
+focus,SP25_rus_constitution,A Republican Constitution,Neuer Ordner/goals/RUS_royal_constitution.png
+focus,SP25_rus_directorate,The Directorate Council,Neuer Ordner/goals/generic_army_junta.png
+focus,SP25_rus_officers,Reorganise the Officer Corps,Neuer Ordner/goals/generic_army_junta.png
+focus,SP25_rus_mobilisation,National Mobilisation,Neuer Ordner/goals/generic_army_junta.png
+focus,SP25_rus_dynastic,A Dynastic Settlement,Neuer Ordner/goals/RUS_question_of_monarchy.png
+focus,SP25_rus_nobility,The Crown and the Provinces,Neuer Ordner/goals/RUS_question_of_monarchy.png
+focus,SP25_rus_imperial_army,The Imperial Army,Neuer Ordner/goals/RUS_monarchy.png
+focus,SP25_rus_workers,Workers Councils,Neuer Ordner/goals/RUS_Reinforce_Local_Parliaments.png
+focus,SP25_rus_red_army,Rebuild the Red Army,Neuer Ordner/goals/generic_army_junta.png
+focus,SP25_rus_revolution_secure,The Revolution Secured,Neuer Ordner/goals/SOV_socialism_in_one_country.png
+focus,SP25_rus_rail,Reconnect the Russian Railways,Neuer Ordner/goals/generic_road_construction.png
+focus,SP25_rus_ural,The Ural Industrial Programme,Neuer Ordner/goals/RUS_Money_For_Industrialization.png
+focus,SP25_rus_agriculture,Agricultural Reconstruction,Neuer Ordner/goals/SOV_slow_down_industrialization.png
+focus,SP25_rus_army,A Modern Russian Army,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_SOV_republic_2,The Federal Charter,Neuer Ordner/goals/RUS_royal_constitution.png
+focus,SP26_SOV_directorate_1,The Generals’ Charter,Neuer Ordner/goals/RUS_New_Constitution.png
+focus,SP26_SOV_directorate_3,A State Ruled by the Staff,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_SOV_romanov_1,The Dynastic Commission,Neuer Ordner/goals/RUS_monarchy.png
+focus,SP26_SOV_romanov_2,The Coronation and the Constitution,Neuer Ordner/goals/RUS_Rehabilitation_Constitution.png
+focus,SP26_SOV_revolution_1,The Lessons of the First Revolution,Neuer Ordner/goals/SOV_soviet_syndicalist_system.png
+focus,SP26_SOV_revolution_2,The New Economic Settlement,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP26_SOV_revolution_3,The Second Revolutionary State,Neuer Ordner/goals/RUS_Socialism_Under_Control.png
+focus,SP29_GER_officers,The Officers Remain,Neuer Ordner/goals/generic_army_junta.png
+focus,SP29_GER_charter,The Military Charter,Neuer Ordner/goals/GER_Constitutionalism.png
+focus,SP29_GER_party,Party and Barracks,Neuer Ordner/goals/generic_army_junta.png
+focus,SP29_GER_programme,The Pan-German Programme,Neuer Ordner/goals/GER_Rhenish_Vanguard_Federalism.png
+focus,SP29_GER_intact,"One Confederation, One Frontier",Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP29_GER_talks,The Cologne Conference,Neuer Ordner/goals/GER_Cross_Channel_Reconciliation.png
+focus,SP29_GER_fractured,The German Interregnum,Neuer Ordner/goals/generic_martial_law.png
+focus,SP29_GER_coercion,The Frontier Ultimata,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP29_GER_union,A New German Union,Neuer Ordner/goals/GER_Rhenish_Vanguard_Federalism.png
+focus,SP29_GER_budget,The Reconstruction Budget,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP29_GER_rail,Repair the Rail Network,Neuer Ordner/goals/generic_road_construction.png
+focus,SP29_GER_mills,The Steel Contracts,Neuer Ordner/goals/GER_Hochindustrialisierung_Vorangetrieben.png
+focus,SP29_GER_labour,The Labour Settlement,Neuer Ordner/goals/GER_Bell_Socialism_Rings.png
+focus,SP29_GER_army,The Defence Review,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP29_GER_staff,Professional Staff Colleges,Neuer Ordner/goals/generic_army_junta.png
+focus,SP29_GER_reserve,The Reserve Question,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_ITA_expand_industry,Expand Industry,Neuer Ordner/goals/ITA_industrial.png
+focus,SP26_ITA_research_funding,Research Funding,Neuer Ordner/goals/generic_mend_university_divides.png
+focus,SP26_ITA_infrastructure_drive,Infrastructure Drive,Neuer Ordner/goals/generic_road_construction.png
+focus,SP26_ITA_economic_mobilization,Economic Mobilization,Neuer Ordner/goals/generic_balanced_budget.png
+focus,SP26_ITA_army_reform,Army Reform,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_ITA_conscription_drive,Conscription Drive,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_ITA_naval_program,Naval Program,Neuer Ordner/goals/SRI_navy.png
+focus,SP26_ITA_national_unity,National Unity,Neuer Ordner/goals/ITA_unification.png
+focus,SP26_ITA_diplomatic_outreach,Diplomatic Outreach,Neuer Ordner/goals/generic_world_diplomacy.png
+focus,SP26_ITA_staff_college,Staff College,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_ITA_supply_depots,Reserve Supply Depots,Neuer Ordner/goals/generic_army_junta.png
+focus,SP26_ITA_joint_planning,Joint Defence Planning,Neuer Ordner/goals/generic_mountain_warfare.png
+focus,SP26_ITA_civil_defence,National Civil Defence,Neuer Ordner/goals/generic_mountain_warfare2.png
+focus,SP26_ITA_revision_1,The Adriatic Grievance,Neuer Ordner/goals/ITA_navy.png
+focus,SP26_ITA_revision_5,The Adriatic Reckoning,Neuer Ordner/goals/goal_ITA_navy.png
+focus,SP26_ITA_crown_1,The Royal Audience,Neuer Ordner/goals/ITA_habsburg_king.png
+focus,SP26_ITA_crown_4,An Adriatic Understanding,Neuer Ordner/goals/ITA_navy.png
+focus,SP26_ITA_crown_5,The Italian Constitutional Settlement,Neuer Ordner/goals/SRI_Communist_Constitution.png
+focus,SP26_ITA_social_1,The Northern Factory Councils,Neuer Ordner/goals/ITA_industrial.png
+focus,SP26_ITA_social_2,The Land and the Factory,Neuer Ordner/goals/ITA_industrial.png
+focus,SP26_ITA_social_3,The Republic of Labour,Neuer Ordner/goals/ITA_syndicalist_unite.png
+focus,SP26_ITA_economy_3,The Mediterranean Fleet,Neuer Ordner/goals/SRI_navy.png
+focus,SP26_ITA_economy_4,The Adriatic Commission,Neuer Ordner/goals/SRI_navy.png
+idea,SP29_junta,Government by General Staff,Neuer Ordner/ideas/ideas/idea_generic_officer.png
+idea,SP29_junta_reformed,The Officer Directorate,Neuer Ordner/ideas/ideas/generic_command_economy.png
+idea,SP29_federal_rhine,The Federal Compact,Neuer Ordner/ideas/ideas/generic_unclear_constitution.png
+idea,SP29_successors,The German Interregnum,Neuer Ordner/ideas/ideas/generic_scars_of_civil_war.png
+idea,SP31_ITA_adriatic_settlement,The Adriatic Settlement,Neuer Ordner/ideas/ideas/generic_navy.png
+idea,SP31_ITA_royal_charter,The Renewed Royal Charter,Neuer Ordner/ideas/ideas/generic_constitution.png
+idea,GM_industrial_policy,Industrial Policy,Neuer Ordner/ideas/ideas/generic_factory_glow.png
+idea,GM_economic_mobilization,Economic Mobilization,Neuer Ordner/ideas/ideas/generic_bank_reform.png
+idea,GM_army_reform,Army Reform,Neuer Ordner/ideas/ideas/idea_generic_officer.png
+idea,GM_conscription_drive,Conscription Drive,Neuer Ordner/ideas/ideas/idea_generic_officer.png
+idea,GM_imperial_compromise,The Imperial Compromise,Neuer Ordner/ideas/ideas/generic_crown.png
+idea,GM_western_guarantees,The Western Guarantees,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,GM_divided_administration,Divided Imperial Administration,Neuer Ordner/ideas/ideas/generic_crown.png
+idea,GM_emperor_peace,The Emperor of Peace,Neuer Ordner/ideas/ideas/generic_crown.png
+idea,GM_rhine_defense,Rhenish Defense Force,Neuer Ordner/ideas/ideas/GER_Ruthenian_Mechanization_Efforts.png
+idea,GM_revisionism,Revisionist Mobilization,Neuer Ordner/ideas/ideas/idea_generic_officer.png
+idea,GM_federal,Federal Settlement,Neuer Ordner/ideas/ideas/generic_abolished_parliament.png
+idea,SP26_JAP_diet_negotiated_policy,The Minister Who Would Not Resign — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_JAP_diet_legacy,Government by the Diet Settlement,Neuer Ordner/ideas/ideas/generic_abolished_parliament.png
+idea,SP26_JAP_army_negotiated_policy,A List of Names — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_JAP_army_legacy,The Army’s National Renewal Settlement,Neuer Ordner/ideas/ideas/idea_generic_officer.png
+idea,SP26_JAP_workers_negotiated_policy,The Hall in Yokohama — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_JAP_workers_legacy,A Commonwealth of Labour Settlement,Neuer Ordner/ideas/ideas/generic_syndicalist_monarchy.png
+idea,SP26_USA_deal_negotiated_policy,Nine Justices — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_USA_fortress_negotiated_policy,The Emergency Bill — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_USA_fortress_centralized_policy,The Emergency Bill — Executive Settlement,Neuer Ordner/ideas/ideas/generic_scars_of_civil_war.png
+idea,SP26_USA_fortress_legacy,Fortress America Settlement,Neuer Ordner/ideas/ideas/USA/USA_carrier_refitting_effort.png
+idea,SP26_USA_labour_negotiated_policy,A Vote in the Union Hall — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_USA_labour_legacy,The Industrial Republic Settlement,Neuer Ordner/ideas/ideas/generic_crippled_industry.png
+idea,SP26_FRA_front_negotiated_policy,Night at the Ministry — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_FRA_order_negotiated_policy,The Delegation of Power — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_FRA_commune_negotiated_policy,The Assembly of Communes — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_abolished_parliament.png
+idea,SP26_FRA_commune_centralized_policy,The Assembly of Communes — Executive Settlement,Neuer Ordner/ideas/ideas/generic_abolished_parliament.png
+idea,SP26_FRA_commune_legacy,The Federation of Communes Settlement,Neuer Ordner/ideas/ideas/generic_syndicalist_revolution.png
+idea,SP26_ENG_balance_negotiated_policy,The Telegram from Ottawa — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_ENG_balance_legacy,The Constitutional Balance Settlement,Neuer Ordner/ideas/ideas/generic_constitution.png
+idea,SP26_ENG_labour_negotiated_policy,The Delegates in Westminster — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_ENG_labour_legacy,The Labour Reconstruction Settlement,Neuer Ordner/ideas/ideas/generic_syndicalist_medal.png
+idea,SP26_ENG_emergency_negotiated_policy,The Civil Service Memorandum — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_ENG_emergency_legacy,The Emergency State Settlement,Neuer Ordner/ideas/ideas/generic_scars_of_civil_war.png
+idea,SP26_ITA_revision_negotiated_policy,A Meeting at the Palace — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_ITA_crown_negotiated_policy,The Files of the Old Regime — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_ITA_crown_legacy,The Crown’s Constitutional Reform Settlement,Neuer Ordner/ideas/ideas/generic_constitution.png
+idea,SP26_ITA_social_negotiated_policy,The Delegation from the South — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_POL_crisis,An Unfinished Federal Bargain,Neuer Ordner/ideas/ideas/generic_abolished_parliament.png
+idea,SP26_POL_federal_negotiated_policy,The Vote in Vilnius — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_POL_marshal_negotiated_policy,The Delegation Refuses to Leave — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_POL_social_negotiated_policy,The Cooperative Delegates — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_POL_social_legacy,The Commonwealth of Workers Settlement,Neuer Ordner/ideas/ideas/generic_syndicalist_monarchy.png
+idea,SP26_TUR_sultan_negotiated_policy,A Petition at the Palace Gate — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_TUR_republic_negotiated_policy,The Sultan’s Envoy — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_crown.png
+idea,SP26_TUR_republic_centralized_policy,The Sultan’s Envoy — Executive Settlement,Neuer Ordner/ideas/ideas/generic_crown.png
+idea,SP26_TUR_revenge_negotiated_policy,The Generals in the Courtyard — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_AUS_federal_negotiated_policy,A Petition from Lemberg — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_AUS_federal_legacy,The Danubian Constitutional Order,Neuer Ordner/ideas/AUS/AUS_federalism.png
+idea,SP26_AUS_dual_negotiated_policy,The Budapest Accounts — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_AUS_dual_legacy,A Monarchy of Compromises,Neuer Ordner/ideas/ideas/generic_crown.png
+idea,SP26_AUS_authority_negotiated_policy,A Memorandum from Prague — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_AUS_authority_legacy,The Price of Imperial Unity,Neuer Ordner/ideas/ideas/generic_crown.png
+idea,SP26_AUS_councils_negotiated_policy,A Train from Budapest — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_AUS_councils_legacy,The Danubian Council Movement Settlement,Neuer Ordner/ideas/ideas/generic_abolished_parliament.png
+idea,SP26_GER_revision_negotiated_policy,The Witness in Berlin — Negotiated Settlement,Neuer Ordner/ideas/ideas/GER_Reconciliations_Dim_Light.png
+idea,SP26_GER_revision_legacy,The State of Permanent Mobilisation,Neuer Ordner/ideas/ideas/idea_generic_officer.png
+idea,SP26_GER_reconcile_negotiated_policy,The Article on the Frontier — Negotiated Settlement,Neuer Ordner/ideas/ideas/GER_Arbitration_Reconciliation.png
+idea,SP26_GER_reconcile_centralized_policy,The Article on the Frontier — Executive Settlement,Neuer Ordner/ideas/ideas/GER_Ruthenian_Mechanization_Efforts.png
+idea,SP26_GER_reconcile_legacy,The Treaty of Mutual Recognition,Neuer Ordner/ideas/ideas/GER_Arbitration_Reconciliation.png
+idea,SP26_GER_crown_negotiated_policy,The Oath of Restoration — Negotiated Settlement,Neuer Ordner/ideas/ideas/GER_Arbitration_Reconciliation.png
+idea,SP26_GER_crown_legacy,The Constitutional Crown Settlement,Neuer Ordner/ideas/ideas/GER_prussian_constitutional.png
+idea,SP26_GER_workers_negotiated_policy,The Unfinished Resolution — Negotiated Settlement,Neuer Ordner/ideas/ideas/GER_Reconciliations_Dim_Light.png
+idea,SP26_GER_workers_legacy,The German Workers’ Republic Settlement,Neuer Ordner/ideas/ideas/GER_Renault_Revolution.png
+idea,SP26_WGR_independence_negotiated_policy,The Flag in the Schoolroom — Negotiated Settlement,Neuer Ordner/ideas/ideas/GER_Arbitration_Reconciliation.png
+idea,SP26_WGR_reunion_negotiated_policy,A Letter from the Steelworks — Negotiated Settlement,Neuer Ordner/ideas/ideas/GER_Third_Industrial_Revolution.png
+idea,SP26_WGR_reunion_centralized_policy,A Letter from the Steelworks — Executive Settlement,Neuer Ordner/ideas/ideas/GER_Clamped_Industrialist_Excess.png
+idea,SP26_WGR_west_negotiated_policy,The Foreign Uniform — Negotiated Settlement,Neuer Ordner/ideas/ideas/GER_Arbitration_Reconciliation.png
+idea,SP26_WGR_neutral_negotiated_policy,The Insurance Premium — Negotiated Settlement,Neuer Ordner/ideas/ideas/GER_Arbitration_Reconciliation.png
+idea,SP26_WGR_labour_negotiated_policy,The Coal Board — Negotiated Settlement,Neuer Ordner/ideas/ideas/GER_Arbitration_Reconciliation.png
+idea,SP26_WGR_labour_legacy,The Rhenish Labour Federation Settlement,Neuer Ordner/ideas/ideas/GER_Renault_Revolution.png
+idea,SP26_WGR_directorate_negotiated_policy,The Night Session — Negotiated Settlement,Neuer Ordner/ideas/ideas/GER_Reconciliations_Dim_Light.png
+idea,SP26_WGR_directorate_legacy,The Rhenish Security Directorate Settlement,Neuer Ordner/ideas/ideas/GER_Colossus_Commands.png
+idea,SP26_SOV_republic_negotiated_policy,The Names on the Register — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_SOV_directorate_negotiated_policy,A Request from the Governor — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_SOV_directorate_legacy,A State Ruled by the Staff,Neuer Ordner/ideas/ideas/generic_command_economy.png
+idea,SP26_SOV_romanov_negotiated_policy,The Oath Before the Crown — Negotiated Settlement,Neuer Ordner/ideas/RUS/RUS_monarchy_support.png
+idea,SP26_SOV_romanov_centralized_policy,The Oath Before the Crown — Executive Settlement,Neuer Ordner/ideas/RUS/RUS_monarchy_support.png
+idea,SP26_SOV_revolution_negotiated_policy,A Delegation from the Villages — Negotiated Settlement,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP26_SOV_revolution_legacy,The Second Revolutionary State,Neuer Ordner/ideas/SOV/SOV_soviet_syndicalist_split_balance.png
+idea,SP26_GEN_democratic_idea,Constitutional Government Settlement,Neuer Ordner/ideas/ideas/generic_unclear_constitution.png
+idea,SP26_GEN_communism_idea,Workers’ Government Settlement,Neuer Ordner/ideas/ideas/generic_syndicalist_medal.png
+idea,SP26_GEN_fascism_idea,Authoritarian Mobilisation Settlement,Neuer Ordner/ideas/ideas/idea_generic_officer.png
+idea,SP25_federal_citizenship,Federal Citizenship,Neuer Ordner/ideas/ideas/generic_abolished_parliament.png
+idea,SP25_dual_market,The Renewed Common Market,Neuer Ordner/ideas/ideas/generic_bank_reform.png
+idea,SP25_imperial_staff,Imperial General Staff,Neuer Ordner/ideas/ideas/generic_crown.png
+idea,SP25_german_exports,Eastern Industrial Recovery,Neuer Ordner/ideas/ideas/generic_crippled_industry.png
+idea,SP25_german_reconciliation,A New German Diplomacy,Neuer Ordner/ideas/ideas/generic_government_reconciliation.png
+idea,SP25_rhine_trade,The Rhenish Customs Union,Neuer Ordner/ideas/ideas/GER_federalism.png
+idea,SP25_russian_professional,Professional Officer Corps,Neuer Ordner/ideas/ideas/generic_command_economy.png

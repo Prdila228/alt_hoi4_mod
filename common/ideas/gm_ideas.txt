@@ -1,0 +1,119 @@
+ideas = {
+	country = {
+		# ----- generic focus rewards -----
+		GM_industrial_policy = { picture = SP36_idea_7bb51abf95869f 
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.1
+			}
+		}
+		GM_infrastructure_drive = { picture = SP31_GEN_rail_idea 
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_infrastructure_factor = 0.25
+			}
+		}
+		GM_economic_mobilization = { picture = SP36_idea_1c8c37ec21f0eb 
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				industrial_capacity_factory = 0.05
+				production_factory_max_efficiency_factor = 0.1
+			}
+		}
+		GM_army_reform = { picture = SP36_idea_3877287aeb4a80 
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+			}
+		}
+		GM_conscription_drive = { picture = SP36_idea_3877287aeb4a80 
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.1
+			}
+		}
+		GM_propaganda_campaign = { picture = SP31_GEN_book_idea 
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.1
+				war_support_factor = 0.05
+			}
+		}
+		GM_stable_government = { picture = SP31_GEN_assembly_idea 
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.1
+			}
+		}
+
+		# ----- scenario ideas -----
+		GM_separate_peace = { picture = SP31_GEN_flag_idea 
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = 0.05
+				war_support_factor = -0.1
+			}
+		}
+		GM_betrayed_1917 = { picture = SP31_GEN_crisis_idea 
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				war_support_factor = 0.1
+				political_power_gain = -0.1
+			}
+		}
+		GM_partitioned_turkey = { picture = SP31_GEN_people_idea 
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.15
+				war_support_factor = -0.1
+			}
+		}
+		GM_unstable_republic = { picture = SP31_GEN_crisis_idea 
+			allowed = { always = no }
+			removal_cost = -1
+			modifier = {
+				stability_factor = -0.1
+				political_power_gain = -0.15
+				industrial_capacity_factory = -0.1
+			}
+		}
+ GM_imperial_compromise = { picture = SP36_idea_d62342cec0eaa5  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = -0.10
+ political_power_gain = -0.10 } }
+
+ GM_rhenish_question = { picture = SP31_GEN_book_idea  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = -0.05
+ industrial_capacity_factory = -0.05 } }
+
+ GM_western_guarantees = { picture = SP36_idea_6b97e402502486  allowed = { always = no } removal_cost = -1 modifier = { war_support_factor = -0.10
+ stability_factor = -0.05 } }
+
+ GM_civil_war_legacy = { picture = SP31_GEN_army_idea  allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = -0.05
+ stability_factor = -0.05 } }
+
+	
+ GM_divided_administration = { picture = SP36_idea_d62342cec0eaa5  allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = -0.05 political_power_gain = -0.05 } }
+
+ GM_emperor_peace = { picture = SP36_idea_d62342cec0eaa5  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.05 } }
+
+ GM_rhine_defense = { picture = SP36_idea_660a53f83b2b19  allowed = { always = no } removal_cost = -1 modifier = { army_defence_factor = 0.10 } }
+
+ GM_revisionism = { picture = SP36_idea_3877287aeb4a80  allowed = { always = no } removal_cost = -1 modifier = { war_support_factor = 0.10 army_attack_factor = 0.05 } }
+
+ GM_centralized = { picture = SP31_GEN_assembly_idea  allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.10 war_support_factor = 0.05 } }
+
+ GM_dualism = { picture = SP31_GEN_book_idea  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.05 industrial_capacity_factory = 0.05 } }
+
+ GM_federal = { picture = SP36_idea_5daf4923d4aa45  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.10 political_power_gain = 0.05 } }
+}
+}

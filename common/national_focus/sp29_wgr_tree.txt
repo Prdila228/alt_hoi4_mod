@@ -1,0 +1,255 @@
+focus_tree = {
+ id = sp29_wgr_tree
+ country = { factor = 0 modifier = { add = 1000000 original_tag = WGR } }
+ default = no
+ reset_on_civilwar = no
+ continuous_focus_position = { x = 0 y = 1100 }
+ focus = {
+ id = SP29_WGR_congress icon = GFX_SP36_goal_24a378bf1200ba
+ x = 12
+ y = 0
+ cost = 5
+ ai_will_do = { factor = 100 }
+ available = { NOT = { has_global_flag = SP29_rhine_collapsed } NOT = { has_global_flag = SP29_rhine_saved } }
+ cancel_if_invalid = yes
+ completion_reward = { country_event = { id = sp29.20 } }
+ }
+ focus = {
+ id = SP29_WGR_treasury icon = GFX_SP36_goal_fb7e6c2b33c147
+ x = 12
+ y = 1
+ cost = 5
+ ai_will_do = { factor = 100 }
+ prerequisite = { focus = SP29_WGR_congress }
+ available = { NOT = { has_global_flag = SP29_rhine_collapsed } NOT = { has_global_flag = SP29_rhine_saved } }
+ cancel_if_invalid = yes
+ completion_reward = { add_political_power = -25 country_event = { id = sp29.21 } }
+ }
+ focus = {
+ id = SP29_WGR_representation icon = GFX_SP36_goal_67136cb7d770d4
+ x = 12
+ y = 2
+ cost = 7
+ ai_will_do = { factor = 100 }
+ prerequisite = { focus = SP29_WGR_treasury }
+ available = { NOT = { has_global_flag = SP29_rhine_collapsed } NOT = { has_global_flag = SP29_rhine_saved } }
+ cancel_if_invalid = yes
+ completion_reward = { country_event = { id = sp29.22 } }
+ }
+ focus = {
+ id = SP29_WGR_compact icon = GFX_SP36_goal_c85cba4ade03c9
+ x = 12
+ y = 3
+ cost = 8
+ ai_will_do = { factor = 100 }
+ prerequisite = { focus = SP29_WGR_representation }
+ available = { has_stability > 0.60 has_political_power > 49  NOT = { has_global_flag = SP29_rhine_collapsed } NOT = { has_global_flag = SP29_rhine_saved } }
+ cancel_if_invalid = yes
+ completion_reward = { add_political_power = -50 set_global_flag = SP29_rhine_saved remove_ideas = SP29_fragile_rhine add_ideas = SP29_federal_rhine add_stability = 0.08 country_event = { id = sp29.23 } }
+ }
+ focus = {
+ id = SP29_WGR_independence icon = GFX_goal_generic_improve_relations
+ x = 6
+ y = 4
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_WGR_compact }
+ mutually_exclusive = { focus = SP29_WGR_pangerman }
+ available = { has_global_flag = SP29_rhine_saved }
+ cancel_if_invalid = yes
+ completion_reward = { add_stability = 0.04 }
+ }
+ focus = {
+ id = SP29_WGR_guarantees icon = GFX_SP36_goal_b10656762dd009
+ x = 6
+ y = 5
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_WGR_independence }
+ available = { has_global_flag = SP29_rhine_saved }
+ cancel_if_invalid = yes
+ completion_reward = { FRA = { country_event = { id = sp29.24 } } }
+ }
+ focus = {
+ id = SP29_WGR_neutral icon = GFX_SP36_goal_67136cb7d770d4
+ x = 6
+ y = 6
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_WGR_guarantees }
+ available = { has_global_flag = SP29_rhine_saved }
+ cancel_if_invalid = yes
+ completion_reward = { add_ideas = GM_army_reform add_war_support = 0.04 }
+ }
+ focus = {
+ id = SP29_WGR_pangerman icon = GFX_goal_generic_improve_relations
+ x = 18
+ y = 4
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_WGR_compact }
+ mutually_exclusive = { focus = SP29_WGR_independence }
+ available = { has_global_flag = SP29_rhine_saved }
+ cancel_if_invalid = yes
+ completion_reward = { add_ideas = SP29_rhine_union country_event = { id = sp29.25 } }
+ }
+ focus = {
+ id = SP29_WGR_appeal icon = GFX_goal_generic_propaganda
+ x = 18
+ y = 5
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_WGR_pangerman }
+ available = { has_global_flag = SP29_rhine_saved country_exists = GER }
+ cancel_if_invalid = yes
+ completion_reward = { GER = { add_popularity = { ideology = democratic popularity = 0.05 } } add_political_power = 40 }
+ }
+ focus = {
+ id = SP29_WGR_offer icon = GFX_goal_generic_political_pressure
+ x = 16
+ y = 6
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_WGR_appeal }
+ mutually_exclusive = { focus = SP29_WGR_confront }
+ available = { has_global_flag = SP29_rhine_saved country_exists = GER }
+ cancel_if_invalid = yes
+ completion_reward = { GER = { country_event = { id = sp29.26 } } }
+ }
+ focus = {
+ id = SP29_WGR_confront icon = GFX_focus_research
+ x = 20
+ y = 6
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_WGR_appeal }
+ mutually_exclusive = { focus = SP29_WGR_offer }
+ available = { has_global_flag = SP29_rhine_saved country_exists = GER }
+ cancel_if_invalid = yes
+ completion_reward = { create_wargoal = { type = annex_everything target = GER } add_war_support = 0.05 }
+ }
+ focus = {
+ id = SP29_WGR_federation icon = GFX_goal_generic_improve_relations
+ x = 18
+ y = 7
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_WGR_offer focus = SP29_WGR_confront }
+ available = { has_global_flag = SP29_rhine_saved owns_state = 64 NOT = { country_exists = GER } }
+ cancel_if_invalid = yes
+ completion_reward = { set_cosmetic_tag = SP29_RHINE_UNION add_stability = 0.08 }
+ }
+ focus = {
+ id = SP29_WGR_budget icon = GFX_SP36_goal_fb7e6c2b33c147
+ x = 1
+ y = 0
+ cost = 5
+ ai_will_do = { factor = 2 }
+ available = { has_global_flag = SP29_rhine_saved }
+ cancel_if_invalid = yes
+ completion_reward = { add_political_power = 40 }
+ }
+ focus = {
+ id = SP29_WGR_rail icon = GFX_SP36_goal_f4296a417ac699
+ x = 0
+ y = 1
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_WGR_budget }
+ available = { has_global_flag = SP29_rhine_saved }
+ cancel_if_invalid = yes
+ completion_reward = { add_ideas = GM_infrastructure_drive }
+ }
+ focus = {
+ id = SP29_WGR_mills icon = GFX_SP36_goal_033ce3f1e1b4c7
+ x = 2
+ y = 1
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_WGR_budget }
+ available = { has_global_flag = SP29_rhine_saved }
+ cancel_if_invalid = yes
+ completion_reward = { add_ideas = GM_industrial_policy }
+ }
+ focus = {
+ id = SP29_WGR_science icon = GFX_goal_generic_scientific_exchange
+ x = 1
+ y = 2
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_WGR_rail focus = SP29_WGR_mills }
+ available = { has_global_flag = SP29_rhine_saved }
+ cancel_if_invalid = yes
+ completion_reward = { add_research_slot = 1 }
+ }
+ focus = {
+ id = SP29_WGR_labour icon = GFX_SP36_goal_7fa92ff2a6bbaf
+ x = 1
+ y = 3
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_WGR_science }
+ available = { has_global_flag = SP29_rhine_saved }
+ cancel_if_invalid = yes
+ completion_reward = { country_event = { id = sp29.31 } }
+ }
+ focus = {
+ id = SP29_WGR_army icon = GFX_SP36_goal_3cc959901f4811
+ x = 24
+ y = 0
+ cost = 5
+ ai_will_do = { factor = 2 }
+ available = { has_global_flag = SP29_rhine_saved }
+ cancel_if_invalid = yes
+ completion_reward = { army_experience = 25 }
+ }
+ focus = {
+ id = SP29_WGR_staff icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 23
+ y = 1
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_WGR_army }
+ available = { has_global_flag = SP29_rhine_saved }
+ cancel_if_invalid = yes
+ completion_reward = { add_ideas = GM_army_reform }
+ }
+ focus = {
+ id = SP29_WGR_supply icon = GFX_goal_generic_construction
+ x = 25
+ y = 1
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_WGR_army }
+ available = { has_global_flag = SP29_rhine_saved }
+ cancel_if_invalid = yes
+ completion_reward = { add_ideas = GM_infrastructure_drive }
+ }
+ focus = {
+ id = SP29_WGR_reserve icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 24
+ y = 2
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_WGR_staff focus = SP29_WGR_supply }
+ available = { has_global_flag = SP29_rhine_saved }
+ cancel_if_invalid = yes
+ completion_reward = { add_ideas = GM_conscription_drive }
+ }
+ focus = {
+ id = SP35_WGR_hanover icon = GFX_SP36_goal_67136cb7d770d4
+ x = 4
+ y = 2
+ cost = 5
+ ai_will_do = { factor = 4 }
+ prerequisite = { focus = SP29_WGR_rail }
+ available = { has_global_flag = SP29_rhine_saved owns_state = 59 owns_state = 60 }
+ cancel_if_invalid = yes
+ completion_reward = {
+  59 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+  60 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+  add_stability = 0.03
+  add_political_power = 35
+ }
+ }
+}

@@ -1,0 +1,4 @@
+opinion_modifiers = {
+ SP26_mutual_recognition = { value = 35 months = 36 }
+ SP26_failed_talks = { value = -25 months = 18 }
+}

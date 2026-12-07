@@ -1,0 +1,23 @@
+SP29_collapse_rhine = {
+ if = { limit = { NOT = { has_global_flag = SP29_rhine_collapsed } NOT = { has_global_flag = SP29_rhine_saved } }
+set_global_flag = SP29_rhine_collapsed
+ GER = { country_event = { id = sp29.27 } }
+if = { limit = { 52 = { is_owned_by = WGR } } BAY = { transfer_state = 52 add_state_core = 52 } }
+if = { limit = { 53 = { is_owned_by = WGR } } BAY = { transfer_state = 53 add_state_core = 53 } }
+if = { limit = { 54 = { is_owned_by = WGR } } BAY = { transfer_state = 54 add_state_core = 54 } }
+if = { limit = { country_exists = BAY } BAY = { add_ideas = SP29_successors add_stability = -0.05 } }
+if = { limit = { 50 = { is_owned_by = WGR } } WUR = { transfer_state = 50 add_state_core = 50 } }
+if = { limit = { 978 = { is_owned_by = WGR } } WUR = { transfer_state = 978 add_state_core = 978 } }
+if = { limit = { country_exists = WUR } WUR = { add_ideas = SP29_successors add_stability = -0.05 } }
+if = { limit = { 55 = { is_owned_by = WGR } } HES = { transfer_state = 55 add_state_core = 55 } }
+if = { limit = { country_exists = HES } HES = { add_ideas = SP29_successors add_stability = -0.05 } }
+if = { limit = { 56 = { is_owned_by = WGR } } HAN = { transfer_state = 56 add_state_core = 56 } }
+if = { limit = { 57 = { is_owned_by = WGR } } HAN = { transfer_state = 57 add_state_core = 57 } }
+if = { limit = { 59 = { is_owned_by = WGR } } HAN = { transfer_state = 59 add_state_core = 59 } }
+if = { limit = { 60 = { is_owned_by = WGR } } HAN = { transfer_state = 60 add_state_core = 60 } }
+if = { limit = { country_exists = HAN } HAN = { add_ideas = SP29_successors add_stability = -0.05 } }
+if = { limit = { 42 = { is_owned_by = WGR } } RHI = { transfer_state = 42 add_state_core = 42 } }
+if = { limit = { 51 = { is_owned_by = WGR } } RHI = { transfer_state = 51 add_state_core = 51 } }
+if = { limit = { country_exists = RHI } RHI = { add_ideas = SP29_successors add_stability = -0.05 } }
+ }
+}

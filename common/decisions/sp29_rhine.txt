@@ -1,0 +1,12 @@
+SP29_rhine_crisis = {
+ SP29_ratification_deadline = {
+ icon = generic_political_discourse
+ allowed = { original_tag = WGR }
+ activation = { NOT = { has_global_flag = SP29_rhine_collapsed } NOT = { has_global_flag = SP29_rhine_saved } }
+ available = { has_global_flag = SP29_rhine_saved }
+ days_mission_timeout = 196
+ fire_only_once = yes
+ complete_effect = { log = "SP29 Rhine compact ratified" }
+ timeout_effect = { SP29_collapse_rhine = yes }
+ }
+}

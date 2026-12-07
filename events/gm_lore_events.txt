@@ -1,0 +1,3 @@
+add_namespace = gm_lore
+country_event = { id = gm_lore.1 title = GM_reunion_title desc = GM_reunion_desc is_triggered_only = yes option = { name = GM_accept ai_chance = { factor = 30 } annex_country = { target = WGR } } option = { name = GM_decline ai_chance = { factor = 70 } } }
+country_event = { id = gm_lore.2 title = GM_france_title desc = GM_france_desc is_triggered_only = yes option = { name = GM_accept ai_chance = { factor = 80 } give_guarantee = WGR if = { limit = { is_faction_leader = yes WGR = { is_in_faction = no } } add_to_faction = WGR } else_if = { limit = { is_in_faction = yes WGR = { is_in_faction = no } } faction_leader = { add_to_faction = WGR } } } option = { name = GM_decline ai_chance = { factor = 20 } } }

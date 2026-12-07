@@ -1,0 +1,264 @@
+focus_tree = {
+ id = sp29_ger_tree
+ country = { factor = 0 modifier = { add = 1000000 original_tag = GER } }
+ default = no
+ reset_on_civilwar = no
+ continuous_focus_position = { x = 0 y = 1100 }
+ focus = {
+ id = SP29_GER_council icon = GFX_goal_generic_neutrality_focus
+ x = 12
+ y = 0
+ cost = 5
+ ai_will_do = { factor = 100 }
+ completion_reward = { country_event = { id = sp29.1 } }
+ }
+ focus = {
+ id = SP29_GER_officers icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 9
+ y = 1
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_council }
+ available = { has_country_flag = SP29_junta_confirmed }
+ cancel_if_invalid = yes
+ completion_reward = { add_political_power = 65 }
+ }
+ focus = {
+ id = SP29_GER_civil icon = GFX_goal_generic_political_pressure
+ x = 9
+ y = 2
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_officers }
+ available = { has_country_flag = SP29_junta_confirmed }
+ cancel_if_invalid = yes
+ completion_reward = { add_stability = 0.06 add_ideas = GM_stable_government }
+ }
+ focus = {
+ id = SP29_GER_charter icon = GFX_SP36_goal_9f0d6504180c03
+ x = 9
+ y = 3
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_civil }
+ available = { has_country_flag = SP29_junta_confirmed }
+ cancel_if_invalid = yes
+ completion_reward = { country_event = { id = sp29.4 } }
+ }
+ focus = {
+ id = SP29_GER_radical icon = GFX_goal_generic_improve_relations
+ x = 15
+ y = 1
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_council }
+ available = { has_country_flag = SP29_nationalists_win }
+ cancel_if_invalid = yes
+ completion_reward = { add_war_support = 0.04 }
+ }
+ focus = {
+ id = SP29_GER_party icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 15
+ y = 2
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_radical }
+ available = { has_country_flag = SP29_nationalists_win }
+ cancel_if_invalid = yes
+ completion_reward = { country_event = { id = sp29.5 } }
+ }
+ focus = {
+ id = SP29_GER_programme icon = GFX_SP36_goal_67136cb7d770d4
+ x = 15
+ y = 3
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_party }
+ available = { has_country_flag = SP29_nationalists_win }
+ cancel_if_invalid = yes
+ completion_reward = { add_ideas = GM_revisionism add_political_power = 50 }
+ }
+ focus = {
+ id = SP29_GER_western icon = GFX_goal_generic_political_pressure
+ x = 12
+ y = 4
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_charter focus = SP29_GER_programme }
+ completion_reward = { add_political_power = 30 }
+ }
+ focus = {
+ id = SP29_GER_intact icon = GFX_SP36_goal_3cc959901f4811
+ x = 8
+ y = 5
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_western }
+ mutually_exclusive = { focus = SP29_GER_fractured }
+ available = { has_global_flag = SP29_rhine_saved country_exists = WGR }
+ cancel_if_invalid = yes
+ completion_reward = { add_political_power = 35 }
+ }
+ focus = {
+ id = SP29_GER_talks icon = GFX_SP36_goal_b10656762dd009
+ x = 6
+ y = 6
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_intact }
+ mutually_exclusive = { focus = SP29_GER_pressure }
+ available = { has_global_flag = SP29_rhine_saved country_exists = WGR }
+ cancel_if_invalid = yes
+ bypass = { NOT = { country_exists = WGR } NOT = { has_global_flag = SP29_rhine_collapsed } }
+ completion_reward = { WGR = { country_event = { id = sp29.6 } } }
+ }
+ focus = {
+ id = SP29_GER_pressure icon = GFX_goal_generic_political_pressure
+ x = 10
+ y = 6
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_intact }
+ mutually_exclusive = { focus = SP29_GER_talks }
+ available = { has_global_flag = SP29_rhine_saved country_exists = WGR has_country_flag = SP29_nationalists_win }
+ cancel_if_invalid = yes
+ completion_reward = { WGR = { country_event = { id = sp29.7 } } }
+ }
+ focus = {
+ id = SP29_GER_fractured icon = GFX_SP36_goal_987788b411c93b
+ x = 16
+ y = 5
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_western }
+ mutually_exclusive = { focus = SP29_GER_intact }
+ available = { has_global_flag = SP29_rhine_collapsed }
+ cancel_if_invalid = yes
+ completion_reward = { country_event = { id = sp29.8 } }
+ }
+ focus = {
+ id = SP29_GER_delegates icon = GFX_goal_generic_political_pressure
+ x = 14
+ y = 6
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_fractured }
+ mutually_exclusive = { focus = SP29_GER_coercion }
+ available = { has_global_flag = SP29_rhine_collapsed }
+ cancel_if_invalid = yes
+ completion_reward = { if = { limit = { country_exists = BAY } BAY = { country_event = { id = sp29.40 } } } if = { limit = { country_exists = WUR } WUR = { country_event = { id = sp29.41 } } } if = { limit = { country_exists = HES } HES = { country_event = { id = sp29.42 } } } if = { limit = { country_exists = HAN } HAN = { country_event = { id = sp29.43 } } } if = { limit = { country_exists = RHI } RHI = { country_event = { id = sp29.44 } } } }
+ }
+ focus = {
+ id = SP29_GER_coercion icon = GFX_SP36_goal_cd0bdbc92d4647
+ x = 18
+ y = 6
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_fractured }
+ mutually_exclusive = { focus = SP29_GER_delegates }
+ available = { has_global_flag = SP29_rhine_collapsed has_country_flag = SP29_nationalists_win }
+ cancel_if_invalid = yes
+ completion_reward = { if = { limit = { country_exists = BAY } create_wargoal = { type = annex_everything target = BAY } } if = { limit = { country_exists = WUR } create_wargoal = { type = annex_everything target = WUR } } if = { limit = { country_exists = HES } create_wargoal = { type = annex_everything target = HES } } if = { limit = { country_exists = HAN } create_wargoal = { type = annex_everything target = HAN } } if = { limit = { country_exists = RHI } create_wargoal = { type = annex_everything target = RHI } } }
+ }
+ focus = {
+ id = SP32_GER_remaining_claims icon = GFX_goal_generic_demand_territory
+ x = 14
+ y = 7
+ cost = 5
+ ai_will_do = { factor = 8 }
+ prerequisite = { focus = SP29_GER_delegates }
+ available = { has_global_flag = SP29_rhine_collapsed OR = { country_exists = BAY country_exists = WUR country_exists = HES country_exists = HAN country_exists = RHI } }
+ cancel_if_invalid = yes
+ completion_reward = { if = { limit = { country_exists = BAY } create_wargoal = { type = annex_everything target = BAY } } if = { limit = { country_exists = WUR } create_wargoal = { type = annex_everything target = WUR } } if = { limit = { country_exists = HES } create_wargoal = { type = annex_everything target = HES } } if = { limit = { country_exists = HAN } create_wargoal = { type = annex_everything target = HAN } } if = { limit = { country_exists = RHI } create_wargoal = { type = annex_everything target = RHI } } }
+ }
+ focus = {
+ id = SP29_GER_union icon = GFX_SP36_goal_67136cb7d770d4
+ x = 12
+ y = 8
+ cost = 5
+ ai_will_do = { factor = 10 }
+ prerequisite = { focus = SP29_GER_talks focus = SP29_GER_pressure focus = SP29_GER_delegates focus = SP29_GER_coercion }
+ available = { owns_state = 42 owns_state = 50 owns_state = 51 owns_state = 52 owns_state = 53 owns_state = 54 owns_state = 55 owns_state = 56 owns_state = 57 owns_state = 59 owns_state = 60 owns_state = 978 }
+ cancel_if_invalid = yes
+ completion_reward = { set_cosmetic_tag = SP29_GERMAN_UNION add_stability = 0.08 remove_ideas = GM_rhenish_question }
+ }
+ focus = {
+ id = SP29_GER_budget icon = GFX_SP36_goal_fb7e6c2b33c147
+ x = 1
+ y = 0
+ cost = 5
+ ai_will_do = { factor = 2 }
+ completion_reward = { add_political_power = 40 }
+ }
+ focus = {
+ id = SP29_GER_rail icon = GFX_SP36_goal_f4296a417ac699
+ x = 0
+ y = 1
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_GER_budget }
+ completion_reward = { add_ideas = GM_infrastructure_drive }
+ }
+ focus = {
+ id = SP29_GER_mills icon = GFX_SP36_goal_033ce3f1e1b4c7
+ x = 2
+ y = 1
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_GER_budget }
+ completion_reward = { add_ideas = GM_industrial_policy }
+ }
+ focus = {
+ id = SP29_GER_science icon = GFX_goal_generic_scientific_exchange
+ x = 1
+ y = 2
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_GER_rail focus = SP29_GER_mills }
+ completion_reward = { add_research_slot = 1 }
+ }
+ focus = {
+ id = SP29_GER_labour icon = GFX_SP36_goal_7fa92ff2a6bbaf
+ x = 1
+ y = 3
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_GER_science }
+ completion_reward = { country_event = { id = sp29.30 } }
+ }
+ focus = {
+ id = SP29_GER_army icon = GFX_SP36_goal_3cc959901f4811
+ x = 24
+ y = 0
+ cost = 5
+ ai_will_do = { factor = 2 }
+ completion_reward = { army_experience = 25 }
+ }
+ focus = {
+ id = SP29_GER_staff icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 23
+ y = 1
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_GER_army }
+ completion_reward = { add_ideas = GM_army_reform }
+ }
+ focus = {
+ id = SP29_GER_supply icon = GFX_goal_generic_construction
+ x = 25
+ y = 1
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_GER_army }
+ completion_reward = { add_ideas = GM_infrastructure_drive }
+ }
+ focus = {
+ id = SP29_GER_reserve icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 24
+ y = 2
+ cost = 5
+ ai_will_do = { factor = 2 }
+ prerequisite = { focus = SP29_GER_staff focus = SP29_GER_supply }
+ completion_reward = { add_ideas = GM_conscription_drive }
+ }
+}

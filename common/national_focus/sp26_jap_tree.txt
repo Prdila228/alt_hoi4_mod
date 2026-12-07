@@ -1,0 +1,443 @@
+focus_tree = {
+ id = sp26_jap_tree
+ country = { factor = 0 modifier = { add = 1000000 tag = JAP } } default = no
+ reset_on_civilwar = no
+
+focus = {
+		id = SP26_JAP_expand_industry icon = GFX_SP36_goal_36ef6a6e864984
+		x = 3
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GM_industrial_policy
+		}
+	}
+
+focus = {
+		id = SP26_JAP_research_funding icon = GFX_SP36_goal_57aa7874940809
+		x = 1
+		y = 1
+		cost = 5
+		prerequisite = { focus = SP26_JAP_expand_industry }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+focus = {
+		id = SP26_JAP_infrastructure_drive icon = GFX_SP36_goal_f4296a417ac699
+		x = 5
+		y = 1
+		cost = 5
+		prerequisite = { focus = SP26_JAP_expand_industry }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GM_infrastructure_drive
+		}
+	}
+
+focus = {
+		id = SP26_JAP_economic_mobilization icon = GFX_SP36_goal_fb7e6c2b33c147
+		x = 3
+		y = 2
+		cost = 10
+		prerequisite = { focus = SP26_JAP_research_funding }
+		prerequisite = { focus = SP26_JAP_infrastructure_drive }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GM_economic_mobilization
+		}
+	}
+
+focus = {
+		id = SP26_JAP_army_reform icon = GFX_SP36_goal_adb2a51a9fa5b9
+		x = 11
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 25
+			add_ideas = GM_army_reform
+		}
+	}
+
+focus = {
+		id = SP26_JAP_conscription_drive icon = GFX_SP36_goal_adb2a51a9fa5b9
+		x = 9
+		y = 1
+		cost = 5
+		prerequisite = { focus = SP26_JAP_army_reform }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GM_conscription_drive
+		}
+	}
+
+focus = {
+		id = SP26_JAP_naval_program icon = GFX_SP36_goal_fcb7fdb0250d01
+		x = 13
+		y = 1
+		cost = 5
+		prerequisite = { focus = SP26_JAP_army_reform }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 50
+		}
+	}
+
+focus = {
+		id = SP26_JAP_air_program icon = GFX_goal_generic_air_doctrine
+		x = 11
+		y = 2
+		cost = 10
+		prerequisite = { focus = SP26_JAP_conscription_drive }
+		prerequisite = { focus = SP26_JAP_naval_program }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 50
+			add_war_support = 0.03
+		}
+	}
+
+focus = {
+		id = SP26_JAP_national_unity icon = GFX_goal_generic_improve_relations
+		x = 19
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+
+focus = {
+		id = SP26_JAP_propaganda_campaign icon = GFX_focus_research
+		x = 17
+		y = 1
+		cost = 5
+		prerequisite = { focus = SP26_JAP_national_unity }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GM_propaganda_campaign
+		}
+	}
+
+focus = {
+		id = SP26_JAP_diplomatic_outreach icon = GFX_SP36_goal_d7f64600014a50
+		x = 21
+		y = 1
+		cost = 5
+		prerequisite = { focus = SP26_JAP_national_unity }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+
+focus = {
+		id = SP26_JAP_stable_government icon = GFX_goal_generic_political_pressure
+		x = 19
+		y = 2
+		cost = 10
+		prerequisite = { focus = SP26_JAP_propaganda_campaign }
+		prerequisite = { focus = SP26_JAP_diplomatic_outreach }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.05
+			add_ideas = GM_stable_government
+		}
+	}
+
+focus = {
+ id = SP26_JAP_public_works icon = GFX_goal_generic_construction
+ x = 1
+ y = 3
+ cost = 5
+ prerequisite = { focus = SP26_JAP_economic_mobilization } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } add_stability = 0.02 }
+}
+
+focus = {
+ id = SP26_JAP_machine_tools icon = GFX_goal_generic_construction
+ x = 5
+ y = 3
+ cost = 5
+ prerequisite = { focus = SP26_JAP_economic_mobilization } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_offsite_building = { type = arms_factory level = 1 } }
+}
+
+focus = {
+ id = SP26_JAP_engineering icon = GFX_goal_generic_scientific_exchange
+ x = 3
+ y = 4
+ cost = 7
+ prerequisite = { focus = SP26_JAP_public_works } prerequisite = { focus = SP26_JAP_machine_tools } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_research_slot = 1 }
+}
+
+focus = {
+ id = SP26_JAP_staff_college icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 9
+ y = 3
+ cost = 5
+ prerequisite = { focus = SP26_JAP_air_program } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { army_experience = 30 }
+}
+
+focus = {
+ id = SP26_JAP_supply_depots icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 13
+ y = 3
+ cost = 5
+ prerequisite = { focus = SP26_JAP_air_program } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_offsite_building = { type = arms_factory level = 1 } add_manpower = 10000 }
+}
+
+focus = {
+ id = SP26_JAP_joint_planning icon = GFX_SP36_goal_cd0bdbc92d4647
+ x = 11
+ y = 4
+ cost = 7
+ prerequisite = { focus = SP26_JAP_staff_college } prerequisite = { focus = SP26_JAP_supply_depots } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { army_experience = 20 navy_experience = 15 air_experience = 15 }
+}
+
+focus = {
+ id = SP26_JAP_civil_service icon = GFX_goal_generic_improve_relations
+ x = 17
+ y = 3
+ cost = 5
+ prerequisite = { focus = SP26_JAP_stable_government } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_political_power = 50 add_stability = 0.04 }
+}
+
+focus = {
+ id = SP26_JAP_civil_defence icon = GFX_SP36_goal_3cc959901f4811
+ x = 21
+ y = 3
+ cost = 5
+ prerequisite = { focus = SP26_JAP_stable_government } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_war_support = 0.05 add_stability = 0.02 }
+}
+
+focus = {
+ id = SP26_JAP_national_resilience icon = GFX_goal_generic_improve_relations
+ x = 19
+ y = 4
+ cost = 7
+ prerequisite = { focus = SP26_JAP_civil_service } prerequisite = { focus = SP26_JAP_civil_defence } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_stability = 0.04 add_political_power = 50 }
+}
+
+focus = {
+ id = SP26_JAP_opening icon = GFX_goal_generic_construction
+ x = 36
+ y = 0
+ cost = 5
+ 
+ ai_will_do = { factor = 15 }
+ completion_reward = { country_event = { id = sp26_story.1058 } }
+}
+
+focus = {
+ id = SP26_JAP_diet_1 icon = GFX_SP36_goal_4cb27574dc0d72
+ x = 30
+ y = 1
+ cost = 5
+ prerequisite = { focus = SP26_JAP_opening } mutually_exclusive = { focus = SP26_JAP_army_1 focus = SP26_JAP_workers_1 } available = { custom_trigger_tooltip = { tooltip = SP26_JAP_diet_mandate_tt has_country_flag = SP26_JAP_diet_mandate } } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_political_power = 35 add_popularity = { ideology = democratic popularity = 0.06 }  }
+}
+
+focus = {
+ id = SP26_JAP_diet_2 icon = GFX_goal_generic_political_pressure
+ x = 30
+ y = 2
+ cost = 7
+ prerequisite = { focus = SP26_JAP_diet_1 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = {  country_event = { id = sp26_story.1059 }  }
+}
+
+focus = {
+ id = SP26_JAP_diet_3 icon = GFX_goal_generic_political_pressure
+ x = 30
+ y = 3
+ cost = 10
+ prerequisite = { focus = SP26_JAP_diet_2 } available = { OR = { has_country_flag = SP26_JAP_diet_negotiated has_country_flag = SP26_JAP_diet_centralized } has_stability > 0.15 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_stability = 0.04 set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 60 communism = 12 neutrality = 23 fascism = 5 } promote_character = SP26_JAP_diet_leader set_party_name = { ideology = democratic long_name = SP26_JAP_diet_party name = SP26_JAP_diet_party }  }
+}
+
+focus = {
+ id = SP26_JAP_diet_4 icon = GFX_goal_generic_propaganda
+ x = 30
+ y = 4
+ cost = 7
+ prerequisite = { focus = SP26_JAP_diet_3 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = {  if = { limit = { country_exists = USA NOT = { has_country_flag = SP26_JAP_USA_sent } } set_country_flag = SP26_JAP_USA_sent USA = { country_event = { id = sp26_story.1003 days = 1 } } } else = { add_political_power = 20 } }
+}
+
+focus = {
+ id = SP26_JAP_diet_5 icon = GFX_goal_generic_improve_relations
+ x = 30
+ y = 5
+ cost = 7
+ prerequisite = { focus = SP26_JAP_diet_4 } available = { has_stability > 0.20 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_ideas = SP26_JAP_diet_legacy add_stability = 0.04 country_event = { id = sp26_story.1060 days = 7 } remove_ideas = SP26_JAP_crisis  }
+}
+
+focus = {
+ id = SP26_JAP_army_1 icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 36
+ y = 1
+ cost = 5
+ prerequisite = { focus = SP26_JAP_opening } mutually_exclusive = { focus = SP26_JAP_diet_1 focus = SP26_JAP_workers_1 } available = { custom_trigger_tooltip = { tooltip = SP26_JAP_army_mandate_tt has_country_flag = SP26_JAP_army_mandate } } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_war_support = 0.05 add_stability = -0.02  }
+}
+
+focus = {
+ id = SP26_JAP_army_2 icon = GFX_goal_generic_army_doctrines
+ x = 36
+ y = 2
+ cost = 7
+ prerequisite = { focus = SP26_JAP_army_1 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = {  country_event = { id = sp26_story.1061 }  }
+}
+
+focus = {
+ id = SP26_JAP_army_3 icon = GFX_SP36_goal_3cc959901f4811
+ x = 36
+ y = 3
+ cost = 10
+ prerequisite = { focus = SP26_JAP_army_2 } available = { OR = { has_country_flag = SP26_JAP_army_negotiated has_country_flag = SP26_JAP_army_centralized } has_stability > 0.15 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_war_support = 0.06 add_stability = -0.04 set_politics = { ruling_party = fascism elections_allowed = no } set_popularities = { democratic = 18 communism = 10 neutrality = 17 fascism = 55 } promote_character = SP26_JAP_army_leader set_party_name = { ideology = fascism long_name = SP26_JAP_army_party name = SP26_JAP_army_party }  }
+}
+
+focus = {
+ id = SP26_JAP_army_4 icon = GFX_goal_generic_army_doctrines
+ x = 36
+ y = 4
+ cost = 7
+ prerequisite = { focus = SP26_JAP_army_3 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = {  if = { limit = { country_exists = CHI NOT = { has_country_flag = SP26_JAP_CHI_sent } } set_country_flag = SP26_JAP_CHI_sent CHI = { country_event = { id = sp26_story.1009 days = 1 } } } else = { add_political_power = 20 } }
+}
+
+focus = {
+ id = SP26_JAP_army_5 icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 36
+ y = 5
+ cost = 7
+ prerequisite = { focus = SP26_JAP_army_4 } available = { has_stability > 0.20 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_ideas = SP26_JAP_army_legacy army_experience = 40 country_event = { id = sp26_story.1062 days = 7 } remove_ideas = SP26_JAP_crisis  if = { limit = { has_country_flag = SP26_JAP_CHI_refused country_exists = CHI } create_wargoal = { type = annex_everything target = CHI } } }
+}
+
+focus = {
+ id = SP26_JAP_workers_1 icon = GFX_SP36_goal_685dc663768d26
+ x = 42
+ y = 1
+ cost = 5
+ prerequisite = { focus = SP26_JAP_opening } mutually_exclusive = { focus = SP26_JAP_diet_1 focus = SP26_JAP_army_1 } available = { custom_trigger_tooltip = { tooltip = SP26_JAP_workers_mandate_tt has_country_flag = SP26_JAP_workers_mandate } } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_popularity = { ideology = communism popularity = 0.08 } add_stability = -0.03  }
+}
+
+focus = {
+ id = SP26_JAP_workers_2 icon = GFX_goal_support_communism
+ x = 42
+ y = 2
+ cost = 7
+ prerequisite = { focus = SP26_JAP_workers_1 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = {  country_event = { id = sp26_story.1063 }  }
+}
+
+focus = {
+ id = SP26_JAP_workers_3 icon = GFX_SP36_goal_a99fec2b6b80c4
+ x = 42
+ y = 3
+ cost = 10
+ prerequisite = { focus = SP26_JAP_workers_2 } available = { OR = { has_country_flag = SP26_JAP_workers_negotiated has_country_flag = SP26_JAP_workers_centralized } has_stability > 0.15 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_stability = -0.05 add_political_power = 50 set_politics = { ruling_party = communism elections_allowed = no } set_popularities = { democratic = 20 communism = 55 neutrality = 17 fascism = 8 } promote_character = SP26_JAP_workers_leader set_party_name = { ideology = communism long_name = SP26_JAP_workers_party name = SP26_JAP_workers_party }  }
+}
+
+focus = {
+ id = SP26_JAP_workers_4 icon = GFX_goal_support_communism
+ x = 42
+ y = 4
+ cost = 7
+ prerequisite = { focus = SP26_JAP_workers_3 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_offsite_building = { type = industrial_complex level = 2 }  }
+}
+
+focus = {
+ id = SP26_JAP_workers_5 icon = GFX_goal_support_communism
+ x = 42
+ y = 5
+ cost = 7
+ prerequisite = { focus = SP26_JAP_workers_4 } available = { has_stability > 0.20 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_ideas = SP26_JAP_workers_legacy add_stability = 0.05 country_event = { id = sp26_story.1064 days = 7 } remove_ideas = SP26_JAP_crisis  }
+}
+
+focus = {
+ id = SP26_JAP_economy_1 icon = GFX_goal_generic_production
+ x = 50
+ y = 0
+ cost = 5
+ 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_stability = 0.03 add_political_power = -30 }
+}
+
+focus = {
+ id = SP26_JAP_economy_2 icon = GFX_goal_generic_production
+ x = 50
+ y = 1
+ cost = 5
+ prerequisite = { focus = SP26_JAP_economy_1 } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_offsite_building = { type = dockyard level = 2 } navy_experience = 25 }
+}
+
+focus = {
+ id = SP26_JAP_economy_3 icon = GFX_goal_generic_construction
+ x = 50
+ y = 2
+ cost = 5
+ prerequisite = { focus = SP26_JAP_economy_2 } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_ideas = GM_infrastructure_drive }
+}
+
+focus = {
+ id = SP26_JAP_economy_4 icon = GFX_SP36_goal_d7f64600014a50
+ x = 50
+ y = 3
+ cost = 7
+ prerequisite = { focus = SP26_JAP_economy_3 } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { if = { limit = { country_exists = USA NOT = { has_country_flag = SP26_JAP_USA_sent } } set_country_flag = SP26_JAP_USA_sent USA = { country_event = { id = sp26_story.1003 days = 1 } } } else = { add_political_power = 20 } }
+}
+}

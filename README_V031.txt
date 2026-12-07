@@ -1,0 +1,1 @@
+v0.31: 493 focus icons assigned; 171 idea pictures assigned; 268 new DDS sprites. Rhine deadline 196 days, minimum 175 days; stability above 60% and political power at least 50 for ratification. Italy royal government, Dalmatia 103 and Zadar 163 Italian cores. Portraits not downloaded. Engine test unavailable.

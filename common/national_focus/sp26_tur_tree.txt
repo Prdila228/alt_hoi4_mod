@@ -1,0 +1,443 @@
+focus_tree = {
+ id = sp26_tur_tree
+ country = { factor = 0 modifier = { add = 1000000 tag = TUR } } default = no
+ reset_on_civilwar = no
+
+focus = {
+		id = SP26_TUR_expand_industry icon = GFX_SP36_goal_bdaddb4818fda8
+		x = 3
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GM_industrial_policy
+		}
+	}
+
+focus = {
+		id = SP26_TUR_research_funding icon = GFX_SP36_goal_57aa7874940809
+		x = 1
+		y = 1
+		cost = 5
+		prerequisite = { focus = SP26_TUR_expand_industry }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_research_slot = 1
+		}
+	}
+
+focus = {
+		id = SP26_TUR_infrastructure_drive icon = GFX_SP36_goal_f4296a417ac699
+		x = 5
+		y = 1
+		cost = 5
+		prerequisite = { focus = SP26_TUR_expand_industry }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GM_infrastructure_drive
+		}
+	}
+
+focus = {
+		id = SP26_TUR_economic_mobilization icon = GFX_SP36_goal_fb7e6c2b33c147
+		x = 3
+		y = 2
+		cost = 10
+		prerequisite = { focus = SP26_TUR_research_funding }
+		prerequisite = { focus = SP26_TUR_infrastructure_drive }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GM_economic_mobilization
+		}
+	}
+
+focus = {
+		id = SP26_TUR_army_reform icon = GFX_SP36_goal_adb2a51a9fa5b9
+		x = 11
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			army_experience = 25
+			add_ideas = GM_army_reform
+		}
+	}
+
+focus = {
+		id = SP26_TUR_conscription_drive icon = GFX_SP36_goal_adb2a51a9fa5b9
+		x = 9
+		y = 1
+		cost = 5
+		prerequisite = { focus = SP26_TUR_army_reform }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GM_conscription_drive
+		}
+	}
+
+focus = {
+		id = SP26_TUR_naval_program icon = GFX_SP36_goal_c26eeaf79fb1b4
+		x = 13
+		y = 1
+		cost = 5
+		prerequisite = { focus = SP26_TUR_army_reform }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			navy_experience = 50
+		}
+	}
+
+focus = {
+		id = SP26_TUR_air_program icon = GFX_goal_generic_air_doctrine
+		x = 11
+		y = 2
+		cost = 10
+		prerequisite = { focus = SP26_TUR_conscription_drive }
+		prerequisite = { focus = SP26_TUR_naval_program }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			air_experience = 50
+			add_war_support = 0.03
+		}
+	}
+
+focus = {
+		id = SP26_TUR_national_unity icon = GFX_goal_generic_improve_relations
+		x = 19
+		y = 0
+		cost = 5
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.05
+		}
+	}
+
+focus = {
+		id = SP26_TUR_propaganda_campaign icon = GFX_focus_research
+		x = 17
+		y = 1
+		cost = 5
+		prerequisite = { focus = SP26_TUR_national_unity }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_ideas = GM_propaganda_campaign
+		}
+	}
+
+focus = {
+		id = SP26_TUR_diplomatic_outreach icon = GFX_SP36_goal_d7f64600014a50
+		x = 21
+		y = 1
+		cost = 5
+		prerequisite = { focus = SP26_TUR_national_unity }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+
+focus = {
+		id = SP26_TUR_stable_government icon = GFX_goal_generic_political_pressure
+		x = 19
+		y = 2
+		cost = 10
+		prerequisite = { focus = SP26_TUR_propaganda_campaign }
+		prerequisite = { focus = SP26_TUR_diplomatic_outreach }
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			add_stability = 0.05
+			add_ideas = GM_stable_government
+		}
+	}
+
+focus = {
+ id = SP26_TUR_public_works icon = GFX_goal_generic_construction
+ x = 1
+ y = 3
+ cost = 5
+ prerequisite = { focus = SP26_TUR_economic_mobilization } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } add_stability = 0.02 }
+}
+
+focus = {
+ id = SP26_TUR_machine_tools icon = GFX_goal_generic_construction
+ x = 5
+ y = 3
+ cost = 5
+ prerequisite = { focus = SP26_TUR_economic_mobilization } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_offsite_building = { type = arms_factory level = 1 } }
+}
+
+focus = {
+ id = SP26_TUR_engineering icon = GFX_goal_generic_scientific_exchange
+ x = 3
+ y = 4
+ cost = 7
+ prerequisite = { focus = SP26_TUR_public_works } prerequisite = { focus = SP26_TUR_machine_tools } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_research_slot = 1 }
+}
+
+focus = {
+ id = SP26_TUR_staff_college icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 9
+ y = 3
+ cost = 5
+ prerequisite = { focus = SP26_TUR_air_program } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { army_experience = 30 }
+}
+
+focus = {
+ id = SP26_TUR_supply_depots icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 13
+ y = 3
+ cost = 5
+ prerequisite = { focus = SP26_TUR_air_program } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_offsite_building = { type = arms_factory level = 1 } add_manpower = 10000 }
+}
+
+focus = {
+ id = SP26_TUR_joint_planning icon = GFX_SP36_goal_cd0bdbc92d4647
+ x = 11
+ y = 4
+ cost = 7
+ prerequisite = { focus = SP26_TUR_staff_college } prerequisite = { focus = SP26_TUR_supply_depots } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { army_experience = 20 navy_experience = 15 air_experience = 15 }
+}
+
+focus = {
+ id = SP26_TUR_civil_service icon = GFX_goal_generic_political_pressure
+ x = 17
+ y = 3
+ cost = 5
+ prerequisite = { focus = SP26_TUR_stable_government } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_political_power = 50 add_stability = 0.04 }
+}
+
+focus = {
+ id = SP26_TUR_civil_defence icon = GFX_SP36_goal_3cc959901f4811
+ x = 21
+ y = 3
+ cost = 5
+ prerequisite = { focus = SP26_TUR_stable_government } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_war_support = 0.05 add_stability = 0.02 }
+}
+
+focus = {
+ id = SP26_TUR_national_resilience icon = GFX_goal_generic_improve_relations
+ x = 19
+ y = 4
+ cost = 7
+ prerequisite = { focus = SP26_TUR_civil_service } prerequisite = { focus = SP26_TUR_civil_defence } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_stability = 0.04 add_political_power = 50 }
+}
+
+focus = {
+ id = SP26_TUR_opening icon = GFX_goal_generic_production
+ x = 36
+ y = 0
+ cost = 5
+ 
+ ai_will_do = { factor = 15 }
+ completion_reward = { country_event = { id = sp26_story.1100 } }
+}
+
+focus = {
+ id = SP26_TUR_sultan_1 icon = GFX_goal_generic_neutrality_focus
+ x = 30
+ y = 1
+ cost = 5
+ prerequisite = { focus = SP26_TUR_opening } mutually_exclusive = { focus = SP26_TUR_republic_1 focus = SP26_TUR_revenge_1 } available = { custom_trigger_tooltip = { tooltip = SP26_TUR_sultan_mandate_tt has_country_flag = SP26_TUR_sultan_mandate } } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_stability = 0.03 add_political_power = 35  }
+}
+
+focus = {
+ id = SP26_TUR_sultan_2 icon = GFX_goal_generic_neutrality_focus
+ x = 30
+ y = 2
+ cost = 7
+ prerequisite = { focus = SP26_TUR_sultan_1 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = {  country_event = { id = sp26_story.1101 }  }
+}
+
+focus = {
+ id = SP26_TUR_sultan_3 icon = GFX_SP36_goal_9023ebce0ffdb2
+ x = 30
+ y = 3
+ cost = 10
+ prerequisite = { focus = SP26_TUR_sultan_2 } available = { OR = { has_country_flag = SP26_TUR_sultan_negotiated has_country_flag = SP26_TUR_sultan_centralized } has_stability > 0.15 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_stability = 0.05 set_politics = { ruling_party = neutrality elections_allowed = no } set_popularities = { democratic = 25 communism = 10 neutrality = 57 fascism = 8 } promote_character = SP26_TUR_sultan_leader set_party_name = { ideology = neutrality long_name = SP26_TUR_sultan_party name = SP26_TUR_sultan_party }  }
+}
+
+focus = {
+ id = SP26_TUR_sultan_4 icon = GFX_SP36_goal_d7f64600014a50
+ x = 30
+ y = 4
+ cost = 7
+ prerequisite = { focus = SP26_TUR_sultan_3 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = {  if = { limit = { country_exists = ARM NOT = { has_country_flag = SP26_TUR_ARM_sent } } set_country_flag = SP26_TUR_ARM_sent ARM = { country_event = { id = sp26_story.1042 days = 1 } } } else = { add_political_power = 20 } if = { limit = { country_exists = KUR NOT = { has_country_flag = SP26_TUR_KUR_sent } } set_country_flag = SP26_TUR_KUR_sent KUR = { country_event = { id = sp26_story.1045 days = 1 } } } else = { add_political_power = 20 } }
+}
+
+focus = {
+ id = SP26_TUR_sultan_5 icon = GFX_goal_generic_neutrality_focus
+ x = 30
+ y = 5
+ cost = 7
+ prerequisite = { focus = SP26_TUR_sultan_4 } available = { has_stability > 0.20 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_ideas = SP26_TUR_sultan_legacy add_stability = 0.05 country_event = { id = sp26_story.1102 days = 7 } remove_ideas = SP26_TUR_crisis remove_ideas = GM_partitioned_turkey  }
+}
+
+focus = {
+ id = SP26_TUR_republic_1 icon = GFX_SP36_goal_55136b9c6aeffa
+ x = 36
+ y = 1
+ cost = 5
+ prerequisite = { focus = SP26_TUR_opening } mutually_exclusive = { focus = SP26_TUR_sultan_1 focus = SP26_TUR_revenge_1 } available = { custom_trigger_tooltip = { tooltip = SP26_TUR_republic_mandate_tt has_country_flag = SP26_TUR_republic_mandate } } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_popularity = { ideology = democratic popularity = 0.07 } add_stability = -0.02  }
+}
+
+focus = {
+ id = SP26_TUR_republic_2 icon = GFX_goal_generic_improve_relations
+ x = 36
+ y = 2
+ cost = 7
+ prerequisite = { focus = SP26_TUR_republic_1 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = {  country_event = { id = sp26_story.1103 }  }
+}
+
+focus = {
+ id = SP26_TUR_republic_3 icon = GFX_focus_research
+ x = 36
+ y = 3
+ cost = 10
+ prerequisite = { focus = SP26_TUR_republic_2 } available = { OR = { has_country_flag = SP26_TUR_republic_negotiated has_country_flag = SP26_TUR_republic_centralized } has_stability > 0.15 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_stability = 0.03 add_political_power = 40 set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 60 communism = 12 neutrality = 23 fascism = 5 } promote_character = SP26_TUR_republic_leader set_party_name = { ideology = democratic long_name = SP26_TUR_republic_party name = SP26_TUR_republic_party }  }
+}
+
+focus = {
+ id = SP26_TUR_republic_4 icon = GFX_SP36_goal_3cc959901f4811
+ x = 36
+ y = 4
+ cost = 7
+ prerequisite = { focus = SP26_TUR_republic_3 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_research_slot = 1 add_stability = 0.03  }
+}
+
+focus = {
+ id = SP26_TUR_republic_5 icon = GFX_SP36_goal_9023ebce0ffdb2
+ x = 36
+ y = 5
+ cost = 7
+ prerequisite = { focus = SP26_TUR_republic_4 } available = { has_stability > 0.20 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_ideas = SP26_TUR_republic_legacy add_stability = 0.05 country_event = { id = sp26_story.1104 days = 7 } remove_ideas = SP26_TUR_crisis remove_ideas = GM_partitioned_turkey  }
+}
+
+focus = {
+ id = SP26_TUR_revenge_1 icon = GFX_SP36_goal_adb2a51a9fa5b9
+ x = 42
+ y = 1
+ cost = 5
+ prerequisite = { focus = SP26_TUR_opening } mutually_exclusive = { focus = SP26_TUR_sultan_1 focus = SP26_TUR_republic_1 } available = { custom_trigger_tooltip = { tooltip = SP26_TUR_revenge_mandate_tt has_country_flag = SP26_TUR_revenge_mandate } } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_war_support = 0.07 add_stability = -0.04  }
+}
+
+focus = {
+ id = SP26_TUR_revenge_2 icon = GFX_goal_generic_political_pressure
+ x = 42
+ y = 2
+ cost = 7
+ prerequisite = { focus = SP26_TUR_revenge_1 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = {  country_event = { id = sp26_story.1105 }  }
+}
+
+focus = {
+ id = SP26_TUR_revenge_3 icon = GFX_goal_generic_improve_relations
+ x = 42
+ y = 3
+ cost = 10
+ prerequisite = { focus = SP26_TUR_revenge_2 } available = { OR = { has_country_flag = SP26_TUR_revenge_negotiated has_country_flag = SP26_TUR_revenge_centralized } has_stability > 0.15 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_stability = -0.06 add_war_support = 0.05 set_politics = { ruling_party = fascism elections_allowed = no } set_popularities = { democratic = 18 communism = 10 neutrality = 17 fascism = 55 } promote_character = SP26_TUR_revenge_leader set_party_name = { ideology = fascism long_name = SP26_TUR_revenge_party name = SP26_TUR_revenge_party }  }
+}
+
+focus = {
+ id = SP26_TUR_revenge_4 icon = GFX_SP36_goal_987788b411c93b
+ x = 42
+ y = 4
+ cost = 7
+ prerequisite = { focus = SP26_TUR_revenge_3 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = {  if = { limit = { country_exists = KUR NOT = { has_country_flag = SP26_TUR_pressure_sent } } set_country_flag = SP26_TUR_pressure_sent KUR = { country_event = { id = sp26_story.1048 days = 1 } } } else = { add_political_power = 20 } }
+}
+
+focus = {
+ id = SP26_TUR_revenge_5 icon = GFX_goal_generic_propaganda
+ x = 42
+ y = 5
+ cost = 7
+ prerequisite = { focus = SP26_TUR_revenge_4 } available = { has_stability > 0.20 } 
+ ai_will_do = { factor = 6 }
+ completion_reward = { add_ideas = SP26_TUR_revenge_legacy if = { limit = { country_exists = KUR has_country_flag = SP26_TUR_pressure_refused } create_wargoal = { type = annex_everything target = KUR } } country_event = { id = sp26_story.1106 days = 7 } remove_ideas = SP26_TUR_crisis remove_ideas = GM_partitioned_turkey  }
+}
+
+focus = {
+ id = SP26_TUR_economy_1 icon = GFX_goal_generic_production
+ x = 50
+ y = 0
+ cost = 5
+ 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_political_power = 45 add_stability = 0.03 }
+}
+
+focus = {
+ id = SP26_TUR_economy_2 icon = GFX_goal_generic_construction
+ x = 50
+ y = 1
+ cost = 5
+ prerequisite = { focus = SP26_TUR_economy_1 } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_ideas = GM_infrastructure_drive add_offsite_building = { type = industrial_complex level = 1 } }
+}
+
+focus = {
+ id = SP26_TUR_economy_3 icon = GFX_goal_generic_production
+ x = 50
+ y = 2
+ cost = 5
+ prerequisite = { focus = SP26_TUR_economy_2 } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { add_offsite_building = { type = arms_factory level = 1 } army_experience = 25 }
+}
+
+focus = {
+ id = SP26_TUR_economy_4 icon = GFX_SP36_goal_3cc959901f4811
+ x = 50
+ y = 3
+ cost = 7
+ prerequisite = { focus = SP26_TUR_economy_3 } 
+ ai_will_do = { factor = 5 }
+ completion_reward = { if = { limit = { country_exists = ARM NOT = { has_country_flag = SP26_TUR_ARM_sent } } set_country_flag = SP26_TUR_ARM_sent ARM = { country_event = { id = sp26_story.1042 days = 1 } } } else = { add_political_power = 20 } if = { limit = { country_exists = KUR NOT = { has_country_flag = SP26_TUR_KUR_sent } } set_country_flag = SP26_TUR_KUR_sent KUR = { country_event = { id = sp26_story.1045 days = 1 } } } else = { add_political_power = 20 } }
+}
+}

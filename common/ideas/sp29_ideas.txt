@@ -1,0 +1,9 @@
+ideas = { country = {
+SP29_junta = { picture = SP36_idea_3877287aeb4a80  allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = -0.15 stability_factor = -0.05 army_org_factor = 0.05 } }
+SP29_radicals = { picture = SP31_GEN_people_idea  allowed = { always = no } removal_cost = -1 modifier = { war_support_factor = 0.12 stability_factor = -0.08 political_power_gain = -0.1 } }
+SP29_junta_reformed = { picture = SP36_idea_4b2043dcc38bf9  allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.12 stability_factor = 0.05 } }
+SP29_fragile_rhine = { picture = SP31_WGR_crisis_idea  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = -0.15 political_power_gain = -0.15 industrial_capacity_factory = -0.08 } }
+SP29_federal_rhine = { picture = SP36_idea_277245a7efa711  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.1 political_power_gain = 0.1 } }
+SP29_rhine_union = { picture = SP31_WGR_people_idea  allowed = { always = no } removal_cost = -1 modifier = { war_support_factor = 0.05 political_power_gain = 0.05 } }
+SP29_successors = { picture = SP36_idea_777bf35b66d9f7  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = -0.08 industrial_capacity_factory = -0.05 } }
+} }

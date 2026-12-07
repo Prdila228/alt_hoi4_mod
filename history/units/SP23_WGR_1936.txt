@@ -1,0 +1,11 @@
+﻿division_template = { name = "Sixtus Infantry Division" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } } }
+units = {
+ division = { name = "1. Infantry Division" location = 529 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+ division = { name = "2. Infantry Division" location = 563 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+ division = { name = "3. Infantry Division" location = 519 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+ division = { name = "4. Infantry Division" location = 532 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+ division = { name = "5. Infantry Division" location = 3530 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+
+ division = { name = "Hanover Infantry Division" location = 3561 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+ division = { name = "Northern Coast Infantry Division" location = 6377 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+}

@@ -1,0 +1,14 @@
+# Reference only; not loaded by HOI4. Merge into the complete original common/countries/colors.txt, preserving all other entries. Existing cosmetic tags may need matching cosmetic.txt entries.
+AUS = { color = rgb { 189 157 80 } color_ui = rgb { 189 157 80 } }
+GER = { color = rgb { 65 79 99 } color_ui = rgb { 65 79 99 } }
+WGR = { color = rgb { 78 133 145 } color_ui = rgb { 78 133 145 } }
+SOV = { color = rgb { 76 111 74 } color_ui = rgb { 76 111 74 } }
+POL = { color = rgb { 173 91 115 } color_ui = rgb { 173 91 115 } }
+ITA = { color = rgb { 65 132 103 } color_ui = rgb { 65 132 103 } }
+FRA = { color = rgb { 61 99 167 } color_ui = rgb { 61 99 167 } }
+ENG = { color = rgb { 151 57 70 } color_ui = rgb { 151 57 70 } }
+USA = { color = rgb { 78 123 167 } color_ui = rgb { 78 123 167 } }
+JAP = { color = rgb { 190 148 114 } color_ui = rgb { 190 148 114 } }
+TUR = { color = rgb { 116 83 130 } color_ui = rgb { 116 83 130 } }
+ARM = { color = rgb { 193 137 78 } color_ui = rgb { 193 137 78 } }
+KUR = { color = rgb { 145 151 79 } color_ui = rgb { 145 151 79 } }
