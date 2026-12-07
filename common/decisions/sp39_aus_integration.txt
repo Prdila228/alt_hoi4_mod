@@ -272,4 +272,20 @@ SP39_AUS_integration = {
   remove_effect = { if = { limit = { owns_state = 976 controls_state = 976 NOT = { 976 = { is_core_of = AUS } } } add_state_core = 976 add_stability = 0.01 } }
   ai_will_do = { factor = 2 }
  }
+
+ SP39_AUS_integrate_45 = { icon = generic_political_discourse cost = 75 days_remove = 90
+  visible = { owns_state = 45 NOT = { 45 = { is_core_of = AUS } } }
+  available = { owns_state = 45 controls_state = 45 NOT = { 45 = { is_core_of = AUS } } has_stability > 0.35 }
+  cancel_trigger = { NOT = { AND = { owns_state = 45 controls_state = 45 NOT = { 45 = { is_core_of = AUS } } } } }
+  remove_effect = { if = { limit = { owns_state = 45 controls_state = 45 NOT = { 45 = { is_core_of = AUS } } } add_state_core = 45 add_stability = 0.01 } }
+  ai_will_do = { factor = 2 }
+ }
+
+ SP39_AUS_integrate_804 = { icon = generic_political_discourse cost = 75 days_remove = 90
+  visible = { owns_state = 804 NOT = { 804 = { is_core_of = AUS } } }
+  available = { owns_state = 804 controls_state = 804 NOT = { 804 = { is_core_of = AUS } } has_stability > 0.35 }
+  cancel_trigger = { NOT = { AND = { owns_state = 804 controls_state = 804 NOT = { 804 = { is_core_of = AUS } } } } }
+  remove_effect = { if = { limit = { owns_state = 804 controls_state = 804 NOT = { 804 = { is_core_of = AUS } } } add_state_core = 804 add_stability = 0.01 } }
+  ai_will_do = { factor = 2 }
+ }
 }

@@ -1,0 +1,6 @@
+ideas = { country = {
+ SP40_restored_imperial_frontier = { picture = SP36_idea_39d39d17f677c8 removal_cost = -1 modifier = { stability_factor = 0.06 war_support_factor = 0.05 political_power_gain = 0.10 } }
+ SP40_republican_defence = { picture = SP36_idea_4b2043dcc38bf9 removal_cost = -1 modifier = { army_org_factor = 0.05 army_defence_factor = 0.05 planning_speed = 0.10 } }
+ SP40_ottoman_renewal = { picture = SP36_idea_4b2043dcc38bf9 removal_cost = -1 modifier = { stability_factor = 0.05 war_support_factor = 0.06 political_power_gain = 0.10 } }
+ SP40_ottoman_reunited = { picture = SP36_idea_4b2043dcc38bf9 removal_cost = -1 modifier = { industrial_capacity_factory = 0.05 production_speed_buildings_factor = 0.05 supply_consumption_factor = -0.05 } }
+} }

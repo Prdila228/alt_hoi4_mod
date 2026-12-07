@@ -1,0 +1,1 @@
+SP40_TUR_imperial_reintegration = { allowed = { original_tag = TUR } visible = { has_completed_focus = SP38_TUR_claims } }

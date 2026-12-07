@@ -1,0 +1,31 @@
+SP40_start_russian_civil_war = {
+ start_civil_war = { ideology = democratic ruling_party = communism size = 0.45 army_ratio = 0.45
+  set_country_flag = SP40_white_russia
+  set_cosmetic_tag = GM_RUSSIA
+ }
+ if = { limit = { has_civil_war = yes }
+  set_country_flag = SP40_civil_war_started
+  set_global_flag = SP40_second_russian_civil_war
+  set_politics = { ruling_party = communism elections_allowed = no }
+   drop_cosmetic_tag = yes
+   promote_character = SP26_SOV_revolution_leader
+   set_popularities = { democratic = 20 communism = 55 neutrality = 17 fascism = 8 }
+   add_war_support = 0.15
+   add_stability = -0.10
+   country_event = { id = sp40.2 }
+   country_event = { id = sp40.10 days = 3 }
+   country_event = { id = sp40.11 days = 5 }
+   country_event = { id = sp40.12 days = 7 }
+   country_event = { id = sp40.13 days = 9 }
+   country_event = { id = sp40.14 days = 11 }
+   country_event = { id = sp40.15 days = 13 }
+   country_event = { id = sp40.16 days = 15 }
+ }
+ else = {
+  set_politics = { ruling_party = democratic elections_allowed = yes }
+  set_cosmetic_tag = GM_RUSSIA
+  clr_country_flag = SP40_civil_war_started
+  set_country_flag = SP40_civil_war_retry
+  promote_character = GM_SOV_kerensky
+ }
+}
