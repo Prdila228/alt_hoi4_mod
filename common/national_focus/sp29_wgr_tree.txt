@@ -3,7 +3,7 @@ focus_tree = {
  country = { factor = 0 modifier = { add = 1000000 original_tag = WGR } }
  default = no
  reset_on_civilwar = no
- continuous_focus_position = { x = 0 y = 1100 }
+ continuous_focus_position = { x = 0 y = 2600 }
  focus = {
  id = SP29_WGR_congress icon = GFX_SP36_goal_24a378bf1200ba
  x = 12
