@@ -12,13 +12,13 @@ focus_tree = {
 
     default = no
     reset_on_civilwar = no
-    continuous_focus_position = { x = 0 y = 1800 }
+    continuous_focus_position = { x = 0 y = 2200 }
 
  
     focus = {
         id = SP26_ROM_indusrty_question
         icon = GFX_SP36_goal_7e0922d710563e
-        x = -3
+        x = 24
         y = 0
         cost = 5
 
@@ -36,7 +36,7 @@ focus_tree = {
     focus = {
         id = SP26_ROM_agrarian_economy
         icon = GFX_SP36_goal_64b8a97d22a8c5
-        x = -7
+        x = 20
         y = 1
         cost = 10
 
@@ -60,11 +60,11 @@ focus_tree = {
         ai_will_do = { factor = 20 }
         id = SP26_agrarian_reform
         icon = GFX_SP36_goal_893598a73c96c9
-        x = -8
+        x = 18
         y = 2
         cost = 10
 		  completion_reward = {
-            remove_ideas = ROM_agrarian_economy
+            remove_ideas = ROM_agrarian_economy_2
             add_ideas = ROM_agrarian_economy_7
         }
 
@@ -79,7 +79,7 @@ focus_tree = {
     focus = {
         id = SP26_ROM_industrialization
         icon = GFX_SP36_goal_55136b9c6aeffa
-        x = 1
+        x = 28
         y = 1
         cost = 10
 
@@ -103,7 +103,7 @@ focus_tree = {
         ai_will_do = { factor = 20 }
         id = SP26_ROM_factory
         icon = GFX_SP36_goal_033ce3f1e1b4c7
-        x = 0
+        x = 26
         y = 2
         cost = 10
 
@@ -151,7 +151,7 @@ focus_tree = {
         ai_will_do = { factor = 20 }
         id = SP26_ROM_mechanical_engineering
         icon = GFX_SP36_goal_bdaddb4818fda8
-        x = 0
+        x = 26
         y = 3
         cost = 10
 
@@ -173,7 +173,7 @@ focus_tree = {
         ai_will_do = { factor = 20 }
         id = SP26_ROM_factory_expansion
         icon = GFX_SP36_goal_b10656762dd009
-        x = 0
+        x = 26
         y = 4
         cost = 10
 
@@ -207,7 +207,7 @@ focus_tree = {
         ai_will_do = { factor = 20 }
         id = SP26_ROM_building
         icon = GFX_SP36_goal_1c36d64b5be46e
-        x = 2
+        x = 28
         y = 2
         cost = 10
 
@@ -216,7 +216,7 @@ focus_tree = {
         }
 
         completion_reward = {
-            remove_ideas = ROM_agrarian_economy
+            remove_ideas = ROM_agrarian_economy_3
             add_ideas = ROM_agrarian_economy_4
         }
     }
@@ -225,7 +225,7 @@ focus_tree = {
         ai_will_do = { factor = 20 }
         id = SP26_ROM_invest
         icon = GFX_SP36_goal_987788b411c93b
-        x = 2
+        x = 28
         y = 3
         cost = 10
 
@@ -245,7 +245,7 @@ focus_tree = {
         ai_will_do = { factor = 20 }
         id = SP26_ROM_military_industry
         icon = GFX_SP36_goal_e406d44a4925f5
-        x = 2
+        x = 28
         y = 4
         cost = 10
 
@@ -278,7 +278,7 @@ focus_tree = {
     focus = {
         id = SP26_ROM_national_armament
         icon = GFX_SP36_goal_775181c056ae8c
-        x = 4
+        x = 30
         y = 2
         cost = 10
 
@@ -301,7 +301,7 @@ focus_tree = {
     focus = {
         id = SP26_ROM_military_development
         icon = GFX_SP36_goal_66b6661e3d4456
-        x = 4
+        x = 30
         y = 3
         cost = 10
 
@@ -336,7 +336,7 @@ focus_tree = {
     focus = {
         id = SP26_ROM_oil_extraction
         icon = GFX_SP36_goal_40375ba785ddc4
-        x = 6
+        x = 32
         y = 2
         cost = 10
 
@@ -363,14 +363,12 @@ focus_tree = {
     focus = {
         id = SP26_ROM_infrastructure
         icon = GFX_SP36_goal_4cb27574dc0d72
-        x = 1
+        x = 28
         y = 5
         cost = 10
 
-        prerequisite = {
-            focus = SP26_ROM_factory_expansion
-            focus = SP26_ROM_military_industry
-        }
+        prerequisite = { focus = SP26_ROM_factory_expansion }
+        prerequisite = { focus = SP26_ROM_military_industry }
 
         ai_will_do = { factor = 20 }
 
@@ -392,7 +390,7 @@ focus_tree = {
         ai_will_do = { factor = 20 }
         id = SP26_agrarian_cooperation
         icon = GFX_SP36_goal_57aa7874940809
-        x = -6
+        x = 20
         y = 2
         cost = 10
         completion_reward = {
@@ -417,13 +415,11 @@ focus_tree = {
         ai_will_do = { factor = 20 }
         id = SP26_agrarian
         icon = GFX_SP36_goal_64b8a97d22a8c5
-        x = -6
+        x = 19
         y = 3
         cost = 5
-        prerequisite = {
-			focus = SP26_agrarian_cooperation
-			focus = SP26_agrarian_reform
-        }
+        prerequisite = { focus = SP26_agrarian_cooperation }
+        prerequisite = { focus = SP26_agrarian_reform }
 		completion_reward = {
 			random_owned_controlled_state = {
 					limit = {
@@ -460,8 +456,9 @@ focus_tree = {
     focus = {
         ai_will_do = { factor = 20 }
         id = SP26_military_subsudies
+        cost = 10
         icon = GFX_SP36_goal_35a0c8e678516c
-        x = -3
+        x = 24
         y = 2
 		completion_reward = {
 				random_owned_controlled_state = {
@@ -493,7 +490,7 @@ focus = {
         ai_will_do = { factor = 20 }
     id = SP26_ROM_agrarian_industry
     icon = GFX_SP36_goal_55136b9c6aeffa
-    x = -10
+    x = 21
     y = 4
     cost = 10
 
@@ -524,7 +521,7 @@ focus = {
         ai_will_do = { factor = 20 }
     id = SP26_ROM_industrial_modernization
     icon = GFX_SP36_goal_bdaddb4818fda8
-    x = -12
+    x = 20
     y = 5
     cost = 10
 
@@ -541,7 +538,7 @@ focus = {
         ai_will_do = { factor = 20 }
     id = SP26_ROM_factory_development
     icon = GFX_SP36_goal_b10656762dd009
-    x = -8
+    x = 22
     y = 5
     cost = 10
 
@@ -572,17 +569,15 @@ focus = {
         ai_will_do = { factor = 20 }
     id = SP26_ROM_economic_efficiency
     icon = GFX_SP36_goal_7e0922d710563e
-    x = -10
+    x = 21
     y = 6
     cost = 10
 
-    prerequisite = {
-        focus = SP26_ROM_industrial_modernization
-        focus = SP26_ROM_factory_development
-    }
+    prerequisite = { focus = SP26_ROM_industrial_modernization }
+        prerequisite = { focus = SP26_ROM_factory_development }
 
     completion_reward = {
-        add_ideas = ROM_agrarian_economy_9
+        remove_ideas = ROM_agrarian_economy_2 remove_ideas = ROM_agrarian_economy_7 add_ideas = ROM_agrarian_economy_9
     }
 }
 # ДОБАВИТЬ ЭТИ focus-БЛОКИ ВНУТРЬ СУЩЕСТВУЮЩЕГО focus_tree = { ... }
@@ -593,7 +588,7 @@ focus = {
         mutually_exclusive = { focus = ROM_legionary_movement }
     id = ROM_democratic_choice
     icon = GFX_SP36_goal_200cde94625eb8
-    x = 9
+    x = 4
     y = 0
     cost = 5
     ai_will_do = { factor = 100 }
@@ -611,7 +606,7 @@ focus = {
         ai_will_do = { factor = 60 }
     id = ROM_restore_constitution
     icon = GFX_SP36_goal_18343c93e4561b
-    x = 7
+    x = 2
     y = 1
     cost = 10
     prerequisite = { focus = ROM_democratic_choice }
@@ -629,7 +624,7 @@ focus = {
         ai_will_do = { factor = 60 }
     id = ROM_public_elections
     icon = GFX_SP36_goal_9023ebce0ffdb2
-    x = 11
+    x = 6
     y = 1
     cost = 10
     prerequisite = { focus = ROM_democratic_choice }
@@ -647,7 +642,7 @@ focus = {
         ai_will_do = { factor = 60 }
     id = ROM_civil_rights
     icon = GFX_SP36_goal_4cb27574dc0d72
-    x = 7
+    x = 0
     y = 2
     cost = 10
     prerequisite = { focus = ROM_restore_constitution }
@@ -665,7 +660,7 @@ focus = {
         ai_will_do = { factor = 60 }
     id = ROM_free_press
     icon = GFX_SP36_goal_987788b411c93b
-    x = 8
+    x = 2
     y = 2
     cost = 10
     prerequisite = { focus = ROM_restore_constitution }
@@ -683,7 +678,7 @@ focus = {
         ai_will_do = { factor = 60 }
     id = ROM_election_campaign
     icon = GFX_SP36_goal_893598a73c96c9
-    x = 11
+    x = 6
     y = 2
     cost = 10
     prerequisite = { focus = ROM_public_elections }
@@ -701,14 +696,12 @@ focus = {
         ai_will_do = { factor = 60 }
     id = ROM_national_reconciliation
     icon = GFX_SP36_goal_57714d8fda881e
-    x = 9
+    x = 4
     y = 3
     cost = 10
-    prerequisite = {
-        focus = ROM_civil_rights
-        focus = ROM_free_press
-        focus = ROM_election_campaign
-    }
+    prerequisite = { focus = ROM_civil_rights }
+        prerequisite = { focus = ROM_free_press }
+        prerequisite = { focus = ROM_election_campaign }
         available = {
         has_government = democratic
     }
@@ -725,7 +718,7 @@ focus = {
         ai_will_do = { factor = 60 }
     id = ROM_democratic_government
     icon = GFX_SP36_goal_1c36d64b5be46e
-    x = 9
+    x = 4
     y = 4
     cost = 10
     prerequisite = { focus = ROM_national_reconciliation }
@@ -746,7 +739,7 @@ focus = {
         ai_will_do = { factor = 60 }
     id = ROM_social_market_reform
     icon = GFX_SP36_goal_4c7fe46b87f492
-    x = 6
+    x = 0
     y = 5
     cost = 10
     prerequisite = { focus = ROM_democratic_government }
@@ -764,7 +757,7 @@ focus = {
         ai_will_do = { factor = 60 }
     id = ROM_rural_modernization
     icon = GFX_SP36_goal_55136b9c6aeffa
-    x = 6
+    x = 0
     y = 6
     cost = 10
     prerequisite = { focus = ROM_social_market_reform }
@@ -797,7 +790,7 @@ focus = {
         ai_will_do = { factor = 60 }
     id = ROM_anti_corruption
     icon = GFX_SP36_goal_987788b411c93b
-    x = 9
+    x = 4
     y = 5
     cost = 10
     prerequisite = { focus = ROM_democratic_government }
@@ -816,7 +809,7 @@ focus = {
         ai_will_do = { factor = 60 }
     id = ROM_independent_judiciary
     icon = GFX_SP36_goal_4cb27574dc0d72
-    x = 9
+    x = 4
     y = 6
     cost = 10
     prerequisite = { focus = ROM_anti_corruption }
@@ -840,7 +833,7 @@ focus = {
         ai_will_do = { factor = 60 }
     id = ROM_western_rapprochement
     icon = GFX_SP36_goal_57aa7874940809
-    x = 12
+    x = 6
     y = 5
     cost = 10
     prerequisite = { focus = ROM_democratic_government }
@@ -859,14 +852,12 @@ focus = {
         ai_will_do = { factor = 60 }
     id = ROM_european_democracy
     icon = GFX_SP36_goal_d7f64600014a50
-    x = 9
+    x = 4
     y = 7
     cost = 10
-    prerequisite = {
-        focus = ROM_rural_modernization
-        focus = ROM_independent_judiciary
-        focus = ROM_western_rapprochement
-    }
+    prerequisite = { focus = ROM_rural_modernization }
+        prerequisite = { focus = ROM_independent_judiciary }
+        prerequisite = { focus = ROM_western_rapprochement }
         available = {
         has_government = democratic
     }
@@ -889,14 +880,14 @@ focus = {
 focus = {
         ai_will_do = { factor = 8 }
     id = ROM_prepare_for_war
-    icon = GFX_SP36_goal_66b6661e3d4456_shine
-    x = 14
+    icon = GFX_SP36_goal_66b6661e3d4456
+    x = 36
     y = 0
     cost = 20
 
 
 	available = {
-		threat > 0.4
+		OR = { has_war_support > 0.30 threat > 0.15 has_war = yes }
 	}
 
     completion_reward = {
@@ -911,8 +902,8 @@ focus = {
 focus = {
         ai_will_do = { factor = 8 }
     id = ROM_rearm_the_army
-    icon = GFX_SP36_goal_775181c056ae8c_shine
-    x = 14
+    icon = GFX_SP36_goal_775181c056ae8c
+    x = 36
     y = 1
     cost = 20
 
@@ -934,8 +925,8 @@ focus = {
 focus = {
         ai_will_do = { factor = 8 }
     id = ROM_expand_military_industry
-    icon = GFX_SP36_goal_e406d44a4925f5_shine
-    x = 14
+    icon = GFX_SP36_goal_e406d44a4925f5
+    x = 36
     y = 2
     cost = 20
 
@@ -967,8 +958,8 @@ focus = {
 focus = {
         ai_will_do = { factor = 60 }
     id = ROM_approach_serbia
-    icon = GFX_SP36_goal_57aa7874940809_shine
-    x = 14
+    icon = GFX_SP36_goal_57aa7874940809
+    x = 36
     y = 3
     cost = 20
 
@@ -985,8 +976,8 @@ focus = {
 focus = {
         ai_will_do = { factor = 60 }
     id = ROM_serbian_alliance
-    icon = GFX_SP36_goal_d7f64600014a50_shine
-    x = 14
+    icon = GFX_SP36_goal_d7f64600014a50
+    x = 36
     y = 4
     cost = 20
 
@@ -1009,8 +1000,8 @@ focus = {
 focus = {
         ai_will_do = { factor = 8 }
     id = ROM_general_mobilization
-    icon = GFX_SP36_goal_35a0c8e678516c_shine
-    x = 14
+    icon = GFX_SP36_goal_35a0c8e678516c
+    x = 36
     y = 5
     cost = 20
 
@@ -1033,8 +1024,8 @@ focus = {
 focus = {
         ai_will_do = { factor = 60 }
     id = ROM_war_with_austria_hungary
-    icon = GFX_SP36_goal_66b6661e3d4456_shine
-    x = 14
+    icon = GFX_SP36_goal_66b6661e3d4456
+    x = 36
     y = 6
     cost = 20
 
@@ -1042,24 +1033,19 @@ focus = {
         focus = ROM_general_mobilization
     }
 
-	 completion_reward = {
-		add_war_support = 0.15
-		add_political_power = 100
-
-		if = {
-			limit = {
-				exists = AUS
-				NOT = {
-					has_war_with = AUS
-				}
-			}
-
-			create_wargoal = {
-				type = annex_everything
-				target = AUS
-			}
-		}
-	}
+	 will_lead_to_war_with = AUS
+    bypass = { owns_state = 76 }
+    available = { OR = { AND = { 76 = { is_owned_by = AUS } NOT = { is_in_faction_with = AUS has_war_with = AUS } } AND = { 76 = { is_owned_by = HUN } NOT = { is_in_faction_with = HUN has_war_with = HUN } } } }
+    completion_reward = {
+        add_war_support = 0.15
+        add_political_power = 100
+        if = { limit = { 76 = { is_owned_by = AUS } NOT = { has_war_with = AUS is_in_faction_with = AUS } }
+            create_wargoal = { type = take_state_focus target = AUS generator = { 76 } }
+        }
+        else_if = { limit = { 76 = { is_owned_by = HUN } NOT = { has_war_with = HUN is_in_faction_with = HUN } }
+            create_wargoal = { type = take_state_focus target = HUN generator = { 76 } }
+        }
+    }
 }
 
 
@@ -1072,7 +1058,7 @@ focus = {
         ai_will_do = { factor = 30 }
         id = ROM_legionary_movement
         icon = GFX_SP36_goal_200cde94625eb8
-        x = -16
+        x = 12
         y = 0
         cost = 10
 
@@ -1088,7 +1074,7 @@ focus = {
         ai_will_do = { factor = 60 }
         id = ROM_legionary_press
         icon = GFX_SP36_goal_18343c93e4561b
-        x = -18
+        x = 10
         y = 1
         cost = 10
 
@@ -1106,7 +1092,7 @@ focus = {
         ai_will_do = { factor = 60 }
         id = ROM_church_understanding
         icon = GFX_SP36_goal_57714d8fda881e
-        x = -16
+        x = 12
         y = 1
         cost = 10
 
@@ -1124,7 +1110,7 @@ focus = {
         ai_will_do = { factor = 60 }
         id = ROM_legionary_youth
         icon = GFX_SP36_goal_893598a73c96c9
-        x = -14
+        x = 16
         y = 1
         cost = 10
 
@@ -1142,7 +1128,7 @@ focus = {
         ai_will_do = { factor = 60 }
         id = ROM_guardist_councils
         icon = GFX_SP36_goal_4cb27574dc0d72
-        x = -18
+        x = 10
         y = 2
         cost = 10
 
@@ -1160,7 +1146,7 @@ focus = {
         ai_will_do = { factor = 60 }
         id = ROM_national_economic_program
         icon = GFX_SP36_goal_4c7fe46b87f492
-        x = -16
+        x = 12
         y = 2
         cost = 10
 
@@ -1178,15 +1164,13 @@ focus = {
         ai_will_do = { factor = 60 }
 		id = ROM_legionary_government
 		icon = GFX_SP36_goal_1c36d64b5be46e
-		x = -16
+		x = 12
 		y = 3
 		cost = 10
 
-		prerequisite = {
-			focus = ROM_guardist_councils
-			focus = ROM_national_economic_program
-			focus = ROM_legionary_youth
-		}
+		prerequisite = { focus = ROM_guardist_councils }
+        prerequisite = { focus = ROM_national_economic_program }
+        prerequisite = { focus = ROM_legionary_youth }
 
 		completion_reward = {
         remove_ideas = ROM_nd_iron_guard_pressure
@@ -1205,7 +1189,7 @@ focus = {
         ai_will_do = { factor = 60 }
         id = ROM_corporatist_state
         icon = GFX_SP36_goal_55136b9c6aeffa
-        x = -18
+        x = 10
         y = 4
         cost = 10
 
@@ -1224,7 +1208,7 @@ focus = {
         ai_will_do = { factor = 60 }
         id = ROM_rural_communes
         icon = GFX_SP36_goal_64b8a97d22a8c5
-        x = -20
+        x = 10
         y = 5
         cost = 10
 
@@ -1242,8 +1226,8 @@ focus = {
     focus = {
         ai_will_do = { factor = 60 }
         id = ROM_industrial_autarky
-        icon = GFX_SP36_goal_e406d44a4925f5_shine
-        x = -16
+        icon = GFX_SP36_goal_e406d44a4925f5
+        x = 12
         y = 4
         cost = 10
 
@@ -1265,7 +1249,7 @@ focus = {
         ai_will_do = { factor = 60 }
         id = ROM_national_education
         icon = GFX_SP36_goal_9023ebce0ffdb2
-        x = -14
+        x = 16
         y = 4
         cost = 10
 
@@ -1282,15 +1266,13 @@ focus = {
     focus = {
         ai_will_do = { factor = 60 }
         id = ROM_security_state
-        icon = GFX_SP36_goal_775181c056ae8c_shine
-        x = -16
+        icon = GFX_SP36_goal_775181c056ae8c
+        x = 14
         y = 5
         cost = 10
 
-        prerequisite = {
-            focus = ROM_industrial_autarky
-            focus = ROM_national_education
-        }
+        prerequisite = { focus = ROM_industrial_autarky }
+        prerequisite = { focus = ROM_national_education }
 
         completion_reward = {
             add_ideas = ROM_security_state_spirit
@@ -1302,14 +1284,12 @@ focus = {
         ai_will_do = { factor = 60 }
         id = ROM_opposition_crisis
         icon = GFX_SP36_goal_987788b411c93b
-        x = -18
+        x = 11
         y = 6
         cost = 10
 
-        prerequisite = {
-            focus = ROM_rural_communes
-            focus = ROM_security_state
-        }
+        prerequisite = { focus = ROM_rural_communes }
+        prerequisite = { focus = ROM_security_state }
 
         completion_reward = {
             add_stability = -0.07
@@ -1321,8 +1301,8 @@ focus = {
     focus = {
         ai_will_do = { factor = 60 }
         id = ROM_foreign_isolation
-        icon = GFX_SP36_goal_57aa7874940809_shine
-        x = -14
+        icon = GFX_SP36_goal_57aa7874940809
+        x = 16
         y = 6
         cost = 10
 
@@ -1339,15 +1319,13 @@ focus = {
     focus = {
         ai_will_do = { factor = 60 }
         id = ROM_legionary_split
-        icon = GFX_SP36_goal_d7f64600014a50_shine
-        x = -18
+        icon = GFX_SP36_goal_d7f64600014a50
+        x = 12
         y = 7
         cost = 10
 
-        prerequisite = {
-            focus = ROM_opposition_crisis
-            focus = ROM_foreign_isolation
-        }
+        prerequisite = { focus = ROM_opposition_crisis }
+        prerequisite = { focus = ROM_foreign_isolation }
 
         completion_reward = {
             add_stability = -0.05
@@ -1359,8 +1337,8 @@ focus = {
     focus = {
         ai_will_do = { factor = 60 }
         id = ROM_authoritarian_consolidation
-        icon = GFX_SP36_goal_66b6661e3d4456_shine
-        x = -16
+        icon = GFX_SP36_goal_66b6661e3d4456
+        x = 12
         y = 8
         cost = 10
 

@@ -1,0 +1,6 @@
+ideas = { country = {
+ SP57_rhine_cantons = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.05 political_power_gain = 0.08 } }
+ SP57_rhine_trade = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.05 production_speed_buildings_factor = 0.05 } }
+ SP57_rhine_armed_neutrality = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.05 army_defence_factor = 0.05 } }
+ SP57_rhine_permanent_neutrality = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.05 supply_consumption_factor = -0.05 } }
+} }

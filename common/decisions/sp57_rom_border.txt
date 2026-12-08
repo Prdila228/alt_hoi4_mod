@@ -1,0 +1,50 @@
+SP57_ROM_border_conflicts = {
+ SP57_ROM_border_80 = {
+ icon = generic_political_discourse cost = 50 fire_only_once = no days_re_enable = 60
+ visible = { has_global_flag = SP40_second_russian_civil_war SOV = { has_civil_war = yes } 80 = { NOT = { is_owned_by = ROM } } }
+ available = { has_global_flag = SP40_second_russian_civil_war SOV = { has_civil_war = yes } has_war = no NOT = { has_border_war_between = { attacker = 79 defender = 80 } has_border_war_between = { attacker = 79 defender = 78 } has_border_war_between = { attacker = 971 defender = 766 } } 79 = { is_owned_by = ROM is_controlled_by = ROM } 80 = { NOT = { is_owned_by = ROM } owner = { controls_state = 80 OR = { tag = SOV has_country_flag = SP40_white_russia tag = UKR tag = MOL } NOT = { has_war_with = ROM } NOT = { is_in_faction_with = ROM } NOT = { has_truce_with = ROM } is_subject = no } } NOT = { has_country_flag = SP57_ROM_border_cooldown } }
+ ai_will_do = { factor = 20 modifier = { factor = 0 80 = { owner = { strength_ratio = { tag = ROM ratio > 1.75 } } } } modifier = { factor = 3 80 = { owner = { strength_ratio = { tag = ROM ratio < 0.8 } } } } }
+ complete_effect = {
+  set_country_flag = { flag = SP57_ROM_border_cooldown days = 30 }
+  every_country = { limit = { has_country_flag = SP57_ROM_border_defender_80 } clr_country_flag = SP57_ROM_border_defender_80 }
+  80 = { owner = { set_country_flag = SP57_ROM_border_defender_80 } }
+  start_border_war = {
+   change_state_after_war = no minimum_duration_in_days = 14 combat_width = 80
+   attacker = { state = 79 num_provinces = 1 on_win = sp57_rom.11 on_lose = sp57_rom.12 on_cancel = sp57_rom.13 }
+   defender = { state = 80 num_provinces = 1 on_win = sp57_rom.14 on_lose = sp57_rom.15 on_cancel = sp57_rom.16 }
+  }
+ }
+ }
+ SP57_ROM_border_78 = {
+ icon = generic_political_discourse cost = 50 fire_only_once = no days_re_enable = 60
+ visible = { has_global_flag = SP40_second_russian_civil_war SOV = { has_civil_war = yes } 78 = { NOT = { is_owned_by = ROM } } }
+ available = { has_global_flag = SP40_second_russian_civil_war SOV = { has_civil_war = yes } has_war = no NOT = { has_border_war_between = { attacker = 79 defender = 80 } has_border_war_between = { attacker = 79 defender = 78 } has_border_war_between = { attacker = 971 defender = 766 } } 79 = { is_owned_by = ROM is_controlled_by = ROM } 78 = { NOT = { is_owned_by = ROM } owner = { controls_state = 78 OR = { tag = SOV has_country_flag = SP40_white_russia tag = UKR tag = MOL } NOT = { has_war_with = ROM } NOT = { is_in_faction_with = ROM } NOT = { has_truce_with = ROM } is_subject = no } } NOT = { has_country_flag = SP57_ROM_border_cooldown } }
+ ai_will_do = { factor = 20 modifier = { factor = 0 78 = { owner = { strength_ratio = { tag = ROM ratio > 1.75 } } } } modifier = { factor = 3 78 = { owner = { strength_ratio = { tag = ROM ratio < 0.8 } } } } }
+ complete_effect = {
+  set_country_flag = { flag = SP57_ROM_border_cooldown days = 30 }
+  every_country = { limit = { has_country_flag = SP57_ROM_border_defender_78 } clr_country_flag = SP57_ROM_border_defender_78 }
+  78 = { owner = { set_country_flag = SP57_ROM_border_defender_78 } }
+  start_border_war = {
+   change_state_after_war = no minimum_duration_in_days = 14 combat_width = 80
+   attacker = { state = 79 num_provinces = 1 on_win = sp57_rom.21 on_lose = sp57_rom.22 on_cancel = sp57_rom.23 }
+   defender = { state = 78 num_provinces = 1 on_win = sp57_rom.24 on_lose = sp57_rom.25 on_cancel = sp57_rom.26 }
+  }
+ }
+ }
+ SP57_ROM_border_766 = {
+ icon = generic_political_discourse cost = 50 fire_only_once = no days_re_enable = 60
+ visible = { has_global_flag = SP40_second_russian_civil_war SOV = { has_civil_war = yes } 766 = { NOT = { is_owned_by = ROM } } }
+ available = { has_global_flag = SP40_second_russian_civil_war SOV = { has_civil_war = yes } has_war = no NOT = { has_border_war_between = { attacker = 79 defender = 80 } has_border_war_between = { attacker = 79 defender = 78 } has_border_war_between = { attacker = 971 defender = 766 } } 971 = { is_owned_by = ROM is_controlled_by = ROM } 766 = { NOT = { is_owned_by = ROM } owner = { controls_state = 766 OR = { tag = SOV has_country_flag = SP40_white_russia tag = UKR tag = MOL } NOT = { has_war_with = ROM } NOT = { is_in_faction_with = ROM } NOT = { has_truce_with = ROM } is_subject = no } } NOT = { has_country_flag = SP57_ROM_border_cooldown } }
+ ai_will_do = { factor = 20 modifier = { factor = 0 766 = { owner = { strength_ratio = { tag = ROM ratio > 1.75 } } } } modifier = { factor = 3 766 = { owner = { strength_ratio = { tag = ROM ratio < 0.8 } } } } }
+ complete_effect = {
+  set_country_flag = { flag = SP57_ROM_border_cooldown days = 30 }
+  every_country = { limit = { has_country_flag = SP57_ROM_border_defender_766 } clr_country_flag = SP57_ROM_border_defender_766 }
+  766 = { owner = { set_country_flag = SP57_ROM_border_defender_766 } }
+  start_border_war = {
+   change_state_after_war = no minimum_duration_in_days = 14 combat_width = 80
+   attacker = { state = 971 num_provinces = 1 on_win = sp57_rom.31 on_lose = sp57_rom.32 on_cancel = sp57_rom.33 }
+   defender = { state = 766 num_provinces = 1 on_win = sp57_rom.34 on_lose = sp57_rom.35 on_cancel = sp57_rom.36 }
+  }
+ }
+ }
+}

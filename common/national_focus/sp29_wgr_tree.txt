@@ -3,7 +3,7 @@ focus_tree = {
  country = { factor = 0 modifier = { add = 1000000 original_tag = WGR } }
  default = no
  reset_on_civilwar = no
- continuous_focus_position = { x = 0 y = 2600 }
+ continuous_focus_position = { x = 0 y = 3350 }
  focus = {
  id = SP29_WGR_congress icon = GFX_SP55_goal_651d3e9b2975c4
  x = 12
@@ -131,10 +131,10 @@ focus_tree = {
  focus = {
  id = SP29_WGR_federation icon = GFX_SP55_goal_0b59698814ddc4
  x = 18
- y = 7
+ y = 8
  cost = 5
  ai_will_do = { factor = 120 }
- prerequisite = { focus = SP29_WGR_offer focus = SP29_WGR_confront }
+ prerequisite = { focus = SP29_WGR_offer focus = SP29_WGR_confront focus = SP57_WGR_defensive_victory }
  available = { has_global_flag = SP29_rhine_saved owns_state = 64 NOT = { country_exists = GER } }
  cancel_if_invalid = yes
  completion_reward = { set_cosmetic_tag = SP29_RHINE_UNION add_stability = 0.08 if = { limit = { owns_state = 5 } add_state_core = 5 } if = { limit = { owns_state = 58 } add_state_core = 58 } if = { limit = { owns_state = 61 } add_state_core = 61 } if = { limit = { owns_state = 62 } add_state_core = 62 } if = { limit = { owns_state = 63 } add_state_core = 63 } if = { limit = { owns_state = 64 } add_state_core = 64 } if = { limit = { owns_state = 65 } add_state_core = 65 } if = { limit = { owns_state = 66 } add_state_core = 66 } if = { limit = { owns_state = 67 } add_state_core = 67 } if = { limit = { owns_state = 68 } add_state_core = 68 } if = { limit = { owns_state = 85 } add_state_core = 85 } if = { limit = { owns_state = 86 } add_state_core = 86 } if = { limit = { owns_state = 188 } add_state_core = 188 } if = { limit = { owns_state = 762 } add_state_core = 762 } if = { limit = { owns_state = 763 } add_state_core = 763 } if = { limit = { owns_state = 807 } add_state_core = 807 } if = { limit = { owns_state = 909 } add_state_core = 909 } }
@@ -257,7 +257,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_new_chapter
   icon = GFX_SP55_goal_613d07aba0d29f
-  x = 18
+  x = 34
   y = 9
   cost = 5
   prerequisite = { focus = SP29_WGR_federation }
@@ -269,7 +269,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_economy
   icon = GFX_SP55_goal_a9ecb8c3b16fe9
-  x = 4
+  x = 20
   y = 10
   cost = 5
   prerequisite = { focus = SP49_WGR_new_chapter }
@@ -281,7 +281,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_ruhr
   icon = GFX_SP55_goal_4a0b97e8243f3c
-  x = 2
+  x = 18
   y = 11
   cost = 5
   prerequisite = { focus = SP49_WGR_economy }
@@ -293,7 +293,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_east
   icon = GFX_SP55_goal_10d5a91fa07ee7
-  x = 6
+  x = 22
   y = 11
   cost = 5
   prerequisite = { focus = SP49_WGR_economy }
@@ -305,7 +305,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_rail
   icon = GFX_SP55_goal_d0ea2fa7a83909
-  x = 4
+  x = 20
   y = 12
   cost = 5
   prerequisite = { focus = SP49_WGR_ruhr } prerequisite = { focus = SP49_WGR_east }
@@ -317,7 +317,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_research
   icon = GFX_SP55_goal_bd20be16692908
-  x = 4
+  x = 20
   y = 13
   cost = 5
   prerequisite = { focus = SP49_WGR_rail }
@@ -329,7 +329,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_industry
   icon = GFX_SP55_goal_6a44b7730cddba
-  x = 4
+  x = 20
   y = 14
   cost = 5
   prerequisite = { focus = SP49_WGR_research }
@@ -341,7 +341,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_army
   icon = GFX_SP55_goal_7bd16b54b2b309
-  x = 12
+  x = 28
   y = 10
   cost = 5
   prerequisite = { focus = SP49_WGR_new_chapter }
@@ -353,7 +353,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_infantry
   icon = GFX_SP55_goal_e363e9397c7cc5
-  x = 10
+  x = 26
   y = 11
   cost = 5
   prerequisite = { focus = SP49_WGR_army }
@@ -365,7 +365,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_mobile
   icon = GFX_SP55_goal_05d0a6743aa171
-  x = 14
+  x = 30
   y = 11
   cost = 5
   prerequisite = { focus = SP49_WGR_army }
@@ -377,7 +377,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_staff
   icon = GFX_SP55_goal_52f21302f3c19e
-  x = 12
+  x = 28
   y = 12
   cost = 5
   prerequisite = { focus = SP49_WGR_infantry } prerequisite = { focus = SP49_WGR_mobile }
@@ -389,7 +389,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_air
   icon = GFX_SP55_goal_f121201d6bca65
-  x = 10
+  x = 26
   y = 13
   cost = 5
   prerequisite = { focus = SP49_WGR_staff }
@@ -401,7 +401,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_reserves
   icon = GFX_SP55_goal_58279a75e8c7d9
-  x = 14
+  x = 30
   y = 13
   cost = 5
   prerequisite = { focus = SP49_WGR_staff }
@@ -413,7 +413,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_defence
   icon = GFX_SP55_goal_8f2925f3268383
-  x = 12
+  x = 28
   y = 14
   cost = 5
   prerequisite = { focus = SP49_WGR_air } prerequisite = { focus = SP49_WGR_reserves }
@@ -425,7 +425,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_constitution
   icon = GFX_SP55_goal_5591c48eef9d8c
-  x = 20
+  x = 36
   y = 10
   cost = 5
   prerequisite = { focus = SP49_WGR_new_chapter }
@@ -437,7 +437,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_democracy
   icon = GFX_SP55_goal_d745fdfa7f56b1
-  x = 18
+  x = 34
   y = 11
   cost = 5
   prerequisite = { focus = SP49_WGR_constitution }
@@ -449,7 +449,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_executive
   icon = GFX_SP55_goal_c16092626692f3
-  x = 22
+  x = 38
   y = 11
   cost = 5
   prerequisite = { focus = SP49_WGR_constitution }
@@ -461,7 +461,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_rights
   icon = GFX_SP55_goal_f820fb0d15fba7
-  x = 20
+  x = 36
   y = 12
   cost = 5
   prerequisite = { focus = SP49_WGR_democracy focus = SP49_WGR_executive }
@@ -473,7 +473,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_reconcile
   icon = GFX_SP55_goal_9bda125f0b9340
-  x = 20
+  x = 36
   y = 13
   cost = 5
   prerequisite = { focus = SP49_WGR_rights }
@@ -485,7 +485,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_europe
   icon = GFX_SP55_goal_7625640109dd62
-  x = 30
+  x = 46
   y = 10
   cost = 5
   prerequisite = { focus = SP49_WGR_new_chapter }
@@ -497,19 +497,19 @@ focus_tree = {
  focus = {
   id = SP49_WGR_benelux
   icon = GFX_SP55_goal_18c09c86a179a8
-  x = 28
+  x = 44
   y = 11
   cost = 5
   prerequisite = { focus = SP49_WGR_europe }
   
   available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation is_faction_leader = yes }
   ai_will_do = { factor = 60 }
-  completion_reward = { if = { limit = { country_exists = NED NED = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } NED = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = BEL BEL = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } BEL = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = LUX LUX = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } LUX = { country_event = { id = sp49.10 } } } }
+  completion_reward = { if = { limit = { country_exists = HOL HOL = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } HOL = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = BEL BEL = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } BEL = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = LUX LUX = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } LUX = { country_event = { id = sp49.10 } } } }
  }
  focus = {
   id = SP49_WGR_nordic
   icon = GFX_SP55_goal_0c2fbb03f1c476
-  x = 32
+  x = 48
   y = 11
   cost = 5
   prerequisite = { focus = SP49_WGR_europe }
@@ -521,7 +521,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_alpine
   icon = GFX_SP55_goal_0eb89addf09334
-  x = 28
+  x = 44
   y = 12
   cost = 5
   prerequisite = { focus = SP49_WGR_europe }
@@ -533,7 +533,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_east_europe
   icon = GFX_SP55_goal_72d1a30d48dd18
-  x = 32
+  x = 48
   y = 12
   cost = 5
   prerequisite = { focus = SP49_WGR_europe }
@@ -545,7 +545,7 @@ focus_tree = {
  focus = {
   id = SP49_WGR_assembly
   icon = GFX_SP55_goal_300a3b01c63525
-  x = 30
+  x = 46
   y = 13
   cost = 5
   prerequisite = { focus = SP49_WGR_benelux } prerequisite = { focus = SP49_WGR_nordic } prerequisite = { focus = SP49_WGR_alpine } prerequisite = { focus = SP49_WGR_east_europe }
@@ -557,8 +557,8 @@ focus_tree = {
  focus = {
   id = SP49_WGR_security
   icon = GFX_SP55_goal_7259cb6123a67c
-  x = 30
-  y = 14
+  x = 46
+  y = 15
   cost = 5
   prerequisite = { focus = SP49_WGR_assembly } prerequisite = { focus = SP49_WGR_defence }
   
@@ -569,8 +569,8 @@ focus_tree = {
  focus = {
   id = SP49_WGR_union
   icon = GFX_SP55_goal_51a50872b8e05c
-  x = 30
-  y = 15
+  x = 46
+  y = 16
   cost = 5
   prerequisite = { focus = SP49_WGR_security } prerequisite = { focus = SP49_WGR_industry } prerequisite = { focus = SP49_WGR_reconcile }
   
@@ -578,4 +578,242 @@ focus_tree = {
   ai_will_do = { factor = 60 }
   completion_reward = { add_stability = 0.08 add_political_power = 100 }
  }
+
+ focus = {
+ id = SP57_WGR_independent_future
+ icon = GFX_SP55_goal_b6654eea4215c8
+ x = 6 y = 7 cost = 5
+ prerequisite = { focus = SP29_WGR_neutral }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 60 }
+ 
+ completion_reward = { add_political_power = 75 add_stability = 0.03 }
+ }
+ focus = {
+ id = SP57_WGR_cantonal_constitution
+ icon = GFX_SP55_goal_a0b862bd55d95a
+ x = 2 y = 8 cost = 5
+ prerequisite = { focus = SP57_WGR_independent_future }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 60 }
+ 
+ completion_reward = { add_ideas = SP57_rhine_cantons }
+ }
+ focus = {
+ id = SP57_WGR_federal_chamber
+ icon = GFX_SP55_goal_da10eb6cdaa882
+ x = 0 y = 9 cost = 5
+ prerequisite = { focus = SP57_WGR_cantonal_constitution }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 60 }
+ 
+ completion_reward = { add_political_power = 100 }
+ }
+ focus = {
+ id = SP57_WGR_common_citizenship
+ icon = GFX_SP55_goal_651d3e9b2975c4
+ x = 4 y = 9 cost = 5
+ prerequisite = { focus = SP57_WGR_cantonal_constitution }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 60 }
+ 
+ completion_reward = { add_stability = 0.05 }
+ }
+ focus = {
+ id = SP57_WGR_permanent_settlement
+ icon = GFX_SP55_goal_a0b862bd55d95a
+ x = 2 y = 10 cost = 5
+ prerequisite = { focus = SP57_WGR_federal_chamber }
+ prerequisite = { focus = SP57_WGR_common_citizenship }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 60 }
+ 
+ completion_reward = { add_stability = 0.03 add_political_power = 75 }
+ }
+ focus = {
+ id = SP57_WGR_rhenish_economy
+ icon = GFX_SP55_goal_a88f576177a682
+ x = 8 y = 8 cost = 5
+ prerequisite = { focus = SP57_WGR_independent_future }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 20 }
+ 
+ completion_reward = { add_ideas = SP57_rhine_trade }
+ }
+ focus = {
+ id = SP57_WGR_ruhr_investment
+ icon = GFX_SP55_goal_4a0b97e8243f3c
+ x = 6 y = 9 cost = 5
+ prerequisite = { focus = SP57_WGR_rhenish_economy }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 20 }
+ 
+ completion_reward = { add_offsite_building = { type = industrial_complex level = 3 } }
+ }
+ focus = {
+ id = SP57_WGR_federal_science
+ icon = GFX_SP55_goal_bd20be16692908
+ x = 10 y = 9 cost = 5
+ prerequisite = { focus = SP57_WGR_rhenish_economy }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 20 }
+ 
+ completion_reward = { add_research_slot = 1 }
+ }
+ focus = {
+ id = SP57_WGR_trade_network
+ icon = GFX_SP55_goal_d0ea2fa7a83909
+ x = 8 y = 10 cost = 5
+ prerequisite = { focus = SP57_WGR_ruhr_investment }
+ prerequisite = { focus = SP57_WGR_federal_science }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 20 }
+ 
+ completion_reward = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 60 } add_ideas = SP49_federal_logistics }
+ }
+ focus = {
+ id = SP57_WGR_armed_neutrality
+ icon = GFX_SP55_goal_0c83bd6e1a9ced
+ x = 14 y = 8 cost = 5
+ prerequisite = { focus = SP57_WGR_independent_future }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 8 }
+ 
+ completion_reward = { add_ideas = SP57_rhine_armed_neutrality army_experience = 25 }
+ }
+ focus = {
+ id = SP57_WGR_fortress_rhine
+ icon = GFX_SP55_goal_0ee47433eb05d6
+ x = 14 y = 9 cost = 5
+ prerequisite = { focus = SP57_WGR_armed_neutrality }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 8 }
+ 
+ completion_reward = { add_offsite_building = { type = arms_factory level = 2 } add_ideas = SP25_rhine_forts }
+ }
+ focus = {
+ id = SP57_WGR_neutral_reserves
+ icon = GFX_SP55_goal_e363e9397c7cc5
+ x = 16 y = 9 cost = 5
+ prerequisite = { focus = SP57_WGR_armed_neutrality }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 8 }
+ 
+ completion_reward = { add_manpower = 35000 add_equipment_to_stockpile = { type = infantry_equipment amount = 2500 producer = WGR } }
+ }
+ focus = {
+ id = SP57_WGR_neutral_air
+ icon = GFX_SP55_goal_f121201d6bca65
+ x = 14 y = 10 cost = 5
+ prerequisite = { focus = SP57_WGR_fortress_rhine }
+ prerequisite = { focus = SP57_WGR_neutral_reserves }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 8 }
+ 
+ completion_reward = { air_experience = 50 add_offsite_building = { type = arms_factory level = 1 } }
+ }
+ focus = {
+ id = SP57_WGR_neutral_legacy
+ icon = GFX_SP55_goal_0c83bd6e1a9ced
+ x = 8 y = 11 cost = 5
+ prerequisite = { focus = SP57_WGR_permanent_settlement }
+ prerequisite = { focus = SP57_WGR_trade_network }
+ prerequisite = { focus = SP57_WGR_neutral_air }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 60 }
+ 
+ completion_reward = { add_ideas = SP57_rhine_permanent_neutrality add_stability = 0.05 }
+ }
+ focus = {
+ id = SP57_WGR_defensive_victory
+ icon = GFX_goal_generic_major_war
+ x = 16 y = 7 cost = 5
+ prerequisite = { focus = SP29_WGR_neutral }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral NOT = { country_exists = GER } owns_state = 64 }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 60 }
+ 
+ completion_reward = { add_political_power = 100 add_war_support = 0.05 }
+ }
+ focus = {
+ id = SP57_WGR_enforce_europe
+ icon = GFX_goal_generic_major_war
+ x = 46 y = 17 cost = 5
+ prerequisite = { focus = SP49_WGR_security }
+ available = { has_completed_focus = SP29_WGR_federation NOT = { country_exists = GER } is_faction_leader = yes }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 30 modifier = { factor = 0 has_war = yes } }
+ 
+ completion_reward = { add_war_support = 0.05 add_political_power = 75 }
+ }
+ focus = {
+ id = SP57_WGR_western_frontier
+ icon = GFX_goal_generic_major_war
+ x = 40 y = 18 cost = 5
+ prerequisite = { focus = SP57_WGR_enforce_europe }
+ available = { has_completed_focus = SP29_WGR_federation NOT = { country_exists = GER } is_faction_leader = yes OR = { AND = { country_exists = HOL NOT = { has_war_with = HOL } NOT = { is_in_faction_with = HOL } NOT = { has_truce_with = HOL } HOL = { is_subject = no } } AND = { country_exists = BEL NOT = { has_war_with = BEL } NOT = { is_in_faction_with = BEL } NOT = { has_truce_with = BEL } BEL = { is_subject = no } } AND = { country_exists = LUX NOT = { has_war_with = LUX } NOT = { is_in_faction_with = LUX } NOT = { has_truce_with = LUX } LUX = { is_subject = no } } } }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 30 }
+ 
+ completion_reward = { add_political_power = 25 if = { limit = { country_exists = HOL NOT = { has_war_with = HOL } NOT = { is_in_faction_with = HOL } NOT = { has_truce_with = HOL } HOL = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = HOL ratio > 1.3 } HOL = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = HOL } } if = { limit = { country_exists = BEL NOT = { has_war_with = BEL } NOT = { is_in_faction_with = BEL } NOT = { has_truce_with = BEL } BEL = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = BEL ratio > 1.3 } BEL = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = BEL } } if = { limit = { country_exists = LUX NOT = { has_war_with = LUX } NOT = { is_in_faction_with = LUX } NOT = { has_truce_with = LUX } LUX = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = LUX ratio > 1.3 } LUX = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = LUX } } }
+ }
+ focus = {
+ id = SP57_WGR_northern_frontier
+ icon = GFX_goal_generic_major_war
+ x = 44 y = 18 cost = 5
+ prerequisite = { focus = SP57_WGR_enforce_europe }
+ available = { has_completed_focus = SP29_WGR_federation NOT = { country_exists = GER } is_faction_leader = yes OR = { AND = { country_exists = DEN NOT = { has_war_with = DEN } NOT = { is_in_faction_with = DEN } NOT = { has_truce_with = DEN } DEN = { is_subject = no } } AND = { country_exists = NOR NOT = { has_war_with = NOR } NOT = { is_in_faction_with = NOR } NOT = { has_truce_with = NOR } NOR = { is_subject = no } } AND = { country_exists = SWE NOT = { has_war_with = SWE } NOT = { is_in_faction_with = SWE } NOT = { has_truce_with = SWE } SWE = { is_subject = no } } AND = { country_exists = FIN NOT = { has_war_with = FIN } NOT = { is_in_faction_with = FIN } NOT = { has_truce_with = FIN } FIN = { is_subject = no } } } }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 30 }
+ 
+ completion_reward = { add_political_power = 25 if = { limit = { country_exists = DEN NOT = { has_war_with = DEN } NOT = { is_in_faction_with = DEN } NOT = { has_truce_with = DEN } DEN = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = DEN ratio > 1.3 } DEN = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = DEN } } if = { limit = { country_exists = NOR NOT = { has_war_with = NOR } NOT = { is_in_faction_with = NOR } NOT = { has_truce_with = NOR } NOR = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = NOR ratio > 1.3 } NOR = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = NOR } } if = { limit = { country_exists = SWE NOT = { has_war_with = SWE } NOT = { is_in_faction_with = SWE } NOT = { has_truce_with = SWE } SWE = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = SWE ratio > 1.3 } SWE = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = SWE } } if = { limit = { country_exists = FIN NOT = { has_war_with = FIN } NOT = { is_in_faction_with = FIN } NOT = { has_truce_with = FIN } FIN = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = FIN ratio > 1.3 } FIN = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = FIN } } }
+ }
+ focus = {
+ id = SP57_WGR_alpine_frontier
+ icon = GFX_goal_generic_major_war
+ x = 48 y = 18 cost = 5
+ prerequisite = { focus = SP57_WGR_enforce_europe }
+ available = { has_completed_focus = SP29_WGR_federation NOT = { country_exists = GER } is_faction_leader = yes OR = { AND = { country_exists = AUS NOT = { has_war_with = AUS } NOT = { is_in_faction_with = AUS } NOT = { has_truce_with = AUS } AUS = { is_subject = no } } AND = { country_exists = SWI NOT = { has_war_with = SWI } NOT = { is_in_faction_with = SWI } NOT = { has_truce_with = SWI } SWI = { is_subject = no } } AND = { country_exists = CZE NOT = { has_war_with = CZE } NOT = { is_in_faction_with = CZE } NOT = { has_truce_with = CZE } CZE = { is_subject = no } } AND = { country_exists = HUN NOT = { has_war_with = HUN } NOT = { is_in_faction_with = HUN } NOT = { has_truce_with = HUN } HUN = { is_subject = no } } } }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 30 }
+ 
+ completion_reward = { add_political_power = 25 if = { limit = { country_exists = AUS NOT = { has_war_with = AUS } NOT = { is_in_faction_with = AUS } NOT = { has_truce_with = AUS } AUS = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = AUS ratio > 1.3 } AUS = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = AUS } } if = { limit = { country_exists = SWI NOT = { has_war_with = SWI } NOT = { is_in_faction_with = SWI } NOT = { has_truce_with = SWI } SWI = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = SWI ratio > 1.3 } SWI = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = SWI } } if = { limit = { country_exists = CZE NOT = { has_war_with = CZE } NOT = { is_in_faction_with = CZE } NOT = { has_truce_with = CZE } CZE = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = CZE ratio > 1.3 } CZE = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = CZE } } if = { limit = { country_exists = HUN NOT = { has_war_with = HUN } NOT = { is_in_faction_with = HUN } NOT = { has_truce_with = HUN } HUN = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = HUN ratio > 1.3 } HUN = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = HUN } } }
+ }
+ focus = {
+ id = SP57_WGR_eastern_frontier
+ icon = GFX_goal_generic_major_war
+ x = 52 y = 18 cost = 5
+ prerequisite = { focus = SP57_WGR_enforce_europe }
+ available = { has_completed_focus = SP29_WGR_federation NOT = { country_exists = GER } is_faction_leader = yes OR = { AND = { country_exists = POL NOT = { has_war_with = POL } NOT = { is_in_faction_with = POL } NOT = { has_truce_with = POL } POL = { is_subject = no } } AND = { country_exists = UKR NOT = { has_war_with = UKR } NOT = { is_in_faction_with = UKR } NOT = { has_truce_with = UKR } UKR = { is_subject = no } } AND = { country_exists = BLR NOT = { has_war_with = BLR } NOT = { is_in_faction_with = BLR } NOT = { has_truce_with = BLR } BLR = { is_subject = no } } AND = { country_exists = ROM NOT = { has_war_with = ROM } NOT = { is_in_faction_with = ROM } NOT = { has_truce_with = ROM } ROM = { is_subject = no } } } }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 30 }
+ 
+ completion_reward = { add_political_power = 25 if = { limit = { country_exists = POL NOT = { has_war_with = POL } NOT = { is_in_faction_with = POL } NOT = { has_truce_with = POL } POL = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = POL ratio > 1.3 } POL = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = POL } } if = { limit = { country_exists = UKR NOT = { has_war_with = UKR } NOT = { is_in_faction_with = UKR } NOT = { has_truce_with = UKR } UKR = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = UKR ratio > 1.3 } UKR = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = UKR } } if = { limit = { country_exists = BLR NOT = { has_war_with = BLR } NOT = { is_in_faction_with = BLR } NOT = { has_truce_with = BLR } BLR = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = BLR ratio > 1.3 } BLR = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = BLR } } if = { limit = { country_exists = ROM NOT = { has_war_with = ROM } NOT = { is_in_faction_with = ROM } NOT = { has_truce_with = ROM } ROM = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = ROM ratio > 1.3 } ROM = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = ROM } } }
+ }
+ focus = {
+ id = SP57_WGR_great_powers
+ icon = GFX_goal_generic_major_war
+ x = 56 y = 18 cost = 5
+ prerequisite = { focus = SP57_WGR_enforce_europe }
+ available = { has_completed_focus = SP29_WGR_federation NOT = { country_exists = GER } is_faction_leader = yes OR = { AND = { country_exists = FRA NOT = { has_war_with = FRA } NOT = { is_in_faction_with = FRA } NOT = { has_truce_with = FRA } FRA = { is_subject = no } } AND = { country_exists = ITA NOT = { has_war_with = ITA } NOT = { is_in_faction_with = ITA } NOT = { has_truce_with = ITA } ITA = { is_subject = no } } AND = { country_exists = ENG NOT = { has_war_with = ENG } NOT = { is_in_faction_with = ENG } NOT = { has_truce_with = ENG } ENG = { is_subject = no } } AND = { country_exists = SPR NOT = { has_war_with = SPR } NOT = { is_in_faction_with = SPR } NOT = { has_truce_with = SPR } SPR = { is_subject = no } } AND = { country_exists = POR NOT = { has_war_with = POR } NOT = { is_in_faction_with = POR } NOT = { has_truce_with = POR } POR = { is_subject = no } } } }
+ cancel_if_invalid = yes
+ ai_will_do = { factor = 30 }
+ 
+ completion_reward = { add_political_power = 25 if = { limit = { country_exists = FRA NOT = { has_war_with = FRA } NOT = { is_in_faction_with = FRA } NOT = { has_truce_with = FRA } FRA = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = FRA ratio > 1.3 } FRA = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = FRA } } if = { limit = { country_exists = ITA NOT = { has_war_with = ITA } NOT = { is_in_faction_with = ITA } NOT = { has_truce_with = ITA } ITA = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = ITA ratio > 1.3 } ITA = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = ITA } } if = { limit = { country_exists = ENG NOT = { has_war_with = ENG } NOT = { is_in_faction_with = ENG } NOT = { has_truce_with = ENG } ENG = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = ENG ratio > 1.3 } ENG = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = ENG } } if = { limit = { country_exists = SPR NOT = { has_war_with = SPR } NOT = { is_in_faction_with = SPR } NOT = { has_truce_with = SPR } SPR = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = SPR ratio > 1.3 } SPR = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = SPR } } if = { limit = { country_exists = POR NOT = { has_war_with = POR } NOT = { is_in_faction_with = POR } NOT = { has_truce_with = POR } POR = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = POR ratio > 1.3 } POR = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = POR } } }
+ }
+
 }

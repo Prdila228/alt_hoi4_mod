@@ -306,7 +306,7 @@ focus_tree = {
     }
 
     focus = {
-        id = SP25_rus_republic icon = GFX_focus_research x = 26 y = 6 cost = 5  prerequisite = { focus = SP25_rus_constitution }  ai_will_do = { factor = 30 } completion_reward = { add_ideas = SP25_russian_professional add_war_support = 0.03 }
+        id = SP25_rus_republic icon = GFX_focus_research x = 26 y = 6 cost = 5  prerequisite = { focus = SP25_rus_constitution }  ai_will_do = { factor = 30 } completion_reward = { custom_effect_tooltip = SP57_SOV_claims_tt  add_ideas = SP25_russian_professional add_war_support = 0.03 }
     }
 
     focus = {
@@ -322,7 +322,7 @@ focus_tree = {
     }
 
     focus = {
-        id = SP25_rus_strong_state icon = GFX_goal_generic_political_pressure x = 30 y = 6 cost = 5  prerequisite = { focus = SP25_rus_mobilisation }  ai_will_do = { factor = 30 } completion_reward = { add_ideas = SP25_russian_reconstruction add_stability = 0.03 }
+        id = SP25_rus_strong_state icon = GFX_goal_generic_political_pressure x = 30 y = 6 cost = 5  prerequisite = { focus = SP25_rus_mobilisation }  ai_will_do = { factor = 30 } completion_reward = { custom_effect_tooltip = SP57_SOV_claims_tt  add_ideas = SP25_russian_reconstruction add_stability = 0.03 }
     }
 
     focus = {
@@ -354,7 +354,7 @@ focus_tree = {
     }
 
     focus = {
-        id = SP25_rus_revolution_secure icon = GFX_SP36_goal_4606cae690e527 x = 38 y = 10 cost = 5  prerequisite = { focus = SP25_rus_red_army }  ai_will_do = { factor = 30 } completion_reward = { add_stability = 0.03 add_war_support = 0.05 }
+        id = SP25_rus_revolution_secure icon = GFX_SP36_goal_4606cae690e527 x = 38 y = 10 cost = 5  prerequisite = { focus = SP25_rus_red_army }  ai_will_do = { factor = 30 } completion_reward = { custom_effect_tooltip = SP57_SOV_claims_tt  add_stability = 0.03 add_war_support = 0.05 }
     }
 
     focus = {
@@ -505,7 +505,7 @@ focus_tree = {
   available = { has_government = neutrality has_completed_focus = GM_russian_monarchy }
   cancel_if_invalid = yes
   ai_will_do = { factor = 108 }
-  completion_reward = { add_political_power = 75 country_event = { id = sp39.12 } }
+  completion_reward = { custom_effect_tooltip = SP57_SOV_claims_tt  add_political_power = 75 country_event = { id = sp39.12 } }
  }
 
 
