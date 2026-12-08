@@ -2,3 +2,8 @@ form_austria_hungary_category = {
  allowed = { NOT = { original_tag = AUS } }
  visible = { NOT = { original_tag = AUS } }
 }
+
+germany_formable_category = {
+ allowed = { NOT = { original_tag = WGR } }
+ visible = { NOT = { original_tag = WGR } }
+}

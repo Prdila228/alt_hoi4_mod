@@ -1,7 +1,7 @@
-version="0.55"
+version="0.56"
 tags={
 	"Alternative History"
 	"Gameplay"
 }
-name="The Sixtus Peace: 1936 (v0.55 Heraldry and Portraits)"
+name="The Sixtus Peace: 1936 (v0.56 Romanian Politics)"
 supported_version="1.20.*"

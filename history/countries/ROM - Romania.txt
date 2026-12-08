@@ -1,4 +1,4 @@
-﻿capital = 46
+capital = 46
 
 if = {
 	limit = {
@@ -70,40 +70,19 @@ if = {
 }
 
 #Ideas
-if = {
-	limit = {
-		has_dlc = "Death or Dishonor"
-	}
-	if = {
-		limit = {
-			has_dlc = "To The Bitter End"
-		}
-		add_ideas = {
-			ROM_king_carol_ii_ba
-			ROM_a_flawed_democracy
-		}
-		else = {
-			add_ideas = {
-				ROM_king_carol_ii_hedonist
-			}
-		}
-	}
-	give_guarantee = CZE
-	give_guarantee = GRE
-	give_guarantee = TUR
-	give_guarantee = YUG
+add_ideas = {
+	ROM_king_carol_ii_ba
+	ROM_a_flawed_democracy
+	ROM_agrarian_economy
+    ROM_nd_peasant_opposition
+    ROM_nd_iron_guard_pressure
+    ROM_nd_fragmented_parliament
+    ROM_nd_old_bureaucracy
+	
 }
-if = {
-	limit = {
-		AND = {  
-			NOT = { has_dlc = "Death or Dishonor" }
-			has_dlc = "Battle for the Bosporus"
-		}
-	}
-	give_guarantee = GRE
-	give_guarantee = TUR
-	give_guarantee = YUG
-}
+
+
+
 add_ideas = neutrality_idea
 
 recruit_character = ROM_gheorghe_tatarescu

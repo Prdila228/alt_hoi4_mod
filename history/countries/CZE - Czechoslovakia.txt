@@ -590,7 +590,6 @@ if = {
 		CZE_divided_nation
 	}
 	give_guarantee = YUG
-	give_guarantee = ROM
 }
 
 if = {

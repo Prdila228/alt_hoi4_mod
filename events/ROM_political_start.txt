@@ -1,0 +1,206 @@
+add_namespace = rom_iron_guard
+add_namespace = rom_dem
+
+country_event = {
+    id = rom_iron_guard.1
+    title = rom_iron_guard.1.t
+    desc = rom_iron_guard.1.desc
+    is_triggered_only = yes
+
+    option = {
+        name = rom_iron_guard.1.a
+        add_political_power = 25
+        add_stability = -0.02
+    }
+    option = {
+        name = rom_iron_guard.1.b
+        add_stability = 0.02
+        add_political_power = -20
+    }
+}
+country_event = {
+    id = rom_iron_guard.2
+    title = rom_iron_guard.2.t
+    desc = rom_iron_guard.2.desc
+    is_triggered_only = yes
+
+    option = {
+        name = rom_iron_guard.2.a
+        add_stability = 0.03
+        add_political_power = -20
+    }
+    option = {
+        name = rom_iron_guard.2.b
+        add_political_power = 25
+        add_stability = -0.02
+    }
+}
+
+country_event = {
+    id = rom_iron_guard.3
+    title = rom_iron_guard.3.t
+    desc = rom_iron_guard.3.desc
+    is_triggered_only = yes
+
+    option = {
+        name = rom_iron_guard.3.a
+        add_ideas = ROM_legionary_rule
+        add_war_support = 0.03
+        add_stability = -0.05
+    }
+    option = {
+        name = rom_iron_guard.3.b
+        add_stability = 0.03
+        add_political_power = -50
+    }
+}
+
+country_event = {
+    id = rom_iron_guard.4
+    title = rom_iron_guard.4.t
+    desc = rom_iron_guard.4.desc
+    is_triggered_only = yes
+
+    option = {
+        name = rom_iron_guard.4.a
+        add_stability = -0.04
+        add_political_power = 50
+    }
+    option = {
+        name = rom_iron_guard.4.b
+        add_stability = 0.03
+        add_war_support = -0.03
+    }
+}
+
+country_event = {
+    id = rom_iron_guard.5
+    title = rom_iron_guard.5.t
+    desc = rom_iron_guard.5.desc
+    is_triggered_only = yes
+
+    option = {
+        name = rom_iron_guard.5.a
+        add_political_power = 75
+        add_stability = -0.05
+    }
+    option = {
+        name = rom_iron_guard.5.b
+        add_stability = 0.05
+        add_war_support = -0.05
+    }
+}
+country_event = {
+    id = rom_dem.1
+    title = rom_dem.1.t
+    desc = rom_dem.1.desc
+    is_triggered_only = yes
+
+    option = {
+        name = rom_dem.1.a
+        add_stability = 0.05
+        add_popularity = {
+            ideology = democratic
+            popularity = 0.05
+        }
+        add_political_power = 50
+    }
+
+    option = {
+        name = rom_dem.1.b
+        add_war_support = 0.03
+        add_political_power = 35
+    }
+}
+
+country_event = {
+    id = rom_dem.2
+    title = rom_dem.2.t
+    desc = rom_dem.2.desc
+    is_triggered_only = yes
+
+    option = {
+        name = rom_dem.2.a
+        add_stability = 0.05
+        add_popularity = {
+            ideology = democratic
+            popularity = 0.05
+        }
+    }
+
+    option = {
+        name = rom_dem.2.b
+        add_political_power = 75
+        add_stability = -0.02
+    }
+}
+
+country_event = {
+    id = rom_dem.3
+    title = rom_dem.3.t
+    desc = rom_dem.3.desc
+    is_triggered_only = yes
+
+    option = {
+        name = rom_dem.3.a
+        add_popularity = {
+            ideology = democratic
+            popularity = 0.08
+        }
+        add_stability = 0.05
+    }
+
+    option = {
+        name = rom_dem.3.b
+        add_political_power = 100
+        add_stability = -0.03
+    }
+}
+
+country_event = {
+    id = rom_dem.4
+    title = rom_dem.4.t
+    desc = rom_dem.4.desc
+    is_triggered_only = yes
+
+    option = {
+        name = rom_dem.4.a
+        set_politics = {
+            ruling_party = democratic
+            elections_allowed = yes
+        }
+        add_stability = 0.10
+        add_war_support = 0.05
+    }
+
+    option = {
+        name = rom_dem.4.b
+        add_stability = 0.05
+        add_political_power = 100
+    }
+}
+
+country_event = {
+    id = rom_dem.5
+    title = rom_dem.5.t
+    desc = rom_dem.5.desc
+    is_triggered_only = yes
+
+    option = {
+        name = rom_dem.5.a
+        add_political_power = 75
+        add_stability = 0.05
+        add_tech_bonus = {
+            name = ROM_western_research_bonus
+            bonus = 0.5
+            uses = 1
+            category = industry
+        }
+    }
+
+    option = {
+        name = rom_dem.5.b
+        add_political_power = 100
+        add_war_support = 0.05
+    }
+}
