@@ -1287,8 +1287,8 @@ country_event = { id = sp39.1 title = sp39.1.t desc = sp39.1.d is_triggered_only
 }
 
 country_event = { id = sp39.3 title = sp39.3.t desc = sp39.3.d is_triggered_only = yes
- option = { name = sp39.3.a trigger = { OR = { has_government = neutrality has_government = fascism } country_exists = AUS country_exists = GER NOT = { has_war_with = GER } NOT = { is_in_faction_with = AUS } } ai_chance = { factor = 65 } set_country_flag = SP39_italian_pact GER = { set_country_flag = SP39_italian_pact add_opinion_modifier = { target = ITA modifier = SP26_mutual_recognition } if = { limit = { is_in_faction = no ITA = { is_in_faction = no is_subject = no } } create_faction = SP39_berlin_rome } if = { limit = { is_faction_leader = yes ITA = { is_in_faction = no is_subject = no } } add_to_faction = ITA } country_event = { id = sp39.4 } } }
- option = { name = sp39.3.b ai_chance = { factor = 35 } GER = { country_event = { id = sp39.5 } } }
+ option = { name = sp39.3.a trigger = { OR = { has_government = neutrality has_government = fascism } country_exists = AUS country_exists = GER NOT = { has_war_with = GER } NOT = { is_in_faction_with = AUS } } ai_chance = { factor = 65 modifier = { factor = 4 OR = { AND = { has_government = neutrality GER = { has_government = neutrality } } AND = { has_government = fascism GER = { has_government = fascism } } } } } set_country_flag = SP39_italian_pact GER = { set_country_flag = SP39_italian_pact add_opinion_modifier = { target = ITA modifier = SP26_mutual_recognition } if = { limit = { is_in_faction = no ITA = { is_in_faction = no is_subject = no } } create_faction = SP39_berlin_rome } if = { limit = { is_faction_leader = yes ITA = { is_in_faction = no is_subject = no } } add_to_faction = ITA } country_event = { id = sp39.4 } } }
+ option = { name = sp39.3.b ai_chance = { factor = 35 modifier = { factor = 0.5 OR = { AND = { has_government = neutrality GER = { has_government = neutrality } } AND = { has_government = fascism GER = { has_government = fascism } } } } } GER = { country_event = { id = sp39.5 } } }
 }
 
 country_event = { id = sp39.4 title = sp39.4.t desc = sp39.4.d is_triggered_only = yes

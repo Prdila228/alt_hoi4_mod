@@ -191,3 +191,13 @@ country_event = {
  option = { name = sp29.9.a0 ai_chance = { factor = 45 } GER = { annex_country = { target = RHI transfer_troops = yes } } }
  option = { name = sp29.9.a1 ai_chance = { factor = 55 } add_stability = 0.04 GER = { add_political_power = -10 } }
 }
+
+country_event = {
+ id = sp29.45
+ title = sp29.9.t
+ desc = sp29.9.d
+ is_triggered_only = yes
+ trigger = { original_tag = THU country_exists = GER has_global_flag = SP29_rhine_collapsed }
+ option = { name = sp29.9.a0 ai_chance = { factor = 45 } GER = { annex_country = { target = THU transfer_troops = yes } } }
+ option = { name = sp29.9.a1 ai_chance = { factor = 55 } add_stability = 0.04 GER = { add_political_power = -10 } }
+}
