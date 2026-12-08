@@ -5,7 +5,7 @@ focus_tree = {
  reset_on_civilwar = no
  continuous_focus_position = { x = 0 y = 2600 }
  focus = {
- id = SP29_WGR_congress icon = GFX_SP53_goal_213ec05bcb3820
+ id = SP29_WGR_congress icon = GFX_SP55_goal_651d3e9b2975c4
  x = 12
  y = 0
  cost = 5
@@ -15,7 +15,7 @@ focus_tree = {
  completion_reward = { country_event = { id = sp29.20 } }
  }
  focus = {
- id = SP29_WGR_treasury icon = GFX_SP53_goal_66818529ff3564
+ id = SP29_WGR_treasury icon = GFX_SP55_goal_a88f576177a682
  x = 12
  y = 1
  cost = 5
@@ -26,7 +26,7 @@ focus_tree = {
  completion_reward = { add_political_power = -25 country_event = { id = sp29.21 } }
  }
  focus = {
- id = SP29_WGR_representation icon = GFX_SP53_goal_5c0606837a3ed2
+ id = SP29_WGR_representation icon = GFX_SP55_goal_da10eb6cdaa882
  x = 12
  y = 2
  cost = 7
@@ -37,7 +37,7 @@ focus_tree = {
  completion_reward = { country_event = { id = sp29.22 } }
  }
  focus = {
- id = SP29_WGR_compact icon = GFX_SP53_goal_b9b76f1dbb3bd6
+ id = SP29_WGR_compact icon = GFX_SP55_goal_a0b862bd55d95a
  x = 12
  y = 3
  cost = 8
@@ -48,7 +48,7 @@ focus_tree = {
  completion_reward = { add_political_power = -50 set_global_flag = SP29_rhine_saved remove_ideas = SP29_fragile_rhine remove_ideas = GM_western_guarantees add_ideas = SP29_federal_rhine add_stability = 0.08 country_event = { id = sp29.23 } }
  }
  focus = {
- id = SP29_WGR_independence icon = GFX_SP53_goal_f5c12920ce3416
+ id = SP29_WGR_independence icon = GFX_SP55_goal_b6654eea4215c8
  x = 6
  y = 4
  cost = 5
@@ -60,7 +60,7 @@ focus_tree = {
  completion_reward = { add_stability = 0.04 }
  }
  focus = {
- id = SP29_WGR_guarantees icon = GFX_SP53_goal_da8ec3791673a4
+ id = SP29_WGR_guarantees icon = GFX_SP55_goal_0ee47433eb05d6
  x = 6
  y = 5
  cost = 5
@@ -71,7 +71,7 @@ focus_tree = {
  completion_reward = { add_ideas = SP25_rhine_forts army_experience = 20 }
  }
  focus = {
- id = SP29_WGR_neutral icon = GFX_SP53_goal_3531dd16edc5d7
+ id = SP29_WGR_neutral icon = GFX_SP55_goal_0c83bd6e1a9ced
  x = 6
  y = 6
  cost = 5
@@ -82,7 +82,7 @@ focus_tree = {
  completion_reward = { add_ideas = GM_army_reform add_war_support = 0.04 }
  }
  focus = {
- id = SP29_WGR_pangerman icon = GFX_SP53_goal_e0f1301f486baf
+ id = SP29_WGR_pangerman icon = GFX_SP55_goal_fd5c6cd3479ed9
  x = 18
  y = 4
  cost = 5
@@ -94,7 +94,7 @@ focus_tree = {
  completion_reward = { add_ideas = SP29_rhine_union country_event = { id = sp29.25 } }
  }
  focus = {
- id = SP29_WGR_appeal icon = GFX_SP53_goal_a5007f22217ceb
+ id = SP29_WGR_appeal icon = GFX_SP55_goal_cfda01745849af
  x = 18
  y = 5
  cost = 5
@@ -105,7 +105,7 @@ focus_tree = {
  completion_reward = { GER = { add_popularity = { ideology = democratic popularity = 0.05 } } add_political_power = 40 }
  }
  focus = {
- id = SP29_WGR_offer icon = GFX_SP53_goal_b905d511d3ee52
+ id = SP29_WGR_offer icon = GFX_SP55_goal_303729e073163e
  x = 16
  y = 6
  cost = 5
@@ -117,7 +117,7 @@ focus_tree = {
  completion_reward = { GER = { country_event = { id = sp29.26 } } }
  }
  focus = {
- id = SP29_WGR_confront icon = GFX_SP53_goal_cd4dc62a260308
+ id = SP29_WGR_confront icon = GFX_SP55_goal_8a63b7e3ff513e
  x = 20
  y = 6
  cost = 5
@@ -129,7 +129,7 @@ focus_tree = {
  completion_reward = { create_wargoal = { type = annex_everything target = GER } add_war_support = 0.05 }
  }
  focus = {
- id = SP29_WGR_federation icon = GFX_SP53_goal_569e6040f27d77
+ id = SP29_WGR_federation icon = GFX_SP55_goal_0b59698814ddc4
  x = 18
  y = 7
  cost = 5
@@ -140,7 +140,7 @@ focus_tree = {
  completion_reward = { set_cosmetic_tag = SP29_RHINE_UNION add_stability = 0.08 if = { limit = { owns_state = 5 } add_state_core = 5 } if = { limit = { owns_state = 58 } add_state_core = 58 } if = { limit = { owns_state = 61 } add_state_core = 61 } if = { limit = { owns_state = 62 } add_state_core = 62 } if = { limit = { owns_state = 63 } add_state_core = 63 } if = { limit = { owns_state = 64 } add_state_core = 64 } if = { limit = { owns_state = 65 } add_state_core = 65 } if = { limit = { owns_state = 66 } add_state_core = 66 } if = { limit = { owns_state = 67 } add_state_core = 67 } if = { limit = { owns_state = 68 } add_state_core = 68 } if = { limit = { owns_state = 85 } add_state_core = 85 } if = { limit = { owns_state = 86 } add_state_core = 86 } if = { limit = { owns_state = 188 } add_state_core = 188 } if = { limit = { owns_state = 762 } add_state_core = 762 } if = { limit = { owns_state = 763 } add_state_core = 763 } if = { limit = { owns_state = 807 } add_state_core = 807 } if = { limit = { owns_state = 909 } add_state_core = 909 } }
  }
  focus = {
- id = SP29_WGR_budget icon = GFX_SP53_goal_197a6c3d70f9af
+ id = SP29_WGR_budget icon = GFX_SP55_goal_0135f228aaa1b6
  x = 1
  y = 0
  cost = 5
@@ -150,7 +150,7 @@ focus_tree = {
  completion_reward = { add_political_power = 40 }
  }
  focus = {
- id = SP29_WGR_rail icon = GFX_SP36_goal_f4296a417ac699
+ id = SP29_WGR_rail icon = GFX_SP55_goal_83accde6aed39a
  x = 0
  y = 1
  cost = 5
@@ -161,7 +161,7 @@ focus_tree = {
  completion_reward = { add_ideas = GM_infrastructure_drive }
  }
  focus = {
- id = SP29_WGR_mills icon = GFX_SP53_goal_c6558154bad60d
+ id = SP29_WGR_mills icon = GFX_SP55_goal_db64bf17ca5faa
  x = 2
  y = 1
  cost = 5
@@ -172,7 +172,7 @@ focus_tree = {
  completion_reward = { add_ideas = GM_industrial_policy }
  }
  focus = {
- id = SP29_WGR_science icon = GFX_SP53_goal_e5794bdca59a68
+ id = SP29_WGR_science icon = GFX_SP55_goal_070141b64583fc
  x = 1
  y = 2
  cost = 5
@@ -183,7 +183,7 @@ focus_tree = {
  completion_reward = { add_research_slot = 1 }
  }
  focus = {
- id = SP29_WGR_labour icon = GFX_SP53_goal_41c646e800dbe7
+ id = SP29_WGR_labour icon = GFX_SP55_goal_d50aab08cb3681
  x = 1
  y = 3
  cost = 5
@@ -194,7 +194,7 @@ focus_tree = {
  completion_reward = { country_event = { id = sp29.31 } }
  }
  focus = {
- id = SP29_WGR_army icon = GFX_SP53_goal_7c3fca4ab93b0d
+ id = SP29_WGR_army icon = GFX_SP55_goal_ee00cff17fad85
  x = 24
  y = 0
  cost = 5
@@ -204,7 +204,7 @@ focus_tree = {
  completion_reward = { army_experience = 25 }
  }
  focus = {
- id = SP29_WGR_staff icon = GFX_SP53_goal_2fb829b4266846
+ id = SP29_WGR_staff icon = GFX_SP55_goal_7a9979ac52dfc0
  x = 23
  y = 1
  cost = 5
@@ -215,7 +215,7 @@ focus_tree = {
  completion_reward = { add_ideas = GM_army_reform }
  }
  focus = {
- id = SP29_WGR_supply icon = GFX_goal_generic_construction
+ id = SP29_WGR_supply icon = GFX_SP55_goal_44b461dfabbdea
  x = 25
  y = 1
  cost = 5
@@ -226,7 +226,7 @@ focus_tree = {
  completion_reward = { add_ideas = GM_infrastructure_drive }
  }
  focus = {
- id = SP29_WGR_reserve icon = GFX_SP53_goal_c88dcd1f162d02
+ id = SP29_WGR_reserve icon = GFX_SP55_goal_cd71368287b22d
  x = 24
  y = 2
  cost = 5
@@ -237,7 +237,7 @@ focus_tree = {
  completion_reward = { add_ideas = GM_conscription_drive }
  }
  focus = {
- id = SP35_WGR_hanover icon = GFX_SP53_goal_6ce0128d0b13d2
+ id = SP35_WGR_hanover icon = GFX_SP55_goal_2fe9d1f1130ae9
  x = 4
  y = 2
  cost = 5
@@ -256,7 +256,7 @@ focus_tree = {
  # SP49 post-unification chapter
  focus = {
   id = SP49_WGR_new_chapter
-  icon = GFX_SP53_goal_2a7868965a01cd
+  icon = GFX_SP55_goal_613d07aba0d29f
   x = 18
   y = 9
   cost = 5
@@ -268,7 +268,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_economy
-  icon = GFX_SP53_goal_b46b17eaa1a29e
+  icon = GFX_SP55_goal_a9ecb8c3b16fe9
   x = 4
   y = 10
   cost = 5
@@ -280,7 +280,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_ruhr
-  icon = GFX_SP53_goal_abdf9ab1f79e66
+  icon = GFX_SP55_goal_4a0b97e8243f3c
   x = 2
   y = 11
   cost = 5
@@ -292,7 +292,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_east
-  icon = GFX_goal_generic_construction
+  icon = GFX_SP55_goal_10d5a91fa07ee7
   x = 6
   y = 11
   cost = 5
@@ -304,7 +304,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_rail
-  icon = GFX_goal_generic_construction
+  icon = GFX_SP55_goal_d0ea2fa7a83909
   x = 4
   y = 12
   cost = 5
@@ -316,7 +316,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_research
-  icon = GFX_SP53_goal_bf0f3bd4fa2a89
+  icon = GFX_SP55_goal_bd20be16692908
   x = 4
   y = 13
   cost = 5
@@ -328,7 +328,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_industry
-  icon = GFX_SP53_goal_ea2b7233a6b04d
+  icon = GFX_SP55_goal_6a44b7730cddba
   x = 4
   y = 14
   cost = 5
@@ -340,7 +340,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_army
-  icon = GFX_SP53_goal_1260927eb275aa
+  icon = GFX_SP55_goal_7bd16b54b2b309
   x = 12
   y = 10
   cost = 5
@@ -352,7 +352,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_infantry
-  icon = GFX_SP53_goal_f6182a1c973069
+  icon = GFX_SP55_goal_e363e9397c7cc5
   x = 10
   y = 11
   cost = 5
@@ -364,7 +364,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_mobile
-  icon = GFX_goal_generic_construction
+  icon = GFX_SP55_goal_05d0a6743aa171
   x = 14
   y = 11
   cost = 5
@@ -376,7 +376,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_staff
-  icon = GFX_SP53_goal_e16eaf951cd6ba
+  icon = GFX_SP55_goal_52f21302f3c19e
   x = 12
   y = 12
   cost = 5
@@ -388,7 +388,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_air
-  icon = GFX_SP53_goal_39d56680e905a4
+  icon = GFX_SP55_goal_f121201d6bca65
   x = 10
   y = 13
   cost = 5
@@ -400,7 +400,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_reserves
-  icon = GFX_SP53_goal_a58926ffb7dec4
+  icon = GFX_SP55_goal_58279a75e8c7d9
   x = 14
   y = 13
   cost = 5
@@ -412,7 +412,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_defence
-  icon = GFX_SP53_goal_128182dd6ff02d
+  icon = GFX_SP55_goal_8f2925f3268383
   x = 12
   y = 14
   cost = 5
@@ -424,7 +424,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_constitution
-  icon = GFX_SP53_goal_485bff80fef453
+  icon = GFX_SP55_goal_5591c48eef9d8c
   x = 20
   y = 10
   cost = 5
@@ -436,7 +436,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_democracy
-  icon = GFX_SP53_goal_70ef99a29cc1a4
+  icon = GFX_SP55_goal_d745fdfa7f56b1
   x = 18
   y = 11
   cost = 5
@@ -448,7 +448,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_executive
-  icon = GFX_SP53_goal_1c0f4c3acd2d6a
+  icon = GFX_SP55_goal_c16092626692f3
   x = 22
   y = 11
   cost = 5
@@ -460,7 +460,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_rights
-  icon = GFX_SP53_goal_47f85bb1053efd
+  icon = GFX_SP55_goal_f820fb0d15fba7
   x = 20
   y = 12
   cost = 5
@@ -472,7 +472,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_reconcile
-  icon = GFX_SP53_goal_af24ea5d927f33
+  icon = GFX_SP55_goal_9bda125f0b9340
   x = 20
   y = 13
   cost = 5
@@ -484,7 +484,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_europe
-  icon = GFX_SP53_goal_ea8299b8677238
+  icon = GFX_SP55_goal_7625640109dd62
   x = 30
   y = 10
   cost = 5
@@ -496,7 +496,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_benelux
-  icon = GFX_SP53_goal_ae7948afe2671a
+  icon = GFX_SP55_goal_18c09c86a179a8
   x = 28
   y = 11
   cost = 5
@@ -508,7 +508,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_nordic
-  icon = GFX_SP53_goal_cb6e292f1003a6
+  icon = GFX_SP55_goal_0c2fbb03f1c476
   x = 32
   y = 11
   cost = 5
@@ -520,7 +520,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_alpine
-  icon = GFX_SP53_goal_f24cb07a12fdd1
+  icon = GFX_SP55_goal_0eb89addf09334
   x = 28
   y = 12
   cost = 5
@@ -532,7 +532,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_east_europe
-  icon = GFX_goal_generic_improve_relations
+  icon = GFX_SP55_goal_72d1a30d48dd18
   x = 32
   y = 12
   cost = 5
@@ -544,7 +544,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_assembly
-  icon = GFX_SP53_goal_ae6600e5e71c30
+  icon = GFX_SP55_goal_300a3b01c63525
   x = 30
   y = 13
   cost = 5
@@ -556,7 +556,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_security
-  icon = GFX_SP53_goal_32dd36e10dc0d0
+  icon = GFX_SP55_goal_7259cb6123a67c
   x = 30
   y = 14
   cost = 5
@@ -568,7 +568,7 @@ focus_tree = {
  }
  focus = {
   id = SP49_WGR_union
-  icon = GFX_SP53_goal_6a25c82a801550
+  icon = GFX_SP55_goal_51a50872b8e05c
   x = 30
   y = 15
   cost = 5

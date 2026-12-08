@@ -1,1 +1,1 @@
-characters = { SP52_FRA_napoleon_leader = { name = SP52_FRA_napoleon_leader country_leader = { ideology = despotism expire = "1965.1.1" } } }
+characters = { SP52_FRA_napoleon_leader = { name = SP52_FRA_napoleon_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP52_FRA_napoleon_leader" } } country_leader = { ideology = despotism expire = "1965.1.1" } } }

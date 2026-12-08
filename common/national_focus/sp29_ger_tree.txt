@@ -5,7 +5,7 @@ focus_tree = {
  reset_on_civilwar = no
  continuous_focus_position = { x = 0 y = 3350 }
  focus = {
- id = SP29_GER_council icon = GFX_SP53_goal_49873340925f54
+ id = SP29_GER_council icon = GFX_SP55_goal_6030f36d233651
  x = 12
  y = 0
  cost = 5
@@ -13,7 +13,7 @@ focus_tree = {
  completion_reward = { country_event = { id = sp29.1 } }
  }
  focus = {
- id = SP29_GER_officers icon = GFX_SP53_goal_d1f291e925afc7
+ id = SP29_GER_officers icon = GFX_SP55_goal_f2c25166145104
  x = 9
  y = 1
  cost = 5
@@ -24,7 +24,7 @@ focus_tree = {
  completion_reward = { add_political_power = 65 }
  }
  focus = {
- id = SP29_GER_civil icon = GFX_SP53_goal_8888b34eeba0dc
+ id = SP29_GER_civil icon = GFX_SP55_goal_dafcbea947e927
  x = 9
  y = 2
  cost = 5
@@ -35,7 +35,7 @@ focus_tree = {
  completion_reward = { add_stability = 0.06 add_ideas = GM_stable_government }
  }
  focus = {
- id = SP29_GER_charter icon = GFX_SP36_goal_9f0d6504180c03
+ id = SP29_GER_charter icon = GFX_SP55_goal_94b1ae1e85a5d9
  x = 9
  y = 3
  cost = 5
@@ -46,7 +46,7 @@ focus_tree = {
  completion_reward = { country_event = { id = sp29.4 } }
  }
  focus = {
- id = SP29_GER_radical icon = GFX_SP53_goal_12c2fc4915204a
+ id = SP29_GER_radical icon = GFX_SP55_goal_e49c481ea610ea
  x = 15
  y = 1
  cost = 5
@@ -57,7 +57,7 @@ focus_tree = {
  completion_reward = { add_war_support = 0.04 }
  }
  focus = {
- id = SP29_GER_party icon = GFX_SP53_goal_87dc571304e949
+ id = SP29_GER_party icon = GFX_SP55_goal_395e88dc878706
  x = 15
  y = 2
  cost = 5
@@ -68,7 +68,7 @@ focus_tree = {
  completion_reward = { country_event = { id = sp29.5 } }
  }
  focus = {
- id = SP29_GER_programme icon = GFX_SP53_goal_9f7d4751db4fdd
+ id = SP29_GER_programme icon = GFX_SP55_goal_a7afa1b3412eac
  x = 15
  y = 3
  cost = 5
@@ -79,7 +79,7 @@ focus_tree = {
  completion_reward = { add_ideas = GM_revisionism add_political_power = 50 }
  }
  focus = {
- id = SP29_GER_western icon = GFX_SP53_goal_40d079ffa247aa
+ id = SP29_GER_western icon = GFX_SP55_goal_48b5c58db6346c
  x = 12
  y = 4
  cost = 5
@@ -88,7 +88,7 @@ focus_tree = {
  completion_reward = { add_political_power = 30 }
  }
  focus = {
- id = SP29_GER_intact icon = GFX_SP53_goal_cab5fa9ea1ea76
+ id = SP29_GER_intact icon = GFX_SP55_goal_f73edebe04b7e0
  x = 8
  y = 5
  cost = 5
@@ -100,7 +100,7 @@ focus_tree = {
  completion_reward = { add_political_power = 35 }
  }
  focus = {
- id = SP29_GER_talks icon = GFX_SP53_goal_bb964885f8f8d2
+ id = SP29_GER_talks icon = GFX_SP55_goal_dbbd892c1569da
  x = 6
  y = 6
  cost = 5
@@ -113,7 +113,7 @@ focus_tree = {
  completion_reward = { WGR = { country_event = { id = sp29.6 } } }
  }
  focus = {
- id = SP29_GER_pressure icon = GFX_SP53_goal_5ecd46f7943e07
+ id = SP29_GER_pressure icon = GFX_SP55_goal_20e86d230a97d5
  x = 10
  y = 6
  cost = 5
@@ -125,7 +125,7 @@ focus_tree = {
  completion_reward = { WGR = { country_event = { id = sp29.7 } } }
  }
  focus = {
- id = SP29_GER_fractured icon = GFX_SP53_goal_b2079fada56ab3
+ id = SP29_GER_fractured icon = GFX_SP55_goal_d7ffbcda8c5393
  x = 16
  y = 5
  cost = 5
@@ -137,7 +137,7 @@ focus_tree = {
  completion_reward = { country_event = { id = sp29.8 } }
  }
  focus = {
- id = SP29_GER_delegates icon = GFX_SP53_goal_81e553cea2ab45
+ id = SP29_GER_delegates icon = GFX_SP55_goal_ecda14d3f72b5d
  x = 14
  y = 6
  cost = 5
@@ -149,7 +149,7 @@ focus_tree = {
  completion_reward = { if = { limit = { country_exists = BAY } BAY = { country_event = { id = sp29.40 } } } if = { limit = { country_exists = WUR } WUR = { country_event = { id = sp29.41 } } } if = { limit = { country_exists = HES } HES = { country_event = { id = sp29.42 } } } if = { limit = { country_exists = HAN } HAN = { country_event = { id = sp29.43 } } } if = { limit = { country_exists = RHI } RHI = { country_event = { id = sp29.44 } } } if = { limit = { country_exists = THU } THU = { country_event = { id = sp29.45 } } } }
  }
  focus = {
- id = SP29_GER_coercion icon = GFX_SP53_goal_6a5d280233968b
+ id = SP29_GER_coercion icon = GFX_SP55_goal_f91119c75ef070
  x = 18
  y = 6
  cost = 5
@@ -161,7 +161,7 @@ focus_tree = {
  completion_reward = { if = { limit = { country_exists = BAY } create_wargoal = { type = annex_everything target = BAY } } if = { limit = { country_exists = WUR } create_wargoal = { type = annex_everything target = WUR } } if = { limit = { country_exists = HES } create_wargoal = { type = annex_everything target = HES } } if = { limit = { country_exists = HAN } create_wargoal = { type = annex_everything target = HAN } } if = { limit = { country_exists = RHI } create_wargoal = { type = annex_everything target = RHI } } if = { limit = { country_exists = THU } create_wargoal = { type = annex_everything target = THU } } }
  }
  focus = {
- id = SP32_GER_remaining_claims icon = GFX_SP53_goal_41d0d4d92fe939
+ id = SP32_GER_remaining_claims icon = GFX_SP55_goal_abe7838e9ddc3d
  x = 14
  y = 7
  cost = 5
@@ -172,7 +172,7 @@ focus_tree = {
  completion_reward = { if = { limit = { country_exists = BAY } create_wargoal = { type = annex_everything target = BAY } } if = { limit = { country_exists = WUR } create_wargoal = { type = annex_everything target = WUR } } if = { limit = { country_exists = HES } create_wargoal = { type = annex_everything target = HES } } if = { limit = { country_exists = HAN } create_wargoal = { type = annex_everything target = HAN } } if = { limit = { country_exists = RHI } create_wargoal = { type = annex_everything target = RHI } } if = { limit = { country_exists = THU } create_wargoal = { type = annex_everything target = THU } } }
  }
  focus = {
- id = SP29_GER_union icon = GFX_SP53_goal_7660f0db6f4026
+ id = SP29_GER_union icon = GFX_SP55_goal_debf682bc91612
  x = 12
  y = 8
  cost = 5
@@ -183,7 +183,7 @@ focus_tree = {
  completion_reward = { set_cosmetic_tag = SP29_GERMAN_UNION add_stability = 0.08 remove_ideas = GM_rhenish_question }
  }
  focus = {
- id = SP29_GER_budget icon = GFX_SP53_goal_0b710c87fe2e75
+ id = SP29_GER_budget icon = GFX_SP55_goal_96d960bdf6de86
  x = 1
  y = 0
  cost = 5
@@ -191,7 +191,7 @@ focus_tree = {
  completion_reward = { add_political_power = 40 }
  }
  focus = {
- id = SP29_GER_rail icon = GFX_SP53_goal_2f4347695979ad
+ id = SP29_GER_rail icon = GFX_SP55_goal_ab91a2d83b0a1f
  x = 0
  y = 1
  cost = 5
@@ -200,7 +200,7 @@ focus_tree = {
  completion_reward = { add_ideas = GM_infrastructure_drive }
  }
  focus = {
- id = SP29_GER_mills icon = GFX_SP53_goal_9ca5ffa79f0bc5
+ id = SP29_GER_mills icon = GFX_SP55_goal_fa5b02a2147398
  x = 2
  y = 1
  cost = 5
@@ -209,7 +209,7 @@ focus_tree = {
  completion_reward = { add_ideas = GM_industrial_policy }
  }
  focus = {
- id = SP29_GER_science icon = GFX_SP53_goal_5f8238a7683faf
+ id = SP29_GER_science icon = GFX_SP55_goal_08c1a0d4fe0e3c
  x = 1
  y = 2
  cost = 5
@@ -218,7 +218,7 @@ focus_tree = {
  completion_reward = { add_research_slot = 1 }
  }
  focus = {
- id = SP29_GER_labour icon = GFX_SP53_goal_dd39561085abce
+ id = SP29_GER_labour icon = GFX_SP55_goal_de07ccc8bffa7e
  x = 1
  y = 3
  cost = 5
@@ -227,7 +227,7 @@ focus_tree = {
  completion_reward = { country_event = { id = sp29.30 } }
  }
  focus = {
- id = SP29_GER_army icon = GFX_SP53_goal_23de512d619e22
+ id = SP29_GER_army icon = GFX_SP55_goal_23a483e4cc9d4b
  x = 24
  y = 0
  cost = 5
@@ -235,7 +235,7 @@ focus_tree = {
  completion_reward = { army_experience = 25 }
  }
  focus = {
- id = SP29_GER_staff icon = GFX_SP53_goal_aca36dbe3c940b
+ id = SP29_GER_staff icon = GFX_SP55_goal_789012fda870c0
  x = 23
  y = 1
  cost = 5
@@ -244,7 +244,7 @@ focus_tree = {
  completion_reward = { add_ideas = GM_army_reform }
  }
  focus = {
- id = SP29_GER_supply icon = GFX_SP53_goal_52c963c344da93
+ id = SP29_GER_supply icon = GFX_SP55_goal_5cf052d0dc1bf7
  x = 25
  y = 1
  cost = 5
@@ -253,7 +253,7 @@ focus_tree = {
  completion_reward = { add_ideas = GM_infrastructure_drive }
  }
  focus = {
- id = SP29_GER_reserve icon = GFX_SP53_goal_f462782081dbf1
+ id = SP29_GER_reserve icon = GFX_SP55_goal_481bfd909bf8a0
  x = 24
  y = 2
  cost = 5
@@ -264,7 +264,7 @@ focus_tree = {
 
  focus = {
   id = SP39_GER_reckoning
-  icon = GFX_SP53_goal_25c6b72bc8670e
+  icon = GFX_SP55_goal_d1b655c240fb2a
   x = 12 y = 9 cost = 5
   prerequisite = { focus = SP29_GER_union }
   ai_will_do = { factor = 30 }
@@ -273,7 +273,7 @@ focus_tree = {
 
  focus = {
   id = SP39_GER_armaments
-  icon = GFX_goal_generic_major_war
+  icon = GFX_SP55_goal_4b23b1d8751859
   x = 8 y = 10 cost = 7
   prerequisite = { focus = SP39_GER_reckoning }
   ai_will_do = { factor = 10 }
@@ -282,7 +282,7 @@ focus_tree = {
 
  focus = {
   id = SP39_GER_staff
-  icon = GFX_SP53_goal_d5a3a40975a1b2
+  icon = GFX_SP55_goal_82d65667ed9409
   x = 12 y = 10 cost = 5
   prerequisite = { focus = SP39_GER_reckoning }
   ai_will_do = { factor = 5 }
@@ -291,7 +291,7 @@ focus_tree = {
 
  focus = {
   id = SP39_GER_rome
-  icon = GFX_SP53_goal_668d1fd92e4762
+  icon = GFX_SP55_goal_9af5be85d4c9e5
   x = 16 y = 10 cost = 5
   prerequisite = { focus = SP39_GER_reckoning }
   available = { country_exists = ITA country_exists = AUS NOT = { has_war_with = ITA } ITA = { OR = { has_government = neutrality has_government = fascism } } NOT = { has_war_with = AUS } }
@@ -302,7 +302,7 @@ focus_tree = {
 
  focus = {
   id = SP39_GER_reserves
-  icon = GFX_SP53_goal_d822e31cda33e5
+  icon = GFX_SP55_goal_22d97bdc6b71b8
   x = 8 y = 11 cost = 5
   prerequisite = { focus = SP39_GER_armaments }
   ai_will_do = { factor = 5 }
@@ -311,7 +311,7 @@ focus_tree = {
 
  focus = {
   id = SP39_GER_logistics
-  icon = GFX_SP53_goal_4700261e91f169
+  icon = GFX_SP55_goal_8e4ccbbcd7bcbf
   x = 12 y = 11 cost = 5
   prerequisite = { focus = SP39_GER_staff }
   ai_will_do = { factor = 5 }
@@ -320,7 +320,7 @@ focus_tree = {
 
  focus = {
   id = SP39_GER_pact
-  icon = GFX_SP53_goal_b804fa09425a54
+  icon = GFX_SP55_goal_467a4435f080f5
   x = 16 y = 11 cost = 5
   prerequisite = { focus = SP39_GER_rome }
   available = { has_country_flag = SP39_italian_pact ITA = { OR = { has_government = neutrality has_government = fascism } } }
@@ -331,7 +331,7 @@ focus_tree = {
 
  focus = {
   id = SP39_GER_aviation
-  icon = GFX_SP53_goal_663dc94b7e28f0
+  icon = GFX_SP55_goal_728692ccdfce23
   x = 8 y = 12 cost = 5
   prerequisite = { focus = SP39_GER_reserves }
   ai_will_do = { factor = 5 }
@@ -340,7 +340,7 @@ focus_tree = {
 
  focus = {
   id = SP39_GER_indictment
-  icon = GFX_SP53_goal_476efdf76f978b
+  icon = GFX_SP55_goal_bd6fe8e0fca07c
   x = 12 y = 12 cost = 5
   prerequisite = { focus = SP39_GER_logistics }
   available = { country_exists = AUS }
@@ -351,7 +351,7 @@ focus_tree = {
 
  focus = {
   id = SP39_GER_war
-  icon = GFX_SP53_goal_f52d6105ccad9e
+  icon = GFX_SP55_goal_c52b4a2ae41452
   x = 12 y = 13 cost = 5
   prerequisite = { focus = SP39_GER_indictment }
   prerequisite = { focus = SP39_GER_aviation }
@@ -363,7 +363,7 @@ focus_tree = {
 
  focus = {
   id = SP39_GER_jointwar
-  icon = GFX_SP53_goal_78276fffaf3ad3
+  icon = GFX_SP55_goal_2a82a3e8870d16
   x = 16 y = 13 cost = 5
   prerequisite = { focus = SP39_GER_pact }
   available = { has_war_with = AUS has_country_flag = SP39_italian_pact ITA = { OR = { has_government = neutrality has_government = fascism } NOT = { has_war_with = AUS } NOT = { is_in_faction_with = AUS } } }
@@ -374,7 +374,7 @@ focus_tree = {
 
  focus = {
   id = SP39_GER_fracture
-  icon = GFX_SP53_goal_685e8121e0df43
+  icon = GFX_SP55_goal_7c164f3e2789e2
   x = 12 y = 14 cost = 5
   prerequisite = { focus = SP39_GER_war }
   available = { has_global_flag = SP39_hungarian_secession }
@@ -385,7 +385,7 @@ focus_tree = {
 
  focus = {
   id = SP39_GER_settlement
-  icon = GFX_SP53_goal_12367a1b2b646a
+  icon = GFX_SP55_goal_5642ecd437041c
   x = 12 y = 15 cost = 7
   prerequisite = { focus = SP39_GER_war }
   available = { OR = { NOT = { country_exists = AUS } AUS = { has_capitulated = yes } has_country_flag = SP53_austria_defeated AUS = { is_subject_of = GER } } }
@@ -395,7 +395,7 @@ focus_tree = {
  }
 
 
- focus = { id = SP39_GER_wartime_economy icon = GFX_SP53_goal_a1f2727cae5c2e
+ focus = { id = SP39_GER_wartime_economy icon = GFX_SP55_goal_cb89a3944dafee
  x = 8 y = 14 cost = 5
  prerequisite = { focus = SP39_GER_war }
  available = { country_exists = AUS has_war_with = AUS }
@@ -403,7 +403,7 @@ focus_tree = {
  ai_will_do = { factor = 10 }
  completion_reward = { add_offsite_building = { type = arms_factory level = 2 } add_stability = -0.02 add_war_support = 0.03 }
  }
- focus = { id = SP39_GER_mountain_command icon = GFX_SP53_goal_2068ce8aa8eadf
+ focus = { id = SP39_GER_mountain_command icon = GFX_SP55_goal_85bd50debb60f8
  x = 10 y = 14 cost = 5
  prerequisite = { focus = SP39_GER_war }
  available = { country_exists = AUS has_war_with = AUS }
@@ -411,7 +411,7 @@ focus_tree = {
  ai_will_do = { factor = 5 }
  completion_reward = { army_experience = 40 add_ideas = SP39_GER_alpine_command country_event = { id = sp39.13 } }
  }
- focus = { id = SP39_GER_home_front icon = GFX_SP53_goal_ebe75171c9cdfd
+ focus = { id = SP39_GER_home_front icon = GFX_SP55_goal_5d2ec3cef0a4e7
  x = 8 y = 15 cost = 5
  prerequisite = { focus = SP39_GER_wartime_economy }
  available = { country_exists = AUS has_war_with = AUS }
@@ -419,7 +419,7 @@ focus_tree = {
  ai_will_do = { factor = 10 }
  completion_reward = { country_event = { id = sp39.14 } }
  }
- focus = { id = SP39_GER_winter_supply icon = GFX_SP53_goal_6d390abae57208
+ focus = { id = SP39_GER_winter_supply icon = GFX_SP55_goal_984dc1de4c80e6
  x = 10 y = 15 cost = 5
  prerequisite = { focus = SP39_GER_mountain_command }
  available = { country_exists = AUS has_war_with = AUS }
@@ -428,21 +428,21 @@ focus_tree = {
  completion_reward = { add_manpower = 35000 add_equipment_to_stockpile = { type = infantry_equipment amount = 3500 producer = GER } army_experience = 15 }
  }
 
- focus = { id = SP53_GER_thuringia icon = GFX_SP53_goal_eabf77c2aa3919 x = 18 y = 7 cost = 5 prerequisite = { focus = SP29_GER_delegates focus = SP29_GER_coercion } available = { has_global_flag = SP29_rhine_collapsed } cancel_if_invalid = yes ai_will_do = { factor = 60 } bypass = { owns_state = 60 } completion_reward = { if = { limit = { country_exists = THU } create_wargoal = { type = annex_everything target = THU } } if = { limit = { owns_state = 60 } add_state_core = 60 } } }
+ focus = { id = SP53_GER_thuringia icon = GFX_SP55_goal_7c0da28eb8d7a1 x = 18 y = 7 cost = 5 prerequisite = { focus = SP29_GER_delegates focus = SP29_GER_coercion } available = { has_global_flag = SP29_rhine_collapsed } cancel_if_invalid = yes ai_will_do = { factor = 60 } bypass = { owns_state = 60 } completion_reward = { if = { limit = { country_exists = THU } create_wargoal = { type = annex_everything target = THU } } if = { limit = { owns_state = 60 } add_state_core = 60 } } }
 
- focus = { id = SP53_GER_continental_victory icon = GFX_SP53_goal_664e0b254b7178 x = 12 y = 16 cost = 5 prerequisite = { focus = SP39_GER_settlement } available = { has_completed_focus = SP39_GER_settlement has_war = no OR = { NOT = { country_exists = FRA } FRA = { has_capitulated = yes } has_country_flag = SP53_france_defeated FRA = { is_subject_of = GER } is_in_faction_with = FRA } } cancel_if_invalid = yes ai_will_do = { factor = 60 }  completion_reward = { add_political_power = 75 add_stability = 0.05 } }
+ focus = { id = SP53_GER_continental_victory icon = GFX_SP55_goal_109bd3c11f30d4 x = 12 y = 16 cost = 5 prerequisite = { focus = SP39_GER_settlement } available = { has_completed_focus = SP39_GER_settlement has_war = no OR = { NOT = { country_exists = FRA } FRA = { has_capitulated = yes } has_country_flag = SP53_france_defeated FRA = { is_subject_of = GER } is_in_faction_with = FRA } } cancel_if_invalid = yes ai_will_do = { factor = 60 }  completion_reward = { add_political_power = 75 add_stability = 0.05 } }
 
- focus = { id = SP53_GER_austrian_lands icon = GFX_SP53_goal_0eb8cc1de60479 x = 8 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { OR = { owns_state = 4 owns_state = 152 owns_state = 153 owns_state = 848 owns_state = 975 owns_state = 976 owns_state = 39 } } cancel_if_invalid = yes ai_will_do = { factor = 60 }  completion_reward = { add_political_power = 50 } }
+ focus = { id = SP53_GER_austrian_lands icon = GFX_SP55_goal_1845e66ce05928 x = 8 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { OR = { owns_state = 4 owns_state = 152 owns_state = 153 owns_state = 848 owns_state = 975 owns_state = 976 owns_state = 39 } } cancel_if_invalid = yes ai_will_do = { factor = 60 }  completion_reward = { add_political_power = 50 } }
 
- focus = { id = SP53_GER_hungary icon = GFX_SP53_goal_1d19d82ec0b777 x = 10 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { country_exists = HUN NOT = { has_war_with = HUN } } cancel_if_invalid = yes ai_will_do = { factor = 60 }  completion_reward = { HUN = { country_event = { id = sp53.1 } } } }
+ focus = { id = SP53_GER_hungary icon = GFX_SP55_goal_e1c7e4f7f0ecad x = 10 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { country_exists = HUN NOT = { has_war_with = HUN } } cancel_if_invalid = yes ai_will_do = { factor = 60 }  completion_reward = { HUN = { country_event = { id = sp53.1 } } } }
 
- focus = { id = SP53_GER_campaign_POL icon = GFX_SP53_goal_d312e8ddaae497 x = 12 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { country_exists = POL NOT = { is_in_faction_with = POL } } cancel_if_invalid = yes ai_will_do = { factor = 60 } bypass = { NOT = { country_exists = POL } } completion_reward = { create_wargoal = { type = annex_everything target = POL } } }
+ focus = { id = SP53_GER_campaign_POL icon = GFX_SP55_goal_417b32ba88d6ab x = 12 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { country_exists = POL NOT = { is_in_faction_with = POL } } cancel_if_invalid = yes ai_will_do = { factor = 60 } bypass = { NOT = { country_exists = POL } } completion_reward = { create_wargoal = { type = annex_everything target = POL } } }
 
- focus = { id = SP53_GER_campaign_SOV icon = GFX_goal_generic_political_pressure x = 14 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { country_exists = SOV NOT = { is_in_faction_with = SOV } } cancel_if_invalid = yes ai_will_do = { factor = 60 } bypass = { NOT = { country_exists = SOV } } completion_reward = { create_wargoal = { type = annex_everything target = SOV } } }
+ focus = { id = SP53_GER_campaign_SOV icon = GFX_SP55_goal_3e663b2faaa111 x = 14 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { country_exists = SOV NOT = { is_in_faction_with = SOV } } cancel_if_invalid = yes ai_will_do = { factor = 60 } bypass = { NOT = { country_exists = SOV } } completion_reward = { create_wargoal = { type = annex_everything target = SOV } } }
 
- focus = { id = SP53_GER_campaign_ENG icon = GFX_SP53_goal_e62863bd4c721d x = 16 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { country_exists = ENG NOT = { is_in_faction_with = ENG } } cancel_if_invalid = yes ai_will_do = { factor = 60 } bypass = { NOT = { country_exists = ENG } } completion_reward = { create_wargoal = { type = annex_everything target = ENG } } }
+ focus = { id = SP53_GER_campaign_ENG icon = GFX_SP55_goal_fff10ba4faf1e6 x = 16 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { country_exists = ENG NOT = { is_in_faction_with = ENG } } cancel_if_invalid = yes ai_will_do = { factor = 60 } bypass = { NOT = { country_exists = ENG } } completion_reward = { create_wargoal = { type = annex_everything target = ENG } } }
 
- focus = { id = SP53_GER_eastern_logistics icon = GFX_goal_generic_political_pressure x = 14 y = 18 cost = 5 prerequisite = { focus = SP53_GER_campaign_SOV } available = { has_completed_focus = SP53_GER_continental_victory } cancel_if_invalid = yes ai_will_do = { factor = 10 }  completion_reward = { add_equipment_to_stockpile = { type = train_equipment amount = 100 producer = GER } add_equipment_to_stockpile = { type = motorized_equipment amount = 1500 producer = GER } army_experience = 30 } }
+ focus = { id = SP53_GER_eastern_logistics icon = GFX_SP55_goal_13e87d4b27b5e2 x = 14 y = 18 cost = 5 prerequisite = { focus = SP53_GER_campaign_SOV } available = { has_completed_focus = SP53_GER_continental_victory } cancel_if_invalid = yes ai_will_do = { factor = 10 }  completion_reward = { add_equipment_to_stockpile = { type = train_equipment amount = 100 producer = GER } add_equipment_to_stockpile = { type = motorized_equipment amount = 1500 producer = GER } army_experience = 30 } }
 
- focus = { id = SP53_GER_channel icon = GFX_SP53_goal_3a8726d14b3547 x = 16 y = 18 cost = 5 prerequisite = { focus = SP53_GER_campaign_ENG } available = { has_completed_focus = SP53_GER_continental_victory } cancel_if_invalid = yes ai_will_do = { factor = 5 }  completion_reward = { navy_experience = 50 air_experience = 50 add_offsite_building = { type = dockyard level = 3 } } }
+ focus = { id = SP53_GER_channel icon = GFX_SP55_goal_65e1c4618c0fef x = 16 y = 18 cost = 5 prerequisite = { focus = SP53_GER_campaign_ENG } available = { has_completed_focus = SP53_GER_continental_victory } cancel_if_invalid = yes ai_will_do = { factor = 5 }  completion_reward = { navy_experience = 50 air_experience = 50 add_offsite_building = { type = dockyard level = 3 } } }
 }
