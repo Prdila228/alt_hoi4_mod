@@ -137,7 +137,7 @@ focus_tree = {
  prerequisite = { focus = SP29_WGR_offer focus = SP29_WGR_confront }
  available = { has_global_flag = SP29_rhine_saved owns_state = 64 NOT = { country_exists = GER } }
  cancel_if_invalid = yes
- completion_reward = { set_cosmetic_tag = SP29_RHINE_UNION add_stability = 0.08 }
+ completion_reward = { set_cosmetic_tag = SP29_RHINE_UNION add_stability = 0.08 if = { limit = { owns_state = 5 } add_state_core = 5 } if = { limit = { owns_state = 58 } add_state_core = 58 } if = { limit = { owns_state = 61 } add_state_core = 61 } if = { limit = { owns_state = 62 } add_state_core = 62 } if = { limit = { owns_state = 63 } add_state_core = 63 } if = { limit = { owns_state = 64 } add_state_core = 64 } if = { limit = { owns_state = 65 } add_state_core = 65 } if = { limit = { owns_state = 66 } add_state_core = 66 } if = { limit = { owns_state = 67 } add_state_core = 67 } if = { limit = { owns_state = 68 } add_state_core = 68 } if = { limit = { owns_state = 85 } add_state_core = 85 } if = { limit = { owns_state = 86 } add_state_core = 86 } if = { limit = { owns_state = 188 } add_state_core = 188 } if = { limit = { owns_state = 762 } add_state_core = 762 } if = { limit = { owns_state = 763 } add_state_core = 763 } if = { limit = { owns_state = 807 } add_state_core = 807 } if = { limit = { owns_state = 909 } add_state_core = 909 } }
  }
  focus = {
  id = SP29_WGR_budget icon = GFX_SP36_goal_fb7e6c2b33c147
@@ -251,5 +251,331 @@ focus_tree = {
   add_stability = 0.03
   add_political_power = 35
  }
+ }
+
+ # SP49 post-unification chapter
+ focus = {
+  id = SP49_WGR_new_chapter
+  icon = GFX_goal_generic_improve_relations
+  x = 18
+  y = 9
+  cost = 5
+  prerequisite = { focus = SP29_WGR_federation }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 50 }
+  completion_reward = { add_political_power = 100 add_stability = 0.05 add_ideas = SP49_federal_reconstruction }
+ }
+ focus = {
+  id = SP49_WGR_economy
+  icon = GFX_goal_generic_construction
+  x = 4
+  y = 10
+  cost = 5
+  prerequisite = { focus = SP49_WGR_new_chapter }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { if = { limit = { owns_state = 57 } 57 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 64 } 64 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } }
+ }
+ focus = {
+  id = SP49_WGR_ruhr
+  icon = GFX_goal_generic_construction
+  x = 2
+  y = 11
+  cost = 5
+  prerequisite = { focus = SP49_WGR_economy }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { if = { limit = { owns_state = 57 } 57 = { add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } } } }
+ }
+ focus = {
+  id = SP49_WGR_east
+  icon = GFX_goal_generic_construction
+  x = 6
+  y = 11
+  cost = 5
+  prerequisite = { focus = SP49_WGR_economy }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { if = { limit = { owns_state = 65 } 65 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 66 } 66 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } }
+ }
+ focus = {
+  id = SP49_WGR_rail
+  icon = GFX_goal_generic_construction
+  x = 4
+  y = 12
+  cost = 5
+  prerequisite = { focus = SP49_WGR_ruhr } prerequisite = { focus = SP49_WGR_east }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 100 } add_ideas = SP49_federal_logistics }
+ }
+ focus = {
+  id = SP49_WGR_research
+  icon = GFX_goal_generic_scientific_exchange
+  x = 4
+  y = 13
+  cost = 5
+  prerequisite = { focus = SP49_WGR_rail }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_research_slot = 1 }
+ }
+ focus = {
+  id = SP49_WGR_industry
+  icon = GFX_goal_generic_construction
+  x = 4
+  y = 14
+  cost = 5
+  prerequisite = { focus = SP49_WGR_research }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_ideas = SP49_common_market add_political_power = 50 }
+ }
+ focus = {
+  id = SP49_WGR_army
+  icon = GFX_goal_generic_construction
+  x = 12
+  y = 10
+  cost = 5
+  prerequisite = { focus = SP49_WGR_new_chapter }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { army_experience = 50 add_ideas = SP49_federal_staff }
+ }
+ focus = {
+  id = SP49_WGR_infantry
+  icon = GFX_goal_generic_construction
+  x = 10
+  y = 11
+  cost = 5
+  prerequisite = { focus = SP49_WGR_army }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 5000 } add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 300 } army_experience = 20 }
+ }
+ focus = {
+  id = SP49_WGR_mobile
+  icon = GFX_goal_generic_construction
+  x = 14
+  y = 11
+  cost = 5
+  prerequisite = { focus = SP49_WGR_army }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 1200 } army_experience = 25 }
+ }
+ focus = {
+  id = SP49_WGR_staff
+  icon = GFX_goal_generic_construction
+  x = 12
+  y = 12
+  cost = 5
+  prerequisite = { focus = SP49_WGR_infantry } prerequisite = { focus = SP49_WGR_mobile }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_ideas = SP49_joint_command army_experience = 35 }
+ }
+ focus = {
+  id = SP49_WGR_air
+  icon = GFX_goal_generic_construction
+  x = 10
+  y = 13
+  cost = 5
+  prerequisite = { focus = SP49_WGR_staff }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { if = { limit = { owns_state = 65 } 65 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } air_experience = 50 }
+ }
+ focus = {
+  id = SP49_WGR_reserves
+  icon = GFX_goal_generic_construction
+  x = 14
+  y = 13
+  cost = 5
+  prerequisite = { focus = SP49_WGR_staff }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_manpower = 75000 add_ideas = SP49_federal_reserves }
+ }
+ focus = {
+  id = SP49_WGR_defence
+  icon = GFX_goal_generic_construction
+  x = 12
+  y = 14
+  cost = 5
+  prerequisite = { focus = SP49_WGR_air } prerequisite = { focus = SP49_WGR_reserves }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_war_support = 0.10 army_experience = 30 }
+ }
+ focus = {
+  id = SP49_WGR_constitution
+  icon = GFX_goal_generic_political_pressure
+  x = 20
+  y = 10
+  cost = 5
+  prerequisite = { focus = SP49_WGR_new_chapter }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_political_power = 75 add_stability = 0.03 }
+ }
+ focus = {
+  id = SP49_WGR_democracy
+  icon = GFX_goal_generic_improve_relations
+  x = 18
+  y = 11
+  cost = 5
+  prerequisite = { focus = SP49_WGR_constitution }
+  mutually_exclusive = { focus = SP49_WGR_executive }
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation has_government = democratic }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_popularity = { ideology = democratic popularity = 0.08 } add_ideas = SP49_parliamentary_union }
+ }
+ focus = {
+  id = SP49_WGR_executive
+  icon = GFX_goal_generic_improve_relations
+  x = 22
+  y = 11
+  cost = 5
+  prerequisite = { focus = SP49_WGR_constitution }
+  mutually_exclusive = { focus = SP49_WGR_democracy }
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 3 }
+  completion_reward = { add_political_power = 75 add_ideas = SP49_executive_union }
+ }
+ focus = {
+  id = SP49_WGR_rights
+  icon = GFX_goal_generic_improve_relations
+  x = 20
+  y = 12
+  cost = 5
+  prerequisite = { focus = SP49_WGR_democracy focus = SP49_WGR_executive }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_stability = 0.06 add_political_power = 50 }
+ }
+ focus = {
+  id = SP49_WGR_reconcile
+  icon = GFX_goal_generic_improve_relations
+  x = 20
+  y = 13
+  cost = 5
+  prerequisite = { focus = SP49_WGR_rights }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation  }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_stability = 0.05 remove_ideas = SP49_federal_reconstruction add_political_power = 50 }
+ }
+ focus = {
+  id = SP49_WGR_europe
+  icon = GFX_goal_generic_improve_relations
+  x = 30
+  y = 10
+  cost = 5
+  prerequisite = { focus = SP49_WGR_new_chapter }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation OR = { is_in_faction = no is_faction_leader = yes } }
+  ai_will_do = { factor = 15 }
+  completion_reward = { add_political_power = 50 set_rule = { can_create_factions = yes } if = { limit = { is_in_faction = no } create_faction = SP49_european_faction } }
+ }
+ focus = {
+  id = SP49_WGR_benelux
+  icon = GFX_goal_generic_improve_relations
+  x = 28
+  y = 11
+  cost = 5
+  prerequisite = { focus = SP49_WGR_europe }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation is_faction_leader = yes }
+  ai_will_do = { factor = 10 }
+  completion_reward = { if = { limit = { country_exists = NED NED = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } NED = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = BEL BEL = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } BEL = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = LUX LUX = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } LUX = { country_event = { id = sp49.10 } } } }
+ }
+ focus = {
+  id = SP49_WGR_nordic
+  icon = GFX_goal_generic_improve_relations
+  x = 32
+  y = 11
+  cost = 5
+  prerequisite = { focus = SP49_WGR_europe }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation is_faction_leader = yes }
+  ai_will_do = { factor = 10 }
+  completion_reward = { if = { limit = { country_exists = DEN DEN = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } DEN = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = NOR NOR = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } NOR = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = SWE SWE = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } SWE = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = FIN FIN = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } FIN = { country_event = { id = sp49.10 } } } }
+ }
+ focus = {
+  id = SP49_WGR_alpine
+  icon = GFX_goal_generic_improve_relations
+  x = 28
+  y = 12
+  cost = 5
+  prerequisite = { focus = SP49_WGR_europe }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation is_faction_leader = yes }
+  ai_will_do = { factor = 10 }
+  completion_reward = { if = { limit = { country_exists = SWI SWI = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } SWI = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = AUS AUS = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } AUS = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = CZE CZE = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } CZE = { country_event = { id = sp49.10 } } } }
+ }
+ focus = {
+  id = SP49_WGR_east_europe
+  icon = GFX_goal_generic_improve_relations
+  x = 32
+  y = 12
+  cost = 5
+  prerequisite = { focus = SP49_WGR_europe }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation is_faction_leader = yes }
+  ai_will_do = { factor = 10 }
+  completion_reward = { if = { limit = { country_exists = POL POL = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } POL = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = UKR UKR = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } UKR = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = BLR BLR = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } BLR = { country_event = { id = sp49.10 } } } if = { limit = { country_exists = ROM ROM = { is_subject = no is_in_faction = no has_war = no NOT = { has_war_with = WGR } } } ROM = { country_event = { id = sp49.10 } } } }
+ }
+ focus = {
+  id = SP49_WGR_assembly
+  icon = GFX_goal_generic_improve_relations
+  x = 30
+  y = 13
+  cost = 5
+  prerequisite = { focus = SP49_WGR_benelux } prerequisite = { focus = SP49_WGR_nordic } prerequisite = { focus = SP49_WGR_alpine } prerequisite = { focus = SP49_WGR_east_europe }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation is_faction_leader = yes }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_ideas = SP49_european_cooperation add_political_power = 75 }
+ }
+ focus = {
+  id = SP49_WGR_security
+  icon = GFX_goal_generic_improve_relations
+  x = 30
+  y = 14
+  cost = 5
+  prerequisite = { focus = SP49_WGR_assembly } prerequisite = { focus = SP49_WGR_defence }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation is_faction_leader = yes }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_ideas = SP49_european_security add_war_support = 0.05 }
+ }
+ focus = {
+  id = SP49_WGR_union
+  icon = GFX_goal_generic_improve_relations
+  x = 30
+  y = 15
+  cost = 5
+  prerequisite = { focus = SP49_WGR_security } prerequisite = { focus = SP49_WGR_industry } prerequisite = { focus = SP49_WGR_reconcile }
+  
+  available = { NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation is_faction_leader = yes }
+  ai_will_do = { factor = 10 }
+  completion_reward = { add_stability = 0.08 add_political_power = 100 }
  }
 }

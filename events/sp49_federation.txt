@@ -1,0 +1,12 @@
+add_namespace = sp49
+country_event = { id = sp49.1 title = sp49.1.t desc = sp49.1.d is_triggered_only = yes fire_only_once = yes option = { name = sp49.1.a } }
+country_event = { id = sp49.2 title = sp49.2.t desc = sp49.2.d is_triggered_only = yes fire_only_once = yes option = { name = sp49.2.a } }
+country_event = {
+ id = sp49.10 title = sp49.10.t desc = sp49.10.d is_triggered_only = yes
+ option = { name = sp49.10.a
+  trigger = { is_subject = no is_in_faction = no has_war = no WGR = { is_faction_leader = yes } }
+  ai_chance = { factor = 45 modifier = { factor = 2 has_government = democratic WGR = { has_government = democratic } } modifier = { factor = 0.25 has_government = fascism } modifier = { factor = 0.25 has_government = communism } }
+  WGR = { add_to_faction = ROOT }
+ }
+ option = { name = sp49.10.b ai_chance = { factor = 55 } }
+}

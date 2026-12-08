@@ -1,5 +1,12 @@
 ﻿capital = 51
+starting_train_buffer = 2
+set_fuel_ratio = 0.8
 set_technology = {
+	basic_train = 1
+	fuel_refining = 1
+	electronic_mechanical_engineering = 1
+	basic_machine_tools = 1
+	construction1 = 1
 	infantry_weapons = 1
 	infantry_weapons1 = 1
 	tech_recon = 1
@@ -130,3 +137,26 @@ recruit_character = GER_wilhelm_ritter_von_leeb
 recruit_character = GER_maximilian_von_weichs
 recruit_character = GER_gerd_von_rundstedt
 recruit_character = SP47_WGR_national_leader
+
+if = { limit = { has_dlc = "By Blood Alone" } set_technology = {
+		aa_lmg = 1
+		aa_cannon_1 = 1
+		engines_1 = 1
+		engines_2 = 1
+		early_bombs = 1
+		aircraft_construction = 1
+		iw_small_airframe = 1
+		basic_small_airframe = 1
+		iw_medium_airframe = 1
+		basic_medium_airframe = 1
+		iw_large_airframe = 1
+		air_torpedoe_1 = 1
+		bba_early_transport_plane = 1
+} }
+
+# Federal strategic reserves
+add_equipment_to_stockpile = { type = train_equipment_1 amount = 60 }
+add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3500 }
+add_equipment_to_stockpile = { type = support_equipment_1 amount = 300 }
+add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 240 }
+add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 500 }

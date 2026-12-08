@@ -1,16 +1,21 @@
 ﻿division_template = { name = "Sixtus Infantry Division" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } } }
+division_template = { name = "Federal Infantry Division" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } infantry = { x = 2 y = 0 } infantry = { x = 2 y = 1 } infantry = { x = 2 y = 2 } } support = { engineer = { x = 0 y = 0 } artillery = { x = 0 y = 1 } } }
+division_template = { name = "Federal Motorised Division" regiments = { motorized = { x = 0 y = 0 } motorized = { x = 0 y = 1 } motorized = { x = 0 y = 2 } motorized = { x = 1 y = 0 } motorized = { x = 1 y = 1 } motorized = { x = 1 y = 2 } } support = { engineer = { x = 0 y = 0 } } }
+division_template = { name = "Federal Mountain Brigade" regiments = { mountaineers = { x = 0 y = 0 } mountaineers = { x = 0 y = 1 } mountaineers = { x = 0 y = 2 } mountaineers = { x = 1 y = 0 } mountaineers = { x = 1 y = 1 } mountaineers = { x = 1 y = 2 } } support = { engineer = { x = 0 y = 0 } } }
+division_template = { name = "Federal Armoured Division" regiments = { light_armor = { x = 0 y = 0 } light_armor = { x = 0 y = 1 } light_armor = { x = 1 y = 0 } light_armor = { x = 1 y = 1 } motorized = { x = 2 y = 0 } motorized = { x = 2 y = 1 } motorized = { x = 2 y = 2 } } support = { engineer = { x = 0 y = 0 } } }
+division_template = { name = "Federal Garrison Brigade" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } } }
 units = {
- division = { name = "1. Infantry Division" location = 529 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
- division = { name = "2. Infantry Division" location = 563 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
- division = { name = "3. Infantry Division" location = 519 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
- division = { name = "4. Infantry Division" location = 532 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
- division = { name = "5. Infantry Division" location = 3530 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+ division = { name = "1. Infantry Division" location = 529 division_template = "Federal Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+ division = { name = "2. Infantry Division" location = 563 division_template = "Federal Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+ division = { name = "3. Infantry Division" location = 519 division_template = "Federal Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+ division = { name = "4. Infantry Division" location = 532 division_template = "Federal Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+ division = { name = "5. Infantry Division" location = 3530 division_template = "Federal Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
 
- division = { name = "Hanover Infantry Division" location = 3561 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
- division = { name = "Northern Coast Infantry Division" location = 6377 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
- division = { name = "8. Federal Infantry Division" location = 11435 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
- division = { name = "9. Federal Infantry Division" location = 9575 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
- division = { name = "10. Federal Infantry Division" location = 11531 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "Hanover Infantry Division" location = 3561 division_template = "Federal Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+ division = { name = "Northern Coast Infantry Division" location = 6377 division_template = "Federal Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+ division = { name = "8. Federal Infantry Division" location = 11435 division_template = "Federal Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "9. Federal Infantry Division" location = 9575 division_template = "Federal Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "10. Federal Infantry Division" location = 11531 division_template = "Federal Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
  division = { name = "11. Federal Infantry Division" location = 3326 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
  division = { name = "12. Federal Infantry Division" location = 374 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
  division = { name = "13. Federal Infantry Division" location = 6298 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
@@ -27,8 +32,15 @@ units = {
  division = { name = "24. Federal Infantry Division" location = 11560 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
  division = { name = "25. Federal Infantry Division" location = 495 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
  division = { name = "26. Federal Infantry Division" location = 6469 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
- division = { name = "27. Federal Infantry Division" location = 587 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
- division = { name = "28. Federal Infantry Division" location = 692 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
- division = { name = "29. Federal Infantry Division" location = 708 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
- division = { name = "30. Federal Infantry Division" location = 9515 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "27. Federal Motorised Division" location = 587 division_template = "Federal Motorised Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "28. Federal Motorised Division" location = 692 division_template = "Federal Motorised Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "29. Federal Mountain Brigade" location = 708 division_template = "Federal Mountain Brigade" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "30. Federal Mountain Brigade" location = 9515 division_template = "Federal Mountain Brigade" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+}
+instant_effect = {
+ add_equipment_production = { equipment = { type = infantry_equipment_1 creator = WGR } requested_factories = 7 progress = 0.1 efficiency = 50 }
+ add_equipment_production = { equipment = { type = support_equipment_1 creator = WGR } requested_factories = 2 progress = 0.1 efficiency = 50 }
+ add_equipment_production = { equipment = { type = artillery_equipment_1 creator = WGR } requested_factories = 2 progress = 0.1 efficiency = 50 }
+ add_equipment_production = { equipment = { type = motorized_equipment_1 creator = WGR } requested_factories = 2 progress = 0.1 efficiency = 50 }
+ add_equipment_production = { equipment = { type = train_equipment_1 creator = WGR } requested_factories = 1 progress = 0.1 efficiency = 50 }
 }
