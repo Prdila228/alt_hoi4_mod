@@ -945,7 +945,7 @@
 944;4;159;155;land;false;mountain;6
 945;4;162;70;land;false;hills;6
 946;4;162;220;land;false;plains;6
-947;4;165;35;land;true;hills;7
+947;4;165;35;land;false;hills;7
 948;4;168;0;land;false;hills;1
 949;4;168;150;land;false;urban;1
 950;4;168;205;land;false;hills;1
@@ -3891,7 +3891,7 @@
 3890;46;99;53;land;false;plains;7
 3891;46;99;158;land;false;hills;1
 3892;46;99;203;land;false;hills;1
-3893;46;102;18;land;false;plains;1
+3893;46;102;18;land;true;plains;1
 3894;46;102;168;land;false;forest;2
 3895;46;102;223;land;false;mountain;6
 3896;46;105;83;land;false;mountain;1

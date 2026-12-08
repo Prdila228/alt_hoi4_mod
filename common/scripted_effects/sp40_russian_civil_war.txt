@@ -1,5 +1,5 @@
 SP40_start_russian_civil_war = {
- start_civil_war = { ideology = democratic ruling_party = communism size = 0.45 army_ratio = 0.45
+ start_civil_war = { ideology = democratic ruling_party = communism size = 0.5 army_ratio = 0.35
   set_country_flag = SP40_white_russia
   set_cosmetic_tag = GM_RUSSIA
  }

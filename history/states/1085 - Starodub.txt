@@ -1,0 +1,29 @@
+state={
+	id=1085
+	name="STATE_1085"
+	resources={
+		steel=4.000
+	}
+
+	history={
+		owner = SOV
+		add_core_of = UKR
+		add_core_of = SOV
+		victory_points = {
+			11229
+			1
+		}
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		9342 11229 315
+	}
+	manpower=48220
+	buildings_max_level_factor=1.000
+	state_category=rural
+
+	local_supplies=0.0 
+}
