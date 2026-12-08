@@ -1418,3 +1418,5 @@ recruit_character = SP26_FRA_commune_leader
 
 # French military administration in Cilicia
 puppet = FOZ
+
+recruit_character = SP50_FRA_nationalist

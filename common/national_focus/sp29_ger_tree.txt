@@ -358,7 +358,7 @@ focus_tree = {
   available = { country_exists = AUS NOT = { is_in_faction_with = AUS } }
   cancel_if_invalid = yes
   ai_will_do = { factor = 5 }
-  completion_reward = { if = { limit = { NOT = { has_war_with = AUS } } create_wargoal = { type = annex_everything target = AUS } } }
+  completion_reward = { if = { limit = { NOT = { has_war_with = AUS } } create_wargoal = { type = annex_everything target = AUS } if = { limit = { is_ai = yes has_war = no NOT = { has_truce_with = AUS } } declare_war_on = { target = AUS type = annex_everything } } } }
  }
 
  focus = {
