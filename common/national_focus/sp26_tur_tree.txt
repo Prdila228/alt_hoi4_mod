@@ -441,7 +441,7 @@ focus = {
  completion_reward = { if = { limit = { country_exists = ARM NOT = { has_country_flag = SP26_TUR_ARM_sent } } set_country_flag = SP26_TUR_ARM_sent ARM = { country_event = { id = sp26_story.1042 days = 1 } } } else = { add_political_power = 20 } if = { limit = { country_exists = KUR NOT = { has_country_flag = SP26_TUR_KUR_sent } } set_country_flag = SP26_TUR_KUR_sent KUR = { country_event = { id = sp26_story.1045 days = 1 } } } else = { add_political_power = 20 } }
 }
 
- focus = { id = SP38_TUR_claims icon = GFX_goal_generic_major_war x = 54 y = 1 cost = 5 prerequisite = { focus = SP26_TUR_national_unity } ai_will_do = { factor = 2 } completion_reward = { add_political_power = 50 set_country_flag = SP38_claims_open } }
+ focus = { id = SP38_TUR_claims icon = GFX_goal_generic_major_war x = 54 y = 1 cost = 5 prerequisite = { focus = SP26_TUR_national_unity } ai_will_do = { factor = 18 } completion_reward = { add_political_power = 50 set_country_flag = SP38_claims_open } }
 
  focus = {
   id = SP40_TUR_anatolia

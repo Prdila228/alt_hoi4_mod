@@ -120,7 +120,7 @@ focus_tree = {
  ai_will_do = { factor = 10 }
  prerequisite = { focus = SP29_GER_intact }
  mutually_exclusive = { focus = SP29_GER_talks }
- available = { has_global_flag = SP29_rhine_saved country_exists = WGR has_country_flag = SP29_nationalists_win }
+ available = { has_global_flag = SP29_rhine_saved country_exists = WGR OR = { has_country_flag = SP29_nationalists_win has_country_flag = SP29_junta_confirmed } }
  cancel_if_invalid = yes
  completion_reward = { WGR = { country_event = { id = sp29.7 } } }
  }
@@ -156,7 +156,7 @@ focus_tree = {
  ai_will_do = { factor = 10 }
  prerequisite = { focus = SP29_GER_fractured }
  mutually_exclusive = { focus = SP29_GER_delegates }
- available = { has_global_flag = SP29_rhine_collapsed has_country_flag = SP29_nationalists_win }
+ available = { has_global_flag = SP29_rhine_collapsed OR = { has_country_flag = SP29_nationalists_win has_country_flag = SP29_junta_confirmed } }
  cancel_if_invalid = yes
  completion_reward = { if = { limit = { country_exists = BAY } create_wargoal = { type = annex_everything target = BAY } } if = { limit = { country_exists = WUR } create_wargoal = { type = annex_everything target = WUR } } if = { limit = { country_exists = HES } create_wargoal = { type = annex_everything target = HES } } if = { limit = { country_exists = HAN } create_wargoal = { type = annex_everything target = HAN } } if = { limit = { country_exists = RHI } create_wargoal = { type = annex_everything target = RHI } } }
  }

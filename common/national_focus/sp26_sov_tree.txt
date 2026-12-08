@@ -278,7 +278,7 @@ focus_tree = {
     }
 
     focus = {
-        id = GM_russian_crown icon = GFX_SP36_goal_904ed3ec663c00 x = 34 y = 2 cost = 5   ai_will_do = { factor = 5 } prerequisite = { focus = GM_russian_monarchy } completion_reward = { remove_ideas = GM_unstable_republic add_stability = 0.1 }
+        id = GM_russian_crown icon = GFX_SP36_goal_904ed3ec663c00 x = 34 y = 2 cost = 5   ai_will_do = { factor = 18 } prerequisite = { focus = GM_russian_monarchy } completion_reward = { remove_ideas = GM_unstable_republic add_stability = 0.1 }
     }
 
     focus = {
@@ -334,11 +334,11 @@ focus_tree = {
     }
 
     focus = {
-        id = SP25_rus_imperial_army icon = GFX_SP36_goal_3897ac312801fd x = 34 y = 5 cost = 5  prerequisite = { focus = SP25_rus_nobility }  ai_will_do = { factor = 5 } completion_reward = { add_ideas = SP25_russian_professional army_experience = 25 }
+        id = SP25_rus_imperial_army icon = GFX_SP36_goal_3897ac312801fd x = 34 y = 5 cost = 5  prerequisite = { focus = SP25_rus_nobility }  ai_will_do = { factor = 18 } completion_reward = { add_ideas = SP25_russian_professional army_experience = 25 }
     }
 
     focus = {
-        id = SP25_rus_imperial_future icon = GFX_goal_generic_neutrality_focus x = 34 y = 6 cost = 5  prerequisite = { focus = SP25_rus_imperial_army }  ai_will_do = { factor = 5 } completion_reward = { add_stability = 0.05 add_war_support = 0.04 }
+        id = SP25_rus_imperial_future icon = GFX_goal_generic_neutrality_focus x = 34 y = 6 cost = 5  prerequisite = { focus = SP25_rus_imperial_army }  ai_will_do = { factor = 18 } completion_reward = { add_stability = 0.05 add_war_support = 0.04 }
     }
 
     focus = {
@@ -443,7 +443,7 @@ focus_tree = {
  y = 7
  cost = 7
  prerequisite = { focus = SP25_rus_imperial_future } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 18 }
  completion_reward = { add_political_power = 35 country_event = { id = sp26_story.1139 }  }
     }
 
@@ -453,7 +453,7 @@ focus_tree = {
  y = 8
  cost = 10
  prerequisite = { focus = SP26_SOV_romanov_1 }  
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 18 }
  completion_reward = { add_stability = 0.03 promote_character = SP26_SOV_romanov_leader set_popularities = { democratic = 25 communism = 10 neutrality = 57 fascism = 8 }  }
     }
 
@@ -463,7 +463,7 @@ focus_tree = {
  y = 9
  cost = 7
  prerequisite = { focus = SP26_SOV_romanov_2 }  
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 18 }
  completion_reward = { add_ideas = SP26_SOV_romanov_legacy add_stability = 0.04 country_event = { id = sp26_story.1140 days = 7 }  }
     }
 
@@ -504,7 +504,7 @@ focus_tree = {
   prerequisite = { focus = SP26_SOV_romanov_3 }
   available = { has_government = neutrality has_completed_focus = GM_russian_monarchy }
   cancel_if_invalid = yes
-  ai_will_do = { factor = 4 }
+  ai_will_do = { factor = 18 }
   completion_reward = { add_political_power = 75 country_event = { id = sp39.12 } }
  }
 
@@ -606,7 +606,7 @@ focus_tree = {
   prerequisite = { focus = SP39_SOV_imperial_frontiers }
   available = { has_government = neutrality has_completed_focus = GM_russian_monarchy NOT = { has_civil_war = yes } } cancel_if_invalid = yes
   
-  ai_will_do = { factor = 6 }
+  ai_will_do = { factor = 18 }
   completion_reward = { army_experience = 30 add_war_support = 0.06 add_offsite_building = { type = arms_factory level = 2 } }
  }
  focus = {
@@ -616,7 +616,7 @@ focus_tree = {
   prerequisite = { focus = SP40_SOV_imperial_staff }
   available = { has_government = neutrality has_completed_focus = GM_russian_monarchy NOT = { has_civil_war = yes } } cancel_if_invalid = yes
   
-  ai_will_do = { factor = 6 }
+  ai_will_do = { factor = 18 }
   completion_reward = { add_political_power = 100 add_war_support = 0.04 country_event = { id = sp40.6 } }
  }
  focus = {
@@ -626,7 +626,7 @@ focus_tree = {
   prerequisite = { focus = SP40_SOV_imperial_staff }
   available = { has_government = neutrality has_completed_focus = GM_russian_monarchy NOT = { has_civil_war = yes } } cancel_if_invalid = yes
   
-  ai_will_do = { factor = 6 }
+  ai_will_do = { factor = 18 }
   completion_reward = { add_political_power = 100 army_experience = 20 country_event = { id = sp40.7 } }
  }
  focus = {

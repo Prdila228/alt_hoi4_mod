@@ -3,7 +3,7 @@ SP39_SOV_reintegration = {
   visible = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality country_exists = POL }
   available = { has_completed_focus = SP40_SOV_warsaw_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality OR = { 10 = { is_owned_by = POL } 11 = { is_owned_by = POL } 87 = { is_owned_by = POL } 88 = { is_owned_by = POL } 90 = { is_owned_by = POL } 92 = { is_owned_by = POL } 97 = { is_owned_by = POL } 98 = { is_owned_by = POL } 188 = { is_owned_by = POL } 189 = { is_owned_by = POL } 190 = { is_owned_by = POL } 784 = { is_owned_by = POL } 809 = { is_owned_by = POL } 814 = { is_owned_by = POL } 815 = { is_owned_by = POL } } NOT = { has_war_with = POL } NOT = { has_truce_with = POL } NOT = { is_in_faction_with = POL } }
   complete_effect = { set_country_flag = SP39_SOV_campaign_POL declare_war_on = { target = POL type = annex_everything } }
-  ai_will_do = { factor = 1 modifier = { factor = 0 OR = { has_war = yes check_variable = { num_divisions < POL.num_divisions } check_variable = { num_divisions = POL.num_divisions } } } }
+  ai_will_do = { factor = 15 modifier = { factor = 0 has_war = yes } modifier = { factor = 0 strength_ratio = { tag = POL ratio < 0.85 } } modifier = { factor = 3 strength_ratio = { tag = POL ratio > 1.25 } } }
  }
 
 
@@ -39,7 +39,7 @@ SP39_SOV_reintegration = {
   visible = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality country_exists = FIN }
   available = { has_completed_focus = SP40_SOV_finnish_campaign has_completed_focus = GM_russian_monarchy has_government = neutrality OR = { 111 = { is_owned_by = FIN } 145 = { is_owned_by = FIN } 146 = { is_owned_by = FIN } 147 = { is_owned_by = FIN } 148 = { is_owned_by = FIN } 149 = { is_owned_by = FIN } 150 = { is_owned_by = FIN } 722 = { is_owned_by = FIN } 926 = { is_owned_by = FIN } 927 = { is_owned_by = FIN } 928 = { is_owned_by = FIN } 929 = { is_owned_by = FIN } 930 = { is_owned_by = FIN } } NOT = { has_war_with = FIN } NOT = { has_truce_with = FIN } NOT = { is_in_faction_with = FIN } }
   complete_effect = { set_country_flag = SP39_SOV_campaign_FIN declare_war_on = { target = FIN type = annex_everything } }
-  ai_will_do = { factor = 1 modifier = { factor = 0 OR = { has_war = yes check_variable = { num_divisions < FIN.num_divisions } check_variable = { num_divisions = FIN.num_divisions } } } }
+  ai_will_do = { factor = 15 modifier = { factor = 0 has_war = yes } modifier = { factor = 0 strength_ratio = { tag = FIN ratio < 0.85 } } modifier = { factor = 3 strength_ratio = { tag = FIN ratio > 1.25 } } }
  }
 
 

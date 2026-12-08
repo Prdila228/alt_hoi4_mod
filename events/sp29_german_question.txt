@@ -44,8 +44,8 @@ country_event = {
  title = sp29.6.t
  desc = sp29.6.d
  is_triggered_only = yes
- option = { name = sp29.6.a0 ai_chance = { factor = 15 } GER = { annex_country = { target = WGR transfer_troops = yes } } }
- option = { name = sp29.6.a1 ai_chance = { factor = 85 } add_stability = 0.03 GER = { add_political_power = -25 } }
+ option = { name = sp29.6.a0 ai_chance = { factor = 15 modifier = { factor = 5 strength_ratio = { tag = GER ratio < 0.8 } } modifier = { factor = 3 has_completed_focus = SP29_WGR_pangerman } } GER = { annex_country = { target = WGR transfer_troops = yes } } }
+ option = { name = sp29.6.a1 ai_chance = { factor = 85 } add_stability = 0.03 GER = { add_political_power = -25 set_country_flag = SP46_rhine_refused } }
 }
 country_event = {
  id = sp29.7
