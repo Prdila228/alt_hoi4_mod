@@ -20,7 +20,7 @@ focus_tree = {
         icon = GFX_SP36_goal_7e0922d710563e
         x = 24
         y = 0
-        cost = 5
+        cost = 4
 
         ai_will_do = { factor = 20 }
 
@@ -38,7 +38,7 @@ focus_tree = {
         icon = GFX_SP36_goal_64b8a97d22a8c5
         x = 20
         y = 1
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = SP26_ROM_indusrty_question
@@ -62,7 +62,7 @@ focus_tree = {
         icon = GFX_SP36_goal_893598a73c96c9
         x = 18
         y = 2
-        cost = 10
+        cost = 5
 		  completion_reward = {
             remove_ideas = ROM_agrarian_economy_2
             add_ideas = ROM_agrarian_economy_7
@@ -81,7 +81,7 @@ focus_tree = {
         icon = GFX_SP36_goal_55136b9c6aeffa
         x = 28
         y = 1
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = SP26_ROM_indusrty_question
@@ -105,7 +105,7 @@ focus_tree = {
         icon = GFX_SP36_goal_033ce3f1e1b4c7
         x = 26
         y = 2
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = SP26_ROM_industrialization
@@ -153,7 +153,7 @@ focus_tree = {
         icon = GFX_SP36_goal_bdaddb4818fda8
         x = 26
         y = 3
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = SP26_ROM_factory
@@ -166,7 +166,7 @@ focus_tree = {
                 uses = 1
                 category = electronics
             }
-        }
+         add_research_slot = 1 }
     }
 
     focus = {
@@ -175,7 +175,7 @@ focus_tree = {
         icon = GFX_SP36_goal_b10656762dd009
         x = 26
         y = 4
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = SP26_ROM_mechanical_engineering
@@ -209,7 +209,7 @@ focus_tree = {
         icon = GFX_SP36_goal_1c36d64b5be46e
         x = 28
         y = 2
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = SP26_ROM_industrialization
@@ -227,7 +227,7 @@ focus_tree = {
         icon = GFX_SP36_goal_987788b411c93b
         x = 28
         y = 3
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = SP26_ROM_building
@@ -247,7 +247,7 @@ focus_tree = {
         icon = GFX_SP36_goal_e406d44a4925f5
         x = 28
         y = 4
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = SP26_ROM_invest
@@ -280,7 +280,7 @@ focus_tree = {
         icon = GFX_SP36_goal_775181c056ae8c
         x = 30
         y = 2
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = SP26_ROM_industrialization
@@ -303,7 +303,7 @@ focus_tree = {
         icon = GFX_SP36_goal_66b6661e3d4456
         x = 30
         y = 3
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = SP26_ROM_national_armament
@@ -338,14 +338,14 @@ focus_tree = {
         icon = GFX_SP36_goal_40375ba785ddc4
         x = 32
         y = 2
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = SP26_ROM_industrialization
         }
 
         available = {
-            has_tech = excavation3
+            owns_state = 46 controls_state = 46
         }
 
         ai_will_do = { factor = 20 }
@@ -357,7 +357,7 @@ focus_tree = {
                     amount = 10
                 }
             }
-        }
+         add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } }
     }
 
     focus = {
@@ -365,7 +365,7 @@ focus_tree = {
         icon = GFX_SP36_goal_4cb27574dc0d72
         x = 28
         y = 5
-        cost = 10
+        cost = 5
 
         prerequisite = { focus = SP26_ROM_factory_expansion }
         prerequisite = { focus = SP26_ROM_military_industry }
@@ -384,7 +384,7 @@ focus_tree = {
                     instant_build = yes
                 }
             }
-        }
+         add_equipment_to_stockpile = { type = train_equipment amount = 40 producer = ROM } }
     }
     focus = {
         ai_will_do = { factor = 20 }
@@ -392,7 +392,7 @@ focus_tree = {
         icon = GFX_SP36_goal_57aa7874940809
         x = 20
         y = 2
-        cost = 10
+        cost = 5
         completion_reward = {
             random_owned_controlled_state = {
                 limit = {
@@ -417,7 +417,7 @@ focus_tree = {
         icon = GFX_SP36_goal_64b8a97d22a8c5
         x = 19
         y = 3
-        cost = 5
+        cost = 4
         prerequisite = { focus = SP26_agrarian_cooperation }
         prerequisite = { focus = SP26_agrarian_reform }
 		completion_reward = {
@@ -456,7 +456,7 @@ focus_tree = {
     focus = {
         ai_will_do = { factor = 20 }
         id = SP26_military_subsudies
-        cost = 10
+        cost = 5
         icon = GFX_SP36_goal_35a0c8e678516c
         x = 24
         y = 2
@@ -492,7 +492,7 @@ focus = {
     icon = GFX_SP36_goal_55136b9c6aeffa
     x = 21
     y = 4
-    cost = 10
+    cost = 5
 
     prerequisite = {
         focus = SP26_agrarian_cooperation
@@ -523,15 +523,15 @@ focus = {
     icon = GFX_SP36_goal_bdaddb4818fda8
     x = 20
     y = 5
-    cost = 10
+    cost = 5
 
     prerequisite = {
         focus = SP26_ROM_agrarian_industry
     }
 
     completion_reward = {
-        add_ideas = ROM_agrarian_economy_7
-    }
+        remove_ideas = ROM_agrarian_economy_2 add_ideas = ROM_agrarian_economy_7
+     add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } }
 }
 
 focus = {
@@ -540,7 +540,7 @@ focus = {
     icon = GFX_SP36_goal_b10656762dd009
     x = 22
     y = 5
-    cost = 10
+    cost = 5
 
     prerequisite = {
         focus = SP26_ROM_agrarian_industry
@@ -571,7 +571,7 @@ focus = {
     icon = GFX_SP36_goal_7e0922d710563e
     x = 21
     y = 6
-    cost = 10
+    cost = 5
 
     prerequisite = { focus = SP26_ROM_industrial_modernization }
         prerequisite = { focus = SP26_ROM_factory_development }
@@ -590,7 +590,7 @@ focus = {
     icon = GFX_SP36_goal_200cde94625eb8
     x = 4
     y = 0
-    cost = 5
+    cost = 4
     ai_will_do = { factor = 100 }
         available = {
         has_government = democratic
@@ -608,16 +608,13 @@ focus = {
     icon = GFX_SP36_goal_18343c93e4561b
     x = 2
     y = 1
-    cost = 10
+    cost = 5
     prerequisite = { focus = ROM_democratic_choice }
         available = {
         has_government = democratic
     }
 
-    completion_reward = {
-        add_stability = 0.05
-        add_political_power = 35
-    }
+    completion_reward = { add_ideas = SP60_ROM_constitution add_stability = 0.03 }
 }
 
 focus = {
@@ -626,7 +623,7 @@ focus = {
     icon = GFX_SP36_goal_9023ebce0ffdb2
     x = 6
     y = 1
-    cost = 10
+    cost = 5
     prerequisite = { focus = ROM_democratic_choice }
         available = {
         has_government = democratic
@@ -635,7 +632,7 @@ focus = {
     completion_reward = {
         add_stability = 0.03
         country_event = { id = rom_dem.2 }
-    }
+     add_popularity = { ideology = democratic popularity = 0.04 } }
 }
 
 focus = {
@@ -644,16 +641,13 @@ focus = {
     icon = GFX_SP36_goal_4cb27574dc0d72
     x = 0
     y = 2
-    cost = 10
+    cost = 5
     prerequisite = { focus = ROM_restore_constitution }
         available = {
         has_government = democratic
     }
 
-    completion_reward = {
-        add_stability = 0.05
-        add_popularity = { ideology = democratic popularity = 0.03 }
-    }
+    completion_reward = { add_ideas = SP60_ROM_civic_service add_popularity = { ideology = democratic popularity = 0.03 } }
 }
 
 focus = {
@@ -662,16 +656,13 @@ focus = {
     icon = GFX_SP36_goal_987788b411c93b
     x = 2
     y = 2
-    cost = 10
+    cost = 5
     prerequisite = { focus = ROM_restore_constitution }
         available = {
         has_government = democratic
     }
 
-    completion_reward = {
-        add_political_power = 50
-        add_stability = 0.03
-    }
+    completion_reward = { add_ideas = SP60_ROM_free_press add_popularity = { ideology = democratic popularity = 0.05 } }
 }
 
 focus = {
@@ -680,7 +671,7 @@ focus = {
     icon = GFX_SP36_goal_893598a73c96c9
     x = 6
     y = 2
-    cost = 10
+    cost = 5
     prerequisite = { focus = ROM_public_elections }
         available = {
         has_government = democratic
@@ -689,7 +680,7 @@ focus = {
     completion_reward = {
         add_popularity = { ideology = democratic popularity = 0.05 }
         country_event = { id = rom_dem.3 }
-    }
+     add_manpower = 5000 }
 }
 
 focus = {
@@ -698,7 +689,7 @@ focus = {
     icon = GFX_SP36_goal_57714d8fda881e
     x = 4
     y = 3
-    cost = 10
+    cost = 5
     prerequisite = { focus = ROM_civil_rights }
         prerequisite = { focus = ROM_free_press }
         prerequisite = { focus = ROM_election_campaign }
@@ -706,12 +697,7 @@ focus = {
         has_government = democratic
     }
 
-    completion_reward = {
-        remove_ideas = ROM_nd_peasant_opposition
-        add_stability = 0.08
-        add_war_support = 0.03
-        add_political_power = 50
-    }
+    completion_reward = { remove_ideas = ROM_nd_peasant_opposition add_stability = 0.04 add_manpower = 15000 }
 }
 
 focus = {
@@ -720,7 +706,7 @@ focus = {
     icon = GFX_SP36_goal_1c36d64b5be46e
     x = 4
     y = 4
-    cost = 10
+    cost = 5
     prerequisite = { focus = ROM_national_reconciliation }
         available = {
         has_government = democratic
@@ -741,16 +727,13 @@ focus = {
     icon = GFX_SP36_goal_4c7fe46b87f492
     x = 0
     y = 5
-    cost = 10
+    cost = 5
     prerequisite = { focus = ROM_democratic_government }
         available = {
         has_government = democratic
     }
 
-    completion_reward = {
-        add_political_power = 50
-        add_stability = 0.03
-    }
+    completion_reward = { random_owned_controlled_state = { limit = { is_core_of = ROM } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } add_ideas = SP60_ROM_social_market }
 }
 
 focus = {
@@ -759,7 +742,7 @@ focus = {
     icon = GFX_SP36_goal_55136b9c6aeffa
     x = 0
     y = 6
-    cost = 10
+    cost = 5
     prerequisite = { focus = ROM_social_market_reform }
         available = {
         has_government = democratic
@@ -792,17 +775,13 @@ focus = {
     icon = GFX_SP36_goal_987788b411c93b
     x = 4
     y = 5
-    cost = 10
+    cost = 5
     prerequisite = { focus = ROM_democratic_government }
         available = {
         has_government = democratic
     }
 
-    completion_reward = {
-        remove_ideas = ROM_nd_old_bureaucracy
-        add_political_power = 75
-        add_stability = 0.05
-    }
+    completion_reward = { remove_ideas = ROM_nd_old_bureaucracy add_ideas = SP60_ROM_clean_administration }
 }
 
 focus = {
@@ -811,21 +790,13 @@ focus = {
     icon = GFX_SP36_goal_4cb27574dc0d72
     x = 4
     y = 6
-    cost = 10
+    cost = 5
     prerequisite = { focus = ROM_anti_corruption }
         available = {
         has_government = democratic
     }
 
-    completion_reward = {
-        add_stability = 0.07
-        add_tech_bonus = {
-            name = ROM_democratic_research_bonus
-            bonus = 0.5
-            uses = 1
-            category = industry
-        }
-    }
+    completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } add_stability = 0.03 }
 }
 
 # Правая ветвь — внешняя политика
@@ -835,17 +806,13 @@ focus = {
     icon = GFX_SP36_goal_57aa7874940809
     x = 6
     y = 5
-    cost = 10
+    cost = 5
     prerequisite = { focus = ROM_democratic_government }
         available = {
         has_government = democratic
     }
 
-    completion_reward = {
-        add_political_power = 50
-        add_stability = 0.03
-        country_event = { id = rom_dem.5 }
-    }
+    completion_reward = { country_event = { id = rom_dem.5 } add_tech_bonus = { bonus = 0.5 uses = 1 category = electronics } add_command_power = 15 }
 }
 
 focus = {
@@ -854,7 +821,7 @@ focus = {
     icon = GFX_SP36_goal_d7f64600014a50
     x = 4
     y = 7
-    cost = 10
+    cost = 5
     prerequisite = { focus = ROM_rural_modernization }
         prerequisite = { focus = ROM_independent_judiciary }
         prerequisite = { focus = ROM_western_rapprochement }
@@ -862,17 +829,7 @@ focus = {
         has_government = democratic
     }
 
-    completion_reward = {
-        remove_ideas = ROM_nd_iron_guard_pressure
-        add_stability = 0.10
-        add_political_power = 100
-        add_tech_bonus = {
-            name = ROM_european_research_bonus
-            bonus = 0.5
-            uses = 2
-            category = industry
-        }
-    }
+    completion_reward = { remove_ideas = ROM_nd_iron_guard_pressure add_research_slot = 1 add_stability = 0.05 }
 }
 
 
@@ -883,18 +840,14 @@ focus = {
     icon = GFX_SP36_goal_66b6661e3d4456
     x = 36
     y = 0
-    cost = 20
+    cost = 7
 
 
 	available = {
 		OR = { has_war_support > 0.30 threat > 0.15 has_war = yes }
 	}
 
-    completion_reward = {
-        add_political_power = 50
-        add_war_support = 0.05
-        add_stability = -0.02
-    }
+    completion_reward = { add_war_support = 0.05 army_experience = 15 add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = ROM } }
 }
 
 
@@ -905,21 +858,13 @@ focus = {
     icon = GFX_SP36_goal_775181c056ae8c
     x = 36
     y = 1
-    cost = 20
+    cost = 7
 
     prerequisite = {
         focus = ROM_prepare_for_war
     }
 
-    completion_reward = {
-        add_tech_bonus = {
-            name = ROM_army_rearmament_bonus
-            bonus = 0.5
-            uses = 2
-            category = infantry_weapons
-        }
-        add_war_support = 0.03
-    }
+    completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 2 category = infantry_weapons } add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = ROM } add_equipment_to_stockpile = { type = support_equipment amount = 150 producer = ROM } }
 }
 
 focus = {
@@ -928,7 +873,7 @@ focus = {
     icon = GFX_SP36_goal_e406d44a4925f5
     x = 36
     y = 2
-    cost = 20
+    cost = 7
 
     prerequisite = {
         focus = ROM_rearm_the_army
@@ -961,16 +906,13 @@ focus = {
     icon = GFX_SP36_goal_57aa7874940809
     x = 36
     y = 3
-    cost = 20
+    cost = 7
 
     prerequisite = {
         focus = ROM_expand_military_industry
     }
 
-    completion_reward = {
-        add_political_power = 75
-        add_stability = 0.03
-    }
+    completion_reward = { add_ideas = SP60_ROM_balkan_staff add_command_power = 15 add_tech_bonus = { bonus = 0.5 uses = 1 category = land_doctrine } }
 }
 
 focus = {
@@ -979,7 +921,7 @@ focus = {
     icon = GFX_SP36_goal_d7f64600014a50
     x = 36
     y = 4
-    cost = 20
+    cost = 7
 
     prerequisite = {
         focus = ROM_approach_serbia
@@ -1003,7 +945,7 @@ focus = {
     icon = GFX_SP36_goal_35a0c8e678516c
     x = 36
     y = 5
-    cost = 20
+    cost = 7
 
     prerequisite = {
         focus = ROM_serbian_alliance
@@ -1018,7 +960,7 @@ focus = {
             uses = 1
             category = land_doctrine
         }
-    }
+     add_manpower = 25000 add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = ROM } }
 }
 
 focus = {
@@ -1027,7 +969,7 @@ focus = {
     icon = GFX_SP36_goal_66b6661e3d4456
     x = 36
     y = 6
-    cost = 20
+    cost = 5
 
     prerequisite = {
         focus = ROM_general_mobilization
@@ -1060,7 +1002,7 @@ focus = {
         icon = GFX_SP36_goal_200cde94625eb8
         x = 12
         y = 0
-        cost = 10
+        cost = 5
 
         completion_reward = {
             add_political_power = 50
@@ -1076,7 +1018,7 @@ focus = {
         icon = GFX_SP36_goal_18343c93e4561b
         x = 10
         y = 1
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = ROM_legionary_movement
@@ -1085,7 +1027,7 @@ focus = {
         completion_reward = {
             add_political_power = 35
             add_ideas = ROM_guardist_propaganda
-        }
+         add_popularity = { ideology = fascism popularity = 0.05 } }
     }
 
     focus = {
@@ -1094,7 +1036,7 @@ focus = {
         icon = GFX_SP36_goal_57714d8fda881e
         x = 12
         y = 1
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = ROM_legionary_movement
@@ -1103,7 +1045,7 @@ focus = {
         completion_reward = {
             add_stability = 0.02
             country_event = { id = rom_iron_guard.2 }
-        }
+         add_manpower = 8000 }
     }
 
     focus = {
@@ -1112,7 +1054,7 @@ focus = {
         icon = GFX_SP36_goal_893598a73c96c9
         x = 16
         y = 1
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = ROM_legionary_movement
@@ -1121,7 +1063,7 @@ focus = {
         completion_reward = {
             add_ideas = ROM_legionary_youth_spirit
             add_war_support = 0.03
-        }
+         add_manpower = 15000 }
     }
 
     focus = {
@@ -1130,16 +1072,13 @@ focus = {
         icon = GFX_SP36_goal_4cb27574dc0d72
         x = 10
         y = 2
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = ROM_legionary_press
         }
 
-        completion_reward = {
-            add_political_power = 50
-            add_stability = -0.02
-        }
+        completion_reward = { add_ideas = SP60_ROM_guardist_network add_manpower = 12000 }
     }
 
     focus = {
@@ -1148,7 +1087,7 @@ focus = {
         icon = GFX_SP36_goal_4c7fe46b87f492
         x = 12
         y = 2
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = ROM_church_understanding
@@ -1157,7 +1096,7 @@ focus = {
         completion_reward = {
             add_ideas = ROM_corporatist_economy
             add_political_power = 25
-        }
+         random_owned_controlled_state = { limit = { is_core_of = ROM } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } }
     }
 
 	focus = {
@@ -1166,7 +1105,7 @@ focus = {
 		icon = GFX_SP36_goal_1c36d64b5be46e
 		x = 12
 		y = 3
-		cost = 10
+		cost = 5
 
 		prerequisite = { focus = ROM_guardist_councils }
         prerequisite = { focus = ROM_national_economic_program }
@@ -1191,7 +1130,7 @@ focus = {
         icon = GFX_SP36_goal_55136b9c6aeffa
         x = 10
         y = 4
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = ROM_legionary_government
@@ -1201,7 +1140,7 @@ focus = {
         remove_ideas = ROM_nd_fragmented_parliament
             add_ideas = ROM_corporatist_state_spirit
             add_political_power = 50
-        }
+         random_owned_controlled_state = { limit = { is_core_of = ROM } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } }
     }
 
     focus = {
@@ -1210,7 +1149,7 @@ focus = {
         icon = GFX_SP36_goal_64b8a97d22a8c5
         x = 10
         y = 5
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = ROM_corporatist_state
@@ -1220,7 +1159,7 @@ focus = {
         remove_ideas = ROM_nd_peasant_opposition
             add_ideas = ROM_rural_communes_spirit
             add_stability = 0.02
-        }
+         random_owned_controlled_state = { limit = { infrastructure < 5 } add_building_construction = { type = infrastructure level = 1 instant_build = yes } } }
     }
 
     focus = {
@@ -1229,7 +1168,7 @@ focus = {
         icon = GFX_SP36_goal_e406d44a4925f5
         x = 12
         y = 4
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = ROM_legionary_government
@@ -1251,16 +1190,13 @@ focus = {
         icon = GFX_SP36_goal_9023ebce0ffdb2
         x = 16
         y = 4
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = ROM_legionary_government
         }
 
-        completion_reward = {
-            add_political_power = 35
-            add_stability = -0.02
-        }
+        completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 2 category = electronics } add_ideas = SP60_ROM_technical_schools }
     }
 
     focus = {
@@ -1269,15 +1205,12 @@ focus = {
         icon = GFX_SP36_goal_775181c056ae8c
         x = 14
         y = 5
-        cost = 10
+        cost = 5
 
         prerequisite = { focus = ROM_industrial_autarky }
         prerequisite = { focus = ROM_national_education }
 
-        completion_reward = {
-            add_ideas = ROM_security_state_spirit
-            add_political_power = 50
-        }
+        completion_reward = { add_ideas = ROM_security_state_spirit army_experience = 15 add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = ROM } }
     }
 
     focus = {
@@ -1286,7 +1219,7 @@ focus = {
         icon = GFX_SP36_goal_987788b411c93b
         x = 11
         y = 6
-        cost = 10
+        cost = 5
 
         prerequisite = { focus = ROM_rural_communes }
         prerequisite = { focus = ROM_security_state }
@@ -1295,7 +1228,7 @@ focus = {
             add_stability = -0.07
             add_war_support = 0.03
             country_event = { id = rom_iron_guard.4 }
-        }
+         army_experience = 10 }
     }
 
     focus = {
@@ -1304,16 +1237,13 @@ focus = {
         icon = GFX_SP36_goal_57aa7874940809
         x = 16
         y = 6
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = ROM_security_state
         }
 
-        completion_reward = {
-            add_ideas = ROM_international_isolation
-            add_political_power = 35
-        }
+        completion_reward = { add_ideas = ROM_international_isolation random_owned_controlled_state = { limit = { is_core_of = ROM } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } add_equipment_to_stockpile = { type = train_equipment amount = 25 producer = ROM } }
     }
 
     focus = {
@@ -1322,7 +1252,7 @@ focus = {
         icon = GFX_SP36_goal_d7f64600014a50
         x = 12
         y = 7
-        cost = 10
+        cost = 5
 
         prerequisite = { focus = ROM_opposition_crisis }
         prerequisite = { focus = ROM_foreign_isolation }
@@ -1331,7 +1261,7 @@ focus = {
             add_stability = -0.05
             add_political_power = 75
             country_event = { id = rom_iron_guard.5 }
-        }
+         add_command_power = 20 }
     }
 
     focus = {
@@ -1340,19 +1270,21 @@ focus = {
         icon = GFX_SP36_goal_66b6661e3d4456
         x = 12
         y = 8
-        cost = 10
+        cost = 5
 
         prerequisite = {
             focus = ROM_legionary_split
         }
 
-        completion_reward = {
-        remove_ideas = ROM_nd_old_bureaucracy
-            add_ideas = ROM_authoritarian_consolidation_spirit
-            add_war_support = 0.05
-            add_political_power = 100
-            add_stability = -0.03
-        }
+        completion_reward = { remove_ideas = ROM_nd_old_bureaucracy add_ideas = ROM_authoritarian_consolidation_spirit add_research_slot = 1 add_war_support = 0.05 }
     }
 
+
+focus = { id = SP60_ROM_artillery icon = GFX_SP36_goal_775181c056ae8c x = 42 y = 2 cost = 5 prerequisite = { focus = ROM_rearm_the_army } ai_will_do = { factor = 8 } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 2 category = infantry_weapons } add_equipment_to_stockpile = { type = artillery_equipment amount = 180 producer = ROM } } }
+focus = { id = SP60_ROM_motorisation icon = GFX_SP36_goal_66b6661e3d4456 x = 44 y = 2 cost = 5 prerequisite = { focus = ROM_rearm_the_army } ai_will_do = { factor = 8 } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } add_equipment_to_stockpile = { type = motorized_equipment amount = 350 producer = ROM } } }
+focus = { id = SP60_ROM_engineers icon = GFX_SP36_goal_e406d44a4925f5 x = 42 y = 3 cost = 5 prerequisite = { focus = SP60_ROM_artillery } ai_will_do = { factor = 8 } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 1 category = infantry_weapons } add_equipment_to_stockpile = { type = support_equipment amount = 200 producer = ROM } } }
+focus = { id = SP60_ROM_logistics icon = GFX_SP36_goal_4cb27574dc0d72 x = 44 y = 3 cost = 5 prerequisite = { focus = SP60_ROM_motorisation } ai_will_do = { factor = 8 } completion_reward = { add_ideas = SP60_ROM_logistics add_equipment_to_stockpile = { type = train_equipment amount = 40 producer = ROM } } }
+focus = { id = SP60_ROM_air icon = GFX_SP55_goal_f121201d6bca65 x = 46 y = 1 cost = 5 prerequisite = { focus = ROM_prepare_for_war } ai_will_do = { factor = 8 } completion_reward = { air_experience = 25 add_tech_bonus = { bonus = 0.5 uses = 1 category = electronics } } }
+focus = { id = SP60_ROM_airfields icon = GFX_SP55_goal_0ee47433eb05d6 x = 46 y = 2 cost = 5 prerequisite = { focus = SP60_ROM_air } ai_will_do = { factor = 8 } completion_reward = { random_owned_controlled_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } } } }
+focus = { id = SP60_ROM_black_sea icon = GFX_SP55_goal_e363e9397c7cc5 x = 48 y = 1 cost = 5 prerequisite = { focus = ROM_prepare_for_war } ai_will_do = { factor = 2 } completion_reward = { navy_experience = 25 if = { limit = { owns_state = 971 controls_state = 971 } 971 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = dockyard level = 1 instant_build = yes } } } } }
 }
