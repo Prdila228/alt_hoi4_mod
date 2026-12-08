@@ -86,7 +86,7 @@ focus_tree = {
  x = 18
  y = 4
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 20 }
  prerequisite = { focus = SP29_WGR_compact }
  mutually_exclusive = { focus = SP29_WGR_independence }
  available = { has_global_flag = SP29_rhine_saved }
@@ -98,7 +98,7 @@ focus_tree = {
  x = 18
  y = 5
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 25 }
  prerequisite = { focus = SP29_WGR_pangerman }
  available = { has_global_flag = SP29_rhine_saved country_exists = GER }
  cancel_if_invalid = yes
@@ -109,7 +109,7 @@ focus_tree = {
  x = 16
  y = 6
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 20 }
  prerequisite = { focus = SP29_WGR_appeal }
  mutually_exclusive = { focus = SP29_WGR_confront }
  available = { has_global_flag = SP29_rhine_saved country_exists = GER }
@@ -121,7 +121,7 @@ focus_tree = {
  x = 20
  y = 6
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 20 }
  prerequisite = { focus = SP29_WGR_appeal }
  mutually_exclusive = { focus = SP29_WGR_offer }
  available = { has_global_flag = SP29_rhine_saved country_exists = GER }
@@ -133,7 +133,7 @@ focus_tree = {
  x = 18
  y = 7
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 50 }
  prerequisite = { focus = SP29_WGR_offer focus = SP29_WGR_confront }
  available = { has_global_flag = SP29_rhine_saved owns_state = 64 NOT = { country_exists = GER } }
  cancel_if_invalid = yes

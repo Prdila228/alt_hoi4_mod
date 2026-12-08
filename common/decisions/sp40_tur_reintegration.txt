@@ -263,4 +263,17 @@ SP40_TUR_imperial_reintegration = {
   remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 1084 NOT = { 1084 = { is_core_of = TUR } } controls_state = 1084 } add_state_core = 1084 add_stability = 0.01 } }
   ai_will_do = { factor = 2 }
  }
+
+ SP40_TUR_integrate_342 = { icon = generic_political_discourse cost = 50 days_remove = 60
+  visible = { has_completed_focus = SP38_TUR_claims owns_state = 342 NOT = { 342 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 342 NOT = { 342 = { is_core_of = TUR } } controls_state = 342 has_stability > 0.30 }
+  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 342 NOT = { 342 = { is_core_of = TUR } } controls_state = 342 } } }
+  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 342 NOT = { 342 = { is_core_of = TUR } } controls_state = 342 } add_state_core = 342 add_stability = 0.01 } }
+  ai_will_do = { factor = 2 }
+ }
+ SP40_TUR_integrate_164 = { icon = generic_political_discourse cost = 50 days_remove = 60
+  visible = { has_completed_focus = SP38_TUR_claims owns_state = 164 NOT = { 164 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 164 NOT = { 164 = { is_core_of = TUR } } controls_state = 164 has_stability > 0.30 }
+  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 164 NOT = { 164 = { is_core_of = TUR } } controls_state = 164 } } }
+  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 164 NOT = { 164 = { is_core_of = TUR } } controls_state = 164 } add_state_core = 164 add_stability = 0.01 } }
+  ai_will_do = { factor = 2 }
+ }
 }

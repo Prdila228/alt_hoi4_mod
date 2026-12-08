@@ -448,10 +448,10 @@ focus = {
   icon = GFX_SP36_goal_904ed3ec663c00
   x = 54 y = 2 cost = 7
   prerequisite = { focus = SP38_TUR_claims } prerequisite = { focus = SP26_TUR_sultan_5 focus = SP26_TUR_revenge_5 }
-  available = { OR = { has_government = neutrality has_government = fascism } owns_state = 49 controls_state = 49 owns_state = 339 controls_state = 339 owns_state = 340 controls_state = 340 owns_state = 341 controls_state = 341 owns_state = 343 controls_state = 343 owns_state = 344 controls_state = 344 owns_state = 345 controls_state = 345 owns_state = 346 controls_state = 346 owns_state = 347 controls_state = 347 owns_state = 348 controls_state = 348 owns_state = 349 controls_state = 349 owns_state = 350 controls_state = 350 owns_state = 352 controls_state = 352 owns_state = 353 controls_state = 353 owns_state = 354 controls_state = 354 owns_state = 355 controls_state = 355 owns_state = 356 controls_state = 356 owns_state = 797 controls_state = 797 owns_state = 798 controls_state = 798 owns_state = 799 controls_state = 799 owns_state = 800 controls_state = 800 owns_state = 1082 controls_state = 1082 } cancel_if_invalid = yes
+  available = { OR = { has_government = neutrality has_government = fascism } owns_state = 49 controls_state = 49 owns_state = 339 controls_state = 339 owns_state = 340 controls_state = 340 owns_state = 341 controls_state = 341 owns_state = 342 controls_state = 342 owns_state = 343 controls_state = 343 owns_state = 344 controls_state = 344 owns_state = 345 controls_state = 345 owns_state = 346 controls_state = 346 owns_state = 347 controls_state = 347 owns_state = 348 controls_state = 348 owns_state = 349 controls_state = 349 owns_state = 350 controls_state = 350 owns_state = 352 controls_state = 352 owns_state = 353 controls_state = 353 owns_state = 354 controls_state = 354 owns_state = 355 controls_state = 355 owns_state = 356 controls_state = 356 owns_state = 797 controls_state = 797 owns_state = 798 controls_state = 798 owns_state = 799 controls_state = 799 owns_state = 800 controls_state = 800 owns_state = 1082 controls_state = 1082 } cancel_if_invalid = yes
   
   ai_will_do = { factor = 8 }
-  completion_reward = { add_state_core = 49 add_state_core = 339 add_state_core = 340 add_state_core = 341 add_state_core = 343 add_state_core = 344 add_state_core = 345 add_state_core = 346 add_state_core = 347 add_state_core = 348 add_state_core = 349 add_state_core = 350 add_state_core = 352 add_state_core = 353 add_state_core = 354 add_state_core = 355 add_state_core = 356 add_state_core = 797 add_state_core = 798 add_state_core = 799 add_state_core = 800 add_state_core = 1082 add_stability = 0.10 add_political_power = 100 add_ideas = SP40_ottoman_renewal country_event = { id = sp40.50 } }
+  completion_reward = { add_state_core = 49 add_state_core = 339 add_state_core = 340 add_state_core = 341 add_state_core = 342 add_state_core = 343 add_state_core = 344 add_state_core = 345 add_state_core = 346 add_state_core = 347 add_state_core = 348 add_state_core = 349 add_state_core = 350 add_state_core = 352 add_state_core = 353 add_state_core = 354 add_state_core = 355 add_state_core = 356 add_state_core = 797 add_state_core = 798 add_state_core = 799 add_state_core = 800 add_state_core = 1082 add_stability = 0.10 add_political_power = 100 add_ideas = SP40_ottoman_renewal country_event = { id = sp40.50 } }
  }
  focus = {
   id = SP40_TUR_staff
@@ -584,4 +584,15 @@ focus = {
   completion_reward = { remove_ideas = SP40_ottoman_renewal add_ideas = SP40_ottoman_reunited add_stability = 0.12 add_political_power = 150 country_event = { id = sp40.57 } }
  }
 
+
+ focus = {
+  id = SP48_TUR_dodecanese
+  icon = GFX_goal_generic_major_war
+  x = 58 y = 2 cost = 5
+  prerequisite = { focus = SP38_TUR_claims }
+  available = { owns_state = 164 controls_state = 164 }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 5 }
+  completion_reward = { add_state_core = 164 add_stability = 0.02 add_political_power = 25 }
+ }
 }

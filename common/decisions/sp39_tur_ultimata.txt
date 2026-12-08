@@ -904,4 +904,71 @@ SP38_TUR_ultimata = {
   log = "SP43: TUR demand 183 withdrawn" }
   ai_will_do = { factor = 5 }
  }
+
+ SP39_TUR_demand_342 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = no
+  days_re_enable = 90
+  visible = { has_completed_focus = SP38_TUR_claims 342 = { NOT = { is_owned_by = TUR } } }
+  available = { 342 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 342 } } NOT = { has_country_flag = SP39_TUR_pending_342 } NOT = { has_country_flag = SP43_TUR_refused_342 } }
+  complete_effect = { set_country_flag = { flag = SP46_TUR_diplomatic_cooldown days = 30 } set_country_flag = { flag = SP39_TUR_pending_342 days = 45 } log = "SP44: TUR demand 342 dispatched" 342 = { owner = { country_event = { id = sp39.16026 } } } }
+  ai_will_do = { factor = 8 modifier = { factor = 0 OR = { has_war = yes TUR = { has_country_flag = SP46_TUR_diplomatic_cooldown } } } modifier = { factor = 0.2 342 = { owner = { strength_ratio = { tag = TUR ratio > 1.5 } } } } modifier = { factor = 3 342 = { owner = { strength_ratio = { tag = TUR ratio < 0.8 } } } } }
+ }
+ SP43_TUR_escalate_342 = {
+  icon = generic_political_discourse
+  cost = 0
+  fire_only_once = no
+  visible = { has_country_flag = SP43_TUR_refused_342 }
+  available = { has_country_flag = SP43_TUR_refused_342 342 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_342 NOT = { has_war_with = TUR } controls_state = 342 } } }
+  complete_effect = { 342 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 342 } } } clr_country_flag = SP43_TUR_rejector_342 } }
+  clr_country_flag = SP43_TUR_refused_342
+  log = "SP43: TUR demand 342 resolved with war goal" }
+  ai_will_do = { factor = 0 }
+ }
+ SP43_TUR_withdraw_342 = {
+  icon = generic_political_discourse
+  cost = 0
+  fire_only_once = no
+  visible = { has_country_flag = SP43_TUR_refused_342 }
+  available = { has_country_flag = SP43_TUR_refused_342  }
+  complete_effect = { every_country = { limit = { has_country_flag = SP43_TUR_rejector_342 } clr_country_flag = SP43_TUR_rejector_342 }
+  clr_country_flag = SP43_TUR_refused_342
+  add_political_power = -25
+  log = "SP43: TUR demand 342 withdrawn" }
+  ai_will_do = { factor = 5 }
+ }
+ SP39_TUR_demand_164 = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = no
+  days_re_enable = 90
+  visible = { has_completed_focus = SP38_TUR_claims 164 = { NOT = { is_owned_by = TUR } } }
+  available = { 164 = { NOT = { is_owned_by = TUR } owner = { NOT = { has_war_with = TUR } controls_state = 164 } } NOT = { has_country_flag = SP39_TUR_pending_164 } NOT = { has_country_flag = SP43_TUR_refused_164 } }
+  complete_effect = { set_country_flag = { flag = SP46_TUR_diplomatic_cooldown days = 30 } set_country_flag = { flag = SP39_TUR_pending_164 days = 45 } log = "SP44: TUR demand 164 dispatched" 164 = { owner = { country_event = { id = sp39.15492 } } } }
+  ai_will_do = { factor = 8 modifier = { factor = 0 OR = { has_war = yes TUR = { has_country_flag = SP46_TUR_diplomatic_cooldown } } } modifier = { factor = 0.2 164 = { owner = { strength_ratio = { tag = TUR ratio > 1.5 } } } } modifier = { factor = 3 164 = { owner = { strength_ratio = { tag = TUR ratio < 0.8 } } } } }
+ }
+ SP43_TUR_escalate_164 = {
+  icon = generic_political_discourse
+  cost = 0
+  fire_only_once = no
+  visible = { has_country_flag = SP43_TUR_refused_164 }
+  available = { has_country_flag = SP43_TUR_refused_164 164 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_164 NOT = { has_war_with = TUR } controls_state = 164 } } }
+  complete_effect = { 164 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 164 } } } clr_country_flag = SP43_TUR_rejector_164 } }
+  clr_country_flag = SP43_TUR_refused_164
+  log = "SP43: TUR demand 164 resolved with war goal" }
+  ai_will_do = { factor = 0 }
+ }
+ SP43_TUR_withdraw_164 = {
+  icon = generic_political_discourse
+  cost = 0
+  fire_only_once = no
+  visible = { has_country_flag = SP43_TUR_refused_164 }
+  available = { has_country_flag = SP43_TUR_refused_164  }
+  complete_effect = { every_country = { limit = { has_country_flag = SP43_TUR_rejector_164 } clr_country_flag = SP43_TUR_rejector_164 }
+  clr_country_flag = SP43_TUR_refused_164
+  add_political_power = -25
+  log = "SP43: TUR demand 164 withdrawn" }
+  ai_will_do = { factor = 5 }
+ }
 }

@@ -8,4 +8,27 @@ units = {
 
  division = { name = "Hanover Infantry Division" location = 3561 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
  division = { name = "Northern Coast Infantry Division" location = 6377 division_template = "Sixtus Infantry Division" start_experience_factor = 0.1 start_equipment_factor = 0.75 }
+ division = { name = "8. Federal Infantry Division" location = 11435 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "9. Federal Infantry Division" location = 9575 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "10. Federal Infantry Division" location = 11531 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "11. Federal Infantry Division" location = 3326 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "12. Federal Infantry Division" location = 374 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "13. Federal Infantry Division" location = 6298 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "14. Federal Infantry Division" location = 11544 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "15. Federal Infantry Division" location = 6421 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "16. Federal Infantry Division" location = 9557 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "17. Federal Infantry Division" location = 11640 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "18. Federal Infantry Division" location = 6712 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "19. Federal Infantry Division" location = 425 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "20. Federal Infantry Division" location = 538 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "21. Federal Infantry Division" location = 6488 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "22. Federal Infantry Division" location = 564 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "23. Federal Infantry Division" location = 6444 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "24. Federal Infantry Division" location = 11560 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "25. Federal Infantry Division" location = 495 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "26. Federal Infantry Division" location = 6469 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "27. Federal Infantry Division" location = 587 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "28. Federal Infantry Division" location = 692 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "29. Federal Infantry Division" location = 708 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
+ division = { name = "30. Federal Infantry Division" location = 9515 division_template = "Sixtus Infantry Division" start_experience_factor = 0.15 start_equipment_factor = 0.85 }
 }

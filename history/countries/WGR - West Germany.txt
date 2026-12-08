@@ -122,3 +122,11 @@ set_oob = "SP23_WGR_1936"
 # SP26 alternative political characters (history-only recruitment)
 recruit_character = SP26_WGR_labour_leader
 recruit_character = SP26_WGR_directorate_leader
+
+# Federal political leadership and army command
+recruit_character = GER_erwin_rommel
+recruit_character = GER_wilhelm_list
+recruit_character = GER_wilhelm_ritter_von_leeb
+recruit_character = GER_maximilian_von_weichs
+recruit_character = GER_gerd_von_rundstedt
+recruit_character = SP47_WGR_national_leader

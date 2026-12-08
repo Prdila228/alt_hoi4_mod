@@ -1,0 +1,4 @@
+SP47_WGR_reunification = {
+ allowed = { original_tag = WGR }
+ visible = { has_global_flag = SP29_rhine_saved country_exists = GER OR = { has_completed_focus = SP29_WGR_offer has_completed_focus = SP29_WGR_confront } }
+}
