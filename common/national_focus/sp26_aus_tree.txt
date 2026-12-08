@@ -13,7 +13,7 @@ focus_tree = {
 		x = 3
 		y = 0
 		cost = 5
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 20 }
 		completion_reward = {
 			add_ideas = GM_industrial_policy
 		}
@@ -25,7 +25,7 @@ focus_tree = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SP26_AUS_expand_industry }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 20 }
 		completion_reward = {
 			add_research_slot = 1
 		}
@@ -37,7 +37,7 @@ focus_tree = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SP26_AUS_expand_industry }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 20 }
 		completion_reward = {
 			add_ideas = GM_infrastructure_drive
 		}
@@ -50,7 +50,7 @@ focus_tree = {
 		cost = 10
 		prerequisite = { focus = SP26_AUS_research_funding }
 		prerequisite = { focus = SP26_AUS_infrastructure_drive }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 20 }
 		completion_reward = {
 			add_ideas = GM_economic_mobilization
 		}
@@ -61,7 +61,7 @@ focus_tree = {
 		x = 11
 		y = 0
 		cost = 5
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 8 }
 		completion_reward = {
 			army_experience = 25
 			add_ideas = GM_army_reform
@@ -74,7 +74,7 @@ focus_tree = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SP26_AUS_army_reform }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 8 }
 		completion_reward = {
 			add_ideas = GM_conscription_drive
 		}
@@ -86,7 +86,7 @@ focus_tree = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SP26_AUS_army_reform }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 2 }
 		completion_reward = {
 			navy_experience = 50
 		}
@@ -99,7 +99,7 @@ focus_tree = {
 		cost = 10
 		prerequisite = { focus = SP26_AUS_conscription_drive }
 		prerequisite = { focus = SP26_AUS_naval_program }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 8 }
 		completion_reward = {
 			air_experience = 50
 			add_war_support = 0.03
@@ -111,7 +111,7 @@ focus_tree = {
 		x = 19
 		y = 0
 		cost = 5
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 60 }
 		completion_reward = {
 			add_stability = 0.05
 			add_war_support = 0.05
@@ -124,7 +124,7 @@ focus_tree = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SP26_AUS_national_unity }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 60 }
 		completion_reward = {
 			add_ideas = GM_propaganda_campaign
 		}
@@ -136,7 +136,7 @@ focus_tree = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SP26_AUS_national_unity }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 60 }
 		completion_reward = {
 			add_political_power = 100
 		}
@@ -149,7 +149,7 @@ focus_tree = {
 		cost = 10
 		prerequisite = { focus = SP26_AUS_propaganda_campaign }
 		prerequisite = { focus = SP26_AUS_diplomatic_outreach }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 60 }
 		completion_reward = {
 			add_stability = 0.05
 			add_ideas = GM_stable_government
@@ -162,7 +162,7 @@ focus_tree = {
  y = 3
  cost = 5
  prerequisite = { focus = SP26_AUS_economic_mobilization } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 10 }
  completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } add_stability = 0.02 }
     }
 
@@ -172,7 +172,7 @@ focus_tree = {
  y = 3
  cost = 5
  prerequisite = { focus = SP26_AUS_economic_mobilization } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 10 }
  completion_reward = { add_offsite_building = { type = arms_factory level = 1 } }
     }
 
@@ -182,7 +182,7 @@ focus_tree = {
  y = 4
  cost = 7
  prerequisite = { focus = SP26_AUS_public_works } prerequisite = { focus = SP26_AUS_machine_tools } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 10 }
  completion_reward = { add_research_slot = 1 }
     }
 
@@ -222,7 +222,7 @@ focus_tree = {
  y = 3
  cost = 5
  prerequisite = { focus = SP26_AUS_stable_government } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { add_political_power = 50 add_stability = 0.04 }
     }
 
@@ -242,7 +242,7 @@ focus_tree = {
  y = 4
  cost = 7
  prerequisite = { focus = SP26_AUS_civil_service } prerequisite = { focus = SP26_AUS_civil_defence } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { add_stability = 0.04 add_political_power = 50 }
     }
 
@@ -253,76 +253,76 @@ focus_tree = {
  cost = 10
  
  
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { country_event = { id = sp25_lore.1 }  remove_ideas = GM_imperial_compromise add_political_power = 75 }
     }
 
     focus = {
-        id = GM_federal_reform icon = GFX_SP36_goal_a36cc93e248c6f x = 26 y = 1 cost = 5   ai_will_do = { factor = 5 } prerequisite = { focus = GM_resolve_imperial_compromise } mutually_exclusive = { focus = GM_preserve_dualism focus = GM_imperial_authority  focus = SP26_AUS_councils_1 } completion_reward = { add_stability = 0.05 }
+        id = GM_federal_reform icon = GFX_SP36_goal_a36cc93e248c6f x = 26 y = 1 cost = 5   ai_will_do = { factor = 30 } prerequisite = { focus = GM_resolve_imperial_compromise } mutually_exclusive = { focus = GM_preserve_dualism focus = GM_imperial_authority  focus = SP26_AUS_councils_1 } completion_reward = { add_stability = 0.05 }
     }
 
     focus = {
-        id = GM_greater_austria icon = GFX_goal_generic_propaganda x = 26 y = 2 cost = 5   ai_will_do = { factor = 5 } prerequisite = { focus = GM_federal_reform } completion_reward = { remove_ideas = GM_divided_administration add_ideas = GM_federal }
+        id = GM_greater_austria icon = GFX_goal_generic_propaganda x = 26 y = 2 cost = 5   ai_will_do = { factor = 30 } prerequisite = { focus = GM_federal_reform } completion_reward = { remove_ideas = GM_divided_administration add_ideas = GM_federal }
     }
 
     focus = {
-        id = GM_danubian_federation icon = GFX_goal_generic_improve_relations x = 26 y = 3 cost = 5   ai_will_do = { factor = 5 } prerequisite = { focus = GM_greater_austria } completion_reward = { set_cosmetic_tag = GM_DANUBIA if = { limit = { is_in_faction = no } create_faction = GM_DANUBIAN_PACT } }
+        id = GM_danubian_federation icon = GFX_goal_generic_improve_relations x = 26 y = 3 cost = 5   ai_will_do = { factor = 30 } prerequisite = { focus = GM_greater_austria } completion_reward = { set_cosmetic_tag = GM_DANUBIA if = { limit = { is_in_faction = no } create_faction = GM_DANUBIAN_PACT } }
     }
 
     focus = {
-        id = GM_preserve_dualism icon = GFX_SP36_goal_adb2a51a9fa5b9 x = 30 y = 1 cost = 5   ai_will_do = { factor = 5 } prerequisite = { focus = GM_resolve_imperial_compromise } mutually_exclusive = { focus = GM_federal_reform focus = GM_imperial_authority  focus = SP26_AUS_councils_1 } completion_reward = { add_political_power = 100 }
+        id = GM_preserve_dualism icon = GFX_SP36_goal_adb2a51a9fa5b9 x = 30 y = 1 cost = 5   ai_will_do = { factor = 30 } prerequisite = { focus = GM_resolve_imperial_compromise } mutually_exclusive = { focus = GM_federal_reform focus = GM_imperial_authority  focus = SP26_AUS_councils_1 } completion_reward = { add_political_power = 100 }
     }
 
     focus = {
-        id = GM_renew_compromise icon = GFX_goal_generic_production x = 30 y = 2 cost = 5   ai_will_do = { factor = 5 } prerequisite = { focus = GM_preserve_dualism } completion_reward = { remove_ideas = GM_divided_administration add_ideas = GM_dualism }
+        id = GM_renew_compromise icon = GFX_goal_generic_production x = 30 y = 2 cost = 5   ai_will_do = { factor = 30 } prerequisite = { focus = GM_preserve_dualism } completion_reward = { remove_ideas = GM_divided_administration add_ideas = GM_dualism }
     }
 
     focus = {
-        id = GM_habsburg_continuity icon = GFX_SP36_goal_70a8bc8c293b71 x = 30 y = 3 cost = 5   ai_will_do = { factor = 5 } prerequisite = { focus = GM_renew_compromise } completion_reward = { add_stability = 0.1 }
+        id = GM_habsburg_continuity icon = GFX_SP36_goal_70a8bc8c293b71 x = 30 y = 3 cost = 5   ai_will_do = { factor = 30 } prerequisite = { focus = GM_renew_compromise } completion_reward = { add_stability = 0.1 }
     }
 
     focus = {
-        id = GM_imperial_authority icon = GFX_SP36_goal_1c5b02f075f3e4 x = 34 y = 1 cost = 5   ai_will_do = { factor = 5 } prerequisite = { focus = GM_resolve_imperial_compromise } mutually_exclusive = { focus = GM_federal_reform focus = GM_preserve_dualism  focus = SP26_AUS_councils_1 } completion_reward = { add_war_support = 0.05 }
+        id = GM_imperial_authority icon = GFX_SP36_goal_1c5b02f075f3e4 x = 34 y = 1 cost = 5   ai_will_do = { factor = 30 } prerequisite = { focus = GM_resolve_imperial_compromise } mutually_exclusive = { focus = GM_federal_reform focus = GM_preserve_dualism  focus = SP26_AUS_councils_1 } completion_reward = { add_war_support = 0.05 }
     }
 
     focus = {
-        id = GM_centralize_empire icon = GFX_goal_generic_political_pressure x = 34 y = 2 cost = 5   ai_will_do = { factor = 5 } prerequisite = { focus = GM_imperial_authority } completion_reward = { add_ideas = GM_centralized }
+        id = GM_centralize_empire icon = GFX_goal_generic_political_pressure x = 34 y = 2 cost = 5   ai_will_do = { factor = 30 } prerequisite = { focus = GM_imperial_authority } completion_reward = { add_ideas = GM_centralized }
     }
 
     focus = {
-        id = GM_imperial_restoration icon = GFX_SP36_goal_70a8bc8c293b71 x = 34 y = 3 cost = 5   ai_will_do = { factor = 5 } prerequisite = { focus = GM_centralize_empire } completion_reward = { create_wargoal = { type = annex_everything target = YUG } }
+        id = GM_imperial_restoration icon = GFX_SP36_goal_70a8bc8c293b71 x = 34 y = 3 cost = 5   ai_will_do = { factor = 30 } prerequisite = { focus = GM_centralize_empire } completion_reward = { create_wargoal = { type = annex_everything target = YUG } }
     }
 
     focus = {
-        id = SP25_aus_languages icon = GFX_SP36_goal_330b86093ec914 x = 26 y = 4 cost = 5  prerequisite = { focus = GM_danubian_federation }  ai_will_do = { factor = 5 } completion_reward = { country_event = { id = sp25_lore.2 } }
+        id = SP25_aus_languages icon = GFX_SP36_goal_330b86093ec914 x = 26 y = 4 cost = 5  prerequisite = { focus = GM_danubian_federation }  ai_will_do = { factor = 30 } completion_reward = { country_event = { id = sp25_lore.2 } }
     }
 
     focus = {
-        id = SP25_aus_crownland_assemblies icon = GFX_SP36_goal_c4ba8f2e2b58e5 x = 26 y = 5 cost = 5  prerequisite = { focus = SP25_aus_languages }  ai_will_do = { factor = 5 } completion_reward = { add_political_power = 75 add_stability = 0.03 }
+        id = SP25_aus_crownland_assemblies icon = GFX_SP36_goal_c4ba8f2e2b58e5 x = 26 y = 5 cost = 5  prerequisite = { focus = SP25_aus_languages }  ai_will_do = { factor = 30 } completion_reward = { add_political_power = 75 add_stability = 0.03 }
     }
 
     focus = {
-        id = SP25_aus_federal_citizenship icon = GFX_goal_generic_improve_relations x = 26 y = 6 cost = 5  prerequisite = { focus = SP25_aus_crownland_assemblies }  ai_will_do = { factor = 5 } completion_reward = { add_ideas = SP25_federal_citizenship }
+        id = SP25_aus_federal_citizenship icon = GFX_goal_generic_improve_relations x = 26 y = 6 cost = 5  prerequisite = { focus = SP25_aus_crownland_assemblies }  ai_will_do = { factor = 30 } completion_reward = { add_ideas = SP25_federal_citizenship }
     }
 
     focus = {
-        id = SP25_aus_federal_parliament icon = GFX_SP36_goal_a36cc93e248c6f x = 26 y = 7 cost = 5  prerequisite = { focus = SP25_aus_federal_citizenship }  ai_will_do = { factor = 5 } completion_reward = { set_politics = { ruling_party = neutrality elections_allowed = yes } add_stability = 0.05 }
+        id = SP25_aus_federal_parliament icon = GFX_SP36_goal_a36cc93e248c6f x = 26 y = 7 cost = 5  prerequisite = { focus = SP25_aus_federal_citizenship }  ai_will_do = { factor = 30 } completion_reward = { set_politics = { ruling_party = neutrality elections_allowed = yes } add_stability = 0.05 }
     }
 
     focus = {
-        id = SP25_aus_budapest icon = GFX_SP36_goal_3b20e1ef69f926 x = 30 y = 4 cost = 5  prerequisite = { focus = GM_habsburg_continuity }  ai_will_do = { factor = 5 } completion_reward = { country_event = { id = sp25_lore.3 } }
+        id = SP25_aus_budapest icon = GFX_SP36_goal_3b20e1ef69f926 x = 30 y = 4 cost = 5  prerequisite = { focus = GM_habsburg_continuity }  ai_will_do = { factor = 30 } completion_reward = { country_event = { id = sp25_lore.3 } }
     }
 
     focus = {
-        id = SP25_aus_common_market icon = GFX_SP36_goal_fb7e6c2b33c147 x = 30 y = 5 cost = 5  prerequisite = { focus = SP25_aus_budapest }  ai_will_do = { factor = 5 } completion_reward = { add_ideas = SP25_dual_market }
+        id = SP25_aus_common_market icon = GFX_SP36_goal_fb7e6c2b33c147 x = 30 y = 5 cost = 5  prerequisite = { focus = SP25_aus_budapest }  ai_will_do = { factor = 10 } completion_reward = { add_ideas = SP25_dual_market }
     }
 
     focus = {
-        id = SP25_aus_crownland_guarantees icon = GFX_SP36_goal_cf270eea029109 x = 30 y = 6 cost = 5  prerequisite = { focus = SP25_aus_common_market }  ai_will_do = { factor = 5 } completion_reward = { add_stability = 0.04 add_political_power = 50 }
+        id = SP25_aus_crownland_guarantees icon = GFX_SP36_goal_cf270eea029109 x = 30 y = 6 cost = 5  prerequisite = { focus = SP25_aus_common_market }  ai_will_do = { factor = 30 } completion_reward = { add_stability = 0.04 add_political_power = 50 }
     }
 
     focus = {
-        id = SP25_aus_dual_crown icon = GFX_SP36_goal_57714d8fda881e x = 30 y = 7 cost = 5  prerequisite = { focus = SP25_aus_crownland_guarantees }  ai_will_do = { factor = 5 } completion_reward = { add_stability = 0.05 add_war_support = 0.03 }
+        id = SP25_aus_dual_crown icon = GFX_SP36_goal_57714d8fda881e x = 30 y = 7 cost = 5  prerequisite = { focus = SP25_aus_crownland_guarantees }  ai_will_do = { factor = 30 } completion_reward = { add_stability = 0.05 add_war_support = 0.03 }
     }
 
     focus = {
@@ -334,27 +334,27 @@ focus_tree = {
     }
 
     focus = {
-        id = SP25_aus_emergency_powers icon = GFX_SP36_goal_2de2b477b97dc2 x = 34 y = 5 cost = 5  prerequisite = { focus = SP25_aus_staff }  ai_will_do = { factor = 5 } completion_reward = { add_political_power = 100 add_war_support = 0.05 add_stability = -0.03 }
+        id = SP25_aus_emergency_powers icon = GFX_SP36_goal_2de2b477b97dc2 x = 34 y = 5 cost = 5  prerequisite = { focus = SP25_aus_staff }  ai_will_do = { factor = 30 } completion_reward = { add_political_power = 100 add_war_support = 0.05 add_stability = -0.03 }
     }
 
     focus = {
-        id = SP25_aus_imperial_security icon = GFX_SP36_goal_1c5b02f075f3e4 x = 34 y = 6 cost = 5  prerequisite = { focus = SP25_aus_emergency_powers }  ai_will_do = { factor = 5 } completion_reward = { add_war_support = 0.05 army_experience = 25 }
+        id = SP25_aus_imperial_security icon = GFX_SP36_goal_1c5b02f075f3e4 x = 34 y = 6 cost = 5  prerequisite = { focus = SP25_aus_emergency_powers }  ai_will_do = { factor = 30 } completion_reward = { add_war_support = 0.05 army_experience = 25 }
     }
 
     focus = {
-        id = SP25_aus_future icon = GFX_SP36_goal_4c7fe46b87f492 x = 30 y = 8 cost = 5    prerequisite = { focus = SP25_aus_federal_parliament focus = SP25_aus_dual_crown focus = SP25_aus_imperial_security } ai_will_do = { factor = 5 } completion_reward = { remove_ideas = GM_separate_peace add_stability = 0.03 add_war_support = 0.03 }
+        id = SP25_aus_future icon = GFX_SP36_goal_4c7fe46b87f492 x = 30 y = 8 cost = 5    prerequisite = { focus = SP25_aus_federal_parliament focus = SP25_aus_dual_crown focus = SP25_aus_imperial_security } ai_will_do = { factor = 30 } completion_reward = { remove_ideas = GM_separate_peace add_stability = 0.03 add_war_support = 0.03 }
     }
 
     focus = {
-        id = SP25_aus_rail icon = GFX_SP36_goal_f4296a417ac699 x = 42 y = 0 cost = 5    ai_will_do = { factor = 5 } completion_reward = { add_ideas = SP25_danube_rail }
+        id = SP25_aus_rail icon = GFX_SP36_goal_f4296a417ac699 x = 42 y = 0 cost = 5    ai_will_do = { factor = 10 } completion_reward = { add_ideas = SP25_danube_rail }
     }
 
     focus = {
-        id = SP25_aus_skoda icon = GFX_SP36_goal_af75578ffde41b x = 42 y = 1 cost = 5  prerequisite = { focus = SP25_aus_rail }  ai_will_do = { factor = 5 } completion_reward = { army_experience = 25 add_ideas = GM_industrial_policy }
+        id = SP25_aus_skoda icon = GFX_SP36_goal_af75578ffde41b x = 42 y = 1 cost = 5  prerequisite = { focus = SP25_aus_rail }  ai_will_do = { factor = 10 } completion_reward = { army_experience = 25 add_ideas = GM_industrial_policy }
     }
 
     focus = {
-        id = SP25_aus_galicia icon = GFX_focus_research x = 42 y = 2 cost = 5  prerequisite = { focus = SP25_aus_skoda }  ai_will_do = { factor = 5 } completion_reward = { add_political_power = 50 add_ideas = GM_infrastructure_drive }
+        id = SP25_aus_galicia icon = GFX_focus_research x = 42 y = 2 cost = 5  prerequisite = { focus = SP25_aus_skoda }  ai_will_do = { factor = 10 } completion_reward = { add_political_power = 50 add_ideas = GM_infrastructure_drive }
     }
 
     focus = {
@@ -366,23 +366,23 @@ focus_tree = {
     }
 
     focus = {
-        id = SP25_aus_legacy icon = GFX_goal_generic_production x = 46 y = 0 cost = 5    ai_will_do = { factor = 5 } completion_reward = { add_political_power = 75 }
+        id = SP25_aus_legacy icon = GFX_goal_generic_production x = 46 y = 0 cost = 5    ai_will_do = { factor = 30 } completion_reward = { add_political_power = 75 }
     }
 
     focus = {
-        id = SP25_aus_western icon = GFX_SP36_goal_200cde94625eb8 x = 46 y = 1 cost = 5  prerequisite = { focus = SP25_aus_legacy }  ai_will_do = { factor = 5 } completion_reward = { if = { limit = { country_exists = FRA } FRA = { give_guarantee = AUS } } add_stability = 0.02 }
+        id = SP25_aus_western icon = GFX_SP36_goal_200cde94625eb8 x = 46 y = 1 cost = 5  prerequisite = { focus = SP25_aus_legacy }  ai_will_do = { factor = 30 } completion_reward = { if = { limit = { country_exists = FRA } FRA = { give_guarantee = AUS } } add_stability = 0.02 }
     }
 
     focus = {
-        id = SP25_aus_pact icon = GFX_SP36_goal_200cde94625eb8 x = 46 y = 2 cost = 5  prerequisite = { focus = SP25_aus_western }  ai_will_do = { factor = 5 } completion_reward = { if = { limit = { is_in_faction = no } create_faction = GM_DANUBIAN_PACT } }
+        id = SP25_aus_pact icon = GFX_SP36_goal_200cde94625eb8 x = 46 y = 2 cost = 5  prerequisite = { focus = SP25_aus_western }  ai_will_do = { factor = 30 } completion_reward = { if = { limit = { is_in_faction = no } create_faction = GM_DANUBIAN_PACT } }
     }
 
     focus = {
-        id = SP25_aus_romania icon = GFX_goal_generic_propaganda x = 46 y = 3 cost = 5  prerequisite = { focus = SP25_aus_pact }  ai_will_do = { factor = 5 } completion_reward = { if = { limit = { is_faction_leader = yes country_exists = ROM ROM = { is_in_faction = no } } ROM = { country_event = { id = sp25_lore.8 } } } }
+        id = SP25_aus_romania icon = GFX_goal_generic_propaganda x = 46 y = 3 cost = 5  prerequisite = { focus = SP25_aus_pact }  ai_will_do = { factor = 30 } completion_reward = { if = { limit = { is_faction_leader = yes country_exists = ROM ROM = { is_in_faction = no } } ROM = { country_event = { id = sp25_lore.8 } } } }
     }
 
     focus = {
-        id = SP25_aus_bulgaria icon = GFX_focus_research x = 46 y = 4 cost = 5  prerequisite = { focus = SP25_aus_romania }  ai_will_do = { factor = 5 } completion_reward = { if = { limit = { is_faction_leader = yes country_exists = BUL BUL = { is_in_faction = no } } BUL = { country_event = { id = sp25_lore.8 } } } }
+        id = SP25_aus_bulgaria icon = GFX_focus_research x = 46 y = 4 cost = 5  prerequisite = { focus = SP25_aus_romania }  ai_will_do = { factor = 30 } completion_reward = { if = { limit = { is_faction_leader = yes country_exists = BUL BUL = { is_in_faction = no } } BUL = { country_event = { id = sp25_lore.8 } } } }
     }
 
     focus = {
@@ -391,7 +391,7 @@ focus_tree = {
  y = 8
  cost = 7
  prerequisite = { focus = SP25_aus_federal_parliament } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { add_political_power = 35 country_event = { id = sp26_story.1107 }  }
     }
 
@@ -401,7 +401,7 @@ focus_tree = {
  y = 9
  cost = 10
  prerequisite = { focus = SP26_AUS_federal_1 }  
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { add_stability = 0.03 set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 60 communism = 12 neutrality = 23 fascism = 5 } promote_character = SP26_AUS_federal_leader  }
     }
 
@@ -411,7 +411,7 @@ focus_tree = {
  y = 10
  cost = 7
  prerequisite = { focus = SP26_AUS_federal_2 }  
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { add_ideas = SP26_AUS_federal_legacy add_stability = 0.05 country_event = { id = sp26_story.1108 days = 7 }  }
     }
 
@@ -421,7 +421,7 @@ focus_tree = {
  y = 8
  cost = 7
  prerequisite = { focus = SP25_aus_dual_crown } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { add_political_power = 45 country_event = { id = sp26_story.1109 }  }
     }
 
@@ -431,7 +431,7 @@ focus_tree = {
  y = 9
  cost = 10
  prerequisite = { focus = SP26_AUS_dual_1 }  
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { add_stability = 0.02  }
     }
 
@@ -441,7 +441,7 @@ focus_tree = {
  y = 10
  cost = 7
  prerequisite = { focus = SP26_AUS_dual_2 }  
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { add_ideas = SP26_AUS_dual_legacy add_stability = 0.05 country_event = { id = sp26_story.1110 days = 7 }  }
     }
 
@@ -451,7 +451,7 @@ focus_tree = {
  y = 7
  cost = 7
  prerequisite = { focus = SP25_aus_imperial_security } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { add_political_power = 35 add_war_support = 0.03 country_event = { id = sp26_story.1111 }  }
     }
 
@@ -461,7 +461,7 @@ focus_tree = {
  y = 8
  cost = 10
  prerequisite = { focus = SP26_AUS_authority_1 }  
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { army_experience = 30 add_stability = -0.03  }
     }
 
@@ -471,7 +471,7 @@ focus_tree = {
  y = 9
  cost = 7
  prerequisite = { focus = SP26_AUS_authority_2 }  
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { add_ideas = SP26_AUS_authority_legacy add_war_support = 0.05 country_event = { id = sp26_story.1112 days = 7 }  }
     }
 
@@ -481,7 +481,7 @@ focus_tree = {
  y = 1
  cost = 5
  prerequisite = { focus = GM_resolve_imperial_compromise } mutually_exclusive = { focus = GM_federal_reform focus = GM_preserve_dualism focus = GM_imperial_authority } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_popularity = { ideology = communism popularity = 0.08 } add_stability = -0.05  }
     }
 
@@ -491,7 +491,7 @@ focus_tree = {
  y = 2
  cost = 7
  prerequisite = { focus = SP26_AUS_councils_1 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = {  country_event = { id = sp26_story.1113 }  }
     }
 
@@ -501,7 +501,7 @@ focus_tree = {
  y = 3
  cost = 10
  prerequisite = { focus = SP26_AUS_councils_2 }  
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { set_cosmetic_tag = SP26_DANUBE_COUNCILS remove_ideas = GM_divided_administration remove_ideas = GM_emperor_peace add_stability = -0.06 set_politics = { ruling_party = communism elections_allowed = no } set_popularities = { democratic = 20 communism = 55 neutrality = 17 fascism = 8 } promote_character = SP26_AUS_councils_leader set_party_name = { ideology = communism long_name = SP26_AUS_councils_party name = SP26_AUS_councils_party }  }
     }
 
@@ -511,7 +511,7 @@ focus_tree = {
  y = 4
  cost = 7
  prerequisite = { focus = SP26_AUS_councils_3 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_offsite_building = { type = industrial_complex level = 2 }  }
     }
 
@@ -521,25 +521,25 @@ focus_tree = {
  y = 5
  cost = 7
  prerequisite = { focus = SP26_AUS_councils_4 }  
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_ideas = SP26_AUS_councils_legacy add_stability = 0.05 country_event = { id = sp26_story.1114 days = 7 } remove_ideas = GM_imperial_compromise remove_ideas = GM_separate_peace  }
     }
 
- focus = { id = SP37_AUS_procurement icon = GFX_goal_generic_production x = 3 y = 5 cost = 5 prerequisite = { focus = SP26_AUS_economic_mobilization }  ai_will_do = { factor = 6 } completion_reward = { remove_ideas = SP37_industry_0 add_ideas = SP37_industry_1 add_political_power = 30 } }
+ focus = { id = SP37_AUS_procurement icon = GFX_goal_generic_production x = 3 y = 5 cost = 5 prerequisite = { focus = SP26_AUS_economic_mobilization }  ai_will_do = { factor = 12 } completion_reward = { remove_ideas = SP37_industry_0 add_ideas = SP37_industry_1 add_political_power = 30 } }
 
- focus = { id = SP37_AUS_vienna icon = GFX_SP36_goal_7e0922d710563e x = 1 y = 6 cost = 5 prerequisite = { focus = SP37_AUS_procurement }  ai_will_do = { factor = 6 } completion_reward = { 4 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } } }
+ focus = { id = SP37_AUS_vienna icon = GFX_SP36_goal_7e0922d710563e x = 1 y = 6 cost = 5 prerequisite = { focus = SP37_AUS_procurement }  ai_will_do = { factor = 12 } completion_reward = { 4 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } } }
 
- focus = { id = SP37_AUS_skoda icon = GFX_SP36_goal_af75578ffde41b x = 5 y = 6 cost = 5 prerequisite = { focus = SP37_AUS_procurement }  ai_will_do = { factor = 6 } completion_reward = { 9 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } } }
+ focus = { id = SP37_AUS_skoda icon = GFX_SP36_goal_af75578ffde41b x = 5 y = 6 cost = 5 prerequisite = { focus = SP37_AUS_procurement }  ai_will_do = { factor = 12 } completion_reward = { 9 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } } }
 
- focus = { id = SP37_AUS_moravia icon = GFX_goal_generic_production x = 1 y = 7 cost = 5 prerequisite = { focus = SP37_AUS_vienna }  ai_will_do = { factor = 6 } completion_reward = { 75 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } 75 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } } }
+ focus = { id = SP37_AUS_moravia icon = GFX_goal_generic_production x = 1 y = 7 cost = 5 prerequisite = { focus = SP37_AUS_vienna }  ai_will_do = { factor = 12 } completion_reward = { 75 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } 75 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } } }
 
- focus = { id = SP37_AUS_budapest icon = GFX_SP36_goal_af75578ffde41b x = 5 y = 7 cost = 5 prerequisite = { focus = SP37_AUS_skoda }  ai_will_do = { factor = 6 } completion_reward = { 43 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } } }
+ focus = { id = SP37_AUS_budapest icon = GFX_SP36_goal_af75578ffde41b x = 5 y = 7 cost = 5 prerequisite = { focus = SP37_AUS_skoda }  ai_will_do = { factor = 12 } completion_reward = { 43 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } } }
 
- focus = { id = SP37_AUS_danube icon = GFX_goal_generic_production x = 3 y = 8 cost = 7 prerequisite = { focus = SP37_AUS_moravia } prerequisite = { focus = SP37_AUS_budapest }  ai_will_do = { factor = 6 } completion_reward = { remove_ideas = SP37_industry_1 add_ideas = SP37_industry_2 } }
+ focus = { id = SP37_AUS_danube icon = GFX_goal_generic_production x = 3 y = 8 cost = 7 prerequisite = { focus = SP37_AUS_moravia } prerequisite = { focus = SP37_AUS_budapest }  ai_will_do = { factor = 12 } completion_reward = { remove_ideas = SP37_industry_1 add_ideas = SP37_industry_2 } }
 
- focus = { id = SP37_AUS_linz icon = GFX_SP36_goal_af75578ffde41b x = 1 y = 9 cost = 5 prerequisite = { focus = SP37_AUS_danube }  ai_will_do = { factor = 6 } completion_reward = { 152 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } } }
+ focus = { id = SP37_AUS_linz icon = GFX_SP36_goal_af75578ffde41b x = 1 y = 9 cost = 5 prerequisite = { focus = SP37_AUS_danube }  ai_will_do = { factor = 12 } completion_reward = { 152 = { if = { limit = { is_owned_by = AUS } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } } }
 
- focus = { id = SP37_AUS_research icon = GFX_focus_research x = 5 y = 9 cost = 7 prerequisite = { focus = SP37_AUS_danube }  ai_will_do = { factor = 6 } completion_reward = { add_research_slot = 1 } }
+ focus = { id = SP37_AUS_research icon = GFX_focus_research x = 5 y = 9 cost = 7 prerequisite = { focus = SP37_AUS_danube }  ai_will_do = { factor = 12 } completion_reward = { add_research_slot = 1 } }
 
  focus = { id = SP37_AUS_staff icon = GFX_SP36_goal_adb2a51a9fa5b9 x = 11 y = 5 cost = 5 prerequisite = { focus = SP26_AUS_joint_planning }  ai_will_do = { factor = 6 } completion_reward = { remove_ideas = SP37_army_0 add_ideas = SP37_army_1 army_experience = 25 } }
 
@@ -557,5 +557,5 @@ focus_tree = {
 
  focus = { id = SP37_AUS_logistics icon = GFX_SP36_goal_f4296a417ac699 x = 13 y = 9 cost = 5 prerequisite = { focus = SP37_AUS_modern_army }  ai_will_do = { factor = 6 } completion_reward = { army_experience = 25 add_equipment_to_stockpile = { type = support_equipment amount = 300 producer = AUS } } }
 
- focus = { id = SP38_AUS_claims icon = GFX_goal_generic_major_war x = 50 y = 1 cost = 5 prerequisite = { focus = SP26_AUS_national_unity } ai_will_do = { factor = 2 } completion_reward = { add_political_power = 50 set_country_flag = SP38_claims_open } }
+ focus = { id = SP38_AUS_claims icon = GFX_goal_generic_major_war x = 50 y = 1 cost = 5 prerequisite = { focus = SP26_AUS_national_unity } ai_will_do = { factor = 30 } completion_reward = { add_political_power = 50 set_country_flag = SP38_claims_open } }
 }

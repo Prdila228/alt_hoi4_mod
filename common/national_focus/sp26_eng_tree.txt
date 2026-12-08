@@ -8,7 +8,7 @@ focus = {
 		x = 3
 		y = 0
 		cost = 5
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 20 }
 		completion_reward = {
 			add_ideas = GM_industrial_policy
 		}
@@ -20,7 +20,7 @@ focus = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SP26_ENG_expand_industry }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 20 }
 		completion_reward = {
 			add_research_slot = 1
 		}
@@ -32,7 +32,7 @@ focus = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SP26_ENG_expand_industry }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 20 }
 		completion_reward = {
 			add_ideas = GM_infrastructure_drive
 		}
@@ -45,7 +45,7 @@ focus = {
 		cost = 10
 		prerequisite = { focus = SP26_ENG_research_funding }
 		prerequisite = { focus = SP26_ENG_infrastructure_drive }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 20 }
 		completion_reward = {
 			add_ideas = GM_economic_mobilization
 		}
@@ -56,7 +56,7 @@ focus = {
 		x = 11
 		y = 0
 		cost = 5
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 8 }
 		completion_reward = {
 			army_experience = 25
 			add_ideas = GM_army_reform
@@ -69,7 +69,7 @@ focus = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SP26_ENG_army_reform }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 8 }
 		completion_reward = {
 			add_ideas = GM_conscription_drive
 		}
@@ -81,7 +81,7 @@ focus = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SP26_ENG_army_reform }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 2 }
 		completion_reward = {
 			navy_experience = 50
 		}
@@ -94,7 +94,7 @@ focus = {
 		cost = 10
 		prerequisite = { focus = SP26_ENG_conscription_drive }
 		prerequisite = { focus = SP26_ENG_naval_program }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 8 }
 		completion_reward = {
 			air_experience = 50
 			add_war_support = 0.03
@@ -106,7 +106,7 @@ focus = {
 		x = 19
 		y = 0
 		cost = 5
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 60 }
 		completion_reward = {
 			add_stability = 0.05
 			add_war_support = 0.05
@@ -119,7 +119,7 @@ focus = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SP26_ENG_national_unity }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 60 }
 		completion_reward = {
 			add_ideas = GM_propaganda_campaign
 		}
@@ -131,7 +131,7 @@ focus = {
 		y = 1
 		cost = 5
 		prerequisite = { focus = SP26_ENG_national_unity }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 60 }
 		completion_reward = {
 			add_political_power = 100
 		}
@@ -144,7 +144,7 @@ focus = {
 		cost = 10
 		prerequisite = { focus = SP26_ENG_propaganda_campaign }
 		prerequisite = { focus = SP26_ENG_diplomatic_outreach }
-		ai_will_do = { factor = 10 }
+		ai_will_do = { factor = 60 }
 		completion_reward = {
 			add_stability = 0.05
 			add_ideas = GM_stable_government
@@ -157,7 +157,7 @@ focus = {
  y = 3
  cost = 5
  prerequisite = { focus = SP26_ENG_economic_mobilization } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 10 }
  completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } add_stability = 0.02 }
 }
 
@@ -167,7 +167,7 @@ focus = {
  y = 3
  cost = 5
  prerequisite = { focus = SP26_ENG_economic_mobilization } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 10 }
  completion_reward = { add_offsite_building = { type = arms_factory level = 1 } }
 }
 
@@ -177,7 +177,7 @@ focus = {
  y = 4
  cost = 7
  prerequisite = { focus = SP26_ENG_public_works } prerequisite = { focus = SP26_ENG_machine_tools } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 10 }
  completion_reward = { add_research_slot = 1 }
 }
 
@@ -217,7 +217,7 @@ focus = {
  y = 3
  cost = 5
  prerequisite = { focus = SP26_ENG_stable_government } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { add_political_power = 50 add_stability = 0.04 }
 }
 
@@ -237,7 +237,7 @@ focus = {
  y = 4
  cost = 7
  prerequisite = { focus = SP26_ENG_civil_service } prerequisite = { focus = SP26_ENG_civil_defence } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 30 }
  completion_reward = { add_stability = 0.04 add_political_power = 50 }
 }
 
@@ -247,7 +247,7 @@ focus = {
  y = 0
  cost = 5
  
- ai_will_do = { factor = 15 }
+ ai_will_do = { factor = 90 }
  completion_reward = { country_event = { id = sp26_story.1079 } }
 }
 
@@ -257,7 +257,7 @@ focus = {
  y = 1
  cost = 5
  prerequisite = { focus = SP26_ENG_opening } mutually_exclusive = { focus = SP26_ENG_labour_1 focus = SP26_ENG_emergency_1 } available = { custom_trigger_tooltip = { tooltip = SP26_ENG_balance_mandate_tt has_country_flag = SP26_ENG_balance_mandate } } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_political_power = 45 add_stability = 0.02  }
 }
 
@@ -267,7 +267,7 @@ focus = {
  y = 2
  cost = 7
  prerequisite = { focus = SP26_ENG_balance_1 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = {  country_event = { id = sp26_story.1080 }  }
 }
 
@@ -277,7 +277,7 @@ focus = {
  y = 3
  cost = 10
  prerequisite = { focus = SP26_ENG_balance_2 } available = { OR = { has_country_flag = SP26_ENG_balance_negotiated has_country_flag = SP26_ENG_balance_centralized } has_stability > 0.15 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_stability = 0.04 set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 60 communism = 12 neutrality = 23 fascism = 5 } promote_character = SP26_ENG_balance_leader set_party_name = { ideology = democratic long_name = SP26_ENG_balance_party name = SP26_ENG_balance_party }  }
 }
 
@@ -287,7 +287,7 @@ focus = {
  y = 4
  cost = 7
  prerequisite = { focus = SP26_ENG_balance_3 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = {  if = { limit = { country_exists = WGR NOT = { has_country_flag = SP26_ENG_WGR_sent } } set_country_flag = SP26_ENG_WGR_sent WGR = { country_event = { id = sp26_story.1024 days = 1 } } } else = { add_political_power = 20 } }
 }
 
@@ -297,7 +297,7 @@ focus = {
  y = 5
  cost = 7
  prerequisite = { focus = SP26_ENG_balance_4 } available = { has_stability > 0.20 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_ideas = SP26_ENG_balance_legacy navy_experience = 30 country_event = { id = sp26_story.1081 days = 7 } remove_ideas = SP26_ENG_crisis  }
 }
 
@@ -307,7 +307,7 @@ focus = {
  y = 1
  cost = 5
  prerequisite = { focus = SP26_ENG_opening } mutually_exclusive = { focus = SP26_ENG_balance_1 focus = SP26_ENG_emergency_1 } available = { custom_trigger_tooltip = { tooltip = SP26_ENG_labour_mandate_tt has_country_flag = SP26_ENG_labour_mandate } } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_stability = 0.03 add_political_power = 25  }
 }
 
@@ -317,7 +317,7 @@ focus = {
  y = 2
  cost = 7
  prerequisite = { focus = SP26_ENG_labour_1 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = {  country_event = { id = sp26_story.1082 }  }
 }
 
@@ -327,7 +327,7 @@ focus = {
  y = 3
  cost = 10
  prerequisite = { focus = SP26_ENG_labour_2 } available = { OR = { has_country_flag = SP26_ENG_labour_negotiated has_country_flag = SP26_ENG_labour_centralized } has_stability > 0.15 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_stability = 0.04 set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 60 communism = 12 neutrality = 23 fascism = 5 } promote_character = SP26_ENG_labour_leader set_party_name = { ideology = democratic long_name = SP26_ENG_labour_party name = SP26_ENG_labour_party }  }
 }
 
@@ -337,7 +337,7 @@ focus = {
  y = 4
  cost = 7
  prerequisite = { focus = SP26_ENG_labour_3 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_ideas = GM_infrastructure_drive  }
 }
 
@@ -347,7 +347,7 @@ focus = {
  y = 5
  cost = 7
  prerequisite = { focus = SP26_ENG_labour_4 } available = { has_stability > 0.20 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_ideas = SP26_ENG_labour_legacy add_offsite_building = { type = industrial_complex level = 2 } country_event = { id = sp26_story.1083 days = 7 } remove_ideas = SP26_ENG_crisis  }
 }
 
@@ -357,7 +357,7 @@ focus = {
  y = 1
  cost = 5
  prerequisite = { focus = SP26_ENG_opening } mutually_exclusive = { focus = SP26_ENG_balance_1 focus = SP26_ENG_labour_1 } available = { custom_trigger_tooltip = { tooltip = SP26_ENG_emergency_mandate_tt has_country_flag = SP26_ENG_emergency_mandate } } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_popularity = { ideology = fascism popularity = 0.07 } add_stability = -0.05  }
 }
 
@@ -367,7 +367,7 @@ focus = {
  y = 2
  cost = 7
  prerequisite = { focus = SP26_ENG_emergency_1 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = {  country_event = { id = sp26_story.1084 }  }
 }
 
@@ -377,7 +377,7 @@ focus = {
  y = 3
  cost = 10
  prerequisite = { focus = SP26_ENG_emergency_2 } available = { OR = { has_country_flag = SP26_ENG_emergency_negotiated has_country_flag = SP26_ENG_emergency_centralized } has_stability > 0.15 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_stability = -0.08 add_war_support = 0.05 set_politics = { ruling_party = fascism elections_allowed = no } set_popularities = { democratic = 18 communism = 10 neutrality = 17 fascism = 55 } promote_character = SP26_ENG_emergency_leader set_party_name = { ideology = fascism long_name = SP26_ENG_emergency_party name = SP26_ENG_emergency_party }  }
 }
 
@@ -387,7 +387,7 @@ focus = {
  y = 4
  cost = 7
  prerequisite = { focus = SP26_ENG_emergency_3 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_offsite_building = { type = arms_factory level = 2 }  }
 }
 
@@ -397,7 +397,7 @@ focus = {
  y = 5
  cost = 7
  prerequisite = { focus = SP26_ENG_emergency_4 } available = { has_stability > 0.20 } 
- ai_will_do = { factor = 6 }
+ ai_will_do = { factor = 36 }
  completion_reward = { add_ideas = SP26_ENG_emergency_legacy add_war_support = 0.04 country_event = { id = sp26_story.1085 days = 7 } remove_ideas = SP26_ENG_crisis  }
 }
 
@@ -407,7 +407,7 @@ focus = {
  y = 0
  cost = 5
  
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 10 }
  completion_reward = { add_offsite_building = { type = dockyard level = 2 } navy_experience = 20 }
 }
 
@@ -417,7 +417,7 @@ focus = {
  y = 1
  cost = 5
  prerequisite = { focus = SP26_ENG_economy_1 } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 10 }
  completion_reward = { add_offsite_building = { type = industrial_complex level = 2 } }
 }
 
@@ -427,7 +427,7 @@ focus = {
  y = 2
  cost = 5
  prerequisite = { focus = SP26_ENG_economy_2 } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 10 }
  completion_reward = { air_experience = 35 add_offsite_building = { type = arms_factory level = 1 } }
 }
 
@@ -437,7 +437,7 @@ focus = {
  y = 3
  cost = 7
  prerequisite = { focus = SP26_ENG_economy_3 } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 10 }
  completion_reward = { if = { limit = { country_exists = FRA NOT = { has_country_flag = SP26_ENG_FRA_sent } } set_country_flag = SP26_ENG_FRA_sent FRA = { country_event = { id = sp26_story.1027 days = 1 } } } else = { add_political_power = 20 } }
 }
 }

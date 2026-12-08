@@ -3,13 +3,13 @@ focus_tree = {
  country = { factor = 0 modifier = { add = 1000000 original_tag = GER } }
  default = no
  reset_on_civilwar = no
- continuous_focus_position = { x = 0 y = 1100 }
+ continuous_focus_position = { x = 0 y = 2850 }
  focus = {
  id = SP29_GER_council icon = GFX_goal_generic_neutrality_focus
  x = 12
  y = 0
  cost = 5
- ai_will_do = { factor = 100 }
+ ai_will_do = { factor = 120 }
  completion_reward = { country_event = { id = sp29.1 } }
  }
  focus = {
@@ -17,7 +17,7 @@ focus_tree = {
  x = 9
  y = 1
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_council }
  available = { has_country_flag = SP29_junta_confirmed }
  cancel_if_invalid = yes
@@ -28,7 +28,7 @@ focus_tree = {
  x = 9
  y = 2
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_officers }
  available = { has_country_flag = SP29_junta_confirmed }
  cancel_if_invalid = yes
@@ -39,7 +39,7 @@ focus_tree = {
  x = 9
  y = 3
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_civil }
  available = { has_country_flag = SP29_junta_confirmed }
  cancel_if_invalid = yes
@@ -50,7 +50,7 @@ focus_tree = {
  x = 15
  y = 1
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_council }
  available = { has_country_flag = SP29_nationalists_win }
  cancel_if_invalid = yes
@@ -61,7 +61,7 @@ focus_tree = {
  x = 15
  y = 2
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_radical }
  available = { has_country_flag = SP29_nationalists_win }
  cancel_if_invalid = yes
@@ -72,7 +72,7 @@ focus_tree = {
  x = 15
  y = 3
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_party }
  available = { has_country_flag = SP29_nationalists_win }
  cancel_if_invalid = yes
@@ -83,7 +83,7 @@ focus_tree = {
  x = 12
  y = 4
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_charter focus = SP29_GER_programme }
  completion_reward = { add_political_power = 30 }
  }
@@ -92,7 +92,7 @@ focus_tree = {
  x = 8
  y = 5
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_western }
  mutually_exclusive = { focus = SP29_GER_fractured }
  available = { has_global_flag = SP29_rhine_saved country_exists = WGR }
@@ -104,7 +104,7 @@ focus_tree = {
  x = 6
  y = 6
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_intact }
  mutually_exclusive = { focus = SP29_GER_pressure }
  available = { has_global_flag = SP29_rhine_saved country_exists = WGR }
@@ -117,7 +117,7 @@ focus_tree = {
  x = 10
  y = 6
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_intact }
  mutually_exclusive = { focus = SP29_GER_talks }
  available = { has_global_flag = SP29_rhine_saved country_exists = WGR OR = { has_country_flag = SP29_nationalists_win has_country_flag = SP29_junta_confirmed } }
@@ -129,7 +129,7 @@ focus_tree = {
  x = 16
  y = 5
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_western }
  mutually_exclusive = { focus = SP29_GER_intact }
  available = { has_global_flag = SP29_rhine_collapsed }
@@ -141,7 +141,7 @@ focus_tree = {
  x = 14
  y = 6
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_fractured }
  mutually_exclusive = { focus = SP29_GER_coercion }
  available = { has_global_flag = SP29_rhine_collapsed }
@@ -153,7 +153,7 @@ focus_tree = {
  x = 18
  y = 6
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_fractured }
  mutually_exclusive = { focus = SP29_GER_delegates }
  available = { has_global_flag = SP29_rhine_collapsed OR = { has_country_flag = SP29_nationalists_win has_country_flag = SP29_junta_confirmed } }
@@ -165,7 +165,7 @@ focus_tree = {
  x = 14
  y = 7
  cost = 5
- ai_will_do = { factor = 8 }
+ ai_will_do = { factor = 48 }
  prerequisite = { focus = SP29_GER_delegates }
  available = { has_global_flag = SP29_rhine_collapsed OR = { country_exists = BAY country_exists = WUR country_exists = HES country_exists = HAN country_exists = RHI } }
  cancel_if_invalid = yes
@@ -176,7 +176,7 @@ focus_tree = {
  x = 12
  y = 8
  cost = 5
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 60 }
  prerequisite = { focus = SP29_GER_talks focus = SP29_GER_pressure focus = SP29_GER_delegates focus = SP29_GER_coercion }
  available = { owns_state = 42 owns_state = 50 owns_state = 51 owns_state = 52 owns_state = 53 owns_state = 54 owns_state = 55 owns_state = 56 owns_state = 57 owns_state = 59 owns_state = 60 owns_state = 978 }
  cancel_if_invalid = yes
@@ -187,7 +187,7 @@ focus_tree = {
  x = 1
  y = 0
  cost = 5
- ai_will_do = { factor = 2 }
+ ai_will_do = { factor = 10 }
  completion_reward = { add_political_power = 40 }
  }
  focus = {
@@ -195,7 +195,7 @@ focus_tree = {
  x = 0
  y = 1
  cost = 5
- ai_will_do = { factor = 2 }
+ ai_will_do = { factor = 10 }
  prerequisite = { focus = SP29_GER_budget }
  completion_reward = { add_ideas = GM_infrastructure_drive }
  }
@@ -204,7 +204,7 @@ focus_tree = {
  x = 2
  y = 1
  cost = 5
- ai_will_do = { factor = 2 }
+ ai_will_do = { factor = 10 }
  prerequisite = { focus = SP29_GER_budget }
  completion_reward = { add_ideas = GM_industrial_policy }
  }
@@ -213,7 +213,7 @@ focus_tree = {
  x = 1
  y = 2
  cost = 5
- ai_will_do = { factor = 2 }
+ ai_will_do = { factor = 10 }
  prerequisite = { focus = SP29_GER_rail focus = SP29_GER_mills }
  completion_reward = { add_research_slot = 1 }
  }
@@ -222,7 +222,7 @@ focus_tree = {
  x = 1
  y = 3
  cost = 5
- ai_will_do = { factor = 2 }
+ ai_will_do = { factor = 10 }
  prerequisite = { focus = SP29_GER_science }
  completion_reward = { country_event = { id = sp29.30 } }
  }
@@ -231,7 +231,7 @@ focus_tree = {
  x = 24
  y = 0
  cost = 5
- ai_will_do = { factor = 2 }
+ ai_will_do = { factor = 4 }
  completion_reward = { army_experience = 25 }
  }
  focus = {
@@ -239,7 +239,7 @@ focus_tree = {
  x = 23
  y = 1
  cost = 5
- ai_will_do = { factor = 2 }
+ ai_will_do = { factor = 4 }
  prerequisite = { focus = SP29_GER_army }
  completion_reward = { add_ideas = GM_army_reform }
  }
@@ -248,7 +248,7 @@ focus_tree = {
  x = 25
  y = 1
  cost = 5
- ai_will_do = { factor = 2 }
+ ai_will_do = { factor = 4 }
  prerequisite = { focus = SP29_GER_army }
  completion_reward = { add_ideas = GM_infrastructure_drive }
  }
@@ -257,7 +257,7 @@ focus_tree = {
  x = 24
  y = 2
  cost = 5
- ai_will_do = { factor = 2 }
+ ai_will_do = { factor = 4 }
  prerequisite = { focus = SP29_GER_staff focus = SP29_GER_supply }
  completion_reward = { add_ideas = GM_conscription_drive }
  }
@@ -267,7 +267,7 @@ focus_tree = {
   icon = GFX_goal_generic_propaganda
   x = 12 y = 9 cost = 5
   prerequisite = { focus = SP29_GER_union }
-  ai_will_do = { factor = 5 }
+  ai_will_do = { factor = 30 }
   completion_reward = { add_war_support = 0.08 add_political_power = 50 country_event = { id = sp39.1 } }
  }
 
@@ -276,7 +276,7 @@ focus_tree = {
   icon = GFX_goal_generic_major_war
   x = 8 y = 10 cost = 7
   prerequisite = { focus = SP39_GER_reckoning }
-  ai_will_do = { factor = 5 }
+  ai_will_do = { factor = 10 }
   completion_reward = { add_offsite_building = { type = arms_factory level = 3 } add_ideas = SP39_GER_war_industry }
  }
 
@@ -294,9 +294,9 @@ focus_tree = {
   icon = GFX_goal_generic_major_war
   x = 16 y = 10 cost = 5
   prerequisite = { focus = SP39_GER_reckoning }
-  available = { country_exists = ITA country_exists = AUS NOT = { has_war_with = ITA } ITA = { NOT = { has_government = democratic } } NOT = { has_war_with = AUS } }
+  available = { country_exists = ITA country_exists = AUS NOT = { has_war_with = ITA } ITA = { OR = { has_government = neutrality has_government = fascism } } NOT = { has_war_with = AUS } }
   cancel_if_invalid = yes
-  ai_will_do = { factor = 5 }
+  ai_will_do = { factor = 30 }
   completion_reward = { ITA = { country_event = { id = sp39.3 } } }
  }
 
@@ -323,9 +323,9 @@ focus_tree = {
   icon = GFX_goal_generic_major_war
   x = 16 y = 11 cost = 5
   prerequisite = { focus = SP39_GER_rome }
-  available = { has_country_flag = SP39_italian_pact ITA = { NOT = { has_government = democratic } } }
+  available = { has_country_flag = SP39_italian_pact ITA = { OR = { has_government = neutrality has_government = fascism } } }
   cancel_if_invalid = yes
-  ai_will_do = { factor = 5 }
+  ai_will_do = { factor = 30 }
   completion_reward = { add_ideas = SP39_GER_axis_planning add_political_power = 40 }
  }
 
@@ -345,7 +345,7 @@ focus_tree = {
   prerequisite = { focus = SP39_GER_logistics }
   available = { country_exists = AUS }
   cancel_if_invalid = yes
-  ai_will_do = { factor = 5 }
+  ai_will_do = { factor = 30 }
   completion_reward = { add_war_support = 0.08 add_ideas = SP39_GER_revenge country_event = { id = sp39.6 } }
  }
 
@@ -357,7 +357,7 @@ focus_tree = {
   prerequisite = { focus = SP39_GER_aviation }
   available = { country_exists = AUS NOT = { is_in_faction_with = AUS } }
   cancel_if_invalid = yes
-  ai_will_do = { factor = 5 }
+  ai_will_do = { factor = 30 }
   completion_reward = { if = { limit = { NOT = { has_war_with = AUS } } create_wargoal = { type = annex_everything target = AUS } if = { limit = { is_ai = yes has_war = no NOT = { has_truce_with = AUS } } declare_war_on = { target = AUS type = annex_everything } } } }
  }
 
@@ -366,9 +366,9 @@ focus_tree = {
   icon = GFX_goal_generic_major_war
   x = 16 y = 13 cost = 5
   prerequisite = { focus = SP39_GER_pact }
-  available = { has_war_with = AUS has_country_flag = SP39_italian_pact ITA = { NOT = { has_government = democratic } NOT = { has_war_with = AUS } NOT = { is_in_faction_with = AUS } } }
+  available = { has_war_with = AUS has_country_flag = SP39_italian_pact ITA = { OR = { has_government = neutrality has_government = fascism } NOT = { has_war_with = AUS } NOT = { is_in_faction_with = AUS } } }
   cancel_if_invalid = yes
-  ai_will_do = { factor = 5 }
+  ai_will_do = { factor = 30 }
   completion_reward = { ITA = { country_event = { id = sp39.7 } } }
  }
 
@@ -379,7 +379,7 @@ focus_tree = {
   prerequisite = { focus = SP39_GER_war }
   available = { has_global_flag = SP39_hungarian_secession }
   cancel_if_invalid = yes
-  ai_will_do = { factor = 5 }
+  ai_will_do = { factor = 30 }
   completion_reward = { add_political_power = 75 add_stability = 0.03 }
  }
 
@@ -390,7 +390,7 @@ focus_tree = {
   prerequisite = { focus = SP39_GER_war }
   available = { OR = { NOT = { country_exists = AUS } AUS = { has_capitulated = yes } } }
   cancel_if_invalid = yes
-  ai_will_do = { factor = 5 }
+  ai_will_do = { factor = 30 }
   completion_reward = { add_stability = 0.05 remove_ideas = SP39_GER_revenge add_ideas = SP39_GER_reconstruction }
  }
 
@@ -400,7 +400,7 @@ focus_tree = {
  prerequisite = { focus = SP39_GER_war }
  available = { country_exists = AUS has_war_with = AUS }
  cancel_if_invalid = yes
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 10 }
  completion_reward = { add_offsite_building = { type = arms_factory level = 2 } add_stability = -0.02 add_war_support = 0.03 }
  }
  focus = { id = SP39_GER_mountain_command icon = GFX_SP36_goal_adb2a51a9fa5b9
@@ -416,7 +416,7 @@ focus_tree = {
  prerequisite = { focus = SP39_GER_wartime_economy }
  available = { country_exists = AUS has_war_with = AUS }
  cancel_if_invalid = yes
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 10 }
  completion_reward = { country_event = { id = sp39.14 } }
  }
  focus = { id = SP39_GER_winter_supply icon = GFX_goal_generic_construction
