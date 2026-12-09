@@ -1272,3 +1272,5 @@ GGG = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
 
 WHT = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
 DNC = { color = rgb { 118 137 72 } color_ui = rgb { 98 117 52 } }
+
+RSF = { color = rgb { 177 29 39 } color_ui = rgb { 177 29 39 } }

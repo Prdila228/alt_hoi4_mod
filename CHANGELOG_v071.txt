@@ -1,0 +1,12 @@
+v0.71 Two Russian States
+- SOV remains the ordinary Russian State under Denikin. No ideology change or dynamic tag.
+- RSF is a new fixed country, initially landless, with a red colour, flag, Bukharin and a separate focus tree.
+- 123 preassigned RSF cores; 41 Siberian/Far Eastern states stay with SOV.
+- Revolution moves the SOV capital, releases RSF, loads one ordinary 40-division OOB, changes the human player's tag, and declares one ordinary interstate war on five consecutive daily pulses.
+- No start_civil_war, create_dynamic_country, transfer_state loops, native civil-war on-actions, runtime recruitment, or focus tree switching in the revolution.
+- Existing regional uprisings and Romanian annexation event are paused for this isolated test; all previous country leaders, flags and OOBs remain.
+- Soviet paranoia remains suppressed.
+- Normal war and peace conference; new Red victory and six White wartime focuses.
+- RSF cores appear in diplomacy before the revolution; do not manually release RSF.
+- Static checks only; runtime testing requires HOI4. Start a new campaign.
+- Log markers SP71: stages 1–5, BEGIN and END.

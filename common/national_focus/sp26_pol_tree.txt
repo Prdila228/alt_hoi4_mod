@@ -446,8 +446,4 @@ focus = {
  ai_will_do = { factor = 30 } completion_reward = { army_experience = 20 add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = POL } }
  }
 
- focus = { id = SP45_POL_intervention icon = GFX_goal_generic_major_war x = 56 y = 2 cost = 2
- prerequisite = { focus = SP45_POL_eastern_staff } available = { has_global_flag = SP40_second_russian_civil_war SOV = { OR = { has_civil_war = yes has_war_with = WHT } } NOT = { has_government = communism } } cancel_if_invalid = yes
- ai_will_do = { factor = 30 } completion_reward = { add_political_power = 100 add_war_support = 0.05 }
- }
 }

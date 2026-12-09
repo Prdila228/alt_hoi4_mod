@@ -5,6 +5,7 @@ state = {
 	history = {
 	
 		owner = SOV
+	
 		
 		victory_points = {
 			12333 2

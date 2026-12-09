@@ -1,9 +1,0 @@
-SP40_SOV_civil_war_recovery = {
- SP40_SOV_retry_rising = {
-  icon = generic_political_discourse cost = 0 days_re_enable = 14
-  visible = { has_country_flag = SP70_phase_02 NOT = { country_exists = WHT } has_completed_focus = SP64_RUS_october }
-  available = { has_government = neutrality has_war = no NOT = { country_exists = WHT } 570 = { is_owned_by = SOV is_controlled_by = SOV } }
-  complete_effect = { clr_country_flag = SP70_phase_02 clr_country_flag = SP40_civil_war_started clr_country_flag = SP65_civil_active hidden_effect = { SP40_start_russian_civil_war = yes } }
-  ai_will_do = { factor = 0 }
- }
-}

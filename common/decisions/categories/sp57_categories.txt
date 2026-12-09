@@ -1,3 +1,3 @@
-SP57_ROM_border_conflicts = { allowed = { original_tag = ROM } visible = { OR = { AND = { has_global_flag = SP40_second_russian_civil_war SOV = { OR = { has_civil_war = yes has_war_with = WHT } } } AND = { has_country_flag = SP61_ROM_moldova_operations has_completed_focus = ROM_claim_moldova SOV = { has_government = communism } } } } }
+SP57_ROM_border_conflicts = { allowed = { original_tag = ROM } visible = { has_country_flag = SP61_ROM_moldova_operations has_completed_focus = ROM_claim_moldova SOV = { has_government = communism } } }
 SP57_WGR_european_campaigns = { allowed = { original_tag = WGR } visible = { has_completed_focus = SP57_WGR_enforce_europe } }
 SP57_SOV_ultimata = { allowed = { original_tag = SOV } visible = { SP57_SOV_claims_enabled = yes } }

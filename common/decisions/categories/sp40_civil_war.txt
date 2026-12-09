@@ -1,1 +1,0 @@
-SP40_SOV_civil_war_recovery = { allowed = { original_tag = SOV } visible = { has_country_flag = SP40_civil_war_retry has_completed_focus = SP64_RUS_october has_government = neutrality } }
