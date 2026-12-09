@@ -36,7 +36,7 @@ country_event = {
  title = sp29.5.t
  desc = sp29.5.d
  is_triggered_only = yes
- option = { name = sp29.5.a0 ai_chance = { factor = 60 } add_army_experience = 20 add_political_power = -35 }
+ option = { name = sp29.5.a0 ai_chance = { factor = 60 } army_experience = 20 add_political_power = -35 }
  option = { name = sp29.5.a1 ai_chance = { factor = 40 } add_political_power = 60 add_stability = -0.05 }
 }
 country_event = {
@@ -44,16 +44,16 @@ country_event = {
  title = sp29.6.t
  desc = sp29.6.d
  is_triggered_only = yes
- option = { name = sp29.6.a0 ai_chance = { factor = 15 modifier = { factor = 5 strength_ratio = { tag = GER ratio < 0.8 } } modifier = { factor = 3 has_completed_focus = SP29_WGR_pangerman } } GER = { annex_country = { target = WGR transfer_troops = yes } } }
- option = { name = sp29.6.a1 ai_chance = { factor = 85 } add_stability = 0.03 GER = { add_political_power = -25 set_country_flag = SP46_rhine_refused } }
+ option = { name = sp29.6.a0 ai_chance = { factor = 0 } GER = { annex_country = { target = WGR transfer_troops = yes } } }
+ option = { name = sp29.6.a1 ai_chance = { factor = 100 } add_stability = 0.03 GER = { add_political_power = -25 set_country_flag = SP46_rhine_refused } }
 }
 country_event = {
  id = sp29.7
  title = sp29.7.t
  desc = sp29.7.d
  is_triggered_only = yes
- option = { name = sp29.7.a0 ai_chance = { factor = 90 } GER = { create_wargoal = { type = annex_everything target = WGR } } add_war_support = 0.05 }
- option = { name = sp29.7.a1 ai_chance = { factor = 10 } GER = { annex_country = { target = WGR transfer_troops = yes } } }
+ option = { name = sp29.7.a0 ai_chance = { factor = 100 } GER = { create_wargoal = { type = annex_everything target = WGR } } add_war_support = 0.05 }
+ option = { name = sp29.7.a1 ai_chance = { factor = 0 } GER = { annex_country = { target = WGR transfer_troops = yes } } }
 }
 country_event = {
  id = sp29.8
@@ -115,8 +115,8 @@ country_event = {
  title = sp29.26.t
  desc = sp29.26.d
  is_triggered_only = yes
- option = { name = sp29.26.a0 ai_chance = { factor = 90 modifier = { factor = 0.3 strength_ratio = { tag = WGR ratio < 0.7 } } modifier = { factor = 2 strength_ratio = { tag = WGR ratio > 1.3 } } } WGR = { set_country_flag = SP29_rhine_offer_refused add_political_power = 25 create_wargoal = { type = annex_everything target = GER } country_event = { id = sp47.1 } } }
- option = { name = sp29.26.a1 ai_chance = { factor = 10 modifier = { factor = 4 strength_ratio = { tag = WGR ratio < 0.7 } } } WGR = { annex_country = { target = GER transfer_troops = yes } } }
+ option = { name = sp29.26.a0 ai_chance = { factor = 100 } WGR = { set_country_flag = SP29_rhine_offer_refused add_political_power = 25 create_wargoal = { type = annex_everything target = GER } country_event = { id = sp47.1 } } }
+ option = { name = sp29.26.a1 ai_chance = { factor = 0 } WGR = { annex_country = { target = GER transfer_troops = yes } } }
 }
 country_event = {
  id = sp29.27

@@ -1,2 +1,0 @@
-entity = { name = "WGR_infantry_entity" clone = "GER_infantry_entity" }
-entity = { name = "SP29_RHINE_UNION_infantry_entity" clone = "GER_infantry_entity" }

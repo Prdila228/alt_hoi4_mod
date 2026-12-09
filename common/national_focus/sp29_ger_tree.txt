@@ -104,7 +104,7 @@ focus_tree = {
  x = 6
  y = 6
  cost = 5
- ai_will_do = { factor = 60 }
+ ai_will_do = { factor = 0 }
  prerequisite = { focus = SP29_GER_intact }
  mutually_exclusive = { focus = SP29_GER_pressure }
  available = { has_global_flag = SP29_rhine_saved country_exists = WGR }
@@ -117,7 +117,7 @@ focus_tree = {
  x = 10
  y = 6
  cost = 5
- ai_will_do = { factor = 60 }
+ ai_will_do = { factor = 200 }
  prerequisite = { focus = SP29_GER_intact }
  mutually_exclusive = { focus = SP29_GER_talks }
  available = { has_global_flag = SP29_rhine_saved country_exists = WGR OR = { has_country_flag = SP29_nationalists_win has_country_flag = SP29_junta_confirmed } }

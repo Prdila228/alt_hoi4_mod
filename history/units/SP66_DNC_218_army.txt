@@ -1,0 +1,7 @@
+units = {
+ division = { name = "1. Донская казачья дивизия" location = 9417 division_template = "Донская казачья дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "2. Донская казачья дивизия" location = 9417 division_template = "Донская казачья дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "3. Донская казачья дивизия" location = 9417 division_template = "Донская казачья дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "4. Донская казачья дивизия" location = 9417 division_template = "Донская казачья дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "5. Донская казачья дивизия" location = 9417 division_template = "Донская казачья дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+}

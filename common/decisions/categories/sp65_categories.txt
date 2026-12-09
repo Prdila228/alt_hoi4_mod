@@ -1,0 +1,5 @@
+SP65_german_frontier = { allowed = { OR = { original_tag = GER original_tag = PRE original_tag = WGR } } visible = { OR = { AND = { original_tag = GER OR = { has_completed_focus = SP29_GER_charter has_completed_focus = SP29_GER_programme } } original_tag = PRE AND = { original_tag = WGR has_completed_focus = SP49_WGR_europe } } country_exists = POL } }
+SP65_rus_reforms = { allowed = { original_tag = SOV } visible = { has_government = neutrality has_country_flag = SP65_reforms_open } }
+SP65_red_reforms = { allowed = { original_tag = SOV } visible = { has_country_flag = SP65_civil_active has_government = communism } }
+SP65_underground = { allowed = { original_tag = SOV } visible = { has_government = neutrality has_completed_focus = SP64_RUS_underground NOT = { has_country_flag = SP40_civil_war_started } } }
+SP65_red_reconstruction = { allowed = { original_tag = SOV } visible = { has_government = communism has_country_flag = SP65_red_border has_country_flag = SP40_red_victory } }

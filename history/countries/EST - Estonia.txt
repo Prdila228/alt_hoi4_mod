@@ -1,4 +1,4 @@
-﻿capital = 812
+capital = 13
 
 # No starting OOB: country has no territory in 1936.
 if = {
@@ -261,3 +261,6 @@ set_popularities = {
 		}
 	}
 }
+# SP66: recruit historical leader before the civil war, including releasable tags.
+recruit_character = SP65_EST_leader
+set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }

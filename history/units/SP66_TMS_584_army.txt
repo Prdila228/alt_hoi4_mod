@@ -1,0 +1,6 @@
+units = {
+ division = { name = "1. Закаспийская пехотная дивизия" location = 12333 division_template = "Закаспийская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "2. Закаспийская пехотная дивизия" location = 12333 division_template = "Закаспийская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "3. Закаспийская пехотная дивизия" location = 12333 division_template = "Закаспийская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "4. Закаспийская пехотная дивизия" location = 12333 division_template = "Закаспийская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+}

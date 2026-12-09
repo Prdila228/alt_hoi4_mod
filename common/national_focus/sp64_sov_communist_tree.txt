@@ -1,0 +1,137 @@
+focus_tree = { id = sp64_sov_communist_tree country = { factor = 0 modifier = { add = 1000001 original_tag = SOV has_country_flag = SP64_red_tree } } default = no reset_on_civilwar = no continuous_focus_position = { x = 0 y = 2300 }
+focus = {
+  id = SP40_SOV_red_victory
+  icon = GFX_SP36_goal_9dfade2a5a0911
+  x = 8 y = 0 cost = 5
+  
+  available = { has_country_flag = SP40_civil_war_started has_country_flag = SP66_waves_complete has_government = communism OR = { NOT = { country_exists = WHT } AND = { WHT = { has_capitulated = yes } NOT = { has_war_with = WHT } } } } cancel_if_invalid = yes
+  
+  ai_will_do = { factor = 48 }
+  completion_reward = { set_country_flag = SP40_red_victory clr_country_flag = SP65_civil_active remove_ideas = SP65_red_disruption add_stability = 0.12 add_political_power = 100 country_event = { id = sp40.3 }  SP61_news_red_victory = yes }
+ }
+focus = {
+  id = SP40_SOV_civil_mobilisation
+  icon = GFX_SP36_goal_3bdb33b01d47aa
+  x = 12 y = 0 cost = 3
+  
+  available = { has_country_flag = SP40_civil_war_started has_government = communism country_exists = WHT } cancel_if_invalid = yes
+  
+  ai_will_do = { factor = 7 }
+  completion_reward = { add_war_support = 0.08 army_experience = 20 add_manpower = 35000 }
+ }
+focus = {
+  id = SP40_SOV_civil_arsenals
+  icon = GFX_SP36_goal_5f4a9a4a9e0429
+  x = 12 y = 1 cost = 3
+  prerequisite = { focus = SP40_SOV_civil_mobilisation }
+  available = { has_country_flag = SP40_civil_war_started has_government = communism country_exists = WHT } cancel_if_invalid = yes
+  
+  ai_will_do = { factor = 14 }
+  completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment amount = 3500 producer = SOV } add_equipment_to_stockpile = { type = support_equipment amount = 250 producer = SOV } }
+ }
+focus = {
+  id = SP40_SOV_civil_command
+  icon = GFX_SP36_goal_ebff1f3fcad3ef
+  x = 12 y = 2 cost = 3
+  prerequisite = { focus = SP40_SOV_civil_arsenals }
+  available = { has_country_flag = SP40_civil_war_started has_government = communism country_exists = WHT } cancel_if_invalid = yes
+  
+  ai_will_do = { factor = 7 }
+  completion_reward = { army_experience = 30 add_command_power = 35 add_ideas = SP25_russian_professional }
+ }
+focus = {
+        id = GM_russian_soviets icon = GFX_SP36_goal_4cb27574dc0d72 x = 8 y = 1 cost = 5   ai_will_do = { factor = 30 } prerequisite = { focus = SP40_SOV_red_victory } completion_reward = { remove_ideas = GM_unstable_republic add_ideas = GM_industrial_policy }
+    
+ available = { has_government = communism NOT = { country_exists = WHT } has_country_flag = SP40_red_victory }
+}
+focus = {
+        id = SP25_rus_workers icon = GFX_SP36_goal_e699a11501874e x = 8 y = 2 cost = 5  prerequisite = { focus = GM_russian_soviets }  ai_will_do = { factor = 30 } completion_reward = { add_political_power = 100 }
+    }
+focus = {
+        id = SP25_rus_industrial_plan icon = GFX_SP36_goal_033ce3f1e1b4c7 x = 8 y = 3 cost = 5  prerequisite = { focus = SP25_rus_workers }  ai_will_do = { factor = 10 } completion_reward = { add_ideas = SP25_russian_reconstruction }
+    }
+focus = {
+        id = SP25_rus_red_army icon = GFX_SP36_goal_adb2a51a9fa5b9 x = 8 y = 4 cost = 5  prerequisite = { focus = SP25_rus_industrial_plan }  ai_will_do = { factor = 5 } completion_reward = { add_ideas = SP25_russian_professional army_experience = 25 }
+    }
+focus = {
+        id = SP25_rus_revolution_secure icon = GFX_SP36_goal_e699a11501874e x = 8 y = 5 cost = 5  prerequisite = { focus = SP25_rus_red_army }  ai_will_do = { factor = 30 } completion_reward = { custom_effect_tooltip = SP57_SOV_claims_tt  add_stability = 0.03 add_war_support = 0.05 }
+    }
+focus = {
+        id = SP26_SOV_revolution_1 icon = GFX_SP36_goal_6c2296e4bfc9fe
+ x = 8
+ y = 6
+ cost = 7
+ prerequisite = { focus = SP25_rus_revolution_secure } 
+ ai_will_do = { factor = 30 }
+ completion_reward = { add_popularity = { ideology = communism popularity = 0.05 } country_event = { id = sp26_story.1141 }  }
+    }
+focus = {
+        id = SP26_SOV_revolution_2 icon = GFX_SP36_goal_e699a11501874e
+ x = 8
+ y = 7
+ cost = 10
+ prerequisite = { focus = SP26_SOV_revolution_1 }  
+ ai_will_do = { factor = 30 }
+ completion_reward = { add_offsite_building = { type = industrial_complex level = 2 } promote_character = SP26_SOV_revolution_leader set_popularities = { democratic = 20 communism = 55 neutrality = 17 fascism = 8 }  }
+    }
+focus = {
+        id = SP26_SOV_revolution_3 icon = GFX_SP36_goal_e699a11501874e
+ x = 8
+ y = 8
+ cost = 7
+ prerequisite = { focus = SP26_SOV_revolution_2 }  
+ ai_will_do = { factor = 30 }
+ completion_reward = { add_ideas = SP26_SOV_revolution_legacy add_stability = 0.04 country_event = { id = sp26_story.1142 days = 7 }  }
+    }
+focus = {
+  id = SP40_SOV_reunite_republics
+  icon = GFX_SP36_goal_4cb27574dc0d72
+  x = 6 y = 10 cost = 5
+  prerequisite = { focus = SP26_SOV_revolution_3 }
+  available = { has_government = communism has_country_flag = SP40_red_victory } cancel_if_invalid = yes
+  mutually_exclusive = { focus = SP40_SOV_recognise_republics }
+  ai_will_do = { factor = 30 }
+  completion_reward = { if = { limit = { country_exists = UKR NOT = { has_war_with = UKR } NOT = { is_in_faction_with = UKR } } create_wargoal = { type = annex_everything target = UKR } } if = { limit = { country_exists = BLR NOT = { has_war_with = BLR } NOT = { is_in_faction_with = BLR } } create_wargoal = { type = annex_everything target = BLR } } if = { limit = { country_exists = KAZ NOT = { has_war_with = KAZ } NOT = { is_in_faction_with = KAZ } } create_wargoal = { type = annex_everything target = KAZ } } if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } NOT = { is_in_faction_with = UZB } } create_wargoal = { type = annex_everything target = UZB } } if = { limit = { country_exists = TMS NOT = { has_war_with = TMS } NOT = { is_in_faction_with = TMS } } create_wargoal = { type = annex_everything target = TMS } } if = { limit = { country_exists = TAJ NOT = { has_war_with = TAJ } NOT = { is_in_faction_with = TAJ } } create_wargoal = { type = annex_everything target = TAJ } } if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } NOT = { is_in_faction_with = KYR } } create_wargoal = { type = annex_everything target = KYR } } add_war_support = 0.07 country_event = { id = sp40.4 } }
+ }
+focus = {
+  id = SP40_SOV_recognise_republics
+  icon = GFX_SP36_goal_4cb27574dc0d72
+  x = 10 y = 10 cost = 5
+  prerequisite = { focus = SP26_SOV_revolution_3 }
+  available = { has_government = communism has_country_flag = SP40_red_victory } cancel_if_invalid = yes
+  mutually_exclusive = { focus = SP40_SOV_reunite_republics }
+  ai_will_do = { factor = 30 }
+  completion_reward = { add_stability = 0.08 add_political_power = 75 country_event = { id = sp40.5 } }
+ }
+focus = { id = SP45_SOV_red_offensive icon = GFX_SP36_goal_987788b411c93b x = 6 y = 11 cost = 5
+ prerequisite = { focus = SP40_SOV_reunite_republics } available = { has_government = communism has_country_flag = SP40_red_victory NOT = { country_exists = WHT } } cancel_if_invalid = yes
+ ai_will_do = { factor = 30 } completion_reward = { army_experience = 30 add_war_support = 0.05 }
+ }
+focus = { id = SP45_SOV_red_reserves icon = GFX_SP36_goal_e91b8e73356713 x = 6 y = 12 cost = 5
+ prerequisite = { focus = SP45_SOV_red_offensive } available = { has_government = communism has_country_flag = SP40_red_victory NOT = { country_exists = WHT } } cancel_if_invalid = yes
+ ai_will_do = { factor = 5 } completion_reward = { add_manpower = 75000 add_equipment_to_stockpile = { type = infantry_equipment amount = 4000 producer = SOV } }
+ }
+focus = { id = SP45_SOV_international icon = GFX_SP36_goal_987788b411c93b x = 10 y = 11 cost = 5
+ prerequisite = { focus = SP40_SOV_recognise_republics } available = { has_government = communism has_country_flag = SP40_red_victory NOT = { country_exists = WHT } } cancel_if_invalid = yes
+ ai_will_do = { factor = 30 } completion_reward = { add_political_power = 100 }
+ }
+focus = { id = SP45_SOV_solidarity icon = GFX_SP36_goal_987788b411c93b x = 10 y = 12 cost = 5
+ prerequisite = { focus = SP45_SOV_international } available = { has_government = communism has_country_flag = SP40_red_victory NOT = { country_exists = WHT } } cancel_if_invalid = yes
+ ai_will_do = { factor = 30 } completion_reward = { add_stability = 0.05 add_political_power = 50 }
+ }
+
+ focus = { id = SP65_RED_councils icon = GFX_SP36_goal_893598a73c96c9 x = 16 y = 0 cost = 5 available = { has_government = communism } ai_will_do = { factor = 80 } completion_reward = { add_ideas = SP65_rear set_country_flag = SP65_red_supply custom_effect_tooltip = SP65_unlock_red_tt } }
+ focus = { id = SP65_RED_depots icon = GFX_SP36_goal_18fd942ede027f x = 16 y = 1 cost = 5 prerequisite = { focus = SP65_RED_councils } available = { has_government = communism } ai_will_do = { factor = 70 } completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment amount = 4500 producer = SOV } add_equipment_to_stockpile = { type = support_equipment amount = 250 producer = SOV } } }
+ focus = { id = SP65_RED_rail icon = GFX_SP36_goal_3bdb33b01d47aa x = 16 y = 2 cost = 5 prerequisite = { focus = SP65_RED_depots } available = { has_government = communism } ai_will_do = { factor = 70 } completion_reward = { add_equipment_to_stockpile = { type = train_equipment amount = 100 producer = SOV } add_manpower = 15000 } }
+ focus = { id = SP65_RED_industry icon = GFX_SP36_goal_5f4a9a4a9e0429 x = 16 y = 3 cost = 7 prerequisite = { focus = SP65_RED_rail } available = { has_government = communism } ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 219 } 219 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } if = { limit = { owns_state = 223 } 223 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } } }
+ focus = { id = SP65_RED_command icon = GFX_SP36_goal_e406d44a4925f5 x = 16 y = 4 cost = 7 prerequisite = { focus = SP65_RED_industry } available = { has_government = communism } ai_will_do = { factor = 70 } completion_reward = { remove_ideas = SP65_red_disruption add_ideas = SP65_officers army_experience = 35 } }
+ focus = { id = SP65_RED_militia icon = GFX_SP36_goal_893598a73c96c9 x = 20 y = 0 cost = 5 available = { has_government = communism } ai_will_do = { factor = 80 } completion_reward = { set_country_flag = SP65_red_recruit custom_effect_tooltip = SP65_unlock_red_tt add_manpower = 35000 } }
+ focus = { id = SP65_RED_volga icon = GFX_SP36_goal_e406d44a4925f5 x = 20 y = 1 cost = 5 prerequisite = { focus = SP65_RED_militia } available = { has_government = communism } ai_will_do = { factor = 60 } completion_reward = { if = { limit = { owns_state = 249 } 249 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = SOV } } }
+ focus = { id = SP65_RED_armour icon = GFX_SP36_goal_3bdb33b01d47aa x = 20 y = 2 cost = 7 prerequisite = { focus = SP65_RED_volga } available = { has_government = communism } ai_will_do = { factor = 60 } completion_reward = { add_equipment_to_stockpile = { type = motorized_equipment amount = 500 producer = SOV } add_tech_bonus = { name = SP65_red_armor bonus = 0.5 uses = 1 technology = motorised_infantry } } }
+ focus = { id = SP65_RED_rebuild icon = GFX_SP36_goal_5f4a9a4a9e0429 x = 20 y = 3 cost = 7 prerequisite = { focus = SP65_RED_armour } available = { has_government = communism } ai_will_do = { factor = 50 } completion_reward = { if = { limit = { owns_state = 219 } 219 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 249 } 249 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } } }
+ focus = { id = SP65_RED_universities icon = GFX_SP36_goal_9f121fa9760b64 x = 20 y = 4 cost = 10 prerequisite = { focus = SP65_RED_rebuild } available = { has_government = communism } ai_will_do = { factor = 50 } completion_reward = { add_research_slot = 1 } }
+ focus = { id = SP65_RED_federal icon = GFX_SP36_goal_e91b8e73356713 x = 16 y = 6 cost = 10 prerequisite = { focus = SP40_SOV_red_victory } prerequisite = { focus = SP65_RED_command } available = { has_government = communism } ai_will_do = { factor = 50 } completion_reward = { set_country_flag = SP65_red_federal add_ideas = SP65_admin } }
+ focus = { id = SP65_RED_land icon = GFX_SP36_goal_5f4a9a4a9e0429 x = 16 y = 7 cost = 10 prerequisite = { focus = SP65_RED_federal } available = { has_government = communism } ai_will_do = { factor = 50 } completion_reward = { add_ideas = SP65_land if = { limit = { owns_state = 251 } 251 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } } }
+ focus = { id = SP65_RED_reconstruction icon = GFX_SP36_goal_55136b9c6aeffa x = 16 y = 8 cost = 10 prerequisite = { focus = SP65_RED_land } available = { has_government = communism } ai_will_do = { factor = 50 } completion_reward = { if = { limit = { owns_state = 219 } 219 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 249 } 249 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } } }
+ focus = { id = SP65_RED_frontiers icon = GFX_SP36_goal_9023ebce0ffdb2 x = 16 y = 9 cost = 10 prerequisite = { focus = SP65_RED_reconstruction } available = { has_government = communism } ai_will_do = { factor = 50 } completion_reward = { set_country_flag = SP65_red_border custom_effect_tooltip = SP65_unlock_red_tt } }
+}

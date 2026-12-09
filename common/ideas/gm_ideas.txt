@@ -85,7 +85,7 @@ ideas = {
  GM_civil_war_legacy = { picture = SP31_GEN_army_idea  allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = -0.08 training_time_army_factor = 0.10 stability_factor = -0.04 } }
 
 	
- GM_divided_administration = { picture = SP36_idea_d62342cec0eaa5  allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = -0.08 production_efficiency_gain_factor = -0.08 political_power_gain = -0.05 } }
+ GM_divided_administration = { picture = SP36_idea_d62342cec0eaa5  allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = -0.08 production_factory_efficiency_gain_factor = -0.08 political_power_gain = -0.05 } }
 
  GM_emperor_peace = { picture = SP36_idea_d62342cec0eaa5  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.08 political_power_gain = 0.05 war_support_factor = -0.03 } }
 

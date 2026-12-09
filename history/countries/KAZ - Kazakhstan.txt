@@ -1,4 +1,4 @@
-﻿capital = 586 #Almaty
+capital = 583
 
 oob = "KAZ_1936"
 
@@ -138,3 +138,7 @@ recruit_character = KAZ_acgs
 
 
 
+
+# SP66: recruit historical leader before the civil war, including releasable tags.
+recruit_character = SP65_KAZ_leader
+set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }

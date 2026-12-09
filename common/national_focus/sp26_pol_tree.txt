@@ -447,7 +447,7 @@ focus = {
  }
 
  focus = { id = SP45_POL_intervention icon = GFX_goal_generic_major_war x = 56 y = 2 cost = 2
- prerequisite = { focus = SP45_POL_eastern_staff } available = { has_global_flag = SP40_second_russian_civil_war SOV = { has_civil_war = yes } NOT = { has_government = communism } } cancel_if_invalid = yes
+ prerequisite = { focus = SP45_POL_eastern_staff } available = { has_global_flag = SP40_second_russian_civil_war SOV = { OR = { has_civil_war = yes has_war_with = WHT } } NOT = { has_government = communism } } cancel_if_invalid = yes
  ai_will_do = { factor = 30 } completion_reward = { add_political_power = 100 add_war_support = 0.05 }
  }
 }

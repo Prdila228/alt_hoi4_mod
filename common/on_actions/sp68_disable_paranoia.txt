@@ -1,0 +1,5 @@
+on_actions = {
+ on_daily_SOV = { effect = {
+  SP68_disable_vanilla_paranoia = yes
+ } }
+}

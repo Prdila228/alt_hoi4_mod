@@ -1954,3 +1954,29 @@ ROM_legionary_balkan_state = {
 	color = rgb { 72 143 69 }
     color_ui = rgb { 72 143 69 }
 }
+SP64_RUS_STATE = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
+SP64_RUS_DICTATORSHIP = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
+SP64_UKR_SUBJECT = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
+SP64_FIN_SUBJECT = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
+SP64_GGG_SUBJECT = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
+
+GM_ROMANOV = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
+
+SP65_RED = { color = rgb { 177 29 39 } color_ui = rgb { 177 29 39 } }
+SP65_WHT = { color = rgb { 67 125 55 } color_ui = rgb { 67 125 55 } }
+SP65_DNC = { color = rgb { 118 137 72 } color_ui = rgb { 118 137 72 } }
+SP65_CRI = { color = rgb { 95 134 170 } color_ui = rgb { 95 134 170 } }
+SP65_TMS = { color = rgb { 135 104 75 } color_ui = rgb { 135 104 75 } }
+SP65_UKR = { color = rgb { 58 111 188 } color_ui = rgb { 58 111 188 } }
+SP65_BLR = { color = rgb { 221 210 210 } color_ui = rgb { 221 210 210 } }
+SP65_KAZ = { color = rgb { 111 157 166 } color_ui = rgb { 111 157 166 } }
+SP65_EST = { color = rgb { 73 121 168 } color_ui = rgb { 73 121 168 } }
+SP65_LAT = { color = rgb { 139 53 64 } color_ui = rgb { 139 53 64 } }
+SP65_LIT = { color = rgb { 162 145 54 } color_ui = rgb { 162 145 54 } }
+SP65_UZB = { color = rgb { 78 153 119 } color_ui = rgb { 78 153 119 } }
+SP65_KYR = { color = rgb { 159 92 54 } color_ui = rgb { 159 92 54 } }
+SP65_TAJ = { color = rgb { 152 110 163 } color_ui = rgb { 152 110 163 } }
+SP65_ARM = { color = rgb { 193 118 69 } color_ui = rgb { 193 118 69 } }
+SP65_GEO = { color = rgb { 151 101 96 } color_ui = rgb { 151 101 96 } }
+SP65_AZR = { color = rgb { 71 153 157 } color_ui = rgb { 71 153 157 } }
+SP65_FIN = { color = rgb { 133 160 197 } color_ui = rgb { 133 160 197 } }

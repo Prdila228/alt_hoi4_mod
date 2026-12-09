@@ -1,4 +1,5 @@
-﻿capital = 111
+SOV = { set_autonomy = { target = FIN autonomy_state = autonomy_puppet freedom_level = 0.15 } }
+capital = 111
 
 set_oob = "FIN_1936"
 
@@ -770,3 +771,8 @@ if = {
 	}
 }
 
+
+set_cosmetic_tag = SP64_FIN_SUBJECT
+
+# SP66: recruit historical leader before the civil war, including releasable tags.
+recruit_character = SP65_FIN_leader

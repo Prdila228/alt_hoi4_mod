@@ -1,0 +1,6 @@
+units = {
+ division = { name = "1. Крымская пехотная дивизия" location = 3686 division_template = "Крымская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "2. Крымская пехотная дивизия" location = 3686 division_template = "Крымская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "3. Крымская пехотная дивизия" location = 3686 division_template = "Крымская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "4. Крымская пехотная дивизия" location = 3686 division_template = "Крымская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+}

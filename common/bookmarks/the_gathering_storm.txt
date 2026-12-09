@@ -8,7 +8,7 @@ bookmarks = {
   default_country = AUS
   AUS = { history = SP17_AUS_DESC ideology = neutrality minor = no }
   GER = { history = SP17_GER_DESC ideology = neutrality minor = no }
-  SOV = { history = SP17_SOV_DESC ideology = democratic minor = no }
+  SOV = { history = SP17_SOV_DESC ideology = neutrality minor = no }
   WGR = { history = SP17_WGR_DESC ideology = democratic minor = yes }
   FRA = { history = SP17_FRA_DESC ideology = democratic minor = no }
   ENG = { history = SP17_ENG_DESC ideology = democratic minor = no }

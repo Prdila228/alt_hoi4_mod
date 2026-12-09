@@ -7,6 +7,6 @@ SP46_GER_reunification = {
   visible = { country_exists = WGR OR = { has_completed_focus = SP29_GER_talks has_completed_focus = SP29_GER_pressure } }
   available = { country_exists = WGR has_war = no NOT = { has_truce_with = WGR } NOT = { is_in_faction_with = WGR } }
   complete_effect = { declare_war_on = { target = WGR type = annex_everything } }
-  ai_will_do = { factor = 20 modifier = { factor = 0 strength_ratio = { tag = WGR ratio < 0.8 } } modifier = { factor = 3 strength_ratio = { tag = WGR ratio > 1.2 } } }
+  ai_will_do = { factor = 100 }
  }
 }

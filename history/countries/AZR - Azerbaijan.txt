@@ -1,4 +1,4 @@
-﻿capital = 229 #Baku
+capital = 229
 
 oob = "AZR_1936"
 
@@ -128,3 +128,7 @@ create_country_leader = {
 
 
 
+
+# SP66: recruit historical leader before the civil war, including releasable tags.
+recruit_character = SP65_AZR_leader
+set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }

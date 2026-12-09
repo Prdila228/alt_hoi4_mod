@@ -1,4 +1,4 @@
-﻿capital = 231 #Tbilisi
+capital = 231
 
 oob = "GEO_1936"
 
@@ -102,3 +102,7 @@ recruit_character = GEO_shalva_maglakelidze
 recruit_character = GEO_grigol_robakidze
 recruit_character = GEO_ioseb_jughashvili
 
+
+# SP66: recruit historical leader before the civil war, including releasable tags.
+recruit_character = SP65_GEO_leader
+set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }

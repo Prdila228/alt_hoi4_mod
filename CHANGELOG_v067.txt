@@ -1,0 +1,9 @@
+V0.67 Revolution Hotfix
+Based on v0.66 and crash report 2026-12-09 19:27:43 (HOI4 1.20.1 macOS).
+Fixed invalid character-name list nesting; added real and cosmetic tag name pools, including Russian State and Galician Governorate.
+Fixed five unsupported entrenchment modifiers; removed two broken German clone entities.
+White Russia released from its capital first; initialization and each of 40 remaining states are separate hidden events. RSFSR focus-tree load also occurs separately.
+Old Polish and Romanian intervention conditions recognize a war with WHT.
+No new focus branches removed. Old duplicate vanilla decision/category overrides intentionally retained to avoid reverting the German and Austrian formable rules. Base-game sound and entity errors require separate verification.
+Static checks only: HOI4 runtime is not available.
+INSTALL: put sixtus_v067 and sixtus_v067.mod inside the HOI4 user mod directory. Disable old playset entries. New campaign. For crash diagnosis launch with -debug and send game.log and error.log, particularly SP67 BEGIN/END markers.

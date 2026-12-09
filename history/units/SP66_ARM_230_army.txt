@@ -1,0 +1,6 @@
+units = {
+ division = { name = "1. Армянская пехотная дивизия" location = 12320 division_template = "Армянская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "2. Армянская пехотная дивизия" location = 12320 division_template = "Армянская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "3. Армянская пехотная дивизия" location = 12320 division_template = "Армянская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "4. Армянская пехотная дивизия" location = 12320 division_template = "Армянская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+}

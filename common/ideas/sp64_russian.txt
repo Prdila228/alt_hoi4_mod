@@ -1,0 +1,5 @@
+ideas = { country = {
+SP64_junta = { picture = generic_army allowed = { always = yes } modifier = { political_power_gain = -0.05 army_org_factor = 0.03 stability_factor = -0.04 } }
+SP64_imperial_government = { picture = generic_army allowed = { always = yes } modifier = { stability_factor = 0.05 political_power_gain = 0.05 } }
+SP64_directorate = { picture = generic_army allowed = { always = yes } modifier = { army_org_factor = 0.05 war_support_factor = 0.05 political_power_gain = 0.05 } }
+} }

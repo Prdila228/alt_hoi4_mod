@@ -1,0 +1,253 @@
+add_namespace = sp67
+
+country_event = { id = sp67.100 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_initialise = yes
+ set_country_flag = SP67_stage_100
+ country_event = { id = sp67.101 hours = 6 }
+} }
+
+country_event = { id = sp67.101 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_569 = yes
+ set_country_flag = SP67_stage_101
+ country_event = { id = sp67.102 hours = 3 }
+} }
+
+country_event = { id = sp67.102 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_571 = yes
+ set_country_flag = SP67_stage_102
+ country_event = { id = sp67.103 hours = 3 }
+} }
+
+country_event = { id = sp67.103 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_572 = yes
+ set_country_flag = SP67_stage_103
+ country_event = { id = sp67.104 hours = 3 }
+} }
+
+country_event = { id = sp67.104 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_568 = yes
+ set_country_flag = SP67_stage_104
+ country_event = { id = sp67.105 hours = 3 }
+} }
+
+country_event = { id = sp67.105 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_567 = yes
+ set_country_flag = SP67_stage_105
+ country_event = { id = sp67.106 hours = 3 }
+} }
+
+country_event = { id = sp67.106 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_566 = yes
+ set_country_flag = SP67_stage_106
+ country_event = { id = sp67.107 hours = 3 }
+} }
+
+country_event = { id = sp67.107 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_565 = yes
+ set_country_flag = SP67_stage_107
+ country_event = { id = sp67.108 hours = 3 }
+} }
+
+country_event = { id = sp67.108 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_564 = yes
+ set_country_flag = SP67_stage_108
+ country_event = { id = sp67.109 hours = 3 }
+} }
+
+country_event = { id = sp67.109 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_563 = yes
+ set_country_flag = SP67_stage_109
+ country_event = { id = sp67.110 hours = 3 }
+} }
+
+country_event = { id = sp67.110 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_562 = yes
+ set_country_flag = SP67_stage_110
+ country_event = { id = sp67.111 hours = 3 }
+} }
+
+country_event = { id = sp67.111 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_561 = yes
+ set_country_flag = SP67_stage_111
+ country_event = { id = sp67.112 hours = 3 }
+} }
+
+country_event = { id = sp67.112 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_560 = yes
+ set_country_flag = SP67_stage_112
+ country_event = { id = sp67.113 hours = 3 }
+} }
+
+country_event = { id = sp67.113 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_573 = yes
+ set_country_flag = SP67_stage_113
+ country_event = { id = sp67.114 hours = 3 }
+} }
+
+country_event = { id = sp67.114 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_574 = yes
+ set_country_flag = SP67_stage_114
+ country_event = { id = sp67.115 hours = 3 }
+} }
+
+country_event = { id = sp67.115 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_575 = yes
+ set_country_flag = SP67_stage_115
+ country_event = { id = sp67.116 hours = 3 }
+} }
+
+country_event = { id = sp67.116 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_576 = yes
+ set_country_flag = SP67_stage_116
+ country_event = { id = sp67.117 hours = 3 }
+} }
+
+country_event = { id = sp67.117 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_577 = yes
+ set_country_flag = SP67_stage_117
+ country_event = { id = sp67.118 hours = 3 }
+} }
+
+country_event = { id = sp67.118 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_578 = yes
+ set_country_flag = SP67_stage_118
+ country_event = { id = sp67.119 hours = 3 }
+} }
+
+country_event = { id = sp67.119 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_579 = yes
+ set_country_flag = SP67_stage_119
+ country_event = { id = sp67.120 hours = 3 }
+} }
+
+country_event = { id = sp67.120 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_580 = yes
+ set_country_flag = SP67_stage_120
+ country_event = { id = sp67.121 hours = 3 }
+} }
+
+country_event = { id = sp67.121 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_581 = yes
+ set_country_flag = SP67_stage_121
+ country_event = { id = sp67.122 hours = 3 }
+} }
+
+country_event = { id = sp67.122 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_582 = yes
+ set_country_flag = SP67_stage_122
+ country_event = { id = sp67.123 hours = 3 }
+} }
+
+country_event = { id = sp67.123 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_40 = yes
+ set_country_flag = SP67_stage_123
+ country_event = { id = sp67.124 hours = 3 }
+} }
+
+country_event = { id = sp67.124 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_403 = yes
+ set_country_flag = SP67_stage_124
+ country_event = { id = sp67.125 hours = 3 }
+} }
+
+country_event = { id = sp67.125 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_408 = yes
+ set_country_flag = SP67_stage_125
+ country_event = { id = sp67.126 hours = 3 }
+} }
+
+country_event = { id = sp67.126 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_409 = yes
+ set_country_flag = SP67_stage_126
+ country_event = { id = sp67.127 hours = 3 }
+} }
+
+country_event = { id = sp67.127 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_516 = yes
+ set_country_flag = SP67_stage_127
+ country_event = { id = sp67.128 hours = 3 }
+} }
+
+country_event = { id = sp67.128 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_637 = yes
+ set_country_flag = SP67_stage_128
+ country_event = { id = sp67.129 hours = 3 }
+} }
+
+country_event = { id = sp67.129 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_644 = yes
+ set_country_flag = SP67_stage_129
+ country_event = { id = sp67.130 hours = 3 }
+} }
+
+country_event = { id = sp67.130 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_653 = yes
+ set_country_flag = SP67_stage_130
+ country_event = { id = sp67.131 hours = 3 }
+} }
+
+country_event = { id = sp67.131 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_654 = yes
+ set_country_flag = SP67_stage_131
+ country_event = { id = sp67.132 hours = 3 }
+} }
+
+country_event = { id = sp67.132 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_655 = yes
+ set_country_flag = SP67_stage_132
+ country_event = { id = sp67.133 hours = 3 }
+} }
+
+country_event = { id = sp67.133 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_657 = yes
+ set_country_flag = SP67_stage_133
+ country_event = { id = sp67.134 hours = 3 }
+} }
+
+country_event = { id = sp67.134 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_822 = yes
+ set_country_flag = SP67_stage_134
+ country_event = { id = sp67.135 hours = 3 }
+} }
+
+country_event = { id = sp67.135 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_824 = yes
+ set_country_flag = SP67_stage_135
+ country_event = { id = sp67.136 hours = 3 }
+} }
+
+country_event = { id = sp67.136 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_874 = yes
+ set_country_flag = SP67_stage_136
+ country_event = { id = sp67.137 hours = 3 }
+} }
+
+country_event = { id = sp67.137 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_875 = yes
+ set_country_flag = SP67_stage_137
+ country_event = { id = sp67.138 hours = 3 }
+} }
+
+country_event = { id = sp67.138 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_876 = yes
+ set_country_flag = SP67_stage_138
+ country_event = { id = sp67.139 hours = 3 }
+} }
+
+country_event = { id = sp67.139 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_877 = yes
+ set_country_flag = SP67_stage_139
+ country_event = { id = sp67.140 hours = 3 }
+} }
+
+country_event = { id = sp67.140 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_white_state_878 = yes
+ set_country_flag = SP67_stage_140
+ country_event = { id = sp66.2 hours = 12 }
+} }
+
+country_event = { id = sp67.141 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active country_exists = WHT } immediate = {
+ SP67_red_focus_tree = yes
+ set_country_flag = SP67_stage_141
+ country_event = { id = sp66.3 hours = 12 }
+} }

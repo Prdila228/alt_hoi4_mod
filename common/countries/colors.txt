@@ -1268,7 +1268,7 @@ BSM = { color = rgb { 96 145 151 } color_ui = rgb { 121 170 176 } }
 
 FOZ = { color = rgb { 103 135 181 } color_ui = rgb { 128 160 206 } }
 
-GGG = {
-	color = rgb { 67 125 55 }
-	color_ui = rgb { 47 105 35 }
-}
+GGG = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
+
+WHT = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
+DNC = { color = rgb { 118 137 72 } color_ui = rgb { 98 117 52 } }

@@ -1,4 +1,4 @@
-﻿set_party_name = {
+set_party_name = {
 	ideology = communism
 	long_name = SOV_communism_party_russian_long
 	name = SOV_communism_party_russian
@@ -133,57 +133,15 @@ if = {
 	recruit_character = SOV_andrey_shkuro
 	recruit_character = SOV_anton_denikin
 }
-SOV_mikhail_kalinin = {
-	set_character_flag = SOV_safe_from_purge_flag
-}
-SOV_nikita_khrushchyov = {
-	set_character_flag = SOV_safe_from_purge_flag
-}
-SOV_lazar_kaganovich = {
-	set_character_flag = SOV_safe_from_purge_flag
-}
-SOV_genrikh_yagoda = {
-	set_character_flag = SOV_safe_from_purge_flag
-}
-SOV_nikolay_yezhov = {
-	set_character_flag = SOV_safe_from_purge_flag
-}
-SOV_lavrenty_beriya = {
-	set_character_flag = SOV_safe_from_purge_flag
-}
-SOV_vsevolod_merkulov = {
-	set_character_flag = SOV_safe_from_purge_flag
-}
-SOV_vyacheslav_molotov = {
-	set_character_flag = SOV_safe_from_purge_flag
-}
 SOV_konstantin_rodzayevsky = {
-	set_character_flag = SOV_exiled_flag
-}
-SOV_aleksandr_kerensky = {
 	set_character_flag = SOV_exiled_flag
 }
 SOV_lev_trotsky = {
 	set_character_flag = SOV_exiled_flag
 }
-SOV_patriarch_sergy = {
-	set_character_flag = SOV_safe_from_purge_flag
-}
 if = {
 	limit = {
 		has_dlc = "No Step Back"
-	}
-	SOV_metropolitan_anastasy = {
-		set_character_flag = SOV_safe_from_purge_flag
-	}
-	SOV_metropolitan_nikolay = {
-		set_character_flag = SOV_safe_from_purge_flag
-	}
-	SOV_metropolitan_aleksy = {
-		set_character_flag = SOV_safe_from_purge_flag
-	}
-	SOV_metropolitan_meletius = {
-		set_character_flag = SOV_safe_from_purge_flag
 	}
 	SOV_anastasy_vonsyatsky = {
 		set_character_flag = SOV_exiled_flag
@@ -426,210 +384,7 @@ set_variable = {
 set_variable = {
 	SOV_propaganda_campaigns_taken = 0
 }
-set_variable = {
-	SOV_paranoia = 0
-}
-set_variable = {
-	SOV_paranoia_very_low_increase = 5
-}
-set_variable = {
-	SOV_paranoia_low_increase = 10
-}
-set_variable = {
-	SOV_paranoia_medium_increase = 20
-}
-set_variable = {
-	SOV_paranoia_high_increase = 30
-}
-set_variable = {
-	SOV_paranoia_very_high_increase = 50
-}
-set_variable = {
-	SOV_paranoia_low_decrease = -10
-}
-set_variable = {
-	SOV_paranoia_medium_decrease = -20
-}
-set_variable = {
-	SOV_paranoia_high_decrease = -30
-}
-set_variable = {
-	SOV_paranoia_very_high_decrease = -50
-}
-set_variable = {
-	SOV_paranoia_lower_threshold = 25
-}
-set_variable = {
-	SOV_paranoia_higher_threshold = 75
-}
-set_variable = {
-	SOV_paranoia_modifier_increase = 1
-}
-set_variable = {
-	SOV_paranoia_weekly_modifiers_amount = 1
-}
-
-
-set_variable = {
-	SOV_paranoia_great_purge_administration_number_of_targets = 4
-}
-set_variable = {
-	SOV_paranoia_great_purge_army_number_of_targets = 4
-}
-set_variable = {
-	SOV_paranoia_great_purge_navy_number_of_targets = 4
-}
-set_variable = {
-	SOV_paranoia_great_purge_air_number_of_targets = 3
-}
-set_variable = {
-	SOV_specific_random_purge_targets_override = -1
-}
-set_variable = {
-	SOV_reinforce_officer_ranks_days = 360
-}
-set_variable = {
-	SOV_reinstate_aircraft_designer_days = 180
-}
-set_variable = {
-	SOV_total_purge_counter = 0
-}
-set_variable = {
-	SOV_regular_purge_counter = 0
-}
-set_variable = {
-	SOV_great_purge_counter = 0
-}
-
-set_variable = {
-	SOV_paranoia_weekly_bucket = 0
-}
-set_variable = {
-	SOV_medium_paranoia_days = 0
-}
-set_variable = {
-	SOV_high_paranoia_days = 0
-}
-set_variable = {
-	SOV_paranoia_based_on_level_multiplier = 5
-}
-set_variable = {
-	SOV_moscow_trial_index = 1
-}
-set_variable = {
-	SOV_last_regular_purge_area = 0
-}
-set_variable = {
-	SOV_last_great_purge_area = 0
-}
-set_variable = {
-	SOV_purge_event_pp_to_avoid_regular = 0
-}
-set_variable = {
-	SOV_purge_event_pp_to_avoid_great = 0
-}
-set_variable = {
-	SOV_purge_event_pp_to_avoid_regular_pay = -60
-}
-set_variable = {
-	SOV_purge_event_pp_to_avoid_great_pay = -120
-}
-set_variable = {
-	SOV_paranoia_calm_down_stalin_re_enable_days = 180
-}
-set_variable = {
-	SOV_paranoia_calm_down_stalin_decision_cost = 25
-}
-set_variable = {
-	SOV_paranoia_inspection_re_enable_days = 180
-}
-set_variable = {
-	SOV_paranoia_inspection_remove_days = 7
-}
-set_variable = {
-	SOV_paranoia_inspection_decision_cost = 50
-}
-country_event = {
-	id = NSB_soviet_paranoia_system_events.01
-	days = 90
-	random_days = 10
-}
-set_variable = {
-	SOV_army_framejob_decision_cost = 25
-}
-set_variable = {
-	SOV_navy_framejob_decision_cost = 25
-}
-set_variable = {
-	SOV_army_framejob_decision_re_enable_days = 30
-}
-set_variable = {
-	SOV_navy_framejob_decision_re_enable_days = 30
-}
-set_variable = {
-	SOV_army_framejob_decision_re_enable_days_display = 60
-}
-set_variable = {
-	SOV_navy_framejob_decision_re_enable_days_display = 60
-}
-set_variable = {
-	SOV_influence_general_decision_cost = 25
-}
-set_variable = {
-	SOV_influence_admiral_decision_cost = 25
-}
-set_variable = {
-	SOV_influence_army_decision_cost = 40
-}
-set_variable = {
-	SOV_influence_navy_decision_cost = 40
-}
-set_variable = {
-	SOV_influence_aiforce_decision_cost = 40
-}
-set_variable = {
-	SOV_paranoia_photo_zinovyev = 1
-}
-set_variable = {
-	SOV_paranoia_photo_radek = 1
-}
-set_variable = {
-	SOV_paranoia_photo_bukharin = 1
-}
-set_variable = {
-	SOV_paranoia_photo_trotsky = 1
-}
-set_variable = {
-	SOV_paranoia_photo_tukhachevsky = 1
-}
-set_variable = {
-	SOV_paranoia_main_paranoiameter = 1
-}
-add_to_array = {
-	array = SOV_paranoia_generic_portraits_array
-	value = 0
-	index = 0
-}
-set_temp_variable = {
-	i = 0
-}
-while_loop_effect = {
-	limit = {
-		check_variable = {
-			i = 12
-			compare = less_than
-		}
-	}
-	add_to_array = {
-		SOV_paranoia_generic_portraits_array = 1
-	}
-	add_to_temp_variable = {
-		i = 1
-	}
-}
-set_variable = {
-	SOV_paranoia_portrait_index = 1
-}
+# SP68: No vanilla Soviet paranoia, purge or opposition frame-up initialization.
 set_variable = {
 	SOV_gosproyektstroy_decision_cost = 50
 }
@@ -1793,26 +1548,21 @@ if = {
 		}
 	}
 }
-recruit_character = GM_SOV_kerensky
-set_politics = {
-	ruling_party = democratic
-	elections_allowed = yes
-	election_frequency = 48
-}
-set_popularities = {
-	democratic = 45
-	communism = 28
-	neutrality = 20
-	fascism = 7
-}
-promote_character = GM_SOV_kerensky
-set_cosmetic_tag = GM_RUSSIA
-add_ideas = {
-	GM_unstable_republic
-	GM_civil_war_legacy
-}
-
-# SP26 alternative political characters (history-only recruitment)
+# Russian State, 1936
 recruit_character = SP26_SOV_directorate_leader
 recruit_character = SP26_SOV_romanov_leader
 recruit_character = SP26_SOV_revolution_leader
+set_politics = { ruling_party = neutrality elections_allowed = no }
+set_popularities = { neutrality = 65 communism = 25 democratic = 7 fascism = 3 }
+promote_character = SP26_SOV_directorate_leader
+set_cosmetic_tag = SP64_RUS_STATE
+set_party_name = { ideology = neutrality name = SP64_RUS_junta_party long_name = SP64_RUS_junta_party_long }
+set_stability = 0.53
+set_war_support = 0.35
+add_ideas = { GM_civil_war_legacy SP64_junta }
+
+# SP68: Russian State and the RSFSR never use the Stalin paranoia system.
+clr_country_flag = SOV_paranoia_system_active_flag
+clr_country_flag = SOV_debug_show_paranoia_system_flag
+clr_country_flag = SOV_paranoia_conducting_inspection_flag
+set_country_flag = SP68_no_vanilla_paranoia

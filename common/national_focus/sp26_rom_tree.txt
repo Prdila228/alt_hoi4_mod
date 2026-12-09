@@ -1411,7 +1411,7 @@ ai_will_do = { factor = 2 }
             name = ROM_submarine_research
             bonus = 1.0
             uses = 1
-            category = submarine
+            category = naval_equipment
         }
     }
 }

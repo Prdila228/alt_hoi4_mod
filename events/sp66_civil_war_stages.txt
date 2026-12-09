@@ -1,0 +1,364 @@
+add_namespace = sp66
+
+country_event = { id = sp66.1 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_white_partition BEGIN"
+SP66_white_partition = yes
+log = "SP67: SP66_white_partition END"
+if = { limit = { country_exists = WHT }
+country_event = { id = sp67.100 hours = 12 }
+}
+else = { clr_country_flag = SP40_civil_war_started clr_country_flag = SP65_civil_active clr_global_flag = SP40_second_russian_civil_war set_country_flag = SP40_civil_war_retry log = "SP66: White Russia release failed" }
+} }
+
+country_event = { id = sp66.2 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_red_transition BEGIN"
+SP66_red_transition = yes
+log = "SP67: SP66_red_transition END"
+country_event = { id = sp67.141 hours = 12 }
+} }
+
+country_event = { id = sp66.3 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_white_army BEGIN"
+SP66_white_army = yes
+log = "SP67: SP66_white_army END"
+country_event = { id = sp66.4 hours = 12 }
+} }
+
+country_event = { id = sp66.4 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_red_army BEGIN"
+SP66_red_army = yes
+log = "SP67: SP66_red_army END"
+country_event = { id = sp66.5 hours = 12 }
+} }
+
+country_event = { id = sp66.5 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_FIN BEGIN"
+SP66_release_FIN = yes
+log = "SP67: SP66_release_FIN END"
+country_event = { id = sp66.6 hours = 12 }
+} }
+
+country_event = { id = sp66.6 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_FIN BEGIN"
+SP66_army_FIN = yes
+log = "SP67: SP66_army_FIN END"
+country_event = { id = sp66.7 hours = 12 }
+} }
+
+country_event = { id = sp66.7 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_galician_alignment BEGIN"
+SP66_galician_alignment = yes
+log = "SP67: SP66_galician_alignment END"
+country_event = { id = sp66.8 hours = 12 }
+} }
+
+country_event = { id = sp66.8 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_open_hostilities BEGIN"
+SP66_open_hostilities = yes
+log = "SP67: SP66_open_hostilities END"
+country_event = { id = sp66.9 hours = 24 }
+} }
+
+country_event = { id = sp66.9 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_DNC BEGIN"
+SP66_release_DNC = yes
+log = "SP67: SP66_release_DNC END"
+country_event = { id = sp66.10 hours = 12 }
+} }
+
+country_event = { id = sp66.10 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_DNC BEGIN"
+SP66_army_DNC = yes
+log = "SP67: SP66_army_DNC END"
+country_event = { id = sp66.11 hours = 12 }
+} }
+
+country_event = { id = sp66.11 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_diplomacy_DNC BEGIN"
+SP66_diplomacy_DNC = yes
+log = "SP67: SP66_diplomacy_DNC END"
+country_event = { id = sp66.12 hours = 12 }
+} }
+
+country_event = { id = sp66.12 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_CRI BEGIN"
+SP66_release_CRI = yes
+log = "SP67: SP66_release_CRI END"
+country_event = { id = sp66.13 hours = 12 }
+} }
+
+country_event = { id = sp66.13 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_CRI BEGIN"
+SP66_army_CRI = yes
+log = "SP67: SP66_army_CRI END"
+country_event = { id = sp66.14 hours = 12 }
+} }
+
+country_event = { id = sp66.14 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_diplomacy_CRI BEGIN"
+SP66_diplomacy_CRI = yes
+log = "SP67: SP66_diplomacy_CRI END"
+country_event = { id = sp66.15 hours = 12 }
+} }
+
+country_event = { id = sp66.15 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_UKR BEGIN"
+SP66_release_UKR = yes
+log = "SP67: SP66_release_UKR END"
+country_event = { id = sp66.16 hours = 12 }
+} }
+
+country_event = { id = sp66.16 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_UKR BEGIN"
+SP66_army_UKR = yes
+log = "SP67: SP66_army_UKR END"
+country_event = { id = sp66.17 hours = 12 }
+} }
+
+country_event = { id = sp66.17 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_diplomacy_UKR BEGIN"
+SP66_diplomacy_UKR = yes
+log = "SP67: SP66_diplomacy_UKR END"
+country_event = { id = sp66.18 hours = 12 }
+} }
+
+country_event = { id = sp66.18 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_BLR BEGIN"
+SP66_release_BLR = yes
+log = "SP67: SP66_release_BLR END"
+country_event = { id = sp66.19 hours = 12 }
+} }
+
+country_event = { id = sp66.19 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_BLR BEGIN"
+SP66_army_BLR = yes
+log = "SP67: SP66_army_BLR END"
+country_event = { id = sp66.20 hours = 12 }
+} }
+
+country_event = { id = sp66.20 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_diplomacy_BLR BEGIN"
+SP66_diplomacy_BLR = yes
+log = "SP67: SP66_diplomacy_BLR END"
+country_event = { id = sp66.21 hours = 12 }
+} }
+
+country_event = { id = sp66.21 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_EST BEGIN"
+SP66_release_EST = yes
+log = "SP67: SP66_release_EST END"
+country_event = { id = sp66.22 hours = 12 }
+} }
+
+country_event = { id = sp66.22 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_EST BEGIN"
+SP66_army_EST = yes
+log = "SP67: SP66_army_EST END"
+country_event = { id = sp66.23 hours = 12 }
+} }
+
+country_event = { id = sp66.23 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_diplomacy_EST BEGIN"
+SP66_diplomacy_EST = yes
+log = "SP67: SP66_diplomacy_EST END"
+country_event = { id = sp66.24 hours = 12 }
+} }
+
+country_event = { id = sp66.24 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_LAT BEGIN"
+SP66_release_LAT = yes
+log = "SP67: SP66_release_LAT END"
+country_event = { id = sp66.25 hours = 12 }
+} }
+
+country_event = { id = sp66.25 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_LAT BEGIN"
+SP66_army_LAT = yes
+log = "SP67: SP66_army_LAT END"
+country_event = { id = sp66.26 hours = 12 }
+} }
+
+country_event = { id = sp66.26 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_diplomacy_LAT BEGIN"
+SP66_diplomacy_LAT = yes
+log = "SP67: SP66_diplomacy_LAT END"
+country_event = { id = sp66.27 hours = 12 }
+} }
+
+country_event = { id = sp66.27 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_LIT BEGIN"
+SP66_release_LIT = yes
+log = "SP67: SP66_release_LIT END"
+country_event = { id = sp66.28 hours = 12 }
+} }
+
+country_event = { id = sp66.28 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_LIT BEGIN"
+SP66_army_LIT = yes
+log = "SP67: SP66_army_LIT END"
+country_event = { id = sp66.29 hours = 12 }
+} }
+
+country_event = { id = sp66.29 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_diplomacy_LIT BEGIN"
+SP66_diplomacy_LIT = yes
+log = "SP67: SP66_diplomacy_LIT END"
+country_event = { id = sp66.30 hours = 12 }
+} }
+
+country_event = { id = sp66.30 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+ROM = { country_event = { id = sp65.20 } }
+country_event = { id = sp66.31 hours = 24 }
+} }
+
+country_event = { id = sp66.31 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_KAZ BEGIN"
+SP66_release_KAZ = yes
+log = "SP67: SP66_release_KAZ END"
+country_event = { id = sp66.32 hours = 12 }
+} }
+
+country_event = { id = sp66.32 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_KAZ BEGIN"
+SP66_army_KAZ = yes
+log = "SP67: SP66_army_KAZ END"
+country_event = { id = sp66.33 hours = 12 }
+} }
+
+country_event = { id = sp66.33 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_diplomacy_KAZ BEGIN"
+SP66_diplomacy_KAZ = yes
+log = "SP67: SP66_diplomacy_KAZ END"
+country_event = { id = sp66.34 hours = 12 }
+} }
+
+country_event = { id = sp66.34 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_UZB BEGIN"
+SP66_release_UZB = yes
+log = "SP67: SP66_release_UZB END"
+country_event = { id = sp66.35 hours = 12 }
+} }
+
+country_event = { id = sp66.35 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_UZB BEGIN"
+SP66_army_UZB = yes
+log = "SP67: SP66_army_UZB END"
+country_event = { id = sp66.36 hours = 12 }
+} }
+
+country_event = { id = sp66.36 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_diplomacy_UZB BEGIN"
+SP66_diplomacy_UZB = yes
+log = "SP67: SP66_diplomacy_UZB END"
+country_event = { id = sp66.37 hours = 12 }
+} }
+
+country_event = { id = sp66.37 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_KYR BEGIN"
+SP66_release_KYR = yes
+log = "SP67: SP66_release_KYR END"
+country_event = { id = sp66.38 hours = 12 }
+} }
+
+country_event = { id = sp66.38 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_KYR BEGIN"
+SP66_army_KYR = yes
+log = "SP67: SP66_army_KYR END"
+country_event = { id = sp66.39 hours = 12 }
+} }
+
+country_event = { id = sp66.39 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_diplomacy_KYR BEGIN"
+SP66_diplomacy_KYR = yes
+log = "SP67: SP66_diplomacy_KYR END"
+country_event = { id = sp66.40 hours = 12 }
+} }
+
+country_event = { id = sp66.40 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_TAJ BEGIN"
+SP66_release_TAJ = yes
+log = "SP67: SP66_release_TAJ END"
+country_event = { id = sp66.41 hours = 12 }
+} }
+
+country_event = { id = sp66.41 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_TAJ BEGIN"
+SP66_army_TAJ = yes
+log = "SP67: SP66_army_TAJ END"
+country_event = { id = sp66.42 hours = 12 }
+} }
+
+country_event = { id = sp66.42 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_diplomacy_TAJ BEGIN"
+SP66_diplomacy_TAJ = yes
+log = "SP67: SP66_diplomacy_TAJ END"
+country_event = { id = sp66.43 hours = 12 }
+} }
+
+country_event = { id = sp66.43 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_TMS BEGIN"
+SP66_release_TMS = yes
+log = "SP67: SP66_release_TMS END"
+country_event = { id = sp66.44 hours = 12 }
+} }
+
+country_event = { id = sp66.44 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_TMS BEGIN"
+SP66_army_TMS = yes
+log = "SP67: SP66_army_TMS END"
+country_event = { id = sp66.45 hours = 12 }
+} }
+
+country_event = { id = sp66.45 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_diplomacy_TMS BEGIN"
+SP66_diplomacy_TMS = yes
+log = "SP67: SP66_diplomacy_TMS END"
+country_event = { id = sp66.46 hours = 12 }
+} }
+
+country_event = { id = sp66.46 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_ARM BEGIN"
+SP66_release_ARM = yes
+log = "SP67: SP66_release_ARM END"
+country_event = { id = sp66.47 hours = 12 }
+} }
+
+country_event = { id = sp66.47 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_ARM BEGIN"
+SP66_army_ARM = yes
+log = "SP67: SP66_army_ARM END"
+country_event = { id = sp66.48 hours = 12 }
+} }
+
+country_event = { id = sp66.48 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_GEO BEGIN"
+SP66_release_GEO = yes
+log = "SP67: SP66_release_GEO END"
+country_event = { id = sp66.49 hours = 12 }
+} }
+
+country_event = { id = sp66.49 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_GEO BEGIN"
+SP66_army_GEO = yes
+log = "SP67: SP66_army_GEO END"
+country_event = { id = sp66.50 hours = 12 }
+} }
+
+country_event = { id = sp66.50 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_release_AZR BEGIN"
+SP66_release_AZR = yes
+log = "SP67: SP66_release_AZR END"
+country_event = { id = sp66.51 hours = 12 }
+} }
+
+country_event = { id = sp66.51 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+log = "SP67: SP66_army_AZR BEGIN"
+SP66_army_AZR = yes
+log = "SP67: SP66_army_AZR END"
+country_event = { id = sp66.52 hours = 12 }
+} }
+
+country_event = { id = sp66.52 hidden = yes is_triggered_only = yes trigger = { tag = SOV has_country_flag = SP65_civil_active } immediate = {
+set_country_flag = SP66_waves_complete
+log = "SP66: all civil war stages completed"
+} }

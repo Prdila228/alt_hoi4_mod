@@ -1,0 +1,20 @@
+characters = {
+ SP65_WHT_leader = { name = SP65_WHT_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_SOV_directorate_leader" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP65_UKR_leader = { name = SP65_UKR_leader portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
+ SP65_BLR_leader = { name = SP65_BLR_leader portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
+ SP65_EST_leader = { name = SP65_EST_leader portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP65_LAT_leader = { name = SP65_LAT_leader portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP65_LIT_leader = { name = SP65_LIT_leader portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP65_KAZ_leader = { name = SP65_KAZ_leader portraits = { civilian = { large = "GFX_portrait_generic_land_asia_1" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP65_UZB_leader = { name = SP65_UZB_leader portraits = { civilian = { large = "GFX_portrait_generic_land_asia_1" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP65_KYR_leader = { name = SP65_KYR_leader portraits = { civilian = { large = "GFX_portrait_generic_land_asia_1" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP65_TAJ_leader = { name = SP65_TAJ_leader portraits = { civilian = { large = "GFX_portrait_generic_land_asia_1" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP65_TMS_leader = { name = SP65_TMS_leader portraits = { civilian = { large = "GFX_portrait_generic_land_asia_1" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP65_DNC_leader = { name = SP65_DNC_leader portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP65_CRI_leader = { name = SP65_CRI_leader portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP65_ARM_leader = { name = SP65_ARM_leader portraits = { civilian = { large = "GFX_SP55_portrait_GM_ARM_khatissian" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
+ SP65_GEO_leader = { name = SP65_GEO_leader portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = socialism expire = "1965.1.1" } }
+ SP65_AZR_leader = { name = SP65_AZR_leader portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
+ SP65_FIN_leader = { name = SP65_FIN_leader portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = conservatism expire = "1965.1.1" } }
+ SP66_UKR_governor = { name = SP66_UKR_governor portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+}

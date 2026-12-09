@@ -1,0 +1,34 @@
+ideas = { country = {
+ SP65_UKR_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.05 army_defence_factor = 0.10 mobilization_speed = 0.12 } }
+ SP65_BLR_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.08 supply_consumption_factor = -0.07 } }
+ SP65_EST_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.10 dig_in_speed_factor = 0.10 } }
+ SP65_LAT_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { mobilization_speed = 0.15 recruitable_population_factor = 0.08 } }
+ SP65_LIT_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.10 planning_speed = 0.08 } }
+ SP65_KAZ_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.05 army_org_factor = 0.05 supply_consumption_factor = -0.08 } }
+ SP65_UZB_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { recruitable_population_factor = 0.10 mobilization_speed = 0.12 } }
+ SP65_KYR_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.10 supply_consumption_factor = -0.08 } }
+ SP65_TAJ_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.12 dig_in_speed_factor = 0.10 } }
+ SP65_TMS_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.07 supply_consumption_factor = -0.10 } }
+ SP65_DNC_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.10 army_org_factor = 0.05 } }
+ SP65_CRI_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.10 dig_in_speed_factor = 0.10 } }
+ SP65_ARM_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.10 recruitable_population_factor = 0.07 } }
+ SP65_GEO_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.04 army_defence_factor = 0.08 } }
+ SP65_AZR_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.05 army_defence_factor = 0.06 } }
+ SP65_FIN_spirit = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.10 dig_in_speed_factor = 0.15 } }
+ SP65_red_mobilisation = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.06 mobilization_speed = 0.15 army_morale_factor = 0.05 } }
+ SP65_white_frontier = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.10 supply_consumption_factor = -0.10 industrial_capacity_factory = 0.08 } }
+ SP65_white_movement = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.07 recruitable_population_factor = 0.10 } }
+ SP65_red_disruption = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = -0.12 industrial_capacity_factory = -0.10 } }
+ SP65_admin = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { consumer_goods_factor = -0.05 production_speed_buildings_factor = 0.05 } }
+ SP65_rail = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = -0.07 } }
+ SP65_land = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.05 consumer_goods_factor = -0.04 } }
+ SP65_officers = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.08 planning_speed = 0.10 } }
+ SP65_industry = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.08 production_factory_efficiency_gain_factor = 0.10 } }
+ SP65_monarchy_law = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.06 consumer_goods_factor = -0.04 } }
+ SP65_directorate_law = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.05 recruitable_population_factor = 0.08 } }
+ SP65_border_service = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.05 supply_consumption_factor = -0.05 } }
+ SP65_workers = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = -0.05 communism_drift = 0.04 } }
+ SP65_cells = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { communism_drift = 0.03 stability_factor = -0.04 } }
+ SP65_rear = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = -0.08 industrial_capacity_factory = 0.07 } }
+ SP65_new_administration = { picture = generic_army allowed = { always = yes } removal_cost = -1 modifier = { consumer_goods_factor = 0.08 production_speed_buildings_factor = -0.05 } }
+} }

@@ -265,7 +265,7 @@ ideas = {
             picture = generic_navy_bonus
             allowed = { original_tag = ROM }
             removal_cost = -1
-            modifier = { naval_org_factor = 0.05 }
+            modifier = { navy_org_factor = 0.05 }
         }
     }
 }

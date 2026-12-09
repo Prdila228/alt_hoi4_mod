@@ -52,7 +52,7 @@ focus_tree = {
  x = 6
  y = 4
  cost = 5
- ai_will_do = { factor = 60 }
+ ai_will_do = { factor = 0 }
  prerequisite = { focus = SP29_WGR_compact }
  mutually_exclusive = { focus = SP29_WGR_pangerman }
  available = { has_global_flag = SP29_rhine_saved }
@@ -86,7 +86,7 @@ focus_tree = {
  x = 18
  y = 4
  cost = 5
- ai_will_do = { factor = 120 }
+ ai_will_do = { factor = 200 }
  prerequisite = { focus = SP29_WGR_compact }
  mutually_exclusive = { focus = SP29_WGR_independence }
  available = { has_global_flag = SP29_rhine_saved }
@@ -109,7 +109,7 @@ focus_tree = {
  x = 16
  y = 6
  cost = 5
- ai_will_do = { factor = 120 }
+ ai_will_do = { factor = 0 }
  prerequisite = { focus = SP29_WGR_appeal }
  mutually_exclusive = { focus = SP29_WGR_confront }
  available = { has_global_flag = SP29_rhine_saved country_exists = GER }
@@ -121,7 +121,7 @@ focus_tree = {
  x = 20
  y = 6
  cost = 5
- ai_will_do = { factor = 120 }
+ ai_will_do = { factor = 200 }
  prerequisite = { focus = SP29_WGR_appeal }
  mutually_exclusive = { focus = SP29_WGR_offer }
  available = { has_global_flag = SP29_rhine_saved country_exists = GER }
