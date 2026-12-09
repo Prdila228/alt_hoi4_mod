@@ -1,2181 +1,2790 @@
+# v0.70: one daily state machine; no queued hidden country events.
+
 SP40_start_russian_civil_war = {
- if = { limit = { tag = SOV NOT = { has_country_flag = SP40_civil_war_started } }
-  SP68_disable_vanilla_paranoia = yes
-  set_country_flag = SP40_civil_war_started
-  set_country_flag = SP65_civil_active
-  log = "SP66: revolution queued"
-  country_event = { id = sp66.1 hours = 12 }
- }
-}
-
-SP66_white_partition = {
- log = "SP67: release WHT capital 570 BEGIN"
- if = { limit = { NOT = { country_exists = WHT } 570 = { is_owned_by = SOV is_controlled_by = SOV } }
-  570 = { add_core_of = WHT }
-  release = WHT
- }
- log = "SP67: release WHT capital 570 END"
-}
-
-SP67_white_initialise = {
- log = "SP67: initialise WHT BEGIN"
- if = { limit = { country_exists = WHT WHT = { is_subject_of = SOV } }
-  SOV = { set_autonomy = { target = WHT autonomy_state = autonomy_free end_wars = no } }
- }
- if = { limit = { country_exists = WHT WHT = { NOT = { has_country_flag = SP66_initialized } } }
-WHT = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 570 }
-set_capital = { state = 570 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_WHT
-set_politics = { ruling_party = neutrality elections_allowed = no }
-set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
-promote_character = SP65_WHT_leader
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_white_frontier SP65_white_movement }
-set_country_flag = SP40_white_russia save_global_event_target_as = SP64_white_russia add_offsite_building = { type = industrial_complex level = 5 } add_offsite_building = { type = arms_factory level = 6 }
-
-}
-}
- log = "SP67: initialise WHT END"
-}
-
-SP67_white_state_569 = {
- log = "SP67: transfer Siberian state 569 BEGIN"
- if = { limit = { country_exists = WHT 569 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 569 add_state_core = 569 }
- }
- log = "SP67: transfer Siberian state 569 END"
-}
-
-SP67_white_state_571 = {
- log = "SP67: transfer Siberian state 571 BEGIN"
- if = { limit = { country_exists = WHT 571 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 571 add_state_core = 571 }
- }
- log = "SP67: transfer Siberian state 571 END"
-}
-
-SP67_white_state_572 = {
- log = "SP67: transfer Siberian state 572 BEGIN"
- if = { limit = { country_exists = WHT 572 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 572 add_state_core = 572 }
- }
- log = "SP67: transfer Siberian state 572 END"
-}
-
-SP67_white_state_568 = {
- log = "SP67: transfer Siberian state 568 BEGIN"
- if = { limit = { country_exists = WHT 568 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 568 add_state_core = 568 }
- }
- log = "SP67: transfer Siberian state 568 END"
-}
-
-SP67_white_state_567 = {
- log = "SP67: transfer Siberian state 567 BEGIN"
- if = { limit = { country_exists = WHT 567 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 567 add_state_core = 567 }
- }
- log = "SP67: transfer Siberian state 567 END"
-}
-
-SP67_white_state_566 = {
- log = "SP67: transfer Siberian state 566 BEGIN"
- if = { limit = { country_exists = WHT 566 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 566 add_state_core = 566 }
- }
- log = "SP67: transfer Siberian state 566 END"
-}
-
-SP67_white_state_565 = {
- log = "SP67: transfer Siberian state 565 BEGIN"
- if = { limit = { country_exists = WHT 565 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 565 add_state_core = 565 }
- }
- log = "SP67: transfer Siberian state 565 END"
-}
-
-SP67_white_state_564 = {
- log = "SP67: transfer Siberian state 564 BEGIN"
- if = { limit = { country_exists = WHT 564 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 564 add_state_core = 564 }
- }
- log = "SP67: transfer Siberian state 564 END"
-}
-
-SP67_white_state_563 = {
- log = "SP67: transfer Siberian state 563 BEGIN"
- if = { limit = { country_exists = WHT 563 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 563 add_state_core = 563 }
- }
- log = "SP67: transfer Siberian state 563 END"
-}
-
-SP67_white_state_562 = {
- log = "SP67: transfer Siberian state 562 BEGIN"
- if = { limit = { country_exists = WHT 562 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 562 add_state_core = 562 }
- }
- log = "SP67: transfer Siberian state 562 END"
-}
-
-SP67_white_state_561 = {
- log = "SP67: transfer Siberian state 561 BEGIN"
- if = { limit = { country_exists = WHT 561 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 561 add_state_core = 561 }
- }
- log = "SP67: transfer Siberian state 561 END"
-}
-
-SP67_white_state_560 = {
- log = "SP67: transfer Siberian state 560 BEGIN"
- if = { limit = { country_exists = WHT 560 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 560 add_state_core = 560 }
- }
- log = "SP67: transfer Siberian state 560 END"
-}
-
-SP67_white_state_573 = {
- log = "SP67: transfer Siberian state 573 BEGIN"
- if = { limit = { country_exists = WHT 573 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 573 add_state_core = 573 }
- }
- log = "SP67: transfer Siberian state 573 END"
-}
-
-SP67_white_state_574 = {
- log = "SP67: transfer Siberian state 574 BEGIN"
- if = { limit = { country_exists = WHT 574 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 574 add_state_core = 574 }
- }
- log = "SP67: transfer Siberian state 574 END"
-}
-
-SP67_white_state_575 = {
- log = "SP67: transfer Siberian state 575 BEGIN"
- if = { limit = { country_exists = WHT 575 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 575 add_state_core = 575 }
- }
- log = "SP67: transfer Siberian state 575 END"
-}
-
-SP67_white_state_576 = {
- log = "SP67: transfer Siberian state 576 BEGIN"
- if = { limit = { country_exists = WHT 576 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 576 add_state_core = 576 }
- }
- log = "SP67: transfer Siberian state 576 END"
-}
-
-SP67_white_state_577 = {
- log = "SP67: transfer Siberian state 577 BEGIN"
- if = { limit = { country_exists = WHT 577 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 577 add_state_core = 577 }
- }
- log = "SP67: transfer Siberian state 577 END"
-}
-
-SP67_white_state_578 = {
- log = "SP67: transfer Siberian state 578 BEGIN"
- if = { limit = { country_exists = WHT 578 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 578 add_state_core = 578 }
- }
- log = "SP67: transfer Siberian state 578 END"
-}
-
-SP67_white_state_579 = {
- log = "SP67: transfer Siberian state 579 BEGIN"
- if = { limit = { country_exists = WHT 579 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 579 add_state_core = 579 }
- }
- log = "SP67: transfer Siberian state 579 END"
-}
-
-SP67_white_state_580 = {
- log = "SP67: transfer Siberian state 580 BEGIN"
- if = { limit = { country_exists = WHT 580 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 580 add_state_core = 580 }
- }
- log = "SP67: transfer Siberian state 580 END"
-}
-
-SP67_white_state_581 = {
- log = "SP67: transfer Siberian state 581 BEGIN"
- if = { limit = { country_exists = WHT 581 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 581 add_state_core = 581 }
- }
- log = "SP67: transfer Siberian state 581 END"
-}
-
-SP67_white_state_582 = {
- log = "SP67: transfer Siberian state 582 BEGIN"
- if = { limit = { country_exists = WHT 582 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 582 add_state_core = 582 }
- }
- log = "SP67: transfer Siberian state 582 END"
-}
-
-SP67_white_state_40 = {
- log = "SP67: transfer Siberian state 40 BEGIN"
- if = { limit = { country_exists = WHT 40 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 40 add_state_core = 40 }
- }
- log = "SP67: transfer Siberian state 40 END"
-}
-
-SP67_white_state_403 = {
- log = "SP67: transfer Siberian state 403 BEGIN"
- if = { limit = { country_exists = WHT 403 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 403 add_state_core = 403 }
- }
- log = "SP67: transfer Siberian state 403 END"
-}
-
-SP67_white_state_408 = {
- log = "SP67: transfer Siberian state 408 BEGIN"
- if = { limit = { country_exists = WHT 408 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 408 add_state_core = 408 }
- }
- log = "SP67: transfer Siberian state 408 END"
-}
-
-SP67_white_state_409 = {
- log = "SP67: transfer Siberian state 409 BEGIN"
- if = { limit = { country_exists = WHT 409 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 409 add_state_core = 409 }
- }
- log = "SP67: transfer Siberian state 409 END"
-}
-
-SP67_white_state_516 = {
- log = "SP67: transfer Siberian state 516 BEGIN"
- if = { limit = { country_exists = WHT 516 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 516 add_state_core = 516 }
- }
- log = "SP67: transfer Siberian state 516 END"
-}
-
-SP67_white_state_637 = {
- log = "SP67: transfer Siberian state 637 BEGIN"
- if = { limit = { country_exists = WHT 637 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 637 add_state_core = 637 }
- }
- log = "SP67: transfer Siberian state 637 END"
-}
-
-SP67_white_state_644 = {
- log = "SP67: transfer Siberian state 644 BEGIN"
- if = { limit = { country_exists = WHT 644 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 644 add_state_core = 644 }
- }
- log = "SP67: transfer Siberian state 644 END"
-}
-
-SP67_white_state_653 = {
- log = "SP67: transfer Siberian state 653 BEGIN"
- if = { limit = { country_exists = WHT 653 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 653 add_state_core = 653 }
- }
- log = "SP67: transfer Siberian state 653 END"
-}
-
-SP67_white_state_654 = {
- log = "SP67: transfer Siberian state 654 BEGIN"
- if = { limit = { country_exists = WHT 654 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 654 add_state_core = 654 }
- }
- log = "SP67: transfer Siberian state 654 END"
-}
-
-SP67_white_state_655 = {
- log = "SP67: transfer Siberian state 655 BEGIN"
- if = { limit = { country_exists = WHT 655 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 655 add_state_core = 655 }
- }
- log = "SP67: transfer Siberian state 655 END"
-}
-
-SP67_white_state_657 = {
- log = "SP67: transfer Siberian state 657 BEGIN"
- if = { limit = { country_exists = WHT 657 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 657 add_state_core = 657 }
- }
- log = "SP67: transfer Siberian state 657 END"
-}
-
-SP67_white_state_822 = {
- log = "SP67: transfer Siberian state 822 BEGIN"
- if = { limit = { country_exists = WHT 822 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 822 add_state_core = 822 }
- }
- log = "SP67: transfer Siberian state 822 END"
-}
-
-SP67_white_state_824 = {
- log = "SP67: transfer Siberian state 824 BEGIN"
- if = { limit = { country_exists = WHT 824 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 824 add_state_core = 824 }
- }
- log = "SP67: transfer Siberian state 824 END"
-}
-
-SP67_white_state_874 = {
- log = "SP67: transfer Siberian state 874 BEGIN"
- if = { limit = { country_exists = WHT 874 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 874 add_state_core = 874 }
- }
- log = "SP67: transfer Siberian state 874 END"
-}
-
-SP67_white_state_875 = {
- log = "SP67: transfer Siberian state 875 BEGIN"
- if = { limit = { country_exists = WHT 875 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 875 add_state_core = 875 }
- }
- log = "SP67: transfer Siberian state 875 END"
-}
-
-SP67_white_state_876 = {
- log = "SP67: transfer Siberian state 876 BEGIN"
- if = { limit = { country_exists = WHT 876 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 876 add_state_core = 876 }
- }
- log = "SP67: transfer Siberian state 876 END"
-}
-
-SP67_white_state_877 = {
- log = "SP67: transfer Siberian state 877 BEGIN"
- if = { limit = { country_exists = WHT 877 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 877 add_state_core = 877 }
- }
- log = "SP67: transfer Siberian state 877 END"
-}
-
-SP67_white_state_878 = {
- log = "SP67: transfer Siberian state 878 BEGIN"
- if = { limit = { country_exists = WHT 878 = { is_owned_by = SOV is_controlled_by = SOV } }
-  WHT = { transfer_state = 878 add_state_core = 878 }
- }
- log = "SP67: transfer Siberian state 878 END"
-}
-
-SP66_red_transition = {
+if = {
+ limit = { tag = SOV has_government = neutrality has_war = no NOT = { has_country_flag = SP40_civil_war_started } NOT = { country_exists = WHT } 570 = { is_owned_by = SOV is_controlled_by = SOV } 219 = { is_owned_by = SOV is_controlled_by = SOV } }
  SP68_disable_vanilla_paranoia = yes
- log = "SP66: establish RSFSR and switch tree"
- set_country_flag = SP64_red_tree
- remove_ideas = SP64_junta
- remove_ideas = GM_civil_war_legacy
- set_politics = { ruling_party = communism elections_allowed = no }
- promote_character = SP26_SOV_revolution_leader
- set_popularities = { communism = 70 neutrality = 20 democratic = 8 fascism = 2 }
- set_cosmetic_tag = SP65_RED
- if = { limit = { owns_state = 219 } set_capital = { state = 219 remember_old_capital = no } }
- add_ideas = { SP65_red_mobilisation SP65_red_disruption }
- log = "SP67: RSFSR government established"
+ set_country_flag = SP40_civil_war_started
+ set_country_flag = SP65_civil_active
+ set_country_flag = SP70_phase_01
+ log = "SP70: revolution queued; next daily pulse begins partition"
+}
+}
+
+SP70_white_release = {
+if = {
+ limit = { NOT = { country_exists = WHT } OR = { 570 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = WHT NOT = { OR = { state = 570 } } }
+  set_state_flag = SP70_temp_core_WHT
+  remove_core_of = WHT
+ }
+if = {
+ limit = { 570 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 570 = { add_core_of = WHT }
+}
+ release = WHT
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_WHT }
+  add_core_of = WHT
+  clr_state_flag = SP70_temp_core_WHT
+ }
+}
+}
+
+SP70_white_government = {
+if = {
+ limit = { country_exists = WHT WHT = { is_subject_of = SOV } }
+ end_puppet = WHT
+}
+if = {
+ limit = { country_exists = WHT WHT = { owns_state = 570 is_subject = no } }
+ WHT = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  set_country_flag = SP40_white_russia
+  set_country_flag = SP65_spawned
+  set_capital = { state = 570 remember_old_capital = no }
+  set_cosmetic_tag = SP65_WHT
+  set_popularities = { neutrality = 80 democratic = 15 communism = 5 fascism = 0 }
+  set_politics = { ruling_party = neutrality elections_allowed = no }
+  if = { limit = { has_character = SP65_WHT_leader } promote_character = SP65_WHT_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  add_ideas = { SP65_white_frontier SP65_white_movement }
+  save_global_event_target_as = SP64_white_russia
+  add_offsite_building = { type = industrial_complex level = 5 }
+  add_offsite_building = { type = arms_factory level = 6 }
+ }
+}
+}
+
+SP70_white_partition_1 = {
+if = {
+ limit = { country_exists = WHT 569 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 569 add_state_core = 569 }
+}
+if = {
+ limit = { country_exists = WHT 571 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 571 add_state_core = 571 }
+}
+if = {
+ limit = { country_exists = WHT 572 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 572 add_state_core = 572 }
+}
+if = {
+ limit = { country_exists = WHT 568 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 568 add_state_core = 568 }
+}
+if = {
+ limit = { country_exists = WHT 567 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 567 add_state_core = 567 }
+}
+if = {
+ limit = { country_exists = WHT 566 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 566 add_state_core = 566 }
+}
+if = {
+ limit = { country_exists = WHT 565 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 565 add_state_core = 565 }
 }
-
-SP67_red_focus_tree = {
- log = "SP67: switch RSFSR focus tree BEGIN"
- load_focus_tree = { tree = sp64_sov_communist_tree keep_completed = no }
- log = "SP67: switch RSFSR focus tree END"
-}
-
-SP66_white_army = {
-log = "SP66: White army deployment"
-if = { limit = { country_exists = WHT WHT = { NOT = { has_country_flag = SP66_army_raised } } }
-WHT = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_WHT_template"
-add_manpower = 189000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 24300 producer = WHT }
-if = { limit = { owns_state = 570 controls_state = 570 } load_oob = "SP66_WHT_570_army" }
-if = { limit = { owns_state = 582 controls_state = 582 } load_oob = "SP66_WHT_582_army" }
-if = { limit = { owns_state = 581 controls_state = 581 } load_oob = "SP66_WHT_581_army" }
-if = { limit = { owns_state = 564 controls_state = 564 } load_oob = "SP66_WHT_564_army" }
-if = { limit = { owns_state = 408 controls_state = 408 } load_oob = "SP66_WHT_408_army" }
-if = { limit = { owns_state = 409 controls_state = 409 } load_oob = "SP66_WHT_409_army" }
-if = { limit = { owns_state = 574 controls_state = 574 } load_oob = "SP66_WHT_574_army" }
-if = { limit = { owns_state = 654 controls_state = 654 } load_oob = "SP66_WHT_654_army" }
-if = { limit = { owns_state = 569 controls_state = 569 } load_oob = "SP66_WHT_569_army" }
-}
-}
-}
-
-SP66_red_army = {
-log = "SP66: Red army deployment"
-if = { limit = { country_exists = SOV SOV = { NOT = { has_country_flag = SP66_army_raised } } }
-SOV = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_SOV_template"
-add_manpower = 56000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 7200 producer = SOV }
-if = { limit = { owns_state = 219 controls_state = 219 } load_oob = "SP66_SOV_219_army" }
-if = { limit = { owns_state = 249 controls_state = 249 } load_oob = "SP66_SOV_249_army" }
-if = { limit = { owns_state = 251 controls_state = 251 } load_oob = "SP66_SOV_251_army" }
-if = { limit = { owns_state = 195 controls_state = 195 } load_oob = "SP66_SOV_195_army" }
-}
-}
-}
-
-SP66_galician_alignment = {
-log = "SP66: Galician alignment"
-if = { limit = { country_exists = GGG GGG = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = GGG autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { country_exists = GGG GGG = { is_in_faction = yes is_faction_leader = no } }
-GGG = {
-leave_faction = yes
-}
-}
-if = { limit = { country_exists = WHT country_exists = GGG }
-WHT = {
-set_autonomy = { target = GGG autonomy_state = autonomy_sp64_galician_governorate freedom_level = 0.15 }
-}
-}
-}
-
-SP66_open_hostilities = {
-log = "SP67: White-Red war declaration BEGIN"
-if = { limit = { country_exists = WHT } set_global_flag = SP40_second_russian_civil_war }
-if = { limit = { country_exists = WHT WHT = { is_in_faction = yes is_faction_leader = no } } WHT = { leave_faction = yes } }
-if = { limit = { country_exists = SOV country_exists = WHT SOV = { NOT = { has_war_with = WHT } NOT = { is_in_faction_with = WHT } } }
-SOV = {
-declare_war_on = { target = WHT type = annex_everything }
-}
-}
- SP61_news_russian_civil_war = yes
- country_event = { id = sp40.2 }
-}
-
-SP66_release_DNC = {
-log = "SP66: release DNC"
-if = { limit = { country_exists = DNC DNC = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = DNC autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = DNC } 218 = { is_owned_by = SOV } }
-if = { limit = { 218 = { is_owned_by = SOV } }
-218 = { add_core_of = DNC }
-}
-release = DNC
-if = { limit = { country_exists = DNC DNC = { is_subject_of = SOV } } SOV = { set_autonomy = { target = DNC autonomy_state = autonomy_free end_wars = no } } }
-}
-if = { limit = { country_exists = DNC 218 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-DNC = {
-transfer_state = 218 add_state_core = 218
-}
-}
-if = { limit = { country_exists = DNC DNC = { is_in_faction = yes is_faction_leader = no } }
-DNC = {
-leave_faction = yes
-}
-}
-if = { limit = { country_exists = DNC DNC = { NOT = { has_country_flag = SP66_initialized } } }
-DNC = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 218 }
-set_capital = { state = 218 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_DNC
-set_politics = { ruling_party = neutrality elections_allowed = no }
-set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
-promote_character = SP65_DNC_leader
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_DNC_spirit SP65_new_administration }
-
-
-}
-}
-}
-
-SP66_army_DNC = {
-log = "SP66: army DNC"
-if = { limit = { country_exists = DNC DNC = { NOT = { has_country_flag = SP66_army_raised } } }
-DNC = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_DNC_template"
-add_manpower = 35000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 4500 producer = DNC }
-if = { limit = { owns_state = 218 controls_state = 218 } load_oob = "SP66_DNC_218_army" }
-}
-}
-}
-
-SP66_diplomacy_DNC = {
-log = "SP66: diplomacy DNC"
-if = { limit = { country_exists = WHT country_exists = DNC }
-WHT = {
-set_autonomy = { target = DNC autonomy_state = autonomy_puppet freedom_level = 0.15 }
-}
-}
-if = { limit = { country_exists = SOV country_exists = DNC SOV = { NOT = { has_war_with = DNC } NOT = { is_in_faction_with = DNC } } }
-SOV = {
-declare_war_on = { target = DNC type = annex_everything }
-}
-}
-}
-
-SP66_release_CRI = {
-log = "SP66: release CRI"
-if = { limit = { country_exists = CRI CRI = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = CRI autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = CRI } 137 = { is_owned_by = SOV } }
-if = { limit = { 196 = { is_owned_by = SOV } }
-196 = { remove_core_of = CRI }
-}
-if = { limit = { 137 = { is_owned_by = SOV } }
-137 = { add_core_of = CRI }
-}
-release = CRI
-if = { limit = { country_exists = CRI CRI = { is_subject_of = SOV } } SOV = { set_autonomy = { target = CRI autonomy_state = autonomy_free end_wars = no } } }
-196 = { add_core_of = CRI }
-}
-if = { limit = { country_exists = CRI 137 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-CRI = {
-transfer_state = 137 add_state_core = 137
-}
-}
-if = { limit = { country_exists = CRI CRI = { is_in_faction = yes is_faction_leader = no } }
-CRI = {
-leave_faction = yes
-}
-}
-if = { limit = { country_exists = CRI CRI = { NOT = { has_country_flag = SP66_initialized } } }
-CRI = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 137 }
-set_capital = { state = 137 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_CRI
-set_politics = { ruling_party = neutrality elections_allowed = no }
-set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
-promote_character = SP65_CRI_leader
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_CRI_spirit SP65_new_administration }
-
-
-}
-}
-}
-
-SP66_army_CRI = {
-log = "SP66: army CRI"
-if = { limit = { country_exists = CRI CRI = { NOT = { has_country_flag = SP66_army_raised } } }
-CRI = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_CRI_template"
-add_manpower = 28000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 3600 producer = CRI }
-if = { limit = { owns_state = 137 controls_state = 137 } load_oob = "SP66_CRI_137_army" }
-}
-}
-}
-
-SP66_diplomacy_CRI = {
-log = "SP66: diplomacy CRI"
-if = { limit = { country_exists = WHT country_exists = CRI }
-WHT = {
-set_autonomy = { target = CRI autonomy_state = autonomy_puppet freedom_level = 0.15 }
-}
-}
-if = { limit = { country_exists = SOV country_exists = CRI SOV = { NOT = { has_war_with = CRI } NOT = { is_in_faction_with = CRI } } }
-SOV = {
-declare_war_on = { target = CRI type = annex_everything }
-}
-}
-}
-
-SP66_release_UKR = {
-log = "SP66: release UKR"
-if = { limit = { country_exists = UKR UKR = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = UKR autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = UKR } 193 = { is_owned_by = SOV } }
-if = { limit = { 766 = { is_owned_by = SOV } }
-766 = { remove_core_of = UKR }
-}
-if = { limit = { 93 = { is_owned_by = SOV } }
-93 = { add_core_of = UKR }
-}
-if = { limit = { 193 = { is_owned_by = SOV } }
-193 = { add_core_of = UKR }
-}
-if = { limit = { 198 = { is_owned_by = SOV } }
-198 = { add_core_of = UKR }
-}
-if = { limit = { 199 = { is_owned_by = SOV } }
-199 = { add_core_of = UKR }
-}
-if = { limit = { 201 = { is_owned_by = SOV } }
-201 = { add_core_of = UKR }
-}
-if = { limit = { 202 = { is_owned_by = SOV } }
-202 = { add_core_of = UKR }
-}
-if = { limit = { 203 = { is_owned_by = SOV } }
-203 = { add_core_of = UKR }
-}
-if = { limit = { 225 = { is_owned_by = SOV } }
-225 = { add_core_of = UKR }
-}
-if = { limit = { 259 = { is_owned_by = SOV } }
-259 = { add_core_of = UKR }
-}
-if = { limit = { 1085 = { is_owned_by = SOV } }
-1085 = { add_core_of = UKR }
-}
-if = { limit = { 1086 = { is_owned_by = SOV } }
-1086 = { add_core_of = UKR }
-}
-if = { limit = { 192 = { is_owned_by = SOV } }
-192 = { add_core_of = UKR }
-}
-if = { limit = { 196 = { is_owned_by = SOV } }
-196 = { add_core_of = UKR }
-}
-if = { limit = { 197 = { is_owned_by = SOV } }
-197 = { add_core_of = UKR }
-}
-if = { limit = { 200 = { is_owned_by = SOV } }
-200 = { add_core_of = UKR }
-}
-if = { limit = { 221 = { is_owned_by = SOV } }
-221 = { add_core_of = UKR }
-}
-if = { limit = { 226 = { is_owned_by = SOV } }
-226 = { add_core_of = UKR }
-}
-if = { limit = { 227 = { is_owned_by = SOV } }
-227 = { add_core_of = UKR }
-}
-if = { limit = { 228 = { is_owned_by = SOV } }
-228 = { add_core_of = UKR }
-}
-if = { limit = { 834 = { is_owned_by = SOV } }
-834 = { add_core_of = UKR }
-}
-release = UKR
-766 = { add_core_of = UKR }
-}
-if = { limit = { country_exists = UKR 93 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 93 add_state_core = 93
-}
-}
-if = { limit = { country_exists = UKR 193 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 193 add_state_core = 193
-}
-}
-if = { limit = { country_exists = UKR 198 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 198 add_state_core = 198
-}
-}
-if = { limit = { country_exists = UKR 199 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 199 add_state_core = 199
-}
-}
-if = { limit = { country_exists = UKR 201 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 201 add_state_core = 201
-}
-}
-if = { limit = { country_exists = UKR 202 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 202 add_state_core = 202
-}
-}
-if = { limit = { country_exists = UKR 203 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 203 add_state_core = 203
-}
-}
-if = { limit = { country_exists = UKR 225 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 225 add_state_core = 225
-}
-}
-if = { limit = { country_exists = UKR 259 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 259 add_state_core = 259
-}
-}
-if = { limit = { country_exists = UKR 1085 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 1085 add_state_core = 1085
-}
-}
-if = { limit = { country_exists = UKR 1086 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 1086 add_state_core = 1086
-}
-}
-if = { limit = { country_exists = UKR 192 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 192 add_state_core = 192
-}
-}
-if = { limit = { country_exists = UKR 196 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 196 add_state_core = 196
-}
-}
-if = { limit = { country_exists = UKR 197 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 197 add_state_core = 197
-}
-}
-if = { limit = { country_exists = UKR 200 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 200 add_state_core = 200
-}
-}
-if = { limit = { country_exists = UKR 221 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 221 add_state_core = 221
-}
-}
-if = { limit = { country_exists = UKR 226 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 226 add_state_core = 226
-}
-}
-if = { limit = { country_exists = UKR 227 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 227 add_state_core = 227
-}
-}
-if = { limit = { country_exists = UKR 228 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 228 add_state_core = 228
-}
-}
-if = { limit = { country_exists = UKR 834 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UKR = {
-transfer_state = 834 add_state_core = 834
-}
-}
-if = { limit = { country_exists = UKR UKR = { is_in_faction = yes is_faction_leader = no } }
-UKR = {
-leave_faction = yes
-}
-}
-if = { limit = { country_exists = UKR UKR = { NOT = { has_country_flag = SP66_initialized } } }
-UKR = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 193 }
-set_capital = { state = 193 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_UKR
-remove_ideas = SP66_UKR_administration
-set_politics = { ruling_party = democratic elections_allowed = yes }
-set_popularities = { democratic = 75 neutrality = 15 communism = 7 fascism = 3 }
-promote_character = SP65_UKR_leader
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_UKR_spirit SP65_new_administration }
-
-
-}
-}
-}
-
-SP66_army_UKR = {
-log = "SP66: army UKR"
-if = { limit = { country_exists = UKR UKR = { NOT = { has_country_flag = SP66_army_raised } } }
-UKR = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_UKR_template"
-add_manpower = 84000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 10800 producer = UKR }
-if = { limit = { owns_state = 193 controls_state = 193 } load_oob = "SP66_UKR_193_army" }
-}
-}
-}
-
-SP66_diplomacy_UKR = {
-log = "SP66: diplomacy UKR"
-if = { limit = { country_exists = UKR }
-UKR = {
-set_country_flag = SP40_independence_war
-}
-}
-if = { limit = { country_exists = UKR country_exists = SOV UKR = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } } }
-UKR = {
-declare_war_on = { target = SOV type = annex_everything }
-}
-}
-if = { limit = { country_exists = WHT country_exists = UKR WHT = { NOT = { has_war_with = UKR } NOT = { is_in_faction_with = UKR } } }
-WHT = {
-declare_war_on = { target = UKR type = annex_everything }
-}
-}
-if = { limit = { country_exists = UKR }
-UKR = {
-SP61_news_independence_ukr = yes
-}
-}
-}
-
-SP66_release_BLR = {
-log = "SP66: release BLR"
-if = { limit = { country_exists = BLR BLR = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = BLR autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = BLR } 206 = { is_owned_by = SOV } }
-if = { limit = { 94 = { is_owned_by = SOV } }
-94 = { add_core_of = BLR }
-}
-if = { limit = { 95 = { is_owned_by = SOV } }
-95 = { add_core_of = BLR }
-}
-if = { limit = { 96 = { is_owned_by = SOV } }
-96 = { add_core_of = BLR }
-}
-if = { limit = { 194 = { is_owned_by = SOV } }
-194 = { add_core_of = BLR }
-}
-if = { limit = { 204 = { is_owned_by = SOV } }
-204 = { add_core_of = BLR }
-}
-if = { limit = { 205 = { is_owned_by = SOV } }
-205 = { add_core_of = BLR }
-}
-if = { limit = { 206 = { is_owned_by = SOV } }
-206 = { add_core_of = BLR }
-}
-if = { limit = { 207 = { is_owned_by = SOV } }
-207 = { add_core_of = BLR }
-}
-if = { limit = { 241 = { is_owned_by = SOV } }
-241 = { add_core_of = BLR }
-}
-release = BLR
-if = { limit = { country_exists = BLR BLR = { is_subject_of = SOV } } SOV = { set_autonomy = { target = BLR autonomy_state = autonomy_free end_wars = no } } }
-}
-if = { limit = { country_exists = BLR 94 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-BLR = {
-transfer_state = 94 add_state_core = 94
-}
-}
-if = { limit = { country_exists = BLR 95 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-BLR = {
-transfer_state = 95 add_state_core = 95
-}
-}
-if = { limit = { country_exists = BLR 96 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-BLR = {
-transfer_state = 96 add_state_core = 96
-}
-}
-if = { limit = { country_exists = BLR 194 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-BLR = {
-transfer_state = 194 add_state_core = 194
-}
-}
-if = { limit = { country_exists = BLR 204 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-BLR = {
-transfer_state = 204 add_state_core = 204
-}
-}
-if = { limit = { country_exists = BLR 205 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-BLR = {
-transfer_state = 205 add_state_core = 205
-}
-}
-if = { limit = { country_exists = BLR 206 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-BLR = {
-transfer_state = 206 add_state_core = 206
-}
-}
-if = { limit = { country_exists = BLR 207 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-BLR = {
-transfer_state = 207 add_state_core = 207
-}
-}
-if = { limit = { country_exists = BLR 241 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-BLR = {
-transfer_state = 241 add_state_core = 241
-}
-}
-if = { limit = { country_exists = BLR BLR = { is_in_faction = yes is_faction_leader = no } }
-BLR = {
-leave_faction = yes
-}
-}
-if = { limit = { country_exists = BLR BLR = { NOT = { has_country_flag = SP66_initialized } } }
-BLR = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 206 }
-set_capital = { state = 206 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_BLR
-set_politics = { ruling_party = democratic elections_allowed = yes }
-set_popularities = { democratic = 75 neutrality = 15 communism = 7 fascism = 3 }
-promote_character = SP65_BLR_leader
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_BLR_spirit SP65_new_administration }
-
-
-}
-}
-}
-
-SP66_army_BLR = {
-log = "SP66: army BLR"
-if = { limit = { country_exists = BLR BLR = { NOT = { has_country_flag = SP66_army_raised } } }
-BLR = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_BLR_template"
-add_manpower = 35000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 4500 producer = BLR }
-if = { limit = { owns_state = 206 controls_state = 206 } load_oob = "SP66_BLR_206_army" }
-}
-}
-}
-
-SP66_diplomacy_BLR = {
-log = "SP66: diplomacy BLR"
-if = { limit = { country_exists = BLR }
-BLR = {
-set_country_flag = SP40_independence_war
-}
-}
-if = { limit = { country_exists = BLR country_exists = SOV BLR = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } } }
-BLR = {
-declare_war_on = { target = SOV type = annex_everything }
-}
-}
-if = { limit = { country_exists = WHT country_exists = BLR WHT = { NOT = { has_war_with = BLR } NOT = { is_in_faction_with = BLR } } }
-WHT = {
-declare_war_on = { target = BLR type = annex_everything }
-}
-}
-}
-
-SP66_release_EST = {
-log = "SP66: release EST"
-if = { limit = { country_exists = EST EST = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = EST autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = EST } 13 = { is_owned_by = SOV } }
-if = { limit = { 813 = { is_owned_by = SOV } }
-813 = { add_core_of = EST }
-}
-if = { limit = { 191 = { is_owned_by = SOV } }
-191 = { add_core_of = EST }
-}
-if = { limit = { 812 = { is_owned_by = SOV } }
-812 = { add_core_of = EST }
-}
-if = { limit = { 13 = { is_owned_by = SOV } }
-13 = { add_core_of = EST }
-}
-if = { limit = { 811 = { is_owned_by = SOV } }
-811 = { add_core_of = EST }
-}
-release = EST
-if = { limit = { country_exists = EST EST = { is_subject_of = SOV } } SOV = { set_autonomy = { target = EST autonomy_state = autonomy_free end_wars = no } } }
-}
-if = { limit = { country_exists = EST 813 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-EST = {
-transfer_state = 813 add_state_core = 813
-}
-}
-if = { limit = { country_exists = EST 191 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-EST = {
-transfer_state = 191 add_state_core = 191
-}
-}
-if = { limit = { country_exists = EST 812 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-EST = {
-transfer_state = 812 add_state_core = 812
-}
-}
-if = { limit = { country_exists = EST 13 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-EST = {
-transfer_state = 13 add_state_core = 13
-}
-}
-if = { limit = { country_exists = EST 811 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-EST = {
-transfer_state = 811 add_state_core = 811
-}
-}
-if = { limit = { country_exists = EST EST = { is_in_faction = yes is_faction_leader = no } }
-EST = {
-leave_faction = yes
-}
-}
-if = { limit = { country_exists = EST EST = { NOT = { has_country_flag = SP66_initialized } } }
-EST = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 13 }
-set_capital = { state = 13 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_EST
-set_politics = { ruling_party = neutrality elections_allowed = no }
-set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
-promote_character = SP65_EST_leader
-if = { limit = { has_character = EST_konstantin_pats }
- EST_konstantin_pats = { if = { limit = { NOT = { has_ideology_group = neutrality } } add_country_leader_role = { promote_leader = yes country_leader = { ideology = despotism expire = "1965.1.1" } } } }
- if = { limit = { NOT = { has_country_leader = { character = EST_konstantin_pats ruling_only = yes } } } promote_character = EST_konstantin_pats }
-}
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_EST_spirit SP65_new_administration }
-
-
-}
-}
-}
-
-SP66_army_EST = {
-log = "SP66: army EST"
-if = { limit = { country_exists = EST EST = { NOT = { has_country_flag = SP66_army_raised } } }
-EST = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_EST_template"
-add_manpower = 28000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 3600 producer = EST }
-if = { limit = { owns_state = 812 controls_state = 812 } load_oob = "SP66_EST_812_army" }
-}
-}
-}
-
-SP66_diplomacy_EST = {
-log = "SP66: diplomacy EST"
-if = { limit = { country_exists = EST }
-EST = {
-set_country_flag = SP40_independence_war
-}
-}
-if = { limit = { country_exists = EST country_exists = SOV EST = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } } }
-EST = {
-declare_war_on = { target = SOV type = annex_everything }
-}
-}
-if = { limit = { country_exists = WHT country_exists = EST WHT = { NOT = { has_war_with = EST } NOT = { is_in_faction_with = EST } } }
-WHT = {
-declare_war_on = { target = EST type = annex_everything }
-}
-}
-}
-
-SP66_release_LAT = {
-log = "SP66: release LAT"
-if = { limit = { country_exists = LAT LAT = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = LAT autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = LAT } 808 = { is_owned_by = SOV } }
-if = { limit = { 190 = { is_owned_by = SOV } }
-190 = { add_core_of = LAT }
-}
-if = { limit = { 809 = { is_owned_by = SOV } }
-809 = { add_core_of = LAT }
-}
-if = { limit = { 808 = { is_owned_by = SOV } }
-808 = { add_core_of = LAT }
-}
-if = { limit = { 12 = { is_owned_by = SOV } }
-12 = { add_core_of = LAT }
-}
-if = { limit = { 810 = { is_owned_by = SOV } }
-810 = { add_core_of = LAT }
-}
-release = LAT
-if = { limit = { country_exists = LAT LAT = { is_subject_of = SOV } } SOV = { set_autonomy = { target = LAT autonomy_state = autonomy_free end_wars = no } } }
-}
-if = { limit = { country_exists = LAT 190 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-LAT = {
-transfer_state = 190 add_state_core = 190
-}
-}
-if = { limit = { country_exists = LAT 809 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-LAT = {
-transfer_state = 809 add_state_core = 809
-}
-}
-if = { limit = { country_exists = LAT 808 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-LAT = {
-transfer_state = 808 add_state_core = 808
-}
-}
-if = { limit = { country_exists = LAT 12 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-LAT = {
-transfer_state = 12 add_state_core = 12
-}
-}
-if = { limit = { country_exists = LAT 810 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-LAT = {
-transfer_state = 810 add_state_core = 810
-}
-}
-if = { limit = { country_exists = LAT LAT = { is_in_faction = yes is_faction_leader = no } }
-LAT = {
-leave_faction = yes
-}
-}
-if = { limit = { country_exists = LAT LAT = { NOT = { has_country_flag = SP66_initialized } } }
-LAT = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 808 }
-set_capital = { state = 808 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_LAT
-set_politics = { ruling_party = neutrality elections_allowed = no }
-set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
-promote_character = SP65_LAT_leader
-if = { limit = { has_character = LAT_karlis_ulmanis }
- LAT_karlis_ulmanis = { if = { limit = { NOT = { has_ideology_group = neutrality } } add_country_leader_role = { promote_leader = yes country_leader = { ideology = despotism expire = "1965.1.1" } } } }
- if = { limit = { NOT = { has_country_leader = { character = LAT_karlis_ulmanis ruling_only = yes } } } promote_character = LAT_karlis_ulmanis }
-}
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_LAT_spirit SP65_new_administration }
-
-
-}
-}
-}
-
-SP66_army_LAT = {
-log = "SP66: army LAT"
-if = { limit = { country_exists = LAT LAT = { NOT = { has_country_flag = SP66_army_raised } } }
-LAT = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_LAT_template"
-add_manpower = 28000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 3600 producer = LAT }
-if = { limit = { owns_state = 808 controls_state = 808 } load_oob = "SP66_LAT_808_army" }
-}
-}
-}
-
-SP66_diplomacy_LAT = {
-log = "SP66: diplomacy LAT"
-if = { limit = { country_exists = LAT }
-LAT = {
-set_country_flag = SP40_independence_war
-}
-}
-if = { limit = { country_exists = LAT country_exists = SOV LAT = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } } }
-LAT = {
-declare_war_on = { target = SOV type = annex_everything }
-}
-}
-if = { limit = { country_exists = WHT country_exists = LAT WHT = { NOT = { has_war_with = LAT } NOT = { is_in_faction_with = LAT } } }
-WHT = {
-declare_war_on = { target = LAT type = annex_everything }
-}
-}
-}
-
-SP66_release_LIT = {
-log = "SP66: release LIT"
-if = { limit = { country_exists = LIT LIT = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = LIT autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = LIT } 11 = { is_owned_by = SOV } }
-if = { limit = { 784 = { is_owned_by = SOV } }
-784 = { add_core_of = LIT }
-}
-if = { limit = { 11 = { is_owned_by = SOV } }
-11 = { add_core_of = LIT }
-}
-if = { limit = { 189 = { is_owned_by = SOV } }
-189 = { add_core_of = LIT }
-}
-if = { limit = { 815 = { is_owned_by = SOV } }
-815 = { add_core_of = LIT }
-}
-release = LIT
-if = { limit = { country_exists = LIT LIT = { is_subject_of = SOV } } SOV = { set_autonomy = { target = LIT autonomy_state = autonomy_free end_wars = no } } }
-}
-if = { limit = { country_exists = LIT 784 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-LIT = {
-transfer_state = 784 add_state_core = 784
-}
-}
-if = { limit = { country_exists = LIT 11 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-LIT = {
-transfer_state = 11 add_state_core = 11
-}
-}
-if = { limit = { country_exists = LIT 189 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-LIT = {
-transfer_state = 189 add_state_core = 189
-}
-}
-if = { limit = { country_exists = LIT 815 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-LIT = {
-transfer_state = 815 add_state_core = 815
-}
-}
-if = { limit = { country_exists = LIT LIT = { is_in_faction = yes is_faction_leader = no } }
-LIT = {
-leave_faction = yes
-}
-}
-if = { limit = { country_exists = LIT LIT = { NOT = { has_country_flag = SP66_initialized } } }
-LIT = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 11 }
-set_capital = { state = 11 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_LIT
-set_politics = { ruling_party = neutrality elections_allowed = no }
-set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
-promote_character = SP65_LIT_leader
-if = { limit = { has_character = LIT_antanas_smetona }
- LIT_antanas_smetona = { if = { limit = { NOT = { has_ideology_group = neutrality } } add_country_leader_role = { promote_leader = yes country_leader = { ideology = despotism expire = "1965.1.1" } } } }
- if = { limit = { NOT = { has_country_leader = { character = LIT_antanas_smetona ruling_only = yes } } } promote_character = LIT_antanas_smetona }
-}
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_LIT_spirit SP65_new_administration }
-
-
-}
-}
-}
-
-SP66_army_LIT = {
-log = "SP66: army LIT"
-if = { limit = { country_exists = LIT LIT = { NOT = { has_country_flag = SP66_army_raised } } }
-LIT = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_LIT_template"
-add_manpower = 28000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 3600 producer = LIT }
-if = { limit = { owns_state = 11 controls_state = 11 } load_oob = "SP66_LIT_11_army" }
-}
-}
-}
-
-SP66_diplomacy_LIT = {
-log = "SP66: diplomacy LIT"
-if = { limit = { country_exists = LIT }
-LIT = {
-set_country_flag = SP40_independence_war
-}
-}
-if = { limit = { country_exists = LIT country_exists = SOV LIT = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } } }
-LIT = {
-declare_war_on = { target = SOV type = annex_everything }
-}
-}
-if = { limit = { country_exists = WHT country_exists = LIT WHT = { NOT = { has_war_with = LIT } NOT = { is_in_faction_with = LIT } } }
-WHT = {
-declare_war_on = { target = LIT type = annex_everything }
-}
-}
-}
-
-SP66_release_KAZ = {
-log = "SP66: release KAZ"
-if = { limit = { country_exists = KAZ KAZ = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = KAZ autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = KAZ } 583 = { is_owned_by = SOV } }
-if = { limit = { 586 = { is_owned_by = SOV } }
-586 = { remove_core_of = KAZ }
-}
-if = { limit = { 402 = { is_owned_by = SOV } }
-402 = { add_core_of = KAZ }
-}
-if = { limit = { 404 = { is_owned_by = SOV } }
-404 = { add_core_of = KAZ }
-}
-if = { limit = { 406 = { is_owned_by = SOV } }
-406 = { add_core_of = KAZ }
-}
-if = { limit = { 407 = { is_owned_by = SOV } }
-407 = { add_core_of = KAZ }
-}
-if = { limit = { 583 = { is_owned_by = SOV } }
-583 = { add_core_of = KAZ }
-}
-if = { limit = { 587 = { is_owned_by = SOV } }
-587 = { add_core_of = KAZ }
-}
-if = { limit = { 588 = { is_owned_by = SOV } }
-588 = { add_core_of = KAZ }
-}
-if = { limit = { 589 = { is_owned_by = SOV } }
-589 = { add_core_of = KAZ }
-}
-if = { limit = { 590 = { is_owned_by = SOV } }
-590 = { add_core_of = KAZ }
-}
-if = { limit = { 881 = { is_owned_by = SOV } }
-881 = { add_core_of = KAZ }
-}
-if = { limit = { 882 = { is_owned_by = SOV } }
-882 = { add_core_of = KAZ }
-}
-release = KAZ
-if = { limit = { country_exists = KAZ KAZ = { is_subject_of = SOV } } SOV = { set_autonomy = { target = KAZ autonomy_state = autonomy_free end_wars = no } } }
-586 = { add_core_of = KAZ }
-}
-if = { limit = { country_exists = KAZ 402 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-KAZ = {
-transfer_state = 402 add_state_core = 402
-}
-}
-if = { limit = { country_exists = KAZ 404 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-KAZ = {
-transfer_state = 404 add_state_core = 404
-}
-}
-if = { limit = { country_exists = KAZ 406 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-KAZ = {
-transfer_state = 406 add_state_core = 406
-}
-}
-if = { limit = { country_exists = KAZ 407 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-KAZ = {
-transfer_state = 407 add_state_core = 407
-}
-}
-if = { limit = { country_exists = KAZ 583 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-KAZ = {
-transfer_state = 583 add_state_core = 583
-}
-}
-if = { limit = { country_exists = KAZ 587 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-KAZ = {
-transfer_state = 587 add_state_core = 587
-}
-}
-if = { limit = { country_exists = KAZ 588 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-KAZ = {
-transfer_state = 588 add_state_core = 588
-}
-}
-if = { limit = { country_exists = KAZ 589 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-KAZ = {
-transfer_state = 589 add_state_core = 589
-}
-}
-if = { limit = { country_exists = KAZ 590 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-KAZ = {
-transfer_state = 590 add_state_core = 590
-}
-}
-if = { limit = { country_exists = KAZ 881 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-KAZ = {
-transfer_state = 881 add_state_core = 881
-}
-}
-if = { limit = { country_exists = KAZ 882 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-KAZ = {
-transfer_state = 882 add_state_core = 882
-}
-}
-if = { limit = { country_exists = KAZ KAZ = { is_in_faction = yes is_faction_leader = no } }
-KAZ = {
-leave_faction = yes
-}
-}
-if = { limit = { country_exists = KAZ KAZ = { NOT = { has_country_flag = SP66_initialized } } }
-KAZ = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 583 }
-set_capital = { state = 583 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_KAZ
-set_politics = { ruling_party = neutrality elections_allowed = no }
-set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
-promote_character = SP65_KAZ_leader
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_KAZ_spirit SP65_new_administration }
-
-
-}
-}
-}
-
-SP66_army_KAZ = {
-log = "SP66: army KAZ"
-if = { limit = { country_exists = KAZ KAZ = { NOT = { has_country_flag = SP66_army_raised } } }
-KAZ = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_KAZ_template"
-add_manpower = 56000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 7200 producer = KAZ }
-if = { limit = { owns_state = 589 controls_state = 589 } load_oob = "SP66_KAZ_589_army" }
-}
-}
-}
-
-SP66_diplomacy_KAZ = {
-log = "SP66: diplomacy KAZ"
-if = { limit = { country_exists = KAZ }
-KAZ = {
-set_country_flag = SP40_independence_war
-}
-}
-if = { limit = { country_exists = KAZ country_exists = SOV KAZ = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } } }
-KAZ = {
-declare_war_on = { target = SOV type = annex_everything }
-}
-}
-if = { limit = { country_exists = WHT country_exists = KAZ WHT = { NOT = { has_war_with = KAZ } NOT = { is_in_faction_with = KAZ } } }
-WHT = {
-declare_war_on = { target = KAZ type = annex_everything }
-}
-}
-}
-
-SP66_release_UZB = {
-log = "SP66: release UZB"
-if = { limit = { country_exists = UZB UZB = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = UZB autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = UZB } 585 = { is_owned_by = SOV } }
-if = { limit = { 831 = { is_owned_by = SOV } }
-831 = { add_core_of = UZB }
-}
-if = { limit = { 830 = { is_owned_by = SOV } }
-830 = { add_core_of = UZB }
-}
-if = { limit = { 405 = { is_owned_by = SOV } }
-405 = { add_core_of = UZB }
-}
-if = { limit = { 823 = { is_owned_by = SOV } }
-823 = { add_core_of = UZB }
-}
-if = { limit = { 585 = { is_owned_by = SOV } }
-585 = { add_core_of = UZB }
-}
-release = UZB
-if = { limit = { country_exists = UZB UZB = { is_subject_of = SOV } } SOV = { set_autonomy = { target = UZB autonomy_state = autonomy_free end_wars = no } } }
-}
-if = { limit = { country_exists = UZB 831 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UZB = {
-transfer_state = 831 add_state_core = 831
-}
-}
-if = { limit = { country_exists = UZB 830 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UZB = {
-transfer_state = 830 add_state_core = 830
-}
-}
-if = { limit = { country_exists = UZB 405 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UZB = {
-transfer_state = 405 add_state_core = 405
-}
-}
-if = { limit = { country_exists = UZB 823 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UZB = {
-transfer_state = 823 add_state_core = 823
-}
+if = {
+ limit = { country_exists = WHT 564 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 564 add_state_core = 564 }
 }
-if = { limit = { country_exists = UZB 585 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-UZB = {
-transfer_state = 585 add_state_core = 585
+if = {
+ limit = { country_exists = WHT 563 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 563 add_state_core = 563 }
 }
+if = {
+ limit = { country_exists = WHT 562 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 562 add_state_core = 562 }
 }
-if = { limit = { country_exists = UZB UZB = { is_in_faction = yes is_faction_leader = no } }
-UZB = {
-leave_faction = yes
 }
-}
-if = { limit = { country_exists = UZB UZB = { NOT = { has_country_flag = SP66_initialized } } }
-UZB = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 585 }
-set_capital = { state = 585 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_UZB
-set_politics = { ruling_party = neutrality elections_allowed = no }
-set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
-promote_character = SP65_UZB_leader
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_UZB_spirit SP65_new_administration }
 
-
-}
+SP70_white_partition_2 = {
+if = {
+ limit = { country_exists = WHT 561 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 561 add_state_core = 561 }
 }
+if = {
+ limit = { country_exists = WHT 560 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 560 add_state_core = 560 }
 }
-
-SP66_army_UZB = {
-log = "SP66: army UZB"
-if = { limit = { country_exists = UZB UZB = { NOT = { has_country_flag = SP66_army_raised } } }
-UZB = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_UZB_template"
-add_manpower = 35000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 4500 producer = UZB }
-if = { limit = { owns_state = 585 controls_state = 585 } load_oob = "SP66_UZB_585_army" }
-}
+if = {
+ limit = { country_exists = WHT 573 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 573 add_state_core = 573 }
 }
+if = {
+ limit = { country_exists = WHT 574 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 574 add_state_core = 574 }
 }
-
-SP66_diplomacy_UZB = {
-log = "SP66: diplomacy UZB"
-if = { limit = { country_exists = UZB }
-UZB = {
-set_country_flag = SP40_independence_war
+if = {
+ limit = { country_exists = WHT 575 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 575 add_state_core = 575 }
 }
+if = {
+ limit = { country_exists = WHT 576 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 576 add_state_core = 576 }
 }
-if = { limit = { country_exists = UZB country_exists = SOV UZB = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } } }
-UZB = {
-declare_war_on = { target = SOV type = annex_everything }
+if = {
+ limit = { country_exists = WHT 577 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 577 add_state_core = 577 }
 }
+if = {
+ limit = { country_exists = WHT 578 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 578 add_state_core = 578 }
 }
-if = { limit = { country_exists = WHT country_exists = UZB WHT = { NOT = { has_war_with = UZB } NOT = { is_in_faction_with = UZB } } }
-WHT = {
-declare_war_on = { target = UZB type = annex_everything }
+if = {
+ limit = { country_exists = WHT 579 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 579 add_state_core = 579 }
 }
+if = {
+ limit = { country_exists = WHT 580 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 580 add_state_core = 580 }
 }
 }
 
-SP66_release_KYR = {
-log = "SP66: release KYR"
-if = { limit = { country_exists = KYR KYR = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = KYR autonomy_state = autonomy_free end_wars = no }
-}
+SP70_white_partition_3 = {
+if = {
+ limit = { country_exists = WHT 581 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 581 add_state_core = 581 }
 }
-if = { limit = { NOT = { country_exists = KYR } 586 = { is_owned_by = SOV } }
-if = { limit = { 586 = { is_owned_by = SOV } }
-586 = { add_core_of = KYR }
+if = {
+ limit = { country_exists = WHT 582 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 582 add_state_core = 582 }
 }
-if = { limit = { 732 = { is_owned_by = SOV } }
-732 = { add_core_of = KYR }
+if = {
+ limit = { country_exists = WHT 40 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 40 add_state_core = 40 }
 }
-release = KYR
-if = { limit = { country_exists = KYR KYR = { is_subject_of = SOV } } SOV = { set_autonomy = { target = KYR autonomy_state = autonomy_free end_wars = no } } }
+if = {
+ limit = { country_exists = WHT 403 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 403 add_state_core = 403 }
 }
-if = { limit = { country_exists = KYR 586 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-KYR = {
-transfer_state = 586 add_state_core = 586
+if = {
+ limit = { country_exists = WHT 408 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 408 add_state_core = 408 }
 }
+if = {
+ limit = { country_exists = WHT 409 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 409 add_state_core = 409 }
 }
-if = { limit = { country_exists = KYR 732 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-KYR = {
-transfer_state = 732 add_state_core = 732
+if = {
+ limit = { country_exists = WHT 516 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 516 add_state_core = 516 }
 }
+if = {
+ limit = { country_exists = WHT 637 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 637 add_state_core = 637 }
 }
-if = { limit = { country_exists = KYR KYR = { is_in_faction = yes is_faction_leader = no } }
-KYR = {
-leave_faction = yes
+if = {
+ limit = { country_exists = WHT 644 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 644 add_state_core = 644 }
 }
+if = {
+ limit = { country_exists = WHT 653 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 653 add_state_core = 653 }
 }
-if = { limit = { country_exists = KYR KYR = { NOT = { has_country_flag = SP66_initialized } } }
-KYR = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 586 }
-set_capital = { state = 586 remember_old_capital = no }
 }
-set_cosmetic_tag = SP65_KYR
-set_politics = { ruling_party = neutrality elections_allowed = no }
-set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
-promote_character = SP65_KYR_leader
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_KYR_spirit SP65_new_administration }
 
-
-}
+SP70_white_partition_4 = {
+if = {
+ limit = { country_exists = WHT 654 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 654 add_state_core = 654 }
 }
-}
-
-SP66_army_KYR = {
-log = "SP66: army KYR"
-if = { limit = { country_exists = KYR KYR = { NOT = { has_country_flag = SP66_army_raised } } }
-KYR = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_KYR_template"
-add_manpower = 21000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 producer = KYR }
-if = { limit = { owns_state = 732 controls_state = 732 } load_oob = "SP66_KYR_732_army" }
+if = {
+ limit = { country_exists = WHT 655 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 655 add_state_core = 655 }
 }
+if = {
+ limit = { country_exists = WHT 657 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 657 add_state_core = 657 }
 }
+if = {
+ limit = { country_exists = WHT 822 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 822 add_state_core = 822 }
 }
-
-SP66_diplomacy_KYR = {
-log = "SP66: diplomacy KYR"
-if = { limit = { country_exists = KYR }
-KYR = {
-set_country_flag = SP40_independence_war
+if = {
+ limit = { country_exists = WHT 824 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 824 add_state_core = 824 }
 }
+if = {
+ limit = { country_exists = WHT 874 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 874 add_state_core = 874 }
 }
-if = { limit = { country_exists = KYR country_exists = SOV KYR = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } } }
-KYR = {
-declare_war_on = { target = SOV type = annex_everything }
+if = {
+ limit = { country_exists = WHT 875 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 875 add_state_core = 875 }
 }
+if = {
+ limit = { country_exists = WHT 876 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 876 add_state_core = 876 }
 }
-if = { limit = { country_exists = WHT country_exists = KYR WHT = { NOT = { has_war_with = KYR } NOT = { is_in_faction_with = KYR } } }
-WHT = {
-declare_war_on = { target = KYR type = annex_everything }
+if = {
+ limit = { country_exists = WHT 877 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 877 add_state_core = 877 }
 }
+if = {
+ limit = { country_exists = WHT 878 = { is_owned_by = SOV is_controlled_by = SOV } }
+ WHT = { transfer_state = 878 add_state_core = 878 }
 }
 }
 
-SP66_release_TAJ = {
-log = "SP66: release TAJ"
-if = { limit = { country_exists = TAJ TAJ = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = TAJ autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = TAJ } 742 = { is_owned_by = SOV } }
-if = { limit = { 742 = { is_owned_by = SOV } }
-742 = { add_core_of = TAJ }
-}
-release = TAJ
-if = { limit = { country_exists = TAJ TAJ = { is_subject_of = SOV } } SOV = { set_autonomy = { target = TAJ autonomy_state = autonomy_free end_wars = no } } }
+SP70_release_FIN = {
+if = {
+ limit = { country_exists = FIN FIN = { is_subject_of = SOV } }
+ end_puppet = FIN
 }
-if = { limit = { country_exists = TAJ 742 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-TAJ = {
-transfer_state = 742 add_state_core = 742
+if = {
+ limit = { NOT = { country_exists = FIN } OR = { 145 = { is_owned_by = SOV is_controlled_by = SOV } 930 = { is_owned_by = SOV is_controlled_by = SOV } 927 = { is_owned_by = SOV is_controlled_by = SOV } 146 = { is_owned_by = SOV is_controlled_by = SOV } 926 = { is_owned_by = SOV is_controlled_by = SOV } 148 = { is_owned_by = SOV is_controlled_by = SOV } 722 = { is_owned_by = SOV is_controlled_by = SOV } 149 = { is_owned_by = SOV is_controlled_by = SOV } 150 = { is_owned_by = SOV is_controlled_by = SOV } 929 = { is_owned_by = SOV is_controlled_by = SOV } 928 = { is_owned_by = SOV is_controlled_by = SOV } 111 = { is_owned_by = SOV is_controlled_by = SOV } 147 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = FIN NOT = { OR = { state = 145 state = 930 state = 927 state = 146 state = 926 state = 148 state = 722 state = 149 state = 150 state = 929 state = 928 state = 111 state = 147 } } }
+  set_state_flag = SP70_temp_core_FIN
+  remove_core_of = FIN
+ }
+if = {
+ limit = { 145 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 145 = { add_core_of = FIN }
 }
+if = {
+ limit = { 930 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 930 = { add_core_of = FIN }
 }
-if = { limit = { country_exists = TAJ TAJ = { is_in_faction = yes is_faction_leader = no } }
-TAJ = {
-leave_faction = yes
+if = {
+ limit = { 927 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 927 = { add_core_of = FIN }
 }
+if = {
+ limit = { 146 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 146 = { add_core_of = FIN }
 }
-if = { limit = { country_exists = TAJ TAJ = { NOT = { has_country_flag = SP66_initialized } } }
-TAJ = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 742 }
-set_capital = { state = 742 remember_old_capital = no }
+if = {
+ limit = { 926 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 926 = { add_core_of = FIN }
 }
-set_cosmetic_tag = SP65_TAJ
-set_politics = { ruling_party = neutrality elections_allowed = no }
-set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
-promote_character = SP65_TAJ_leader
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_TAJ_spirit SP65_new_administration }
-
-
-}
-}
+if = {
+ limit = { 148 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 148 = { add_core_of = FIN }
 }
-
-SP66_army_TAJ = {
-log = "SP66: army TAJ"
-if = { limit = { country_exists = TAJ TAJ = { NOT = { has_country_flag = SP66_army_raised } } }
-TAJ = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_TAJ_template"
-add_manpower = 21000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 producer = TAJ }
-if = { limit = { owns_state = 742 controls_state = 742 } load_oob = "SP66_TAJ_742_army" }
-}
+if = {
+ limit = { 722 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 722 = { add_core_of = FIN }
 }
-}
-
-SP66_diplomacy_TAJ = {
-log = "SP66: diplomacy TAJ"
-if = { limit = { country_exists = TAJ }
-TAJ = {
-set_country_flag = SP40_independence_war
+if = {
+ limit = { 149 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 149 = { add_core_of = FIN }
 }
+if = {
+ limit = { 150 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 150 = { add_core_of = FIN }
+}
+if = {
+ limit = { 929 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 929 = { add_core_of = FIN }
 }
-if = { limit = { country_exists = TAJ country_exists = SOV TAJ = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } } }
-TAJ = {
-declare_war_on = { target = SOV type = annex_everything }
+if = {
+ limit = { 928 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 928 = { add_core_of = FIN }
 }
+if = {
+ limit = { 111 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 111 = { add_core_of = FIN }
 }
-if = { limit = { country_exists = WHT country_exists = TAJ WHT = { NOT = { has_war_with = TAJ } NOT = { is_in_faction_with = TAJ } } }
-WHT = {
-declare_war_on = { target = TAJ type = annex_everything }
+if = {
+ limit = { 147 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 147 = { add_core_of = FIN }
+}
+ release = FIN
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_FIN }
+  add_core_of = FIN
+  clr_state_flag = SP70_temp_core_FIN
+ }
+}
+if = {
+ limit = { country_exists = FIN FIN = { is_subject = no } }
+if = {
+ limit = { country_exists = FIN 145 = { is_owned_by = SOV is_controlled_by = SOV } }
+ FIN = { transfer_state = 145 add_state_core = 145 }
+}
+if = {
+ limit = { country_exists = FIN 930 = { is_owned_by = SOV is_controlled_by = SOV } }
+ FIN = { transfer_state = 930 add_state_core = 930 }
+}
+if = {
+ limit = { country_exists = FIN 927 = { is_owned_by = SOV is_controlled_by = SOV } }
+ FIN = { transfer_state = 927 add_state_core = 927 }
 }
+if = {
+ limit = { country_exists = FIN 146 = { is_owned_by = SOV is_controlled_by = SOV } }
+ FIN = { transfer_state = 146 add_state_core = 146 }
 }
+if = {
+ limit = { country_exists = FIN 926 = { is_owned_by = SOV is_controlled_by = SOV } }
+ FIN = { transfer_state = 926 add_state_core = 926 }
+}
+if = {
+ limit = { country_exists = FIN 148 = { is_owned_by = SOV is_controlled_by = SOV } }
+ FIN = { transfer_state = 148 add_state_core = 148 }
+}
+if = {
+ limit = { country_exists = FIN 722 = { is_owned_by = SOV is_controlled_by = SOV } }
+ FIN = { transfer_state = 722 add_state_core = 722 }
+}
+if = {
+ limit = { country_exists = FIN 149 = { is_owned_by = SOV is_controlled_by = SOV } }
+ FIN = { transfer_state = 149 add_state_core = 149 }
+}
+if = {
+ limit = { country_exists = FIN 150 = { is_owned_by = SOV is_controlled_by = SOV } }
+ FIN = { transfer_state = 150 add_state_core = 150 }
+}
+if = {
+ limit = { country_exists = FIN 929 = { is_owned_by = SOV is_controlled_by = SOV } }
+ FIN = { transfer_state = 929 add_state_core = 929 }
+}
+if = {
+ limit = { country_exists = FIN 928 = { is_owned_by = SOV is_controlled_by = SOV } }
+ FIN = { transfer_state = 928 add_state_core = 928 }
+}
+if = {
+ limit = { country_exists = FIN 111 = { is_owned_by = SOV is_controlled_by = SOV } }
+ FIN = { transfer_state = 111 add_state_core = 111 }
+}
+if = {
+ limit = { country_exists = FIN 147 = { is_owned_by = SOV is_controlled_by = SOV } }
+ FIN = { transfer_state = 147 add_state_core = 147 }
+}
+
+}
+}
+
+SP70_government_FIN = {
+if = {
+ limit = { country_exists = FIN FIN = { is_subject = no } FIN = { NOT = { has_country_flag = SP70_government_ready } } }
+ FIN = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 111 } set_capital = { state = 111 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_FIN
+  set_popularities = { democratic = 75 neutrality = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = democratic elections_allowed = yes }
+  if = { limit = { has_character = SP65_FIN_leader } promote_character = SP65_FIN_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_FIN_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_DNC = {
+if = {
+ limit = { country_exists = DNC DNC = { is_subject_of = SOV } }
+ end_puppet = DNC
+}
+if = {
+ limit = { NOT = { country_exists = DNC } OR = { 218 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = DNC NOT = { OR = { state = 218 } } }
+  set_state_flag = SP70_temp_core_DNC
+  remove_core_of = DNC
+ }
+if = {
+ limit = { 218 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 218 = { add_core_of = DNC }
+}
+ release = DNC
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_DNC }
+  add_core_of = DNC
+  clr_state_flag = SP70_temp_core_DNC
+ }
+}
+if = {
+ limit = { country_exists = DNC DNC = { is_subject = no } }
+if = {
+ limit = { country_exists = DNC 218 = { is_owned_by = SOV is_controlled_by = SOV } }
+ DNC = { transfer_state = 218 add_state_core = 218 }
+}
+
+}
+}
+
+SP70_government_DNC = {
+if = {
+ limit = { country_exists = DNC DNC = { is_subject = no } DNC = { NOT = { has_country_flag = SP70_government_ready } } }
+ DNC = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 218 } set_capital = { state = 218 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_DNC
+  set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = neutrality elections_allowed = no }
+  if = { limit = { has_character = SP65_DNC_leader } promote_character = SP65_DNC_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_DNC_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_CRI = {
+if = {
+ limit = { country_exists = CRI CRI = { is_subject_of = SOV } }
+ end_puppet = CRI
+}
+if = {
+ limit = { NOT = { country_exists = CRI } OR = { 137 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = CRI NOT = { OR = { state = 137 } } }
+  set_state_flag = SP70_temp_core_CRI
+  remove_core_of = CRI
+ }
+if = {
+ limit = { 137 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 137 = { add_core_of = CRI }
+}
+ release = CRI
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_CRI }
+  add_core_of = CRI
+  clr_state_flag = SP70_temp_core_CRI
+ }
+}
+if = {
+ limit = { country_exists = CRI CRI = { is_subject = no } }
+if = {
+ limit = { country_exists = CRI 137 = { is_owned_by = SOV is_controlled_by = SOV } }
+ CRI = { transfer_state = 137 add_state_core = 137 }
+}
+
+}
+}
+
+SP70_government_CRI = {
+if = {
+ limit = { country_exists = CRI CRI = { is_subject = no } CRI = { NOT = { has_country_flag = SP70_government_ready } } }
+ CRI = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 137 } set_capital = { state = 137 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_CRI
+  set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = neutrality elections_allowed = no }
+  if = { limit = { has_character = SP65_CRI_leader } promote_character = SP65_CRI_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_CRI_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_UKR = {
+if = {
+ limit = { country_exists = UKR UKR = { is_subject_of = SOV } }
+ end_puppet = UKR
+}
+if = {
+ limit = { NOT = { country_exists = UKR } OR = { 93 = { is_owned_by = SOV is_controlled_by = SOV } 193 = { is_owned_by = SOV is_controlled_by = SOV } 198 = { is_owned_by = SOV is_controlled_by = SOV } 199 = { is_owned_by = SOV is_controlled_by = SOV } 201 = { is_owned_by = SOV is_controlled_by = SOV } 202 = { is_owned_by = SOV is_controlled_by = SOV } 203 = { is_owned_by = SOV is_controlled_by = SOV } 225 = { is_owned_by = SOV is_controlled_by = SOV } 259 = { is_owned_by = SOV is_controlled_by = SOV } 1085 = { is_owned_by = SOV is_controlled_by = SOV } 1086 = { is_owned_by = SOV is_controlled_by = SOV } 192 = { is_owned_by = SOV is_controlled_by = SOV } 196 = { is_owned_by = SOV is_controlled_by = SOV } 197 = { is_owned_by = SOV is_controlled_by = SOV } 200 = { is_owned_by = SOV is_controlled_by = SOV } 221 = { is_owned_by = SOV is_controlled_by = SOV } 226 = { is_owned_by = SOV is_controlled_by = SOV } 227 = { is_owned_by = SOV is_controlled_by = SOV } 228 = { is_owned_by = SOV is_controlled_by = SOV } 834 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = UKR NOT = { OR = { state = 93 state = 193 state = 198 state = 199 state = 201 state = 202 state = 203 state = 225 state = 259 state = 1085 state = 1086 state = 192 state = 196 state = 197 state = 200 state = 221 state = 226 state = 227 state = 228 state = 834 } } }
+  set_state_flag = SP70_temp_core_UKR
+  remove_core_of = UKR
+ }
+if = {
+ limit = { 93 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 93 = { add_core_of = UKR }
+}
+if = {
+ limit = { 193 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 193 = { add_core_of = UKR }
+}
+if = {
+ limit = { 198 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 198 = { add_core_of = UKR }
+}
+if = {
+ limit = { 199 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 199 = { add_core_of = UKR }
+}
+if = {
+ limit = { 201 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 201 = { add_core_of = UKR }
+}
+if = {
+ limit = { 202 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 202 = { add_core_of = UKR }
+}
+if = {
+ limit = { 203 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 203 = { add_core_of = UKR }
+}
+if = {
+ limit = { 225 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 225 = { add_core_of = UKR }
+}
+if = {
+ limit = { 259 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 259 = { add_core_of = UKR }
+}
+if = {
+ limit = { 1085 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 1085 = { add_core_of = UKR }
+}
+if = {
+ limit = { 1086 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 1086 = { add_core_of = UKR }
+}
+if = {
+ limit = { 192 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 192 = { add_core_of = UKR }
+}
+if = {
+ limit = { 196 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 196 = { add_core_of = UKR }
+}
+if = {
+ limit = { 197 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 197 = { add_core_of = UKR }
+}
+if = {
+ limit = { 200 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 200 = { add_core_of = UKR }
+}
+if = {
+ limit = { 221 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 221 = { add_core_of = UKR }
+}
+if = {
+ limit = { 226 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 226 = { add_core_of = UKR }
+}
+if = {
+ limit = { 227 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 227 = { add_core_of = UKR }
+}
+if = {
+ limit = { 228 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 228 = { add_core_of = UKR }
+}
+if = {
+ limit = { 834 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 834 = { add_core_of = UKR }
+}
+ release = UKR
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_UKR }
+  add_core_of = UKR
+  clr_state_flag = SP70_temp_core_UKR
+ }
+}
+if = {
+ limit = { country_exists = UKR UKR = { is_subject = no } }
+if = {
+ limit = { country_exists = UKR 93 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 93 add_state_core = 93 }
+}
+if = {
+ limit = { country_exists = UKR 193 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 193 add_state_core = 193 }
+}
+if = {
+ limit = { country_exists = UKR 198 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 198 add_state_core = 198 }
+}
+if = {
+ limit = { country_exists = UKR 199 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 199 add_state_core = 199 }
+}
+if = {
+ limit = { country_exists = UKR 201 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 201 add_state_core = 201 }
+}
+if = {
+ limit = { country_exists = UKR 202 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 202 add_state_core = 202 }
+}
+if = {
+ limit = { country_exists = UKR 203 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 203 add_state_core = 203 }
+}
+if = {
+ limit = { country_exists = UKR 225 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 225 add_state_core = 225 }
+}
+if = {
+ limit = { country_exists = UKR 259 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 259 add_state_core = 259 }
+}
+if = {
+ limit = { country_exists = UKR 1085 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 1085 add_state_core = 1085 }
+}
+if = {
+ limit = { country_exists = UKR 1086 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 1086 add_state_core = 1086 }
+}
+if = {
+ limit = { country_exists = UKR 192 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 192 add_state_core = 192 }
+}
+if = {
+ limit = { country_exists = UKR 196 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 196 add_state_core = 196 }
+}
+if = {
+ limit = { country_exists = UKR 197 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 197 add_state_core = 197 }
+}
+if = {
+ limit = { country_exists = UKR 200 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 200 add_state_core = 200 }
+}
+if = {
+ limit = { country_exists = UKR 221 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 221 add_state_core = 221 }
+}
+if = {
+ limit = { country_exists = UKR 226 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 226 add_state_core = 226 }
+}
+if = {
+ limit = { country_exists = UKR 227 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 227 add_state_core = 227 }
+}
+if = {
+ limit = { country_exists = UKR 228 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 228 add_state_core = 228 }
+}
+if = {
+ limit = { country_exists = UKR 834 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UKR = { transfer_state = 834 add_state_core = 834 }
+}
+
+}
+}
+
+SP70_government_UKR = {
+if = {
+ limit = { country_exists = UKR UKR = { is_subject = no } UKR = { NOT = { has_country_flag = SP70_government_ready } } }
+ UKR = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 193 } set_capital = { state = 193 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_UKR
+  set_popularities = { democratic = 75 neutrality = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = democratic elections_allowed = yes }
+  if = { limit = { has_character = SP65_UKR_leader } promote_character = SP65_UKR_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  remove_ideas = SP66_UKR_administration
+  add_ideas = { SP65_UKR_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_BLR = {
+if = {
+ limit = { country_exists = BLR BLR = { is_subject_of = SOV } }
+ end_puppet = BLR
+}
+if = {
+ limit = { NOT = { country_exists = BLR } OR = { 94 = { is_owned_by = SOV is_controlled_by = SOV } 95 = { is_owned_by = SOV is_controlled_by = SOV } 96 = { is_owned_by = SOV is_controlled_by = SOV } 194 = { is_owned_by = SOV is_controlled_by = SOV } 204 = { is_owned_by = SOV is_controlled_by = SOV } 205 = { is_owned_by = SOV is_controlled_by = SOV } 206 = { is_owned_by = SOV is_controlled_by = SOV } 207 = { is_owned_by = SOV is_controlled_by = SOV } 241 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = BLR NOT = { OR = { state = 94 state = 95 state = 96 state = 194 state = 204 state = 205 state = 206 state = 207 state = 241 } } }
+  set_state_flag = SP70_temp_core_BLR
+  remove_core_of = BLR
+ }
+if = {
+ limit = { 94 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 94 = { add_core_of = BLR }
+}
+if = {
+ limit = { 95 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 95 = { add_core_of = BLR }
+}
+if = {
+ limit = { 96 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 96 = { add_core_of = BLR }
+}
+if = {
+ limit = { 194 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 194 = { add_core_of = BLR }
+}
+if = {
+ limit = { 204 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 204 = { add_core_of = BLR }
+}
+if = {
+ limit = { 205 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 205 = { add_core_of = BLR }
+}
+if = {
+ limit = { 206 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 206 = { add_core_of = BLR }
+}
+if = {
+ limit = { 207 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 207 = { add_core_of = BLR }
+}
+if = {
+ limit = { 241 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 241 = { add_core_of = BLR }
+}
+ release = BLR
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_BLR }
+  add_core_of = BLR
+  clr_state_flag = SP70_temp_core_BLR
+ }
+}
+if = {
+ limit = { country_exists = BLR BLR = { is_subject = no } }
+if = {
+ limit = { country_exists = BLR 94 = { is_owned_by = SOV is_controlled_by = SOV } }
+ BLR = { transfer_state = 94 add_state_core = 94 }
+}
+if = {
+ limit = { country_exists = BLR 95 = { is_owned_by = SOV is_controlled_by = SOV } }
+ BLR = { transfer_state = 95 add_state_core = 95 }
+}
+if = {
+ limit = { country_exists = BLR 96 = { is_owned_by = SOV is_controlled_by = SOV } }
+ BLR = { transfer_state = 96 add_state_core = 96 }
+}
+if = {
+ limit = { country_exists = BLR 194 = { is_owned_by = SOV is_controlled_by = SOV } }
+ BLR = { transfer_state = 194 add_state_core = 194 }
+}
+if = {
+ limit = { country_exists = BLR 204 = { is_owned_by = SOV is_controlled_by = SOV } }
+ BLR = { transfer_state = 204 add_state_core = 204 }
+}
+if = {
+ limit = { country_exists = BLR 205 = { is_owned_by = SOV is_controlled_by = SOV } }
+ BLR = { transfer_state = 205 add_state_core = 205 }
+}
+if = {
+ limit = { country_exists = BLR 206 = { is_owned_by = SOV is_controlled_by = SOV } }
+ BLR = { transfer_state = 206 add_state_core = 206 }
+}
+if = {
+ limit = { country_exists = BLR 207 = { is_owned_by = SOV is_controlled_by = SOV } }
+ BLR = { transfer_state = 207 add_state_core = 207 }
+}
+if = {
+ limit = { country_exists = BLR 241 = { is_owned_by = SOV is_controlled_by = SOV } }
+ BLR = { transfer_state = 241 add_state_core = 241 }
+}
+
+}
+}
+
+SP70_government_BLR = {
+if = {
+ limit = { country_exists = BLR BLR = { is_subject = no } BLR = { NOT = { has_country_flag = SP70_government_ready } } }
+ BLR = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 206 } set_capital = { state = 206 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_BLR
+  set_popularities = { democratic = 75 neutrality = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = democratic elections_allowed = yes }
+  if = { limit = { has_character = SP65_BLR_leader } promote_character = SP65_BLR_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_BLR_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_EST = {
+if = {
+ limit = { country_exists = EST EST = { is_subject_of = SOV } }
+ end_puppet = EST
+}
+if = {
+ limit = { NOT = { country_exists = EST } OR = { 813 = { is_owned_by = SOV is_controlled_by = SOV } 191 = { is_owned_by = SOV is_controlled_by = SOV } 812 = { is_owned_by = SOV is_controlled_by = SOV } 13 = { is_owned_by = SOV is_controlled_by = SOV } 811 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = EST NOT = { OR = { state = 813 state = 191 state = 812 state = 13 state = 811 } } }
+  set_state_flag = SP70_temp_core_EST
+  remove_core_of = EST
+ }
+if = {
+ limit = { 813 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 813 = { add_core_of = EST }
+}
+if = {
+ limit = { 191 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 191 = { add_core_of = EST }
+}
+if = {
+ limit = { 812 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 812 = { add_core_of = EST }
+}
+if = {
+ limit = { 13 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 13 = { add_core_of = EST }
+}
+if = {
+ limit = { 811 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 811 = { add_core_of = EST }
+}
+ release = EST
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_EST }
+  add_core_of = EST
+  clr_state_flag = SP70_temp_core_EST
+ }
+}
+if = {
+ limit = { country_exists = EST EST = { is_subject = no } }
+if = {
+ limit = { country_exists = EST 813 = { is_owned_by = SOV is_controlled_by = SOV } }
+ EST = { transfer_state = 813 add_state_core = 813 }
+}
+if = {
+ limit = { country_exists = EST 191 = { is_owned_by = SOV is_controlled_by = SOV } }
+ EST = { transfer_state = 191 add_state_core = 191 }
+}
+if = {
+ limit = { country_exists = EST 812 = { is_owned_by = SOV is_controlled_by = SOV } }
+ EST = { transfer_state = 812 add_state_core = 812 }
+}
+if = {
+ limit = { country_exists = EST 13 = { is_owned_by = SOV is_controlled_by = SOV } }
+ EST = { transfer_state = 13 add_state_core = 13 }
+}
+if = {
+ limit = { country_exists = EST 811 = { is_owned_by = SOV is_controlled_by = SOV } }
+ EST = { transfer_state = 811 add_state_core = 811 }
+}
+
+}
+}
+
+SP70_government_EST = {
+if = {
+ limit = { country_exists = EST EST = { is_subject = no } EST = { NOT = { has_country_flag = SP70_government_ready } } }
+ EST = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 13 } set_capital = { state = 13 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_EST
+  set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = neutrality elections_allowed = no }
+  if = { limit = { has_character = SP65_EST_leader } promote_character = SP65_EST_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_EST_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_LAT = {
+if = {
+ limit = { country_exists = LAT LAT = { is_subject_of = SOV } }
+ end_puppet = LAT
+}
+if = {
+ limit = { NOT = { country_exists = LAT } OR = { 190 = { is_owned_by = SOV is_controlled_by = SOV } 809 = { is_owned_by = SOV is_controlled_by = SOV } 808 = { is_owned_by = SOV is_controlled_by = SOV } 12 = { is_owned_by = SOV is_controlled_by = SOV } 810 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = LAT NOT = { OR = { state = 190 state = 809 state = 808 state = 12 state = 810 } } }
+  set_state_flag = SP70_temp_core_LAT
+  remove_core_of = LAT
+ }
+if = {
+ limit = { 190 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 190 = { add_core_of = LAT }
+}
+if = {
+ limit = { 809 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 809 = { add_core_of = LAT }
+}
+if = {
+ limit = { 808 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 808 = { add_core_of = LAT }
+}
+if = {
+ limit = { 12 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 12 = { add_core_of = LAT }
+}
+if = {
+ limit = { 810 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 810 = { add_core_of = LAT }
+}
+ release = LAT
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_LAT }
+  add_core_of = LAT
+  clr_state_flag = SP70_temp_core_LAT
+ }
+}
+if = {
+ limit = { country_exists = LAT LAT = { is_subject = no } }
+if = {
+ limit = { country_exists = LAT 190 = { is_owned_by = SOV is_controlled_by = SOV } }
+ LAT = { transfer_state = 190 add_state_core = 190 }
+}
+if = {
+ limit = { country_exists = LAT 809 = { is_owned_by = SOV is_controlled_by = SOV } }
+ LAT = { transfer_state = 809 add_state_core = 809 }
+}
+if = {
+ limit = { country_exists = LAT 808 = { is_owned_by = SOV is_controlled_by = SOV } }
+ LAT = { transfer_state = 808 add_state_core = 808 }
+}
+if = {
+ limit = { country_exists = LAT 12 = { is_owned_by = SOV is_controlled_by = SOV } }
+ LAT = { transfer_state = 12 add_state_core = 12 }
+}
+if = {
+ limit = { country_exists = LAT 810 = { is_owned_by = SOV is_controlled_by = SOV } }
+ LAT = { transfer_state = 810 add_state_core = 810 }
+}
+
+}
+}
+
+SP70_government_LAT = {
+if = {
+ limit = { country_exists = LAT LAT = { is_subject = no } LAT = { NOT = { has_country_flag = SP70_government_ready } } }
+ LAT = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 808 } set_capital = { state = 808 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_LAT
+  set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = neutrality elections_allowed = no }
+  if = { limit = { has_character = SP65_LAT_leader } promote_character = SP65_LAT_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_LAT_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_LIT = {
+if = {
+ limit = { country_exists = LIT LIT = { is_subject_of = SOV } }
+ end_puppet = LIT
+}
+if = {
+ limit = { NOT = { country_exists = LIT } OR = { 784 = { is_owned_by = SOV is_controlled_by = SOV } 11 = { is_owned_by = SOV is_controlled_by = SOV } 189 = { is_owned_by = SOV is_controlled_by = SOV } 815 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = LIT NOT = { OR = { state = 784 state = 11 state = 189 state = 815 } } }
+  set_state_flag = SP70_temp_core_LIT
+  remove_core_of = LIT
+ }
+if = {
+ limit = { 784 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 784 = { add_core_of = LIT }
+}
+if = {
+ limit = { 11 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 11 = { add_core_of = LIT }
+}
+if = {
+ limit = { 189 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 189 = { add_core_of = LIT }
+}
+if = {
+ limit = { 815 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 815 = { add_core_of = LIT }
+}
+ release = LIT
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_LIT }
+  add_core_of = LIT
+  clr_state_flag = SP70_temp_core_LIT
+ }
+}
+if = {
+ limit = { country_exists = LIT LIT = { is_subject = no } }
+if = {
+ limit = { country_exists = LIT 784 = { is_owned_by = SOV is_controlled_by = SOV } }
+ LIT = { transfer_state = 784 add_state_core = 784 }
+}
+if = {
+ limit = { country_exists = LIT 11 = { is_owned_by = SOV is_controlled_by = SOV } }
+ LIT = { transfer_state = 11 add_state_core = 11 }
+}
+if = {
+ limit = { country_exists = LIT 189 = { is_owned_by = SOV is_controlled_by = SOV } }
+ LIT = { transfer_state = 189 add_state_core = 189 }
+}
+if = {
+ limit = { country_exists = LIT 815 = { is_owned_by = SOV is_controlled_by = SOV } }
+ LIT = { transfer_state = 815 add_state_core = 815 }
+}
+
+}
+}
+
+SP70_government_LIT = {
+if = {
+ limit = { country_exists = LIT LIT = { is_subject = no } LIT = { NOT = { has_country_flag = SP70_government_ready } } }
+ LIT = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 11 } set_capital = { state = 11 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_LIT
+  set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = neutrality elections_allowed = no }
+  if = { limit = { has_character = SP65_LIT_leader } promote_character = SP65_LIT_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_LIT_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_KAZ = {
+if = {
+ limit = { country_exists = KAZ KAZ = { is_subject_of = SOV } }
+ end_puppet = KAZ
+}
+if = {
+ limit = { NOT = { country_exists = KAZ } OR = { 402 = { is_owned_by = SOV is_controlled_by = SOV } 404 = { is_owned_by = SOV is_controlled_by = SOV } 406 = { is_owned_by = SOV is_controlled_by = SOV } 407 = { is_owned_by = SOV is_controlled_by = SOV } 583 = { is_owned_by = SOV is_controlled_by = SOV } 587 = { is_owned_by = SOV is_controlled_by = SOV } 588 = { is_owned_by = SOV is_controlled_by = SOV } 589 = { is_owned_by = SOV is_controlled_by = SOV } 590 = { is_owned_by = SOV is_controlled_by = SOV } 881 = { is_owned_by = SOV is_controlled_by = SOV } 882 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = KAZ NOT = { OR = { state = 402 state = 404 state = 406 state = 407 state = 583 state = 587 state = 588 state = 589 state = 590 state = 881 state = 882 } } }
+  set_state_flag = SP70_temp_core_KAZ
+  remove_core_of = KAZ
+ }
+if = {
+ limit = { 402 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 402 = { add_core_of = KAZ }
+}
+if = {
+ limit = { 404 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 404 = { add_core_of = KAZ }
+}
+if = {
+ limit = { 406 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 406 = { add_core_of = KAZ }
+}
+if = {
+ limit = { 407 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 407 = { add_core_of = KAZ }
+}
+if = {
+ limit = { 583 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 583 = { add_core_of = KAZ }
+}
+if = {
+ limit = { 587 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 587 = { add_core_of = KAZ }
+}
+if = {
+ limit = { 588 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 588 = { add_core_of = KAZ }
+}
+if = {
+ limit = { 589 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 589 = { add_core_of = KAZ }
+}
+if = {
+ limit = { 590 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 590 = { add_core_of = KAZ }
+}
+if = {
+ limit = { 881 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 881 = { add_core_of = KAZ }
+}
+if = {
+ limit = { 882 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 882 = { add_core_of = KAZ }
+}
+ release = KAZ
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_KAZ }
+  add_core_of = KAZ
+  clr_state_flag = SP70_temp_core_KAZ
+ }
+}
+if = {
+ limit = { country_exists = KAZ KAZ = { is_subject = no } }
+if = {
+ limit = { country_exists = KAZ 402 = { is_owned_by = SOV is_controlled_by = SOV } }
+ KAZ = { transfer_state = 402 add_state_core = 402 }
+}
+if = {
+ limit = { country_exists = KAZ 404 = { is_owned_by = SOV is_controlled_by = SOV } }
+ KAZ = { transfer_state = 404 add_state_core = 404 }
+}
+if = {
+ limit = { country_exists = KAZ 406 = { is_owned_by = SOV is_controlled_by = SOV } }
+ KAZ = { transfer_state = 406 add_state_core = 406 }
+}
+if = {
+ limit = { country_exists = KAZ 407 = { is_owned_by = SOV is_controlled_by = SOV } }
+ KAZ = { transfer_state = 407 add_state_core = 407 }
+}
+if = {
+ limit = { country_exists = KAZ 583 = { is_owned_by = SOV is_controlled_by = SOV } }
+ KAZ = { transfer_state = 583 add_state_core = 583 }
+}
+if = {
+ limit = { country_exists = KAZ 587 = { is_owned_by = SOV is_controlled_by = SOV } }
+ KAZ = { transfer_state = 587 add_state_core = 587 }
+}
+if = {
+ limit = { country_exists = KAZ 588 = { is_owned_by = SOV is_controlled_by = SOV } }
+ KAZ = { transfer_state = 588 add_state_core = 588 }
+}
+if = {
+ limit = { country_exists = KAZ 589 = { is_owned_by = SOV is_controlled_by = SOV } }
+ KAZ = { transfer_state = 589 add_state_core = 589 }
+}
+if = {
+ limit = { country_exists = KAZ 590 = { is_owned_by = SOV is_controlled_by = SOV } }
+ KAZ = { transfer_state = 590 add_state_core = 590 }
+}
+if = {
+ limit = { country_exists = KAZ 881 = { is_owned_by = SOV is_controlled_by = SOV } }
+ KAZ = { transfer_state = 881 add_state_core = 881 }
+}
+if = {
+ limit = { country_exists = KAZ 882 = { is_owned_by = SOV is_controlled_by = SOV } }
+ KAZ = { transfer_state = 882 add_state_core = 882 }
+}
+
+}
+}
+
+SP70_government_KAZ = {
+if = {
+ limit = { country_exists = KAZ KAZ = { is_subject = no } KAZ = { NOT = { has_country_flag = SP70_government_ready } } }
+ KAZ = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 583 } set_capital = { state = 583 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_KAZ
+  set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = neutrality elections_allowed = no }
+  if = { limit = { has_character = SP65_KAZ_leader } promote_character = SP65_KAZ_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_KAZ_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_UZB = {
+if = {
+ limit = { country_exists = UZB UZB = { is_subject_of = SOV } }
+ end_puppet = UZB
+}
+if = {
+ limit = { NOT = { country_exists = UZB } OR = { 831 = { is_owned_by = SOV is_controlled_by = SOV } 830 = { is_owned_by = SOV is_controlled_by = SOV } 405 = { is_owned_by = SOV is_controlled_by = SOV } 823 = { is_owned_by = SOV is_controlled_by = SOV } 585 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = UZB NOT = { OR = { state = 831 state = 830 state = 405 state = 823 state = 585 } } }
+  set_state_flag = SP70_temp_core_UZB
+  remove_core_of = UZB
+ }
+if = {
+ limit = { 831 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 831 = { add_core_of = UZB }
+}
+if = {
+ limit = { 830 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 830 = { add_core_of = UZB }
+}
+if = {
+ limit = { 405 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 405 = { add_core_of = UZB }
+}
+if = {
+ limit = { 823 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 823 = { add_core_of = UZB }
+}
+if = {
+ limit = { 585 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 585 = { add_core_of = UZB }
+}
+ release = UZB
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_UZB }
+  add_core_of = UZB
+  clr_state_flag = SP70_temp_core_UZB
+ }
+}
+if = {
+ limit = { country_exists = UZB UZB = { is_subject = no } }
+if = {
+ limit = { country_exists = UZB 831 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UZB = { transfer_state = 831 add_state_core = 831 }
+}
+if = {
+ limit = { country_exists = UZB 830 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UZB = { transfer_state = 830 add_state_core = 830 }
+}
+if = {
+ limit = { country_exists = UZB 405 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UZB = { transfer_state = 405 add_state_core = 405 }
+}
+if = {
+ limit = { country_exists = UZB 823 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UZB = { transfer_state = 823 add_state_core = 823 }
+}
+if = {
+ limit = { country_exists = UZB 585 = { is_owned_by = SOV is_controlled_by = SOV } }
+ UZB = { transfer_state = 585 add_state_core = 585 }
+}
+
+}
+}
+
+SP70_government_UZB = {
+if = {
+ limit = { country_exists = UZB UZB = { is_subject = no } UZB = { NOT = { has_country_flag = SP70_government_ready } } }
+ UZB = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 585 } set_capital = { state = 585 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_UZB
+  set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = neutrality elections_allowed = no }
+  if = { limit = { has_character = SP65_UZB_leader } promote_character = SP65_UZB_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_UZB_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_KYR = {
+if = {
+ limit = { country_exists = KYR KYR = { is_subject_of = SOV } }
+ end_puppet = KYR
+}
+if = {
+ limit = { NOT = { country_exists = KYR } OR = { 586 = { is_owned_by = SOV is_controlled_by = SOV } 732 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = KYR NOT = { OR = { state = 586 state = 732 } } }
+  set_state_flag = SP70_temp_core_KYR
+  remove_core_of = KYR
+ }
+if = {
+ limit = { 586 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 586 = { add_core_of = KYR }
+}
+if = {
+ limit = { 732 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 732 = { add_core_of = KYR }
+}
+ release = KYR
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_KYR }
+  add_core_of = KYR
+  clr_state_flag = SP70_temp_core_KYR
+ }
+}
+if = {
+ limit = { country_exists = KYR KYR = { is_subject = no } }
+if = {
+ limit = { country_exists = KYR 586 = { is_owned_by = SOV is_controlled_by = SOV } }
+ KYR = { transfer_state = 586 add_state_core = 586 }
+}
+if = {
+ limit = { country_exists = KYR 732 = { is_owned_by = SOV is_controlled_by = SOV } }
+ KYR = { transfer_state = 732 add_state_core = 732 }
+}
+
+}
+}
+
+SP70_government_KYR = {
+if = {
+ limit = { country_exists = KYR KYR = { is_subject = no } KYR = { NOT = { has_country_flag = SP70_government_ready } } }
+ KYR = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 586 } set_capital = { state = 586 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_KYR
+  set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = neutrality elections_allowed = no }
+  if = { limit = { has_character = SP65_KYR_leader } promote_character = SP65_KYR_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_KYR_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_TAJ = {
+if = {
+ limit = { country_exists = TAJ TAJ = { is_subject_of = SOV } }
+ end_puppet = TAJ
+}
+if = {
+ limit = { NOT = { country_exists = TAJ } OR = { 742 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = TAJ NOT = { OR = { state = 742 } } }
+  set_state_flag = SP70_temp_core_TAJ
+  remove_core_of = TAJ
+ }
+if = {
+ limit = { 742 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 742 = { add_core_of = TAJ }
+}
+ release = TAJ
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_TAJ }
+  add_core_of = TAJ
+  clr_state_flag = SP70_temp_core_TAJ
+ }
+}
+if = {
+ limit = { country_exists = TAJ TAJ = { is_subject = no } }
+if = {
+ limit = { country_exists = TAJ 742 = { is_owned_by = SOV is_controlled_by = SOV } }
+ TAJ = { transfer_state = 742 add_state_core = 742 }
+}
+
+}
+}
+
+SP70_government_TAJ = {
+if = {
+ limit = { country_exists = TAJ TAJ = { is_subject = no } TAJ = { NOT = { has_country_flag = SP70_government_ready } } }
+ TAJ = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 742 } set_capital = { state = 742 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_TAJ
+  set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = neutrality elections_allowed = no }
+  if = { limit = { has_character = SP65_TAJ_leader } promote_character = SP65_TAJ_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_TAJ_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_TMS = {
+if = {
+ limit = { country_exists = TMS TMS = { is_subject_of = SOV } }
+ end_puppet = TMS
+}
+if = {
+ limit = { NOT = { country_exists = TMS } OR = { 832 = { is_owned_by = SOV is_controlled_by = SOV } 584 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = TMS NOT = { OR = { state = 832 state = 584 } } }
+  set_state_flag = SP70_temp_core_TMS
+  remove_core_of = TMS
+ }
+if = {
+ limit = { 832 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 832 = { add_core_of = TMS }
+}
+if = {
+ limit = { 584 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 584 = { add_core_of = TMS }
+}
+ release = TMS
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_TMS }
+  add_core_of = TMS
+  clr_state_flag = SP70_temp_core_TMS
+ }
+}
+if = {
+ limit = { country_exists = TMS TMS = { is_subject = no } }
+if = {
+ limit = { country_exists = TMS 832 = { is_owned_by = SOV is_controlled_by = SOV } }
+ TMS = { transfer_state = 832 add_state_core = 832 }
+}
+if = {
+ limit = { country_exists = TMS 584 = { is_owned_by = SOV is_controlled_by = SOV } }
+ TMS = { transfer_state = 584 add_state_core = 584 }
+}
+
+}
+}
+
+SP70_government_TMS = {
+if = {
+ limit = { country_exists = TMS TMS = { is_subject = no } TMS = { NOT = { has_country_flag = SP70_government_ready } } }
+ TMS = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 584 } set_capital = { state = 584 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_TMS
+  set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = neutrality elections_allowed = no }
+  if = { limit = { has_character = SP65_TMS_leader } promote_character = SP65_TMS_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_TMS_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_ARM = {
+if = {
+ limit = { country_exists = ARM ARM = { is_subject_of = SOV } }
+ end_puppet = ARM
+}
+if = {
+ limit = { NOT = { country_exists = ARM } OR = { 230 = { is_owned_by = SOV is_controlled_by = SOV } 1084 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = ARM NOT = { OR = { state = 230 state = 1084 } } }
+  set_state_flag = SP70_temp_core_ARM
+  remove_core_of = ARM
+ }
+if = {
+ limit = { 230 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 230 = { add_core_of = ARM }
+}
+if = {
+ limit = { 1084 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 1084 = { add_core_of = ARM }
+}
+ release = ARM
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_ARM }
+  add_core_of = ARM
+  clr_state_flag = SP70_temp_core_ARM
+ }
+}
+if = {
+ limit = { country_exists = ARM ARM = { is_subject = no } }
+if = {
+ limit = { country_exists = ARM 230 = { is_owned_by = SOV is_controlled_by = SOV } }
+ ARM = { transfer_state = 230 add_state_core = 230 }
+}
+if = {
+ limit = { country_exists = ARM 1084 = { is_owned_by = SOV is_controlled_by = SOV } }
+ ARM = { transfer_state = 1084 add_state_core = 1084 }
+}
+
+}
+}
+
+SP70_government_ARM = {
+if = {
+ limit = { country_exists = ARM ARM = { is_subject = no } ARM = { NOT = { has_country_flag = SP70_government_ready } } }
+ ARM = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 230 } set_capital = { state = 230 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_ARM
+  set_popularities = { democratic = 75 neutrality = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = democratic elections_allowed = yes }
+  if = { limit = { has_character = SP65_ARM_leader } promote_character = SP65_ARM_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_ARM_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_GEO = {
+if = {
+ limit = { country_exists = GEO GEO = { is_subject_of = SOV } }
+ end_puppet = GEO
+}
+if = {
+ limit = { NOT = { country_exists = GEO } OR = { 826 = { is_owned_by = SOV is_controlled_by = SOV } 231 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = GEO NOT = { OR = { state = 826 state = 231 } } }
+  set_state_flag = SP70_temp_core_GEO
+  remove_core_of = GEO
+ }
+if = {
+ limit = { 826 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 826 = { add_core_of = GEO }
+}
+if = {
+ limit = { 231 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 231 = { add_core_of = GEO }
+}
+ release = GEO
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_GEO }
+  add_core_of = GEO
+  clr_state_flag = SP70_temp_core_GEO
+ }
+}
+if = {
+ limit = { country_exists = GEO GEO = { is_subject = no } }
+if = {
+ limit = { country_exists = GEO 826 = { is_owned_by = SOV is_controlled_by = SOV } }
+ GEO = { transfer_state = 826 add_state_core = 826 }
+}
+if = {
+ limit = { country_exists = GEO 231 = { is_owned_by = SOV is_controlled_by = SOV } }
+ GEO = { transfer_state = 231 add_state_core = 231 }
+}
+
+}
+}
+
+SP70_government_GEO = {
+if = {
+ limit = { country_exists = GEO GEO = { is_subject = no } GEO = { NOT = { has_country_flag = SP70_government_ready } } }
+ GEO = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 231 } set_capital = { state = 231 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_GEO
+  set_popularities = { democratic = 75 neutrality = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = democratic elections_allowed = yes }
+  if = { limit = { has_character = SP65_GEO_leader } promote_character = SP65_GEO_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_GEO_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_release_AZR = {
+if = {
+ limit = { country_exists = AZR AZR = { is_subject_of = SOV } }
+ end_puppet = AZR
+}
+if = {
+ limit = { NOT = { country_exists = AZR } OR = { 229 = { is_owned_by = SOV is_controlled_by = SOV } } }
+ every_owned_state = {
+  limit = { is_core_of = AZR NOT = { OR = { state = 229 } } }
+  set_state_flag = SP70_temp_core_AZR
+  remove_core_of = AZR
+ }
+if = {
+ limit = { 229 = { is_owned_by = SOV is_controlled_by = SOV } }
+ 229 = { add_core_of = AZR }
+}
+ release = AZR
+ every_state = {
+  limit = { has_state_flag = SP70_temp_core_AZR }
+  add_core_of = AZR
+  clr_state_flag = SP70_temp_core_AZR
+ }
+}
+if = {
+ limit = { country_exists = AZR AZR = { is_subject = no } }
+if = {
+ limit = { country_exists = AZR 229 = { is_owned_by = SOV is_controlled_by = SOV } }
+ AZR = { transfer_state = 229 add_state_core = 229 }
+}
+
+}
+}
+
+SP70_government_AZR = {
+if = {
+ limit = { country_exists = AZR AZR = { is_subject = no } AZR = { NOT = { has_country_flag = SP70_government_ready } } }
+ AZR = {
+  if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
+  if = { limit = { owns_state = 229 } set_capital = { state = 229 remember_old_capital = no } }
+  set_cosmetic_tag = SP65_AZR
+  set_popularities = { democratic = 75 neutrality = 15 communism = 7 fascism = 3 }
+  set_politics = { ruling_party = democratic elections_allowed = yes }
+  if = { limit = { has_character = SP65_AZR_leader } promote_character = SP65_AZR_leader }
+  set_stability = 0.55
+  set_war_support = 0.60
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+  
+  add_ideas = { SP65_AZR_spirit SP65_new_administration }
+  set_country_flag = SP65_spawned
+  set_country_flag = SP70_government_ready
+ }
+}
+}
+
+SP70_army_WHT = {
+if = {
+ limit = { country_exists = WHT WHT = {  NOT = { has_country_flag = SP66_army_raised } } }
+ WHT = {
+ add_manpower = 189000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 24300 }
+ if = { limit = { owns_state = 570 controls_state = 570 } load_oob = "SP70_WHT_initial" }
+ else = { load_oob = "SP66_WHT_template" }
+ if = { limit = { owns_state = 582 controls_state = 582 }
+  582 = { create_unit = { division = "name = \"Белая стрелковая дивизия\" division_template = \"Белая стрелковая дивизия\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = WHT count = 3 } }
+ }
+ if = { limit = { owns_state = 581 controls_state = 581 }
+  581 = { create_unit = { division = "name = \"Белая стрелковая дивизия\" division_template = \"Белая стрелковая дивизия\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = WHT count = 3 } }
+ }
+ if = { limit = { owns_state = 564 controls_state = 564 }
+  564 = { create_unit = { division = "name = \"Белая стрелковая дивизия\" division_template = \"Белая стрелковая дивизия\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = WHT count = 3 } }
+ }
+ if = { limit = { owns_state = 408 controls_state = 408 }
+  408 = { create_unit = { division = "name = \"Белая стрелковая дивизия\" division_template = \"Белая стрелковая дивизия\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = WHT count = 3 } }
+ }
+ if = { limit = { owns_state = 409 controls_state = 409 }
+  409 = { create_unit = { division = "name = \"Белая стрелковая дивизия\" division_template = \"Белая стрелковая дивизия\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = WHT count = 3 } }
+ }
+ if = { limit = { owns_state = 574 controls_state = 574 }
+  574 = { create_unit = { division = "name = \"Белая стрелковая дивизия\" division_template = \"Белая стрелковая дивизия\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = WHT count = 3 } }
+ }
+ if = { limit = { owns_state = 654 controls_state = 654 }
+  654 = { create_unit = { division = "name = \"Белая стрелковая дивизия\" division_template = \"Белая стрелковая дивизия\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = WHT count = 3 } }
+ }
+ if = { limit = { owns_state = 569 controls_state = 569 }
+  569 = { create_unit = { division = "name = \"Белая стрелковая дивизия\" division_template = \"Белая стрелковая дивизия\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = WHT count = 3 } }
+ }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_SOV = {
+if = {
+ limit = { country_exists = SOV SOV = {  NOT = { has_country_flag = SP66_army_raised } } }
+ SOV = {
+ add_manpower = 56000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 7200 }
+ if = { limit = { owns_state = 219 controls_state = 219 } load_oob = "SP70_SOV_initial" }
+ else = { load_oob = "SP66_SOV_template" }
+ if = { limit = { owns_state = 249 controls_state = 249 }
+  249 = { create_unit = { division = "name = \"Красная стрелковая дивизия\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = SOV count = 2 } }
+ }
+ if = { limit = { owns_state = 251 controls_state = 251 }
+  251 = { create_unit = { division = "name = \"Красная стрелковая дивизия\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = SOV count = 2 } }
+ }
+ if = { limit = { owns_state = 195 controls_state = 195 }
+  195 = { create_unit = { division = "name = \"Красная стрелковая дивизия\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = SOV count = 2 } }
+ }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_FIN = {
+if = {
+ limit = { country_exists = FIN FIN = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ FIN = {
+ add_manpower = 28000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3600 }
+ if = { limit = { owns_state = 111 controls_state = 111 } load_oob = "SP70_FIN_initial" }
+ else = { load_oob = "SP66_FIN_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_DNC = {
+if = {
+ limit = { country_exists = DNC DNC = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ DNC = {
+ add_manpower = 35000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 4500 }
+ if = { limit = { owns_state = 218 controls_state = 218 } load_oob = "SP70_DNC_initial" }
+ else = { load_oob = "SP66_DNC_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_CRI = {
+if = {
+ limit = { country_exists = CRI CRI = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ CRI = {
+ add_manpower = 28000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3600 }
+ if = { limit = { owns_state = 137 controls_state = 137 } load_oob = "SP70_CRI_initial" }
+ else = { load_oob = "SP66_CRI_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_UKR = {
+if = {
+ limit = { country_exists = UKR UKR = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ UKR = {
+ add_manpower = 84000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 10800 }
+ if = { limit = { owns_state = 193 controls_state = 193 } load_oob = "SP70_UKR_initial" }
+ else = { load_oob = "SP66_UKR_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_BLR = {
+if = {
+ limit = { country_exists = BLR BLR = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ BLR = {
+ add_manpower = 35000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 4500 }
+ if = { limit = { owns_state = 206 controls_state = 206 } load_oob = "SP70_BLR_initial" }
+ else = { load_oob = "SP66_BLR_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_EST = {
+if = {
+ limit = { country_exists = EST EST = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ EST = {
+ add_manpower = 28000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3600 }
+ if = { limit = { owns_state = 812 controls_state = 812 } load_oob = "SP70_EST_initial" }
+ else = { load_oob = "SP66_EST_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_LAT = {
+if = {
+ limit = { country_exists = LAT LAT = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ LAT = {
+ add_manpower = 28000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3600 }
+ if = { limit = { owns_state = 808 controls_state = 808 } load_oob = "SP70_LAT_initial" }
+ else = { load_oob = "SP66_LAT_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_LIT = {
+if = {
+ limit = { country_exists = LIT LIT = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ LIT = {
+ add_manpower = 28000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3600 }
+ if = { limit = { owns_state = 11 controls_state = 11 } load_oob = "SP70_LIT_initial" }
+ else = { load_oob = "SP66_LIT_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_KAZ = {
+if = {
+ limit = { country_exists = KAZ KAZ = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ KAZ = {
+ add_manpower = 56000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 7200 }
+ if = { limit = { owns_state = 589 controls_state = 589 } load_oob = "SP70_KAZ_initial" }
+ else = { load_oob = "SP66_KAZ_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_UZB = {
+if = {
+ limit = { country_exists = UZB UZB = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ UZB = {
+ add_manpower = 35000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 4500 }
+ if = { limit = { owns_state = 585 controls_state = 585 } load_oob = "SP70_UZB_initial" }
+ else = { load_oob = "SP66_UZB_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_KYR = {
+if = {
+ limit = { country_exists = KYR KYR = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ KYR = {
+ add_manpower = 21000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3000 }
+ if = { limit = { owns_state = 732 controls_state = 732 } load_oob = "SP70_KYR_initial" }
+ else = { load_oob = "SP66_KYR_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_TAJ = {
+if = {
+ limit = { country_exists = TAJ TAJ = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ TAJ = {
+ add_manpower = 21000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3000 }
+ if = { limit = { owns_state = 742 controls_state = 742 } load_oob = "SP70_TAJ_initial" }
+ else = { load_oob = "SP66_TAJ_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_TMS = {
+if = {
+ limit = { country_exists = TMS TMS = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ TMS = {
+ add_manpower = 28000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3600 }
+ if = { limit = { owns_state = 584 controls_state = 584 } load_oob = "SP70_TMS_initial" }
+ else = { load_oob = "SP66_TMS_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_ARM = {
+if = {
+ limit = { country_exists = ARM ARM = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ ARM = {
+ add_manpower = 28000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3600 }
+ if = { limit = { owns_state = 230 controls_state = 230 } load_oob = "SP70_ARM_initial" }
+ else = { load_oob = "SP66_ARM_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_GEO = {
+if = {
+ limit = { country_exists = GEO GEO = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ GEO = {
+ add_manpower = 28000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3600 }
+ if = { limit = { owns_state = 231 controls_state = 231 } load_oob = "SP70_GEO_initial" }
+ else = { load_oob = "SP66_GEO_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_army_AZR = {
+if = {
+ limit = { country_exists = AZR AZR = { has_country_flag = SP70_government_ready NOT = { has_country_flag = SP66_army_raised } } }
+ AZR = {
+ add_manpower = 28000
+ add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3600 }
+ if = { limit = { owns_state = 229 controls_state = 229 } load_oob = "SP70_AZR_initial" }
+ else = { load_oob = "SP66_AZR_template" }
+ set_country_flag = SP66_army_raised
+ }
+}
+}
+
+SP70_red_government = {
+SP68_disable_vanilla_paranoia = yes
+remove_ideas = SP64_junta
+remove_ideas = GM_civil_war_legacy
+set_popularities = { communism = 70 neutrality = 20 democratic = 8 fascism = 2 }
+set_politics = { ruling_party = communism elections_allowed = no }
+if = { limit = { has_character = SP26_SOV_revolution_leader } promote_character = SP26_SOV_revolution_leader }
+set_cosmetic_tag = SP65_RED
+if = { limit = { owns_state = 219 } set_capital = { state = 219 remember_old_capital = no } }
+add_ideas = { SP65_red_mobilisation SP65_red_disruption }
+set_country_flag = SP64_red_tree
+}
+
+SP70_red_tree = {
+load_focus_tree = { tree = sp64_sov_communist_tree keep_completed = no }
+}
+
+SP70_galicia_free = {
+if = {
+ limit = { country_exists = GGG GGG = { is_subject_of = SOV } }
+ end_puppet = GGG
+}
+}
+
+SP70_galicia_align = {
+if = {
+ limit = { country_exists = GGG GGG = { is_subject = no } country_exists = WHT WHT = { is_subject = no } }
+ GGG = { if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes } }
+ WHT = { set_autonomy = { target = GGG autonomy_state = autonomy_sp64_galician_governorate freedom_level = 0.15 } }
+}
+}
+
+SP70_align_DNC = {
+if = {
+ limit = { country_exists = DNC DNC = { is_subject = no } country_exists = WHT WHT = { is_subject = no } }
+ WHT = { puppet = DNC }
+}
+}
+
+SP70_align_CRI = {
+if = {
+ limit = { country_exists = CRI CRI = { is_subject = no } country_exists = WHT WHT = { is_subject = no } }
+ WHT = { puppet = CRI }
+}
+}
+
+SP70_align_TMS = {
+if = {
+ limit = { country_exists = TMS TMS = { is_subject = no } country_exists = WHT WHT = { is_subject = no } }
+ WHT = { puppet = TMS }
+}
+}
+
+SP70_open_war = {
+if = {
+ limit = { country_exists = SOV SOV = { is_subject = no } country_exists = WHT WHT = { is_subject = no } }
+if = {
+ limit = { SOV = { NOT = { has_war_with = WHT } NOT = { is_in_faction_with = WHT } NOT = { has_capitulated = yes } } WHT = { NOT = { has_capitulated = yes } } }
+ SOV = { declare_war_on = { target = WHT type = annex_everything } }
+}
+
+}
+if = {
+ limit = { country_exists = WHT }
+ if = {
+ limit = { has_war_with = WHT }
+set_global_flag = SP40_second_russian_civil_war
+}
+
+}
+}
+
+SP70_join_DNC = {
+if = {
+ limit = { country_exists = DNC country_exists = WHT DNC = { is_subject_of = WHT } }
+if = {
+ limit = { WHT = { has_war_with = SOV } DNC = { NOT = { has_war_with = SOV } } }
+ DNC = { add_to_war = { targeted_alliance = WHT enemy = SOV hostility_reason = asked_to_join single_target_only = yes } }
+}
+
+}
+}
+
+SP70_join_CRI = {
+if = {
+ limit = { country_exists = CRI country_exists = WHT CRI = { is_subject_of = WHT } }
+if = {
+ limit = { WHT = { has_war_with = SOV } CRI = { NOT = { has_war_with = SOV } } }
+ CRI = { add_to_war = { targeted_alliance = WHT enemy = SOV hostility_reason = asked_to_join single_target_only = yes } }
+}
+
+}
+}
+
+SP70_join_TMS = {
+if = {
+ limit = { country_exists = TMS country_exists = WHT TMS = { is_subject_of = WHT } }
+if = {
+ limit = { WHT = { has_war_with = SOV } TMS = { NOT = { has_war_with = SOV } } }
+ TMS = { add_to_war = { targeted_alliance = WHT enemy = SOV hostility_reason = asked_to_join single_target_only = yes } }
+}
+
+}
+}
+
+SP70_rebel_war_UKR = {
+if = {
+ limit = { country_exists = UKR UKR = { is_subject = no } }
+ UKR = { set_country_flag = SP40_independence_war }
+}
+if = {
+ limit = { country_exists = UKR UKR = { is_subject = no } country_exists = SOV SOV = { is_subject = no } }
+if = {
+ limit = { UKR = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } NOT = { has_capitulated = yes } } SOV = { NOT = { has_capitulated = yes } } }
+ UKR = { declare_war_on = { target = SOV type = annex_everything } }
+}
+
+}
+}
+
+SP70_white_war_UKR = {
+if = {
+ limit = { country_exists = WHT WHT = { is_subject = no } country_exists = UKR UKR = { is_subject = no } }
+if = {
+ limit = { WHT = { NOT = { has_war_with = UKR } NOT = { is_in_faction_with = UKR } NOT = { has_capitulated = yes } } UKR = { NOT = { has_capitulated = yes } } }
+ WHT = { declare_war_on = { target = UKR type = annex_everything } }
+}
+
+}
+}
+
+SP70_rebel_war_BLR = {
+if = {
+ limit = { country_exists = BLR BLR = { is_subject = no } }
+ BLR = { set_country_flag = SP40_independence_war }
+}
+if = {
+ limit = { country_exists = BLR BLR = { is_subject = no } country_exists = SOV SOV = { is_subject = no } }
+if = {
+ limit = { BLR = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } NOT = { has_capitulated = yes } } SOV = { NOT = { has_capitulated = yes } } }
+ BLR = { declare_war_on = { target = SOV type = annex_everything } }
+}
+
+}
+}
+
+SP70_white_war_BLR = {
+if = {
+ limit = { country_exists = WHT WHT = { is_subject = no } country_exists = BLR BLR = { is_subject = no } }
+if = {
+ limit = { WHT = { NOT = { has_war_with = BLR } NOT = { is_in_faction_with = BLR } NOT = { has_capitulated = yes } } BLR = { NOT = { has_capitulated = yes } } }
+ WHT = { declare_war_on = { target = BLR type = annex_everything } }
+}
+
+}
+}
+
+SP70_rebel_war_EST = {
+if = {
+ limit = { country_exists = EST EST = { is_subject = no } }
+ EST = { set_country_flag = SP40_independence_war }
+}
+if = {
+ limit = { country_exists = EST EST = { is_subject = no } country_exists = SOV SOV = { is_subject = no } }
+if = {
+ limit = { EST = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } NOT = { has_capitulated = yes } } SOV = { NOT = { has_capitulated = yes } } }
+ EST = { declare_war_on = { target = SOV type = annex_everything } }
+}
+
+}
+}
+
+SP70_white_war_EST = {
+if = {
+ limit = { country_exists = WHT WHT = { is_subject = no } country_exists = EST EST = { is_subject = no } }
+if = {
+ limit = { WHT = { NOT = { has_war_with = EST } NOT = { is_in_faction_with = EST } NOT = { has_capitulated = yes } } EST = { NOT = { has_capitulated = yes } } }
+ WHT = { declare_war_on = { target = EST type = annex_everything } }
+}
+
+}
+}
+
+SP70_rebel_war_LAT = {
+if = {
+ limit = { country_exists = LAT LAT = { is_subject = no } }
+ LAT = { set_country_flag = SP40_independence_war }
+}
+if = {
+ limit = { country_exists = LAT LAT = { is_subject = no } country_exists = SOV SOV = { is_subject = no } }
+if = {
+ limit = { LAT = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } NOT = { has_capitulated = yes } } SOV = { NOT = { has_capitulated = yes } } }
+ LAT = { declare_war_on = { target = SOV type = annex_everything } }
+}
+
+}
+}
+
+SP70_white_war_LAT = {
+if = {
+ limit = { country_exists = WHT WHT = { is_subject = no } country_exists = LAT LAT = { is_subject = no } }
+if = {
+ limit = { WHT = { NOT = { has_war_with = LAT } NOT = { is_in_faction_with = LAT } NOT = { has_capitulated = yes } } LAT = { NOT = { has_capitulated = yes } } }
+ WHT = { declare_war_on = { target = LAT type = annex_everything } }
 }
 
-SP66_release_TMS = {
-log = "SP66: release TMS"
-if = { limit = { country_exists = TMS TMS = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = TMS autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = TMS } 584 = { is_owned_by = SOV } }
-if = { limit = { 832 = { is_owned_by = SOV } }
-832 = { add_core_of = TMS }
-}
-if = { limit = { 584 = { is_owned_by = SOV } }
-584 = { add_core_of = TMS }
-}
-release = TMS
-if = { limit = { country_exists = TMS TMS = { is_subject_of = SOV } } SOV = { set_autonomy = { target = TMS autonomy_state = autonomy_free end_wars = no } } }
-}
-if = { limit = { country_exists = TMS 832 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-TMS = {
-transfer_state = 832 add_state_core = 832
-}
-}
-if = { limit = { country_exists = TMS 584 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-TMS = {
-transfer_state = 584 add_state_core = 584
-}
 }
-if = { limit = { country_exists = TMS TMS = { is_in_faction = yes is_faction_leader = no } }
-TMS = {
-leave_faction = yes
+}
+
+SP70_rebel_war_LIT = {
+if = {
+ limit = { country_exists = LIT LIT = { is_subject = no } }
+ LIT = { set_country_flag = SP40_independence_war }
 }
+if = {
+ limit = { country_exists = LIT LIT = { is_subject = no } country_exists = SOV SOV = { is_subject = no } }
+if = {
+ limit = { LIT = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } NOT = { has_capitulated = yes } } SOV = { NOT = { has_capitulated = yes } } }
+ LIT = { declare_war_on = { target = SOV type = annex_everything } }
 }
-if = { limit = { country_exists = TMS TMS = { NOT = { has_country_flag = SP66_initialized } } }
-TMS = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 584 }
-set_capital = { state = 584 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_TMS
-set_politics = { ruling_party = neutrality elections_allowed = no }
-set_popularities = { neutrality = 75 democratic = 15 communism = 7 fascism = 3 }
-promote_character = SP65_TMS_leader
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_TMS_spirit SP65_new_administration }
-
 
 }
 }
-}
 
-SP66_army_TMS = {
-log = "SP66: army TMS"
-if = { limit = { country_exists = TMS TMS = { NOT = { has_country_flag = SP66_army_raised } } }
-TMS = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_TMS_template"
-add_manpower = 28000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 3600 producer = TMS }
-if = { limit = { owns_state = 584 controls_state = 584 } load_oob = "SP66_TMS_584_army" }
-}
+SP70_white_war_LIT = {
+if = {
+ limit = { country_exists = WHT WHT = { is_subject = no } country_exists = LIT LIT = { is_subject = no } }
+if = {
+ limit = { WHT = { NOT = { has_war_with = LIT } NOT = { is_in_faction_with = LIT } NOT = { has_capitulated = yes } } LIT = { NOT = { has_capitulated = yes } } }
+ WHT = { declare_war_on = { target = LIT type = annex_everything } }
 }
-}
 
-SP66_diplomacy_TMS = {
-log = "SP66: diplomacy TMS"
-if = { limit = { country_exists = WHT country_exists = TMS }
-WHT = {
-set_autonomy = { target = TMS autonomy_state = autonomy_puppet freedom_level = 0.15 }
-}
-}
-if = { limit = { country_exists = SOV country_exists = TMS SOV = { NOT = { has_war_with = TMS } NOT = { is_in_faction_with = TMS } } }
-SOV = {
-declare_war_on = { target = TMS type = annex_everything }
-}
 }
 }
 
-SP66_release_ARM = {
-log = "SP66: release ARM"
-if = { limit = { country_exists = ARM ARM = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = ARM autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = ARM } 230 = { is_owned_by = SOV } }
-if = { limit = { 230 = { is_owned_by = SOV } }
-230 = { add_core_of = ARM }
-}
-if = { limit = { 1084 = { is_owned_by = SOV } }
-1084 = { add_core_of = ARM }
-}
-release = ARM
-if = { limit = { country_exists = ARM ARM = { is_subject_of = SOV } } SOV = { set_autonomy = { target = ARM autonomy_state = autonomy_free end_wars = no } } }
-}
-if = { limit = { country_exists = ARM 230 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-ARM = {
-transfer_state = 230 add_state_core = 230
-}
-}
-if = { limit = { country_exists = ARM 1084 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-ARM = {
-transfer_state = 1084 add_state_core = 1084
-}
+SP70_rebel_war_KAZ = {
+if = {
+ limit = { country_exists = KAZ KAZ = { is_subject = no } }
+ KAZ = { set_country_flag = SP40_independence_war }
 }
-if = { limit = { country_exists = ARM ARM = { is_in_faction = yes is_faction_leader = no } }
-ARM = {
-leave_faction = yes
+if = {
+ limit = { country_exists = KAZ KAZ = { is_subject = no } country_exists = SOV SOV = { is_subject = no } }
+if = {
+ limit = { KAZ = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } NOT = { has_capitulated = yes } } SOV = { NOT = { has_capitulated = yes } } }
+ KAZ = { declare_war_on = { target = SOV type = annex_everything } }
 }
-}
-if = { limit = { country_exists = ARM ARM = { NOT = { has_country_flag = SP66_initialized } } }
-ARM = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 230 }
-set_capital = { state = 230 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_ARM
-set_politics = { ruling_party = democratic elections_allowed = yes }
-set_popularities = { democratic = 75 neutrality = 15 communism = 7 fascism = 3 }
-promote_character = SP65_ARM_leader
-if = { limit = { has_character = GM_ARM_khatissian }
- GM_ARM_khatissian = { if = { limit = { NOT = { has_ideology_group = democratic } } add_country_leader_role = { promote_leader = yes country_leader = { ideology = liberalism expire = "1965.1.1" } } } }
- if = { limit = { NOT = { has_country_leader = { character = GM_ARM_khatissian ruling_only = yes } } } promote_character = GM_ARM_khatissian }
-}
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_ARM_spirit SP65_new_administration }
-
 
 }
 }
-}
 
-SP66_army_ARM = {
-log = "SP66: army ARM"
-if = { limit = { country_exists = ARM ARM = { NOT = { has_country_flag = SP66_army_raised } } }
-ARM = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_ARM_template"
-add_manpower = 28000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 3600 producer = ARM }
-if = { limit = { owns_state = 230 controls_state = 230 } load_oob = "SP66_ARM_230_army" }
-}
+SP70_white_war_KAZ = {
+if = {
+ limit = { country_exists = WHT WHT = { is_subject = no } country_exists = KAZ KAZ = { is_subject = no } }
+if = {
+ limit = { WHT = { NOT = { has_war_with = KAZ } NOT = { is_in_faction_with = KAZ } NOT = { has_capitulated = yes } } KAZ = { NOT = { has_capitulated = yes } } }
+ WHT = { declare_war_on = { target = KAZ type = annex_everything } }
 }
-}
 
-SP66_release_GEO = {
-log = "SP66: release GEO"
-if = { limit = { country_exists = GEO GEO = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = GEO autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = GEO } 231 = { is_owned_by = SOV } }
-if = { limit = { 826 = { is_owned_by = SOV } }
-826 = { add_core_of = GEO }
-}
-if = { limit = { 231 = { is_owned_by = SOV } }
-231 = { add_core_of = GEO }
-}
-release = GEO
-if = { limit = { country_exists = GEO GEO = { is_subject_of = SOV } } SOV = { set_autonomy = { target = GEO autonomy_state = autonomy_free end_wars = no } } }
-}
-if = { limit = { country_exists = GEO 826 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-GEO = {
-transfer_state = 826 add_state_core = 826
-}
-}
-if = { limit = { country_exists = GEO 231 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-GEO = {
-transfer_state = 231 add_state_core = 231
-}
-}
-if = { limit = { country_exists = GEO GEO = { is_in_faction = yes is_faction_leader = no } }
-GEO = {
-leave_faction = yes
 }
 }
-if = { limit = { country_exists = GEO GEO = { NOT = { has_country_flag = SP66_initialized } } }
-GEO = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 231 }
-set_capital = { state = 231 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_GEO
-set_politics = { ruling_party = democratic elections_allowed = yes }
-set_popularities = { democratic = 75 neutrality = 15 communism = 7 fascism = 3 }
-promote_character = SP65_GEO_leader
-if = { limit = { has_character = GEO_noe_zhordania }
- GEO_noe_zhordania = { if = { limit = { NOT = { has_ideology_group = democratic } } add_country_leader_role = { promote_leader = yes country_leader = { ideology = socialism expire = "1965.1.1" } } } }
- if = { limit = { NOT = { has_country_leader = { character = GEO_noe_zhordania ruling_only = yes } } } promote_character = GEO_noe_zhordania }
-}
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_GEO_spirit SP65_new_administration }
 
-
-}
+SP70_rebel_war_UZB = {
+if = {
+ limit = { country_exists = UZB UZB = { is_subject = no } }
+ UZB = { set_country_flag = SP40_independence_war }
 }
+if = {
+ limit = { country_exists = UZB UZB = { is_subject = no } country_exists = SOV SOV = { is_subject = no } }
+if = {
+ limit = { UZB = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } NOT = { has_capitulated = yes } } SOV = { NOT = { has_capitulated = yes } } }
+ UZB = { declare_war_on = { target = SOV type = annex_everything } }
 }
 
-SP66_army_GEO = {
-log = "SP66: army GEO"
-if = { limit = { country_exists = GEO GEO = { NOT = { has_country_flag = SP66_army_raised } } }
-GEO = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_GEO_template"
-add_manpower = 28000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 3600 producer = GEO }
-if = { limit = { owns_state = 231 controls_state = 231 } load_oob = "SP66_GEO_231_army" }
 }
 }
-}
 
-SP66_release_AZR = {
-log = "SP66: release AZR"
-if = { limit = { country_exists = AZR AZR = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = AZR autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = AZR } 229 = { is_owned_by = SOV } }
-if = { limit = { 229 = { is_owned_by = SOV } }
-229 = { add_core_of = AZR }
-}
-release = AZR
-if = { limit = { country_exists = AZR AZR = { is_subject_of = SOV } } SOV = { set_autonomy = { target = AZR autonomy_state = autonomy_free end_wars = no } } }
+SP70_white_war_UZB = {
+if = {
+ limit = { country_exists = WHT WHT = { is_subject = no } country_exists = UZB UZB = { is_subject = no } }
+if = {
+ limit = { WHT = { NOT = { has_war_with = UZB } NOT = { is_in_faction_with = UZB } NOT = { has_capitulated = yes } } UZB = { NOT = { has_capitulated = yes } } }
+ WHT = { declare_war_on = { target = UZB type = annex_everything } }
 }
-if = { limit = { country_exists = AZR 229 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-AZR = {
-transfer_state = 229 add_state_core = 229
-}
-}
-if = { limit = { country_exists = AZR AZR = { is_in_faction = yes is_faction_leader = no } }
-AZR = {
-leave_faction = yes
-}
-}
-if = { limit = { country_exists = AZR AZR = { NOT = { has_country_flag = SP66_initialized } } }
-AZR = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 229 }
-set_capital = { state = 229 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_AZR
-set_politics = { ruling_party = democratic elections_allowed = yes }
-set_popularities = { democratic = 75 neutrality = 15 communism = 7 fascism = 3 }
-promote_character = SP65_AZR_leader
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_AZR_spirit SP65_new_administration }
-
 
 }
 }
-}
 
-SP66_army_AZR = {
-log = "SP66: army AZR"
-if = { limit = { country_exists = AZR AZR = { NOT = { has_country_flag = SP66_army_raised } } }
-AZR = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_AZR_template"
-add_manpower = 28000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 3600 producer = AZR }
-if = { limit = { owns_state = 229 controls_state = 229 } load_oob = "SP66_AZR_229_army" }
-}
+SP70_rebel_war_KYR = {
+if = {
+ limit = { country_exists = KYR KYR = { is_subject = no } }
+ KYR = { set_country_flag = SP40_independence_war }
 }
+if = {
+ limit = { country_exists = KYR KYR = { is_subject = no } country_exists = SOV SOV = { is_subject = no } }
+if = {
+ limit = { KYR = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } NOT = { has_capitulated = yes } } SOV = { NOT = { has_capitulated = yes } } }
+ KYR = { declare_war_on = { target = SOV type = annex_everything } }
 }
 
-SP66_release_FIN = {
-log = "SP66: release FIN"
-if = { limit = { country_exists = FIN FIN = { is_subject_of = SOV } }
-SOV = {
-set_autonomy = { target = FIN autonomy_state = autonomy_free end_wars = no }
-}
-}
-if = { limit = { NOT = { country_exists = FIN } 111 = { is_owned_by = SOV } }
-if = { limit = { 145 = { is_owned_by = SOV } }
-145 = { add_core_of = FIN }
-}
-if = { limit = { 930 = { is_owned_by = SOV } }
-930 = { add_core_of = FIN }
-}
-if = { limit = { 927 = { is_owned_by = SOV } }
-927 = { add_core_of = FIN }
-}
-if = { limit = { 146 = { is_owned_by = SOV } }
-146 = { add_core_of = FIN }
-}
-if = { limit = { 926 = { is_owned_by = SOV } }
-926 = { add_core_of = FIN }
-}
-if = { limit = { 148 = { is_owned_by = SOV } }
-148 = { add_core_of = FIN }
-}
-if = { limit = { 722 = { is_owned_by = SOV } }
-722 = { add_core_of = FIN }
-}
-if = { limit = { 149 = { is_owned_by = SOV } }
-149 = { add_core_of = FIN }
-}
-if = { limit = { 150 = { is_owned_by = SOV } }
-150 = { add_core_of = FIN }
-}
-if = { limit = { 929 = { is_owned_by = SOV } }
-929 = { add_core_of = FIN }
-}
-if = { limit = { 928 = { is_owned_by = SOV } }
-928 = { add_core_of = FIN }
-}
-if = { limit = { 111 = { is_owned_by = SOV } }
-111 = { add_core_of = FIN }
-}
-if = { limit = { 147 = { is_owned_by = SOV } }
-147 = { add_core_of = FIN }
-}
-release = FIN
-if = { limit = { country_exists = FIN FIN = { is_subject_of = SOV } } SOV = { set_autonomy = { target = FIN autonomy_state = autonomy_free end_wars = no } } }
-}
-if = { limit = { country_exists = FIN 145 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-FIN = {
-transfer_state = 145 add_state_core = 145
 }
 }
-if = { limit = { country_exists = FIN 930 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-FIN = {
-transfer_state = 930 add_state_core = 930
-}
-}
-if = { limit = { country_exists = FIN 927 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-FIN = {
-transfer_state = 927 add_state_core = 927
-}
-}
-if = { limit = { country_exists = FIN 146 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-FIN = {
-transfer_state = 146 add_state_core = 146
-}
-}
-if = { limit = { country_exists = FIN 926 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-FIN = {
-transfer_state = 926 add_state_core = 926
-}
-}
-if = { limit = { country_exists = FIN 148 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-FIN = {
-transfer_state = 148 add_state_core = 148
-}
-}
-if = { limit = { country_exists = FIN 722 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-FIN = {
-transfer_state = 722 add_state_core = 722
-}
-}
-if = { limit = { country_exists = FIN 149 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-FIN = {
-transfer_state = 149 add_state_core = 149
-}
-}
-if = { limit = { country_exists = FIN 150 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-FIN = {
-transfer_state = 150 add_state_core = 150
-}
-}
-if = { limit = { country_exists = FIN 929 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-FIN = {
-transfer_state = 929 add_state_core = 929
-}
-}
-if = { limit = { country_exists = FIN 928 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-FIN = {
-transfer_state = 928 add_state_core = 928
-}
-}
-if = { limit = { country_exists = FIN 111 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-FIN = {
-transfer_state = 111 add_state_core = 111
-}
-}
-if = { limit = { country_exists = FIN 147 = { OR = { is_owned_by = SOV is_owned_by = WHT } } }
-FIN = {
-transfer_state = 147 add_state_core = 147
-}
-}
-if = { limit = { country_exists = FIN FIN = { is_in_faction = yes is_faction_leader = no } }
-FIN = {
-leave_faction = yes
-}
-}
-if = { limit = { country_exists = FIN FIN = { NOT = { has_country_flag = SP66_initialized } } }
-FIN = {
-set_country_flag = SP66_initialized
-set_country_flag = SP65_spawned
-if = { limit = { owns_state = 111 }
-set_capital = { state = 111 remember_old_capital = no }
-}
-set_cosmetic_tag = SP65_FIN
-set_politics = { ruling_party = democratic elections_allowed = yes }
-set_popularities = { democratic = 75 neutrality = 15 communism = 7 fascism = 3 }
-promote_character = SP65_FIN_leader
-if = { limit = { has_character = FIN_pehr_evind_svinhufvud }
- FIN_pehr_evind_svinhufvud = { if = { limit = { NOT = { has_ideology_group = democratic } } add_country_leader_role = { promote_leader = yes country_leader = { ideology = conservatism expire = "1965.1.1" } } } }
- if = { limit = { NOT = { has_country_leader = { character = FIN_pehr_evind_svinhufvud ruling_only = yes } } } promote_character = FIN_pehr_evind_svinhufvud }
-}
-set_stability = 0.55
-set_war_support = 0.60
-set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
-add_ideas = { SP65_FIN_spirit SP65_new_administration }
 
-
-}
+SP70_white_war_KYR = {
+if = {
+ limit = { country_exists = WHT WHT = { is_subject = no } country_exists = KYR KYR = { is_subject = no } }
+if = {
+ limit = { WHT = { NOT = { has_war_with = KYR } NOT = { is_in_faction_with = KYR } NOT = { has_capitulated = yes } } KYR = { NOT = { has_capitulated = yes } } }
+ WHT = { declare_war_on = { target = KYR type = annex_everything } }
+}
+
+}
+}
+
+SP70_rebel_war_TAJ = {
+if = {
+ limit = { country_exists = TAJ TAJ = { is_subject = no } }
+ TAJ = { set_country_flag = SP40_independence_war }
+}
+if = {
+ limit = { country_exists = TAJ TAJ = { is_subject = no } country_exists = SOV SOV = { is_subject = no } }
+if = {
+ limit = { TAJ = { NOT = { has_war_with = SOV } NOT = { is_in_faction_with = SOV } NOT = { has_capitulated = yes } } SOV = { NOT = { has_capitulated = yes } } }
+ TAJ = { declare_war_on = { target = SOV type = annex_everything } }
+}
+
+}
+}
+
+SP70_white_war_TAJ = {
+if = {
+ limit = { country_exists = WHT WHT = { is_subject = no } country_exists = TAJ TAJ = { is_subject = no } }
+if = {
+ limit = { WHT = { NOT = { has_war_with = TAJ } NOT = { is_in_faction_with = TAJ } NOT = { has_capitulated = yes } } TAJ = { NOT = { has_capitulated = yes } } }
+ WHT = { declare_war_on = { target = TAJ type = annex_everything } }
+}
+
+}
+}
+
+SP70_romanian_settlement = {
+if = {
+ limit = { 78 = { OR = { AND = { is_owned_by = SOV is_controlled_by = SOV } AND = { is_owned_by = WHT is_controlled_by = WHT } AND = { is_owned_by = GGG is_controlled_by = GGG } AND = { is_owned_by = UKR is_controlled_by = UKR } } } }
+ transfer_state = 78
+ add_state_core = 78
+}
+if = {
+ limit = { 766 = { OR = { AND = { is_owned_by = SOV is_controlled_by = SOV } AND = { is_owned_by = WHT is_controlled_by = WHT } AND = { is_owned_by = GGG is_controlled_by = GGG } AND = { is_owned_by = UKR is_controlled_by = UKR } } } }
+ transfer_state = 766
+ add_state_core = 766
+}
+if = {
+ limit = { 80 = { OR = { AND = { is_owned_by = SOV is_controlled_by = SOV } AND = { is_owned_by = WHT is_controlled_by = WHT } AND = { is_owned_by = GGG is_controlled_by = GGG } AND = { is_owned_by = UKR is_controlled_by = UKR } } } }
+ transfer_state = 80
+ add_state_core = 80
+}
+set_country_flag = SP70_rom_done
+clr_country_flag = SP70_rom_accept
+}
+
+SP70_daily_civil_war = {
+if = {
+ limit = { has_country_flag = SP70_phase_01 }
+ log = "SP70: 01 White capital release BEGIN"
+ SP70_white_release = yes
+ clr_country_flag = SP70_phase_01
+ set_country_flag = SP70_phase_02
+ log = "SP70: 01 White capital release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_02 }
+ log = "SP70: 02 White government BEGIN"
+ if = { limit = { country_exists = WHT }
+  SP70_white_government = yes
+  clr_country_flag = SP70_phase_02
+  set_country_flag = SP70_phase_03
+ }
+ else = { log = "SP70: required country missing; stage held" }
+ log = "SP70: 02 White government END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_03 }
+ log = "SP70: 03 Siberian partition 1 BEGIN"
+ if = { limit = { country_exists = WHT }
+  SP70_white_partition_1 = yes
+  clr_country_flag = SP70_phase_03
+  set_country_flag = SP70_phase_04
+ }
+ else = { log = "SP70: required country missing; stage held" }
+ log = "SP70: 03 Siberian partition 1 END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_04 }
+ log = "SP70: 04 Siberian partition 2 BEGIN"
+ if = { limit = { country_exists = WHT }
+  SP70_white_partition_2 = yes
+  clr_country_flag = SP70_phase_04
+  set_country_flag = SP70_phase_05
+ }
+ else = { log = "SP70: required country missing; stage held" }
+ log = "SP70: 04 Siberian partition 2 END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_05 }
+ log = "SP70: 05 Siberian partition 3 BEGIN"
+ if = { limit = { country_exists = WHT }
+  SP70_white_partition_3 = yes
+  clr_country_flag = SP70_phase_05
+  set_country_flag = SP70_phase_06
+ }
+ else = { log = "SP70: required country missing; stage held" }
+ log = "SP70: 05 Siberian partition 3 END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_06 }
+ log = "SP70: 06 Siberian partition 4 BEGIN"
+ if = { limit = { country_exists = WHT }
+  SP70_white_partition_4 = yes
+  clr_country_flag = SP70_phase_06
+  set_country_flag = SP70_phase_07
+ }
+ else = { log = "SP70: required country missing; stage held" }
+ log = "SP70: 06 Siberian partition 4 END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_07 }
+ log = "SP70: 07 RSFSR government BEGIN"
+ if = { limit = { country_exists = WHT }
+  SP70_red_government = yes
+  clr_country_flag = SP70_phase_07
+  set_country_flag = SP70_phase_08
+ }
+ else = { log = "SP70: required country missing; stage held" }
+ log = "SP70: 07 RSFSR government END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_08 }
+ log = "SP70: 08 RSFSR focus tree BEGIN"
+ SP70_red_tree = yes
+ clr_country_flag = SP70_phase_08
+ set_country_flag = SP70_phase_09
+ log = "SP70: 08 RSFSR focus tree END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_09 }
+ log = "SP70: 09 White army BEGIN"
+ SP70_army_WHT = yes
+ clr_country_flag = SP70_phase_09
+ set_country_flag = SP70_phase_10
+ log = "SP70: 09 White army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_10 }
+ log = "SP70: 10 Red army BEGIN"
+ SP70_army_SOV = yes
+ clr_country_flag = SP70_phase_10
+ set_country_flag = SP70_phase_11
+ log = "SP70: 10 Red army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_11 }
+ log = "SP70: 11 Galicia independence BEGIN"
+ SP70_galicia_free = yes
+ clr_country_flag = SP70_phase_11
+ set_country_flag = SP70_phase_12
+ log = "SP70: 11 Galicia independence END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_12 }
+ log = "SP70: 12 Galicia White alignment BEGIN"
+ SP70_galicia_align = yes
+ clr_country_flag = SP70_phase_12
+ set_country_flag = SP70_phase_13
+ log = "SP70: 12 Galicia White alignment END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_13 }
+ log = "SP70: 13 FIN territorial release BEGIN"
+ SP70_release_FIN = yes
+ clr_country_flag = SP70_phase_13
+ set_country_flag = SP70_phase_14
+ log = "SP70: 13 FIN territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_14 }
+ log = "SP70: 14 FIN government and army BEGIN"
+ SP70_government_FIN = yes
+ SP70_army_FIN = yes
+ clr_country_flag = SP70_phase_14
+ set_country_flag = SP70_phase_15
+ log = "SP70: 14 FIN government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_15 }
+ log = "SP70: 15 DNC territorial release BEGIN"
+ SP70_release_DNC = yes
+ clr_country_flag = SP70_phase_15
+ set_country_flag = SP70_phase_16
+ log = "SP70: 15 DNC territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_16 }
+ log = "SP70: 16 DNC government and army BEGIN"
+ SP70_government_DNC = yes
+ SP70_army_DNC = yes
+ SP70_align_DNC = yes
+ clr_country_flag = SP70_phase_16
+ set_country_flag = SP70_phase_17
+ log = "SP70: 16 DNC government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_17 }
+ log = "SP70: 17 CRI territorial release BEGIN"
+ SP70_release_CRI = yes
+ clr_country_flag = SP70_phase_17
+ set_country_flag = SP70_phase_18
+ log = "SP70: 17 CRI territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_18 }
+ log = "SP70: 18 CRI government and army BEGIN"
+ SP70_government_CRI = yes
+ SP70_army_CRI = yes
+ SP70_align_CRI = yes
+ clr_country_flag = SP70_phase_18
+ set_country_flag = SP70_phase_19
+ log = "SP70: 18 CRI government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_19 }
+ log = "SP70: 19 UKR territorial release BEGIN"
+ SP70_release_UKR = yes
+ clr_country_flag = SP70_phase_19
+ set_country_flag = SP70_phase_20
+ log = "SP70: 19 UKR territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_20 }
+ log = "SP70: 20 UKR government and army BEGIN"
+ SP70_government_UKR = yes
+ SP70_army_UKR = yes
+ clr_country_flag = SP70_phase_20
+ set_country_flag = SP70_phase_21
+ log = "SP70: 20 UKR government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_21 }
+ log = "SP70: 21 BLR territorial release BEGIN"
+ SP70_release_BLR = yes
+ clr_country_flag = SP70_phase_21
+ set_country_flag = SP70_phase_22
+ log = "SP70: 21 BLR territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_22 }
+ log = "SP70: 22 BLR government and army BEGIN"
+ SP70_government_BLR = yes
+ SP70_army_BLR = yes
+ clr_country_flag = SP70_phase_22
+ set_country_flag = SP70_phase_23
+ log = "SP70: 22 BLR government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_23 }
+ log = "SP70: 23 EST territorial release BEGIN"
+ SP70_release_EST = yes
+ clr_country_flag = SP70_phase_23
+ set_country_flag = SP70_phase_24
+ log = "SP70: 23 EST territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_24 }
+ log = "SP70: 24 EST government and army BEGIN"
+ SP70_government_EST = yes
+ SP70_army_EST = yes
+ clr_country_flag = SP70_phase_24
+ set_country_flag = SP70_phase_25
+ log = "SP70: 24 EST government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_25 }
+ log = "SP70: 25 LAT territorial release BEGIN"
+ SP70_release_LAT = yes
+ clr_country_flag = SP70_phase_25
+ set_country_flag = SP70_phase_26
+ log = "SP70: 25 LAT territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_26 }
+ log = "SP70: 26 LAT government and army BEGIN"
+ SP70_government_LAT = yes
+ SP70_army_LAT = yes
+ clr_country_flag = SP70_phase_26
+ set_country_flag = SP70_phase_27
+ log = "SP70: 26 LAT government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_27 }
+ log = "SP70: 27 LIT territorial release BEGIN"
+ SP70_release_LIT = yes
+ clr_country_flag = SP70_phase_27
+ set_country_flag = SP70_phase_28
+ log = "SP70: 27 LIT territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_28 }
+ log = "SP70: 28 LIT government and army BEGIN"
+ SP70_government_LIT = yes
+ SP70_army_LIT = yes
+ clr_country_flag = SP70_phase_28
+ set_country_flag = SP70_phase_29
+ log = "SP70: 28 LIT government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_29 }
+ log = "SP70: 29 Romanian decision BEGIN"
+ if = { limit = { country_exists = ROM } ROM = { country_event = { id = sp65.20 } } }
+ clr_country_flag = SP70_phase_29
+ set_country_flag = SP70_phase_30
+ log = "SP70: 29 Romanian decision END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_30 }
+ log = "SP70: 30 KAZ territorial release BEGIN"
+ SP70_release_KAZ = yes
+ clr_country_flag = SP70_phase_30
+ set_country_flag = SP70_phase_31
+ log = "SP70: 30 KAZ territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_31 }
+ log = "SP70: 31 KAZ government and army BEGIN"
+ SP70_government_KAZ = yes
+ SP70_army_KAZ = yes
+ clr_country_flag = SP70_phase_31
+ set_country_flag = SP70_phase_32
+ log = "SP70: 31 KAZ government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_32 }
+ log = "SP70: 32 UZB territorial release BEGIN"
+ SP70_release_UZB = yes
+ clr_country_flag = SP70_phase_32
+ set_country_flag = SP70_phase_33
+ log = "SP70: 32 UZB territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_33 }
+ log = "SP70: 33 UZB government and army BEGIN"
+ SP70_government_UZB = yes
+ SP70_army_UZB = yes
+ clr_country_flag = SP70_phase_33
+ set_country_flag = SP70_phase_34
+ log = "SP70: 33 UZB government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_34 }
+ log = "SP70: 34 KYR territorial release BEGIN"
+ SP70_release_KYR = yes
+ clr_country_flag = SP70_phase_34
+ set_country_flag = SP70_phase_35
+ log = "SP70: 34 KYR territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_35 }
+ log = "SP70: 35 KYR government and army BEGIN"
+ SP70_government_KYR = yes
+ SP70_army_KYR = yes
+ clr_country_flag = SP70_phase_35
+ set_country_flag = SP70_phase_36
+ log = "SP70: 35 KYR government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_36 }
+ log = "SP70: 36 TAJ territorial release BEGIN"
+ SP70_release_TAJ = yes
+ clr_country_flag = SP70_phase_36
+ set_country_flag = SP70_phase_37
+ log = "SP70: 36 TAJ territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_37 }
+ log = "SP70: 37 TAJ government and army BEGIN"
+ SP70_government_TAJ = yes
+ SP70_army_TAJ = yes
+ clr_country_flag = SP70_phase_37
+ set_country_flag = SP70_phase_38
+ log = "SP70: 37 TAJ government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_38 }
+ log = "SP70: 38 TMS territorial release BEGIN"
+ SP70_release_TMS = yes
+ clr_country_flag = SP70_phase_38
+ set_country_flag = SP70_phase_39
+ log = "SP70: 38 TMS territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_39 }
+ log = "SP70: 39 TMS government and army BEGIN"
+ SP70_government_TMS = yes
+ SP70_army_TMS = yes
+ SP70_align_TMS = yes
+ clr_country_flag = SP70_phase_39
+ set_country_flag = SP70_phase_40
+ log = "SP70: 39 TMS government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_40 }
+ log = "SP70: 40 ARM territorial release BEGIN"
+ SP70_release_ARM = yes
+ clr_country_flag = SP70_phase_40
+ set_country_flag = SP70_phase_41
+ log = "SP70: 40 ARM territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_41 }
+ log = "SP70: 41 ARM government and army BEGIN"
+ SP70_government_ARM = yes
+ SP70_army_ARM = yes
+ clr_country_flag = SP70_phase_41
+ set_country_flag = SP70_phase_42
+ log = "SP70: 41 ARM government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_42 }
+ log = "SP70: 42 GEO territorial release BEGIN"
+ SP70_release_GEO = yes
+ clr_country_flag = SP70_phase_42
+ set_country_flag = SP70_phase_43
+ log = "SP70: 42 GEO territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_43 }
+ log = "SP70: 43 GEO government and army BEGIN"
+ SP70_government_GEO = yes
+ SP70_army_GEO = yes
+ clr_country_flag = SP70_phase_43
+ set_country_flag = SP70_phase_44
+ log = "SP70: 43 GEO government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_44 }
+ log = "SP70: 44 AZR territorial release BEGIN"
+ SP70_release_AZR = yes
+ clr_country_flag = SP70_phase_44
+ set_country_flag = SP70_phase_45
+ log = "SP70: 44 AZR territorial release END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_45 }
+ log = "SP70: 45 AZR government and army BEGIN"
+ SP70_government_AZR = yes
+ SP70_army_AZR = yes
+ clr_country_flag = SP70_phase_45
+ set_country_flag = SP70_phase_46
+ log = "SP70: 45 AZR government and army END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_46 }
+ log = "SP70: 46 White Red hostilities BEGIN"
+ if = { limit = { country_exists = WHT }
+  SP70_open_war = yes
+  if = { limit = { has_war_with = WHT } clr_country_flag = SP70_phase_46 set_country_flag = SP70_phase_47 }
+  else = { log = "SP70: main war not established; stage held" }
+ }
+ log = "SP70: 46 White Red hostilities END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_47 }
+ log = "SP70: 47 DNC joins White war BEGIN"
+ SP70_join_DNC = yes
+ clr_country_flag = SP70_phase_47
+ set_country_flag = SP70_phase_48
+ log = "SP70: 47 DNC joins White war END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_48 }
+ log = "SP70: 48 CRI joins White war BEGIN"
+ SP70_join_CRI = yes
+ clr_country_flag = SP70_phase_48
+ set_country_flag = SP70_phase_49
+ log = "SP70: 48 CRI joins White war END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_49 }
+ log = "SP70: 49 TMS joins White war BEGIN"
+ SP70_join_TMS = yes
+ clr_country_flag = SP70_phase_49
+ set_country_flag = SP70_phase_50
+ log = "SP70: 49 TMS joins White war END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_50 }
+ log = "SP70: 50 UKR independence war BEGIN"
+ SP70_rebel_war_UKR = yes
+ SP70_white_war_UKR = yes
+ clr_country_flag = SP70_phase_50
+ set_country_flag = SP70_phase_51
+ log = "SP70: 50 UKR independence war END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_51 }
+ log = "SP70: 51 BLR independence war BEGIN"
+ SP70_rebel_war_BLR = yes
+ SP70_white_war_BLR = yes
+ clr_country_flag = SP70_phase_51
+ set_country_flag = SP70_phase_52
+ log = "SP70: 51 BLR independence war END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_52 }
+ log = "SP70: 52 EST independence war BEGIN"
+ SP70_rebel_war_EST = yes
+ SP70_white_war_EST = yes
+ clr_country_flag = SP70_phase_52
+ set_country_flag = SP70_phase_53
+ log = "SP70: 52 EST independence war END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_53 }
+ log = "SP70: 53 LAT independence war BEGIN"
+ SP70_rebel_war_LAT = yes
+ SP70_white_war_LAT = yes
+ clr_country_flag = SP70_phase_53
+ set_country_flag = SP70_phase_54
+ log = "SP70: 53 LAT independence war END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_54 }
+ log = "SP70: 54 LIT independence war BEGIN"
+ SP70_rebel_war_LIT = yes
+ SP70_white_war_LIT = yes
+ clr_country_flag = SP70_phase_54
+ set_country_flag = SP70_phase_55
+ log = "SP70: 54 LIT independence war END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_55 }
+ log = "SP70: 55 KAZ independence war BEGIN"
+ SP70_rebel_war_KAZ = yes
+ SP70_white_war_KAZ = yes
+ clr_country_flag = SP70_phase_55
+ set_country_flag = SP70_phase_56
+ log = "SP70: 55 KAZ independence war END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_56 }
+ log = "SP70: 56 UZB independence war BEGIN"
+ SP70_rebel_war_UZB = yes
+ SP70_white_war_UZB = yes
+ clr_country_flag = SP70_phase_56
+ set_country_flag = SP70_phase_57
+ log = "SP70: 56 UZB independence war END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_57 }
+ log = "SP70: 57 KYR independence war BEGIN"
+ SP70_rebel_war_KYR = yes
+ SP70_white_war_KYR = yes
+ clr_country_flag = SP70_phase_57
+ set_country_flag = SP70_phase_58
+ log = "SP70: 57 KYR independence war END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_58 }
+ log = "SP70: 58 TAJ independence war BEGIN"
+ SP70_rebel_war_TAJ = yes
+ SP70_white_war_TAJ = yes
+ clr_country_flag = SP70_phase_58
+ set_country_flag = SP70_phase_59
+ log = "SP70: 58 TAJ independence war END"
+}
+else_if = {
+ limit = { has_country_flag = SP70_phase_59 }
+ log = "SP70: 59 Civil war setup complete BEGIN"
+ set_country_flag = SP66_waves_complete
+ log = "SP70: CIVIL WAR SETUP COMPLETE"
+ clr_country_flag = SP70_phase_59
+ log = "SP70: 59 Civil war setup complete END"
 }
 }
 
-SP66_army_FIN = {
-log = "SP66: army FIN"
-if = { limit = { country_exists = FIN FIN = { NOT = { has_country_flag = SP66_army_raised } } }
-FIN = {
-set_country_flag = SP66_army_raised
-load_oob = "SP66_FIN_template"
-add_manpower = 28000
-add_equipment_to_stockpile = { type = infantry_equipment amount = 3600 producer = FIN }
-if = { limit = { owns_state = 111 controls_state = 111 } load_oob = "SP66_FIN_111_army" }
-}
-}
-}

@@ -1,0 +1,6 @@
+division_template = { name = "Таджикская пехотная дивизия" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } } }
+units = {
+ division = { name = "1. Таджикская пехотная дивизия" location = 1384 division_template = "Таджикская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "2. Таджикская пехотная дивизия" location = 1384 division_template = "Таджикская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+ division = { name = "3. Таджикская пехотная дивизия" location = 1384 division_template = "Таджикская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
+}

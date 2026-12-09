@@ -7,11 +7,14 @@ country_event = { id = sp65.2 timeout_days = 14 title = sp65.2.t desc = sp65.2.d
  option = { name = sp65.accept ai_chance = { factor = 35  } 807 = { clr_state_flag = SP65_pending_807 } if = { limit = { owns_state = 807 } FROM = { transfer_state = 807 add_state_core = 807 } } }
  option = { name = sp65.refuse ai_chance = { factor = 65 } 807 = { clr_state_flag = SP65_pending_807 } if = { limit = { owns_state = 807 } FROM = { create_wargoal = { type = take_state_focus target = POL generator = { 807 } } } } }
 }
-country_event = { id = sp65.20 title = sp65.20.t desc = sp65.20.d is_triggered_only = yes
- option = { name = sp65.20.a ai_chance = { factor = 100 }
- if = { limit = { 78 = { OR = { is_owned_by = SOV is_owned_by = WHT is_owned_by = GGG is_owned_by = UKR } } } ROM = { transfer_state = 78 add_state_core = 78 } }
- if = { limit = { 766 = { OR = { is_owned_by = SOV is_owned_by = WHT is_owned_by = GGG is_owned_by = UKR } } } ROM = { transfer_state = 766 add_state_core = 766 } }
- if = { limit = { 80 = { OR = { is_owned_by = SOV is_owned_by = WHT is_owned_by = GGG is_owned_by = UKR } } } ROM = { transfer_state = 80 add_state_core = 80 } }
- }
- option = { name = sp65.20.b ai_chance = { factor = 0 } }
+country_event = {
+ id = sp65.20
+ title = sp65.20.t
+ desc = sp65.20.d
+ is_triggered_only = yes
+ fire_only_once = yes
+ timeout_days = 7
+ trigger = { tag = ROM }
+ option = { name = sp65.20.a ai_chance = { factor = 100 } set_country_flag = SP70_rom_accept }
+ option = { name = sp65.20.b ai_chance = { factor = 0 } set_country_flag = SP70_rom_refuse }
 }
