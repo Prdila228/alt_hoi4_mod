@@ -298,7 +298,7 @@ focus = {
  cost = 7
  prerequisite = { focus = SP26_JAP_diet_4 } available = { has_stability > 0.20 } 
  ai_will_do = { factor = 36 }
- completion_reward = { add_ideas = SP26_JAP_diet_legacy add_stability = 0.04 country_event = { id = sp26_story.1060 days = 7 } remove_ideas = SP26_JAP_crisis  }
+ completion_reward = { add_ideas = SP26_JAP_diet_legacy add_stability = 0.04 country_event = { id = sp26_story.1060 days = 7 } remove_ideas = SP26_JAP_crisis   SP61_news_jap_diet = yes }
 }
 
 focus = {
@@ -348,7 +348,7 @@ focus = {
  cost = 7
  prerequisite = { focus = SP26_JAP_army_4 } available = { has_stability > 0.20 } 
  ai_will_do = { factor = 36 }
- completion_reward = { add_ideas = SP26_JAP_army_legacy army_experience = 40 country_event = { id = sp26_story.1062 days = 7 } remove_ideas = SP26_JAP_crisis  if = { limit = { has_country_flag = SP26_JAP_CHI_refused country_exists = CHI } create_wargoal = { type = annex_everything target = CHI } } }
+ completion_reward = { add_ideas = SP26_JAP_army_legacy army_experience = 40 country_event = { id = sp26_story.1062 days = 7 } remove_ideas = SP26_JAP_crisis  if = { limit = { has_country_flag = SP26_JAP_CHI_refused country_exists = CHI } create_wargoal = { type = annex_everything target = CHI } }  SP61_news_jap_army = yes }
 }
 
 focus = {
@@ -398,7 +398,7 @@ focus = {
  cost = 7
  prerequisite = { focus = SP26_JAP_workers_4 } available = { has_stability > 0.20 } 
  ai_will_do = { factor = 36 }
- completion_reward = { add_ideas = SP26_JAP_workers_legacy add_stability = 0.05 country_event = { id = sp26_story.1064 days = 7 } remove_ideas = SP26_JAP_crisis  }
+ completion_reward = { add_ideas = SP26_JAP_workers_legacy add_stability = 0.05 country_event = { id = sp26_story.1064 days = 7 } remove_ideas = SP26_JAP_crisis   SP61_news_jap_workers = yes }
 }
 
 focus = {

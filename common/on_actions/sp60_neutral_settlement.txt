@@ -1,1 +1,1 @@
-on_actions = { on_daily_WGR = { effect = { if = { limit = { has_completed_focus = SP29_WGR_neutral NOT = { country_exists = GER } owns_state = 64 has_war = no NOT = { has_country_flag = SP60_neutral_settlement_dispatched } } set_country_flag = SP60_neutral_settlement_dispatched country_event = { id = sp60.1 } } } } }
+# The regional settlement is now triggered exclusively by SP61_WGR_release_puppets.

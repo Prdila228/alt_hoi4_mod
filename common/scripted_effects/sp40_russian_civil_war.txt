@@ -6,6 +6,7 @@ SP40_start_russian_civil_war = {
  if = { limit = { has_civil_war = yes }
   set_country_flag = SP40_civil_war_started
   set_global_flag = SP40_second_russian_civil_war
+ SP61_news_russian_civil_war = yes
   set_politics = { ruling_party = communism elections_allowed = no }
    drop_cosmetic_tag = yes
    promote_character = SP26_SOV_revolution_leader

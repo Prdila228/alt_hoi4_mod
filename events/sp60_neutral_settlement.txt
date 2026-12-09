@@ -1,50 +1,80 @@
 add_namespace = sp60
-country_event = { id = sp60.1 title = sp60.1.t desc = sp60.1.d is_triggered_only = yes fire_only_once = yes option = { name = sp60.1.a ai_chance = { factor = 100 }
-if = { limit = { NOT = { country_exists = SIL } OR = { owns_state = 66 owns_state = 67 owns_state = 762 } }
-every_owned_state = { limit = { is_core_of = SIL NOT = { OR = { state = 66 state = 67 state = 762 } } } set_state_flag = SP60_mask_SIL remove_core_of = SIL }
-if = { limit = { owns_state = 66 } 66 = { add_core_of = SIL } remove_state_core = 66 }
-if = { limit = { owns_state = 67 } 67 = { add_core_of = SIL } remove_state_core = 67 }
-if = { limit = { owns_state = 762 } 762 = { add_core_of = SIL } remove_state_core = 762 }
-release_puppet = SIL
-every_state = { limit = { has_state_flag = SP60_mask_SIL } add_core_of = SIL clr_state_flag = SP60_mask_SIL }
-if = { limit = { country_exists = SIL SIL = { is_subject_of = WGR } } set_country_flag = SP60_released_SIL }
+country_event = { id = sp60.1 title = sp60.1.t desc = sp60.1.d is_triggered_only = yes
+ trigger = { tag = WGR has_completed_focus = SP29_WGR_neutral has_country_flag = SP61_neutral_release_authorized NOT = { country_exists = GER } NOT = { has_country_flag = SP61_neutral_release_done } }
+ option = { name = sp60.1.a ai_chance = { factor = 100 }
+ if = { limit = { NOT = { country_exists = SIL } OR = { AND = { owns_state = 66 controls_state = 66 } AND = { owns_state = 67 controls_state = 67 } AND = { owns_state = 762 controls_state = 762 } } }
+  if = { limit = { owns_state = 66 controls_state = 66 } 66 = { set_state_flag = SP61_release_allowed_SIL add_core_of = SIL } remove_state_core = 66 }
+  if = { limit = { owns_state = 67 controls_state = 67 } 67 = { set_state_flag = SP61_release_allowed_SIL add_core_of = SIL } remove_state_core = 67 }
+  if = { limit = { owns_state = 762 controls_state = 762 } 762 = { set_state_flag = SP61_release_allowed_SIL add_core_of = SIL } remove_state_core = 762 }
+  every_owned_state = { limit = { is_core_of = SIL NOT = { has_state_flag = SP61_release_allowed_SIL } } set_state_flag = SP61_mask_SIL remove_core_of = SIL }
+  release_puppet = SIL
+  every_state = { limit = { has_state_flag = SP61_mask_SIL } add_core_of = SIL clr_state_flag = SP61_mask_SIL }
+  66 = { clr_state_flag = SP61_release_allowed_SIL }
+  67 = { clr_state_flag = SP61_release_allowed_SIL }
+  762 = { clr_state_flag = SP61_release_allowed_SIL }
+  if = { limit = { country_exists = SIL SIL = { is_subject_of = WGR } } set_country_flag = SP60_released_SIL }
+ }
+ if = { limit = { NOT = { country_exists = KSH } OR = { AND = { owns_state = 63 controls_state = 63 } AND = { owns_state = 85 controls_state = 85 } AND = { owns_state = 807 controls_state = 807 } } }
+  if = { limit = { owns_state = 63 controls_state = 63 } 63 = { set_state_flag = SP61_release_allowed_KSH add_core_of = KSH } remove_state_core = 63 }
+  if = { limit = { owns_state = 85 controls_state = 85 } 85 = { set_state_flag = SP61_release_allowed_KSH add_core_of = KSH } remove_state_core = 85 }
+  if = { limit = { owns_state = 807 controls_state = 807 } 807 = { set_state_flag = SP61_release_allowed_KSH add_core_of = KSH } remove_state_core = 807 }
+  every_owned_state = { limit = { is_core_of = KSH NOT = { has_state_flag = SP61_release_allowed_KSH } } set_state_flag = SP61_mask_KSH remove_core_of = KSH }
+  release_puppet = KSH
+  every_state = { limit = { has_state_flag = SP61_mask_KSH } add_core_of = KSH clr_state_flag = SP61_mask_KSH }
+  63 = { clr_state_flag = SP61_release_allowed_KSH }
+  85 = { clr_state_flag = SP61_release_allowed_KSH }
+  807 = { clr_state_flag = SP61_release_allowed_KSH }
+  if = { limit = { country_exists = KSH KSH = { is_subject_of = WGR } } set_country_flag = SP60_released_KSH }
+ }
+ if = { limit = { NOT = { country_exists = MEK } OR = { AND = { owns_state = 61 controls_state = 61 } } }
+  if = { limit = { owns_state = 61 controls_state = 61 } 61 = { set_state_flag = SP61_release_allowed_MEK add_core_of = MEK } remove_state_core = 61 }
+  every_owned_state = { limit = { is_core_of = MEK NOT = { has_state_flag = SP61_release_allowed_MEK } } set_state_flag = SP61_mask_MEK remove_core_of = MEK }
+  release_puppet = MEK
+  every_state = { limit = { has_state_flag = SP61_mask_MEK } add_core_of = MEK clr_state_flag = SP61_mask_MEK }
+  61 = { clr_state_flag = SP61_release_allowed_MEK }
+  if = { limit = { country_exists = MEK MEK = { is_subject_of = WGR } } set_country_flag = SP60_released_MEK }
+ }
+ if = { limit = { NOT = { country_exists = SHL } OR = { AND = { owns_state = 58 controls_state = 58 } AND = { owns_state = 909 controls_state = 909 } } }
+  if = { limit = { owns_state = 58 controls_state = 58 } 58 = { set_state_flag = SP61_release_allowed_SHL add_core_of = SHL } remove_state_core = 58 }
+  if = { limit = { owns_state = 909 controls_state = 909 } 909 = { set_state_flag = SP61_release_allowed_SHL add_core_of = SHL } remove_state_core = 909 }
+  every_owned_state = { limit = { is_core_of = SHL NOT = { has_state_flag = SP61_release_allowed_SHL } } set_state_flag = SP61_mask_SHL remove_core_of = SHL }
+  release_puppet = SHL
+  every_state = { limit = { has_state_flag = SP61_mask_SHL } add_core_of = SHL clr_state_flag = SP61_mask_SHL }
+  58 = { clr_state_flag = SP61_release_allowed_SHL }
+  909 = { clr_state_flag = SP61_release_allowed_SHL }
+  if = { limit = { country_exists = SHL SHL = { is_subject_of = WGR } } set_country_flag = SP60_released_SHL }
+ }
+ if = { limit = { NOT = { country_exists = SAX } OR = { AND = { owns_state = 65 controls_state = 65 } } }
+  if = { limit = { owns_state = 65 controls_state = 65 } 65 = { set_state_flag = SP61_release_allowed_SAX add_core_of = SAX } remove_state_core = 65 }
+  every_owned_state = { limit = { is_core_of = SAX NOT = { has_state_flag = SP61_release_allowed_SAX } } set_state_flag = SP61_mask_SAX remove_core_of = SAX }
+  release_puppet = SAX
+  every_state = { limit = { has_state_flag = SP61_mask_SAX } add_core_of = SAX clr_state_flag = SP61_mask_SAX }
+  65 = { clr_state_flag = SP61_release_allowed_SAX }
+  if = { limit = { country_exists = SAX SAX = { is_subject_of = WGR } } set_country_flag = SP60_released_SAX }
+ }
+ if = { limit = { NOT = { country_exists = PRE } OR = { AND = { owns_state = 5 controls_state = 5 } AND = { owns_state = 62 controls_state = 62 } AND = { owns_state = 64 controls_state = 64 } AND = { owns_state = 68 controls_state = 68 } AND = { owns_state = 86 controls_state = 86 } AND = { owns_state = 188 controls_state = 188 } AND = { owns_state = 763 controls_state = 763 } } }
+  if = { limit = { owns_state = 5 controls_state = 5 } 5 = { set_state_flag = SP61_release_allowed_PRE add_core_of = PRE } remove_state_core = 5 }
+  if = { limit = { owns_state = 62 controls_state = 62 } 62 = { set_state_flag = SP61_release_allowed_PRE add_core_of = PRE } remove_state_core = 62 }
+  if = { limit = { owns_state = 64 controls_state = 64 } 64 = { set_state_flag = SP61_release_allowed_PRE add_core_of = PRE } remove_state_core = 64 }
+  if = { limit = { owns_state = 68 controls_state = 68 } 68 = { set_state_flag = SP61_release_allowed_PRE add_core_of = PRE } remove_state_core = 68 }
+  if = { limit = { owns_state = 86 controls_state = 86 } 86 = { set_state_flag = SP61_release_allowed_PRE add_core_of = PRE } remove_state_core = 86 }
+  if = { limit = { owns_state = 188 controls_state = 188 } 188 = { set_state_flag = SP61_release_allowed_PRE add_core_of = PRE } remove_state_core = 188 }
+  if = { limit = { owns_state = 763 controls_state = 763 } 763 = { set_state_flag = SP61_release_allowed_PRE add_core_of = PRE } remove_state_core = 763 }
+  every_owned_state = { limit = { is_core_of = PRE NOT = { has_state_flag = SP61_release_allowed_PRE } } set_state_flag = SP61_mask_PRE remove_core_of = PRE }
+  release_puppet = PRE
+  every_state = { limit = { has_state_flag = SP61_mask_PRE } add_core_of = PRE clr_state_flag = SP61_mask_PRE }
+  5 = { clr_state_flag = SP61_release_allowed_PRE }
+  62 = { clr_state_flag = SP61_release_allowed_PRE }
+  64 = { clr_state_flag = SP61_release_allowed_PRE }
+  68 = { clr_state_flag = SP61_release_allowed_PRE }
+  86 = { clr_state_flag = SP61_release_allowed_PRE }
+  188 = { clr_state_flag = SP61_release_allowed_PRE }
+  763 = { clr_state_flag = SP61_release_allowed_PRE }
+  if = { limit = { country_exists = PRE PRE = { is_subject_of = WGR } } set_country_flag = SP60_released_PRE }
+ }
+ set_country_flag = SP60_neutral_settlement
+ set_country_flag = SP61_neutral_release_done
+ clr_country_flag = SP61_neutral_release_authorized
+ SP61_news_cologne_settlement = yes
+ }
 }
-if = { limit = { NOT = { country_exists = KSH } OR = { owns_state = 63 owns_state = 85 owns_state = 807 } }
-every_owned_state = { limit = { is_core_of = KSH NOT = { OR = { state = 63 state = 85 state = 807 } } } set_state_flag = SP60_mask_KSH remove_core_of = KSH }
-if = { limit = { owns_state = 63 } 63 = { add_core_of = KSH } remove_state_core = 63 }
-if = { limit = { owns_state = 85 } 85 = { add_core_of = KSH } remove_state_core = 85 }
-if = { limit = { owns_state = 807 } 807 = { add_core_of = KSH } remove_state_core = 807 }
-release_puppet = KSH
-every_state = { limit = { has_state_flag = SP60_mask_KSH } add_core_of = KSH clr_state_flag = SP60_mask_KSH }
-if = { limit = { country_exists = KSH KSH = { is_subject_of = WGR } } set_country_flag = SP60_released_KSH }
-}
-if = { limit = { NOT = { country_exists = MEK } OR = { owns_state = 61 } }
-every_owned_state = { limit = { is_core_of = MEK NOT = { OR = { state = 61 } } } set_state_flag = SP60_mask_MEK remove_core_of = MEK }
-if = { limit = { owns_state = 61 } 61 = { add_core_of = MEK } remove_state_core = 61 }
-release_puppet = MEK
-every_state = { limit = { has_state_flag = SP60_mask_MEK } add_core_of = MEK clr_state_flag = SP60_mask_MEK }
-if = { limit = { country_exists = MEK MEK = { is_subject_of = WGR } } set_country_flag = SP60_released_MEK }
-}
-if = { limit = { NOT = { country_exists = SHL } OR = { owns_state = 58 owns_state = 909 } }
-every_owned_state = { limit = { is_core_of = SHL NOT = { OR = { state = 58 state = 909 } } } set_state_flag = SP60_mask_SHL remove_core_of = SHL }
-if = { limit = { owns_state = 58 } 58 = { add_core_of = SHL } remove_state_core = 58 }
-if = { limit = { owns_state = 909 } 909 = { add_core_of = SHL } remove_state_core = 909 }
-release_puppet = SHL
-every_state = { limit = { has_state_flag = SP60_mask_SHL } add_core_of = SHL clr_state_flag = SP60_mask_SHL }
-if = { limit = { country_exists = SHL SHL = { is_subject_of = WGR } } set_country_flag = SP60_released_SHL }
-}
-if = { limit = { NOT = { country_exists = PRE } OR = { owns_state = 5 owns_state = 62 owns_state = 64 owns_state = 65 owns_state = 68 owns_state = 86 owns_state = 188 owns_state = 763 } }
-every_owned_state = { limit = { is_core_of = PRE NOT = { OR = { state = 5 state = 62 state = 64 state = 65 state = 68 state = 86 state = 188 state = 763 } } } set_state_flag = SP60_mask_PRE remove_core_of = PRE }
-if = { limit = { owns_state = 5 } 5 = { add_core_of = PRE } remove_state_core = 5 }
-if = { limit = { owns_state = 62 } 62 = { add_core_of = PRE } remove_state_core = 62 }
-if = { limit = { owns_state = 64 } 64 = { add_core_of = PRE } remove_state_core = 64 }
-if = { limit = { owns_state = 65 } 65 = { add_core_of = PRE } remove_state_core = 65 }
-if = { limit = { owns_state = 68 } 68 = { add_core_of = PRE } remove_state_core = 68 }
-if = { limit = { owns_state = 86 } 86 = { add_core_of = PRE } remove_state_core = 86 }
-if = { limit = { owns_state = 188 } 188 = { add_core_of = PRE } remove_state_core = 188 }
-if = { limit = { owns_state = 763 } 763 = { add_core_of = PRE } remove_state_core = 763 }
-release_puppet = PRE
-every_state = { limit = { has_state_flag = SP60_mask_PRE } add_core_of = PRE clr_state_flag = SP60_mask_PRE }
-if = { limit = { country_exists = PRE PRE = { is_subject_of = WGR } } set_country_flag = SP60_released_PRE }
-}
-set_country_flag = SP60_neutral_settlement } }

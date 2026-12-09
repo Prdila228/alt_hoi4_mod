@@ -1,6 +1,7 @@
 SP29_collapse_rhine = {
  if = { limit = { NOT = { has_global_flag = SP29_rhine_collapsed } NOT = { has_global_flag = SP29_rhine_saved } }
 set_global_flag = SP29_rhine_collapsed
+ SP61_news_rhine_collapsed = yes
  GER = { country_event = { id = sp29.27 } }
 if = { limit = { 52 = { is_owned_by = WGR } } BAY = { transfer_state = 52 add_state_core = 52 } }
 if = { limit = { 53 = { is_owned_by = WGR } } BAY = { transfer_state = 53 add_state_core = 53 } }

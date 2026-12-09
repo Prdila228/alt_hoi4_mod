@@ -2,7 +2,7 @@ ideas = {
     country = {
 
         ROM_agrarian_economy = {
-            picture = SP36_idea_7bb51abf95869f
+            picture = SP36_idea_39d39d17f677c8
             allowed = { always = no }
 
             modifier = {
@@ -12,7 +12,7 @@ ideas = {
         }
 
         ROM_agrarian_economy_2 = {
-            picture = SP36_idea_777bf35b66d9f7
+            picture = SP36_idea_39d39d17f677c8
 
             modifier = {
                 consumer_goods_factor = 0.10
@@ -20,7 +20,7 @@ ideas = {
         }
 
         ROM_agrarian_economy_3 = {
-            picture = SP36_idea_7bb51abf95869f
+            picture = SP36_idea_39d39d17f677c8
 
             modifier = {
                 consumer_goods_factor = 0.20
@@ -29,7 +29,7 @@ ideas = {
         }
 
         ROM_agrarian_economy_4 = {
-            picture = SP36_idea_1c8c37ec21f0eb
+            picture = SP36_idea_39d39d17f677c8
 
             modifier = {
                 consumer_goods_factor = 0.25
@@ -38,7 +38,7 @@ ideas = {
         }
 
         ROM_building_effect = {
-            picture = SP36_idea_1c58e452d5765f
+            picture = SP36_idea_39d39d17f677c8
 
             modifier = {
                 consumer_goods_factor = -0.15
@@ -47,7 +47,7 @@ ideas = {
         }
 
         ROM_agrarian_economy_6 = {
-            picture = SP36_idea_7bb51abf95869f
+            picture = SP36_idea_39d39d17f677c8
 
             modifier = {
                 consumer_goods_factor = 0.5
@@ -56,7 +56,7 @@ ideas = {
         }
 
         ROM_agrarian_economy_7 = {
-            picture = SP36_idea_729d0033dae28b
+            picture = SP36_idea_39d39d17f677c8
 
             modifier = {
                 consumer_goods_factor = -0.15
@@ -65,7 +65,7 @@ ideas = {
         }
 
         ROM_agrarian_economy_8 = {
-            picture = SP36_idea_a8e98dcff862cf
+            picture = SP36_idea_39d39d17f677c8
 
             modifier = {
                 consumer_goods_factor = -0.20
@@ -74,7 +74,7 @@ ideas = {
         }
 
         ROM_agrarian_economy_9 = {
-            picture = SP36_idea_c27efa1f4c2c2a
+            picture = SP36_idea_81d274720c46b2
 
             modifier = {
                 consumer_goods_factor = -0.20
@@ -187,9 +187,85 @@ ideas = {
                 research_speed_factor = -0.02
             }
         }
-        ROM_nd_peasant_opposition = { picture = SP36_idea_7bb51abf95869f allowed = { always = no } modifier = { stability_factor = -0.05 } }
-        ROM_nd_iron_guard_pressure = { picture = SP36_idea_7bb51abf95869f allowed = { always = no } modifier = { political_power_gain = -0.05 } }
-        ROM_nd_fragmented_parliament = { picture = SP36_idea_7bb51abf95869f allowed = { always = no } modifier = { political_power_gain = -0.10 } }
-        ROM_nd_old_bureaucracy = { picture = SP36_idea_7bb51abf95869f allowed = { always = no } modifier = { production_speed_buildings_factor = -0.05 } }
+		ROM_infantry_doctrine_spirit = {
+			picture = generic_army_bonus
+			allowed = { original_tag = ROM }
+			removal_cost = -1
+
+			modifier = {
+				army_org_factor = 0.03
+			}
+		}		
+        ROM_reserve_spirit = {
+            picture = generic_army_bonus
+            allowed = { original_tag = ROM }
+            removal_cost = -1
+
+            modifier = {
+                conscription = 0.10
+            }
+        }
+
+        ROM_mechanization_spirit = {
+            picture = generic_motorized
+            allowed = { original_tag = ROM }
+            removal_cost = -1
+
+            modifier = {
+                army_org_factor = 0.05
+                army_speed_factor = 0.05
+            }
+        }
+
+        ROM_carpathian_defense_spirit = {
+            picture = generic_fortify_city
+            allowed = { original_tag = ROM }
+            removal_cost = -1
+
+            modifier = {
+                army_core_defence_factor = 0.10
+            }
+        }
+
+        ROM_territorial_offensive_spirit = {
+            picture = generic_army_bonus
+            allowed = { original_tag = ROM }
+            removal_cost = -1
+
+            modifier = {
+                army_core_attack_factor = 0.10
+            }
+        }
+
+        ROM_great_maneuvers_spirit = {
+            picture = generic_army_bonus
+            allowed = { original_tag = ROM }
+            removal_cost = -1
+
+            modifier = {
+                army_org_factor = 0.10
+                planning_speed = 0.05
+            }
+        }
+        ROM_roman_spirit_idea = {
+            picture = SP36_idea_4ccd6002b36a79
+            allowed = { original_tag = ROM }
+            removal_cost = -1
+
+            modifier = {
+                army_org_factor = 0.20
+                planning_speed = 0.05
+            }
+        }
+        ROM_nd_peasant_opposition = { picture = SP36_idea_e35595fe547250 allowed = { always = no } modifier = { stability_factor = -0.05 } }
+        ROM_nd_iron_guard_pressure = { picture = SP36_idea_c73c0b5a1399f4 allowed = { always = no } modifier = { political_power_gain = -0.05 } }
+        ROM_nd_fragmented_parliament = { picture = SP36_idea_5daf4923d4aa45 allowed = { always = no } modifier = { political_power_gain = -0.10 } }
+        ROM_nd_old_bureaucracy = { picture = SP36_idea_6b97e402502486 allowed = { always = no } modifier = { production_speed_buildings_factor = -0.05 } }
+        ROM_naval_doctrine_spirit = {
+            picture = generic_navy_bonus
+            allowed = { original_tag = ROM }
+            removal_cost = -1
+            modifier = { naval_org_factor = 0.05 }
+        }
     }
 }

@@ -266,7 +266,7 @@ focus_tree = {
     }
 
     focus = {
-        id = GM_danubian_federation icon = GFX_goal_generic_improve_relations x = 26 y = 3 cost = 5   ai_will_do = { factor = 30 } prerequisite = { focus = GM_greater_austria } completion_reward = { set_cosmetic_tag = GM_DANUBIA if = { limit = { is_in_faction = no } create_faction = GM_DANUBIAN_PACT } }
+        id = GM_danubian_federation icon = GFX_goal_generic_improve_relations x = 26 y = 3 cost = 5   ai_will_do = { factor = 30 } prerequisite = { focus = GM_greater_austria } completion_reward = { set_cosmetic_tag = GM_DANUBIA if = { limit = { is_in_faction = no } create_faction = GM_DANUBIAN_PACT }  SP61_news_danubia = yes }
     }
 
     focus = {
@@ -522,7 +522,7 @@ focus_tree = {
  cost = 7
  prerequisite = { focus = SP26_AUS_councils_4 }  
  ai_will_do = { factor = 36 }
- completion_reward = { add_ideas = SP26_AUS_councils_legacy add_stability = 0.05 country_event = { id = sp26_story.1114 days = 7 } remove_ideas = GM_imperial_compromise remove_ideas = GM_separate_peace  }
+ completion_reward = { add_ideas = SP26_AUS_councils_legacy add_stability = 0.05 country_event = { id = sp26_story.1114 days = 7 } remove_ideas = GM_imperial_compromise remove_ideas = GM_separate_peace   SP61_news_austrian_councils = yes }
     }
 
  focus = { id = SP37_AUS_procurement icon = GFX_goal_generic_production x = 3 y = 5 cost = 5 prerequisite = { focus = SP26_AUS_economic_mobilization }  ai_will_do = { factor = 12 } completion_reward = { remove_ideas = SP37_industry_0 add_ideas = SP37_industry_1 add_political_power = 30 } }

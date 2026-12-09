@@ -1,5 +1,119 @@
 add_namespace = rom_iron_guard
 add_namespace = rom_dem
+add_namespace = ROM_balkan
+add_namespace = ROM_russia
+add_namespace = ROM_bessarabia
+add_namespace = ROM_poland
+add_namespace = ROM_italy
+
+country_event = {
+ id = ROM_italy.1 title = ROM_italy.1.t desc = ROM_italy.1.d picture = GFX_report_event_generic_diplomatic
+ is_triggered_only = yes
+ option = { name = ROM_italy.1.a
+  trigger = { country_exists = ROM OR = { AND = { owns_state = 103 controls_state = 103 } AND = { owns_state = 163 controls_state = 163 } AND = { owns_state = 853 controls_state = 853 } AND = { owns_state = 852 controls_state = 852 } } }
+  ai_chance = { factor = 50 modifier = { factor = 2 strength_ratio = { tag = ROM ratio < 0.8 } } modifier = { factor = 0.25 strength_ratio = { tag = ROM ratio > 1.5 } } }
+  if = { limit = { owns_state = 103 controls_state = 103 } ROM = { transfer_state = 103 } }
+  if = { limit = { owns_state = 163 controls_state = 163 } ROM = { transfer_state = 163 } }
+  if = { limit = { owns_state = 853 controls_state = 853 } ROM = { transfer_state = 853 } }
+  if = { limit = { owns_state = 852 controls_state = 852 } ROM = { transfer_state = 852 } }
+  ROM = { country_event = { id = ROM_italy.2 } }
+ }
+ option = { name = ROM_italy.1.b
+  ai_chance = { factor = 50 modifier = { factor = 2 strength_ratio = { tag = ROM ratio > 1.5 } } }
+  if = { limit = { country_exists = ROM NOT = { is_in_faction_with = ROM } NOT = { has_war_with = ROM } } ROM = { create_wargoal = { type = annex_everything target = ITA } country_event = { id = ROM_italy.3 } } }
+ }
+}
+country_event = {
+    id = ROM_poland.1
+    title = ROM_poland.1.t
+    desc = ROM_poland.1.d
+    picture = GFX_report_event_generic_diplomatic_treaty
+    is_triggered_only = yes
+
+    option = {
+        name = ROM_poland.1.a
+
+        # Польша гарантирует Румынию
+        give_guarantee = ROM
+
+        # Румыния гарантирует Польшу
+        ROM = {
+            give_guarantee = POL
+        }
+
+        ROM = {
+            country_event = { id = ROM_poland.2 }
+        }
+    }
+
+    option = {
+        name = ROM_poland.1.b
+
+        ROM = {
+            country_event = { id = ROM_poland.3 }
+        }
+    }
+}
+country_event = {
+ id = ROM_balkan.1 title = ROM_balkan.1.t desc = ROM_balkan.1.d picture = GFX_report_event_generic_diplomatic_treaty
+ is_triggered_only = yes
+ option = { name = ROM_balkan.accept ai_chance = { factor = 80 }
+  trigger = { is_subject = no is_in_faction = no ROM = { is_faction_leader = yes } NOT = { has_war_with = ROM } }
+  ROM = { add_to_faction = ROOT }
+  set_country_flag = ROM_joined_balkan_entente
+ }
+ option = { name = ROM_balkan.decline ai_chance = { factor = 20 } set_country_flag = ROM_declined_balkan_entente }
+}
+
+country_event = {
+    id = ROM_balkan.10
+    title = ROM_balkan.10.t
+    desc = ROM_balkan.10.d
+    picture = GFX_report_event_generic_diplomatic_treaty
+    is_triggered_only = yes
+
+    option = {
+        name = ROM_balkan.federation_yes
+ trigger = { is_in_faction_with = ROM is_subject = no has_war = no ROM = { has_government = democratic is_faction_leader = yes has_war = no } }
+        ai_chance = { factor = 100 }
+
+        set_country_flag = ROM_accept_federation
+
+        ROM = {
+            country_event = { id = ROM_balkan.11 }
+        }
+    }
+
+    option = {
+        name = ROM_balkan.federation_no
+        ai_chance = { factor = 0 }
+
+        set_country_flag = ROM_reject_federation
+    }
+}
+
+
+# Проверка согласия всех участников и создание федерации
+country_event = {
+ id = ROM_balkan.11 title = ROM_balkan.11.t desc = ROM_balkan.11.d picture = GFX_report_event_generic_diplomatic_treaty
+ is_triggered_only = yes
+ trigger = { tag = ROM has_government = democratic is_faction_leader = yes has_war = no NOT = { has_country_flag = ROM_created_balkan_federation } YUG = { exists = yes has_country_flag = ROM_accept_federation is_in_faction_with = ROM is_subject = no has_war = no } GRE = { exists = yes has_country_flag = ROM_accept_federation is_in_faction_with = ROM is_subject = no has_war = no } BUL = { exists = yes has_country_flag = ROM_accept_federation is_in_faction_with = ROM is_subject = no has_war = no } }
+ immediate = {
+  if = { limit = { tag = ROM has_government = democratic is_faction_leader = yes has_war = no NOT = { has_country_flag = ROM_created_balkan_federation } YUG = { exists = yes has_country_flag = ROM_accept_federation is_in_faction_with = ROM is_subject = no has_war = no } GRE = { exists = yes has_country_flag = ROM_accept_federation is_in_faction_with = ROM is_subject = no has_war = no } BUL = { exists = yes has_country_flag = ROM_accept_federation is_in_faction_with = ROM is_subject = no has_war = no } }
+   set_country_flag = ROM_created_balkan_federation
+   every_state = { limit = { is_owned_by = YUG is_core_of = YUG } add_core_of = ROM }
+   annex_country = { target = YUG transfer_troops = yes }
+   every_state = { limit = { is_owned_by = GRE is_core_of = GRE } add_core_of = ROM }
+   annex_country = { target = GRE transfer_troops = yes }
+   every_state = { limit = { is_owned_by = BUL is_core_of = BUL } add_core_of = ROM }
+   annex_country = { target = BUL transfer_troops = yes }
+   set_cosmetic_tag = ROM_BALKAN_FEDERATION
+   SP61_news_balkan_federation = yes
+  }
+ }
+ option = { name = ROM_balkan.done }
+}
+
 
 country_event = {
     id = rom_iron_guard.1
@@ -204,3 +318,67 @@ country_event = {
         add_war_support = 0.05
     }
 }
+
+country_event = {
+    id = ROM_russia.1
+    title = ROM_russia.1.t
+    desc = ROM_russia.1.d
+    picture = GFX_report_event_generic_diplomatic_treaty
+    is_triggered_only = yes
+
+    option = {
+        name = ROM_russia.1.a
+			SOV = {
+				add_opinion_modifier = {
+					modifier = ROM_russian_diplomatic_crisis
+					target = ROM
+				}
+			}
+	}
+}
+
+
+country_event = {
+ id = ROM_bessarabia.1 title = ROM_bessarabia.1.t desc = ROM_bessarabia.1.d picture = GFX_report_event_generic_diplomatic_treaty
+ is_triggered_only = yes
+ option = { name = ROM_bessarabia.1.a ai_chance = { factor = 80 } set_country_flag = SP61_ROM_moldova_operations }
+ option = { name = ROM_bessarabia.1.b ai_chance = { factor = 20 } }
+}
+
+# Победа Румынии
+
+country_event = { id = ROM_bessarabia.2 title = ROM_bessarabia.2.t desc = ROM_bessarabia.2.d is_triggered_only = yes option = { name = ROM_bessarabia.2.a add_political_power = 50 } }
+
+
+# Поражение Румынии
+country_event = {
+    id = ROM_bessarabia.3
+    title = ROM_bessarabia.3.t
+    desc = ROM_bessarabia.3.d
+    is_triggered_only = yes
+
+    option = {
+        name = ROM_bessarabia.3.a
+        add_political_power = -25
+    }
+}
+
+# Ничья
+country_event = {
+    id = ROM_bessarabia.4
+    title = ROM_bessarabia.4.t
+    desc = ROM_bessarabia.4.d
+    is_triggered_only = yes
+
+    option = {
+        name = ROM_bessarabia.4.a
+    }
+}
+
+country_event = { id = ROM_poland.2 title = ROM_poland.2.t desc = ROM_poland.2.d is_triggered_only = yes option = { name = SP61_news_ack } }
+
+country_event = { id = ROM_poland.3 title = ROM_poland.3.t desc = ROM_poland.3.d is_triggered_only = yes option = { name = SP61_news_ack } }
+
+country_event = { id = ROM_italy.2 title = ROM_italy.2.t desc = ROM_italy.2.d is_triggered_only = yes option = { name = SP61_news_ack } }
+
+country_event = { id = ROM_italy.3 title = ROM_italy.3.t desc = ROM_italy.3.d is_triggered_only = yes option = { name = SP61_news_ack } }

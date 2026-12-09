@@ -1,0 +1,5 @@
+opinion_modifiers = {
+    ROM_russian_diplomatic_crisis = {
+        value = -50
+    }
+}

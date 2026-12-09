@@ -1,0 +1,5 @@
+on_actions = {
+ on_daily_GER = { effect = {
+  if = { limit = { country_exists = AUS has_completed_focus = SP29_GER_union has_war_with = AUS } SP61_news_continental_war = yes }
+ } }
+}

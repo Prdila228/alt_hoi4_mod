@@ -30,6 +30,7 @@ country_event = { id = sp40.10 hidden = yes is_triggered_only = yes
    UKR = {
     if = { limit = { owns_state = 202 } set_capital = { state = 202 remember_old_capital = no } } else_if = { limit = { owns_state = 80 } set_capital = { state = 80 remember_old_capital = no } } else_if = { limit = { owns_state = 89 } set_capital = { state = 89 remember_old_capital = no } } else_if = { limit = { owns_state = 91 } set_capital = { state = 91 remember_old_capital = no } } else_if = { limit = { owns_state = 93 } set_capital = { state = 93 remember_old_capital = no } } else_if = { limit = { owns_state = 192 } set_capital = { state = 192 remember_old_capital = no } } else_if = { limit = { owns_state = 193 } set_capital = { state = 193 remember_old_capital = no } } else_if = { limit = { owns_state = 196 } set_capital = { state = 196 remember_old_capital = no } } else_if = { limit = { owns_state = 197 } set_capital = { state = 197 remember_old_capital = no } } else_if = { limit = { owns_state = 198 } set_capital = { state = 198 remember_old_capital = no } } else_if = { limit = { owns_state = 199 } set_capital = { state = 199 remember_old_capital = no } } else_if = { limit = { owns_state = 200 } set_capital = { state = 200 remember_old_capital = no } } else_if = { limit = { owns_state = 201 } set_capital = { state = 201 remember_old_capital = no } } else_if = { limit = { owns_state = 203 } set_capital = { state = 203 remember_old_capital = no } } else_if = { limit = { owns_state = 221 } set_capital = { state = 221 remember_old_capital = no } } else_if = { limit = { owns_state = 225 } set_capital = { state = 225 remember_old_capital = no } } else_if = { limit = { owns_state = 226 } set_capital = { state = 226 remember_old_capital = no } } else_if = { limit = { owns_state = 227 } set_capital = { state = 227 remember_old_capital = no } } else_if = { limit = { owns_state = 228 } set_capital = { state = 228 remember_old_capital = no } } else_if = { limit = { owns_state = 259 } set_capital = { state = 259 remember_old_capital = no } } else_if = { limit = { owns_state = 766 } set_capital = { state = 766 remember_old_capital = no } } else_if = { limit = { owns_state = 834 } set_capital = { state = 834 remember_old_capital = no } }
     set_country_flag = SP40_independence_war
+ SP61_news_independence_ukr = yes
     set_politics = { ruling_party = democratic elections_allowed = yes }
     set_popularities = { democratic = 70 communism = 10 neutrality = 15 fascism = 5 }
     set_stability = 0.50 set_war_support = 0.65
@@ -60,6 +61,7 @@ country_event = { id = sp40.11 hidden = yes is_triggered_only = yes
    BLR = {
     if = { limit = { owns_state = 206 } set_capital = { state = 206 remember_old_capital = no } } else_if = { limit = { owns_state = 94 } set_capital = { state = 94 remember_old_capital = no } } else_if = { limit = { owns_state = 95 } set_capital = { state = 95 remember_old_capital = no } } else_if = { limit = { owns_state = 96 } set_capital = { state = 96 remember_old_capital = no } } else_if = { limit = { owns_state = 194 } set_capital = { state = 194 remember_old_capital = no } } else_if = { limit = { owns_state = 204 } set_capital = { state = 204 remember_old_capital = no } } else_if = { limit = { owns_state = 207 } set_capital = { state = 207 remember_old_capital = no } } else_if = { limit = { owns_state = 241 } set_capital = { state = 241 remember_old_capital = no } }
     set_country_flag = SP40_independence_war
+ SP61_news_independence_blr = yes
     set_politics = { ruling_party = democratic elections_allowed = yes }
     set_popularities = { democratic = 70 communism = 10 neutrality = 15 fascism = 5 }
     set_stability = 0.50 set_war_support = 0.65
@@ -94,6 +96,7 @@ country_event = { id = sp40.12 hidden = yes is_triggered_only = yes
    KAZ = {
     if = { limit = { owns_state = 586 } set_capital = { state = 586 remember_old_capital = no } } else_if = { limit = { owns_state = 402 } set_capital = { state = 402 remember_old_capital = no } } else_if = { limit = { owns_state = 404 } set_capital = { state = 404 remember_old_capital = no } } else_if = { limit = { owns_state = 406 } set_capital = { state = 406 remember_old_capital = no } } else_if = { limit = { owns_state = 407 } set_capital = { state = 407 remember_old_capital = no } } else_if = { limit = { owns_state = 583 } set_capital = { state = 583 remember_old_capital = no } } else_if = { limit = { owns_state = 587 } set_capital = { state = 587 remember_old_capital = no } } else_if = { limit = { owns_state = 588 } set_capital = { state = 588 remember_old_capital = no } } else_if = { limit = { owns_state = 589 } set_capital = { state = 589 remember_old_capital = no } } else_if = { limit = { owns_state = 590 } set_capital = { state = 590 remember_old_capital = no } } else_if = { limit = { owns_state = 881 } set_capital = { state = 881 remember_old_capital = no } } else_if = { limit = { owns_state = 882 } set_capital = { state = 882 remember_old_capital = no } }
     set_country_flag = SP40_independence_war
+ SP61_news_independence_kaz = yes
     set_politics = { ruling_party = neutrality elections_allowed = no }
     set_popularities = { democratic = 15 communism = 10 neutrality = 70 fascism = 5 }
     set_stability = 0.50 set_war_support = 0.65
@@ -121,6 +124,7 @@ country_event = { id = sp40.13 hidden = yes is_triggered_only = yes
    UZB = {
     if = { limit = { owns_state = 405 } set_capital = { state = 405 remember_old_capital = no } } else_if = { limit = { owns_state = 585 } set_capital = { state = 585 remember_old_capital = no } } else_if = { limit = { owns_state = 823 } set_capital = { state = 823 remember_old_capital = no } } else_if = { limit = { owns_state = 830 } set_capital = { state = 830 remember_old_capital = no } } else_if = { limit = { owns_state = 831 } set_capital = { state = 831 remember_old_capital = no } }
     set_country_flag = SP40_independence_war
+ SP61_news_independence_uzb = yes
     set_politics = { ruling_party = neutrality elections_allowed = no }
     set_popularities = { democratic = 15 communism = 10 neutrality = 70 fascism = 5 }
     set_stability = 0.50 set_war_support = 0.65
@@ -145,6 +149,7 @@ country_event = { id = sp40.14 hidden = yes is_triggered_only = yes
    TMS = {
     if = { limit = { owns_state = 584 } set_capital = { state = 584 remember_old_capital = no } } else_if = { limit = { owns_state = 832 } set_capital = { state = 832 remember_old_capital = no } }
     set_country_flag = SP40_independence_war
+ SP61_news_independence_tms = yes
     set_politics = { ruling_party = neutrality elections_allowed = no }
     set_popularities = { democratic = 15 communism = 10 neutrality = 70 fascism = 5 }
     set_stability = 0.50 set_war_support = 0.65
@@ -168,6 +173,7 @@ country_event = { id = sp40.15 hidden = yes is_triggered_only = yes
    TAJ = {
     if = { limit = { owns_state = 742 } set_capital = { state = 742 remember_old_capital = no } }
     set_country_flag = SP40_independence_war
+ SP61_news_independence_taj = yes
     set_politics = { ruling_party = neutrality elections_allowed = no }
     set_popularities = { democratic = 15 communism = 10 neutrality = 70 fascism = 5 }
     set_stability = 0.50 set_war_support = 0.65
@@ -191,6 +197,7 @@ country_event = { id = sp40.16 hidden = yes is_triggered_only = yes
    KYR = {
     if = { limit = { owns_state = 732 } set_capital = { state = 732 remember_old_capital = no } }
     set_country_flag = SP40_independence_war
+ SP61_news_independence_kyr = yes
     set_politics = { ruling_party = neutrality elections_allowed = no }
     set_popularities = { democratic = 15 communism = 10 neutrality = 70 fascism = 5 }
     set_stability = 0.50 set_war_support = 0.65

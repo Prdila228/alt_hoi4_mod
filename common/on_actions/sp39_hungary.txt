@@ -4,6 +4,7 @@ on_actions = {
    if = { limit = { 43 = { is_owned_by = AUS is_controlled_by = AUS } } HUN = { transfer_state = 43 add_state_core = 43 } } if = { limit = { 154 = { is_owned_by = AUS is_controlled_by = AUS } } HUN = { transfer_state = 154 add_state_core = 154 } } if = { limit = { 155 = { is_owned_by = AUS is_controlled_by = AUS } } HUN = { transfer_state = 155 add_state_core = 155 } } if = { limit = { 973 = { is_owned_by = AUS is_controlled_by = AUS } } HUN = { transfer_state = 973 add_state_core = 973 } } if = { limit = { 974 = { is_owned_by = AUS is_controlled_by = AUS } } HUN = { transfer_state = 974 add_state_core = 974 } }
    if = { limit = { country_exists = HUN }
     set_global_flag = SP39_hungarian_secession
+ SP61_news_hungary = yes
     set_cosmetic_tag = SP50_AUSTRIA
     if = { limit = { 76 = { is_owned_by = AUS is_controlled_by = AUS } } HUN = { transfer_state = 76 add_state_core = 76 } }
     if = { limit = { 82 = { is_owned_by = AUS is_controlled_by = AUS } } HUN = { transfer_state = 82 add_state_core = 82 } }

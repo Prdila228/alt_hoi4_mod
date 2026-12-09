@@ -298,7 +298,7 @@ focus = {
  cost = 7
  prerequisite = { focus = SP26_POL_federal_4 } available = { has_stability > 0.20 } 
  ai_will_do = { factor = 36 }
- completion_reward = { add_ideas = SP26_POL_federal_legacy add_stability = 0.04 country_event = { id = sp26_story.1095 days = 7 } remove_ideas = SP26_POL_crisis  }
+ completion_reward = { add_ideas = SP26_POL_federal_legacy add_stability = 0.04 country_event = { id = sp26_story.1095 days = 7 } remove_ideas = SP26_POL_crisis   SP61_news_pol_federal = yes }
 }
 
 focus = {
@@ -348,7 +348,7 @@ focus = {
  cost = 7
  prerequisite = { focus = SP26_POL_marshal_4 } available = { has_stability > 0.20 } 
  ai_will_do = { factor = 36 }
- completion_reward = { add_ideas = SP26_POL_marshal_legacy add_war_support = 0.04 country_event = { id = sp26_story.1097 days = 7 } remove_ideas = SP26_POL_crisis  }
+ completion_reward = { add_ideas = SP26_POL_marshal_legacy add_war_support = 0.04 country_event = { id = sp26_story.1097 days = 7 } remove_ideas = SP26_POL_crisis   SP61_news_pol_marshal = yes }
 }
 
 focus = {
@@ -398,7 +398,7 @@ focus = {
  cost = 7
  prerequisite = { focus = SP26_POL_social_4 } available = { has_stability > 0.20 } 
  ai_will_do = { factor = 36 }
- completion_reward = { add_ideas = SP26_POL_social_legacy add_stability = 0.05 country_event = { id = sp26_story.1099 days = 7 } remove_ideas = SP26_POL_crisis  }
+ completion_reward = { add_ideas = SP26_POL_social_legacy add_stability = 0.05 country_event = { id = sp26_story.1099 days = 7 } remove_ideas = SP26_POL_crisis   SP61_news_pol_social = yes }
 }
 
 focus = {

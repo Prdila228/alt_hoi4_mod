@@ -45,7 +45,7 @@ focus_tree = {
  prerequisite = { focus = SP29_WGR_representation }
  available = { has_stability > 0.60 has_political_power > 49  NOT = { has_global_flag = SP29_rhine_collapsed } NOT = { has_global_flag = SP29_rhine_saved } }
  cancel_if_invalid = yes
- completion_reward = { add_political_power = -50 set_global_flag = SP29_rhine_saved remove_ideas = SP29_fragile_rhine remove_ideas = GM_western_guarantees add_ideas = SP29_federal_rhine add_stability = 0.08 country_event = { id = sp29.23 } }
+ completion_reward = { add_political_power = -50 set_global_flag = SP29_rhine_saved remove_ideas = SP29_fragile_rhine remove_ideas = GM_western_guarantees add_ideas = SP29_federal_rhine add_stability = 0.08 country_event = { id = sp29.23 }  SP61_news_rhine_saved = yes }
  }
  focus = {
  id = SP29_WGR_independence icon = GFX_SP55_goal_b6654eea4215c8
@@ -137,7 +137,7 @@ focus_tree = {
  prerequisite = { focus = SP29_WGR_offer focus = SP29_WGR_confront }
  available = { has_completed_focus = SP29_WGR_pangerman NOT = { has_completed_focus = SP29_WGR_neutral } has_global_flag = SP29_rhine_saved owns_state = 64 NOT = { country_exists = GER } }
  cancel_if_invalid = yes
- completion_reward = { set_cosmetic_tag = SP29_RHINE_UNION add_stability = 0.08 if = { limit = { owns_state = 5 } add_state_core = 5 } if = { limit = { owns_state = 58 } add_state_core = 58 } if = { limit = { owns_state = 61 } add_state_core = 61 } if = { limit = { owns_state = 62 } add_state_core = 62 } if = { limit = { owns_state = 63 } add_state_core = 63 } if = { limit = { owns_state = 64 } add_state_core = 64 } if = { limit = { owns_state = 65 } add_state_core = 65 } if = { limit = { owns_state = 66 } add_state_core = 66 } if = { limit = { owns_state = 67 } add_state_core = 67 } if = { limit = { owns_state = 68 } add_state_core = 68 } if = { limit = { owns_state = 85 } add_state_core = 85 } if = { limit = { owns_state = 86 } add_state_core = 86 } if = { limit = { owns_state = 188 } add_state_core = 188 } if = { limit = { owns_state = 762 } add_state_core = 762 } if = { limit = { owns_state = 763 } add_state_core = 763 } if = { limit = { owns_state = 807 } add_state_core = 807 } if = { limit = { owns_state = 909 } add_state_core = 909 } }
+ completion_reward = { set_cosmetic_tag = SP29_RHINE_UNION add_stability = 0.08 if = { limit = { owns_state = 5 } add_state_core = 5 } if = { limit = { owns_state = 58 } add_state_core = 58 } if = { limit = { owns_state = 61 } add_state_core = 61 } if = { limit = { owns_state = 62 } add_state_core = 62 } if = { limit = { owns_state = 63 } add_state_core = 63 } if = { limit = { owns_state = 64 } add_state_core = 64 } if = { limit = { owns_state = 65 } add_state_core = 65 } if = { limit = { owns_state = 66 } add_state_core = 66 } if = { limit = { owns_state = 67 } add_state_core = 67 } if = { limit = { owns_state = 68 } add_state_core = 68 } if = { limit = { owns_state = 85 } add_state_core = 85 } if = { limit = { owns_state = 86 } add_state_core = 86 } if = { limit = { owns_state = 188 } add_state_core = 188 } if = { limit = { owns_state = 762 } add_state_core = 762 } if = { limit = { owns_state = 763 } add_state_core = 763 } if = { limit = { owns_state = 807 } add_state_core = 807 } if = { limit = { owns_state = 909 } add_state_core = 909 }  SP61_news_rhine_union = yes }
  }
  focus = {
  id = SP29_WGR_budget icon = GFX_SP55_goal_0135f228aaa1b6
@@ -576,7 +576,7 @@ focus_tree = {
   
   available = { NOT = { has_completed_focus = SP29_WGR_neutral } NOT = { country_exists = GER } has_completed_focus = SP29_WGR_federation is_faction_leader = yes }
   ai_will_do = { factor = 60 }
-  completion_reward = { add_stability = 0.08 add_political_power = 100 }
+  completion_reward = { add_stability = 0.08 add_political_power = 100  SP61_news_european_project = yes }
  }
 
  focus = {
@@ -747,7 +747,7 @@ focus_tree = {
  cancel_if_invalid = yes
  ai_will_do = { factor = 60 }
  
- completion_reward = { add_war_support = 0.05 if = { limit = { NOT = { has_country_flag = SP60_neutral_settlement_dispatched } } set_country_flag = SP60_neutral_settlement_dispatched country_event = { id = sp60.1 } } }
+ completion_reward = { add_war_support = 0.05 SP61_news_rhine_victory = yes }
  }
  focus = {
  id = SP57_WGR_enforce_europe
@@ -816,8 +816,19 @@ focus_tree = {
  completion_reward = { add_political_power = 25 if = { limit = { country_exists = FRA NOT = { has_war_with = FRA } NOT = { is_in_faction_with = FRA } NOT = { has_truce_with = FRA } FRA = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = FRA ratio > 1.3 } FRA = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = FRA } } if = { limit = { country_exists = ITA NOT = { has_war_with = ITA } NOT = { is_in_faction_with = ITA } NOT = { has_truce_with = ITA } ITA = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = ITA ratio > 1.3 } ITA = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = ITA } } if = { limit = { country_exists = ENG NOT = { has_war_with = ENG } NOT = { is_in_faction_with = ENG } NOT = { has_truce_with = ENG } ENG = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = ENG ratio > 1.3 } ENG = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = ENG } } if = { limit = { country_exists = SPR NOT = { has_war_with = SPR } NOT = { is_in_faction_with = SPR } NOT = { has_truce_with = SPR } SPR = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = SPR ratio > 1.3 } SPR = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = SPR } } if = { limit = { country_exists = POR NOT = { has_war_with = POR } NOT = { is_in_faction_with = POR } NOT = { has_truce_with = POR } POR = { is_subject = no } OR = { is_ai = no AND = { strength_ratio = { tag = POR ratio > 1.3 } POR = { is_in_faction = no is_major = no } } } } create_wargoal = { type = annex_everything target = POR } } }
  }
 
-focus = { id = SP60_WGR_treaty icon = GFX_SP55_goal_a0b862bd55d95a x = 12 y = 13 cost = 5 prerequisite = { focus = SP57_WGR_defensive_victory } available = { has_completed_focus = SP29_WGR_neutral has_country_flag = SP60_neutral_settlement } ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP60_WGR_regional_order } }
-focus = { id = SP60_WGR_trade icon = GFX_SP55_goal_a88f576177a682 x = 9 y = 14 cost = 5 prerequisite = { focus = SP60_WGR_treaty } available = { has_completed_focus = SP29_WGR_neutral has_country_flag = SP60_neutral_settlement } ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP60_WGR_subject_market } }
-focus = { id = SP60_WGR_defence icon = GFX_SP55_goal_0c83bd6e1a9ced x = 15 y = 14 cost = 5 prerequisite = { focus = SP60_WGR_treaty } available = { has_completed_focus = SP29_WGR_neutral has_country_flag = SP60_neutral_settlement } ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP60_WGR_subject_defence } }
-focus = { id = SP60_WGR_integration icon = GFX_SP55_goal_651d3e9b2975c4 x = 12 y = 15 cost = 5 prerequisite = { focus = SP60_WGR_treaty } available = { has_completed_focus = SP29_WGR_neutral has_country_flag = SP60_neutral_settlement } ai_will_do = { factor = 60 } completion_reward = { add_stability = 0.03 } }
+focus = { id = SP60_WGR_treaty icon = GFX_SP55_goal_a0b862bd55d95a x = 12 y = 14 cost = 5 prerequisite = { focus = SP61_WGR_release_puppets } available = { has_completed_focus = SP29_WGR_neutral has_country_flag = SP61_neutral_release_done } ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP60_WGR_regional_order } }
+focus = { id = SP60_WGR_trade icon = GFX_SP55_goal_a88f576177a682 x = 9 y = 15 cost = 5 prerequisite = { focus = SP60_WGR_treaty } available = { has_completed_focus = SP29_WGR_neutral has_country_flag = SP61_neutral_release_done } ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP60_WGR_subject_market } }
+focus = { id = SP60_WGR_defence icon = GFX_SP55_goal_0c83bd6e1a9ced x = 15 y = 15 cost = 5 prerequisite = { focus = SP60_WGR_treaty } available = { has_completed_focus = SP29_WGR_neutral has_country_flag = SP61_neutral_release_done } ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP60_WGR_subject_defence } }
+focus = { id = SP60_WGR_integration icon = GFX_SP55_goal_651d3e9b2975c4 x = 12 y = 16 cost = 5 prerequisite = { focus = SP60_WGR_trade } prerequisite = { focus = SP60_WGR_defence } available = { has_completed_focus = SP29_WGR_neutral has_country_flag = SP61_neutral_release_done } ai_will_do = { factor = 60 } completion_reward = { add_stability = 0.03 } }
+
+ focus = {
+  id = SP61_WGR_release_puppets
+  icon = GFX_SP55_goal_a0b862bd55d95a
+  x = 12 y = 13 cost = 4
+  prerequisite = { focus = SP57_WGR_defensive_victory }
+  available = { has_completed_focus = SP29_WGR_neutral NOT = { country_exists = GER } has_war = no OR = { owns_state = 64 has_country_flag = SP60_neutral_settlement } }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 100 }
+  completion_reward = { set_country_flag = SP61_neutral_release_authorized country_event = { id = sp60.1 } }
+ }
 }
