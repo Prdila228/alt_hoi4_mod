@@ -14,11 +14,12 @@ state={
 		victory_points = {
 			577 5 
 		}
-		owner = SOV
+		owner = GGG
 		buildings = {
 			infrastructure = 3
 			arms_factory = 1
 		}
+		add_core_of = GGG
 		add_core_of = SOV
 		add_core_of = UKR
 	}

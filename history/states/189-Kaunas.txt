@@ -7,10 +7,10 @@ state={
 	}
 
 	history={
-		owner = POL
+		owner = SOV
+		add_core_of = SOV
 		add_core_of = LIT
-		add_core_of = POL
-		victory_points = {
+victory_points = {
 			9483 3
 		}
 		victory_points = {

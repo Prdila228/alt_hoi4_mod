@@ -12,10 +12,10 @@ state={
 		victory_points = {
 			3296 1 #Ventspils
 		}
-		owner = POL
+		owner = SOV
+		add_core_of = SOV
 		add_core_of = LAT
-		add_core_of = POL
-		buildings = {
+buildings = {
 			infrastructure = 3 #was: 5
 			9262 = {
 				naval_base = 1

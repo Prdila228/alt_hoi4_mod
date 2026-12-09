@@ -4,11 +4,10 @@ state={
 	name="STATE_809"
 
 	history={
-		owner = POL
+		owner = SOV
+		add_core_of = SOV
 		add_core_of = LAT
-		add_core_of = POL
-		
-		victory_points = {
+victory_points = {
 			6222 3 #Jelgava
 		}
 		victory_points = {

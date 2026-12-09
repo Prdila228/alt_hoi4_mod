@@ -7,9 +7,9 @@ state = {
 
 	history = {
 
-		owner = GER
+		owner = POL
+		add_core_of = POL
 		add_core_of = GER
-
 		add_core_of = KSH
 		add_claim_by = PRE
 
