@@ -4,7 +4,8 @@ state = {
 	manpower = 3227800
 	state_category = city
 	history = {
-		owner = SOV
+		owner = GGG
+		add_core_of = GGG
 		add_core_of = SOV
 
 		victory_points = {

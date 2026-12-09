@@ -1,0 +1,6 @@
+spriteTypes = {
+ spriteType = {
+  name = "GFX_SP62_GGG_markov"
+  texturefile = "gfx/leaders/SP62/GGG_markov.dds"
+ }
+}

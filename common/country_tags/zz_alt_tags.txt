@@ -2,3 +2,5 @@
 
 BSM = "countries/Bosporus Mandate.txt"
 FOZ = "countries/French Occupation Zone.txt"
+
+GGG = "countries/Galician Governorate.txt"
