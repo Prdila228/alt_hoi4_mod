@@ -13,7 +13,7 @@ state={
 			infrastructure = 2
 		}
 		victory_points = {
-			4724 1 
+			4724 18 
 		}
 		add_core_of = SOV
 	}

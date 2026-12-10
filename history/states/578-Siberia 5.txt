@@ -18,7 +18,7 @@ state={
 		}
 		add_core_of = SOV
 		victory_points = {
-			7789 1
+			7789 12
 		}
 	}
 

@@ -15,7 +15,7 @@ state={
 		owner = SOV
 		add_core_of = WHT
 		victory_points = {
-			7835 2 
+			7835 10 
 		}
 		victory_points = {
 			12644 1 

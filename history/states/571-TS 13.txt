@@ -13,7 +13,7 @@ state={
 			arms_factory = 1
 		}
 		victory_points = {
-			10696 3 
+			10696 22 
 		}
 		add_core_of = SOV
 		1939.1.1 = {

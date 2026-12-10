@@ -123,7 +123,9 @@ on_actions = {
   }
  } }
  # Finalize from the surviving country, never from a country being annexed.
- on_daily_RSF = { effect = { if = { limit = { SP83_has_won_russia = yes NOT = { has_country_flag = SP85_victory_logged } } set_country_flag = SP85_victory_logged log = "SP85: RSF restoration unlocked" }
+ on_daily_RSF = { effect = {
+  SP88_update_wartime = yes
+   if = { limit = { SP83_has_won_russia = yes NOT = { has_country_flag = SP85_victory_logged } } set_country_flag = SP85_victory_logged log = "SP85: RSF restoration unlocked" }
   every_subject_country = { limit = { has_country_flag = SP83_RSF_subject NOT = { has_autonomy_state = autonomy_sp83_soviet_republic } NOT = { has_country_flag = SP85_autonomy_retry } } set_country_flag = SP85_autonomy_retry RSF = { set_autonomy = { target = PREV autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 } } }
   if = {
    limit = { has_country_flag = SP80_army_pending NOT = { has_country_flag = SP80_army_delay } NOT = { has_country_flag = SP80_army_formed } NOT = { has_completed_focus = SP80_form_national_army } any_owned_state = { is_controlled_by = RSF } }
@@ -380,7 +382,9 @@ on_actions = {
    complete_national_focus = SP80_form_national_army
   }
  } }
- on_daily_WHT = { effect = { if = { limit = { SP83_has_won_russia = yes NOT = { has_country_flag = SP85_victory_logged } } set_country_flag = SP85_victory_logged log = "SP85: WHT restoration unlocked" }
+ on_daily_WHT = { effect = {
+  SP88_update_wartime = yes
+   if = { limit = { SP83_has_won_russia = yes NOT = { has_country_flag = SP85_victory_logged } } set_country_flag = SP85_victory_logged log = "SP85: WHT restoration unlocked" }
   every_subject_country = { limit = { has_country_flag = SP83_WHT_subject NOT = { has_autonomy_state = autonomy_sp83_governorate } NOT = { has_country_flag = SP85_autonomy_retry } } set_country_flag = SP85_autonomy_retry WHT = { set_autonomy = { target = PREV autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 } } }
   if = { limit = { has_global_flag = SP81_partition_retired country_exists = RSF has_war_with = RSF } SP85_prepare_russian_war = yes set_global_flag = SP81_war_started SP86_galician_reunification = yes }
   if = { limit = { has_global_flag = SP81_war_started has_war_with = RSF NOT = { has_global_flag = SP84_collapse_timer } NOT = { country_exists = FER } owns_state = 563 }
@@ -394,7 +398,9 @@ on_actions = {
    complete_national_focus = SP80_form_national_army
   }
  } }
- on_daily_FER = { effect = { if = { limit = { SP83_has_won_russia = yes NOT = { has_country_flag = SP85_victory_logged } } set_country_flag = SP85_victory_logged log = "SP85: FER restoration unlocked" }
+ on_daily_FER = { effect = {
+  SP88_update_wartime = yes
+   if = { limit = { SP83_has_won_russia = yes NOT = { has_country_flag = SP85_victory_logged } } set_country_flag = SP85_victory_logged log = "SP85: FER restoration unlocked" }
   if = { limit = { has_country_flag = SP80_army_pending NOT = { has_country_flag = SP80_army_delay } NOT = { has_country_flag = SP80_army_formed } NOT = { has_completed_focus = SP80_form_national_army } any_owned_state = { is_controlled_by = FER } } complete_national_focus = SP80_form_national_army }
   if = { limit = { has_country_flag = SP84_far_east_released has_country_flag = SP80_army_formed NOT = { has_country_flag = SP84_FER_ready } }
    set_country_flag = SP84_FER_ready

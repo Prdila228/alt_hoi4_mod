@@ -1,0 +1,36 @@
+SP88_clear_exhaustion = {
+ if = { limit = { has_idea = SP88_split } remove_ideas = SP88_split }
+ if = { limit = { has_idea = SP88_protracted } remove_ideas = SP88_protracted }
+ if = { limit = { has_idea = SP88_exhaustion } remove_ideas = SP88_exhaustion }
+ if = { limit = { has_idea = SP88_crisis } remove_ideas = SP88_crisis }
+ if = { limit = { has_idea = SP88_collapse } remove_ideas = SP88_collapse }
+}
+SP88_update_wartime = {
+ if = {
+  limit = { SP88_active_russian_war = yes }
+  if = { limit = { NOT = { has_global_flag = SP88_war_clock } } set_global_flag = SP88_war_clock log = "SP88: war clock started" }
+  if = { limit = { NOT = { has_idea = SP88_mobile_war } } add_ideas = SP88_mobile_war }
+  if = { limit = { has_global_flag = { flag = SP88_war_clock days > 539 } }
+   if = { limit = { NOT = { has_idea = SP88_collapse } } SP88_clear_exhaustion = yes add_ideas = SP88_collapse log = "SP88: exhaustion stage collapse" }
+  }
+  else_if = { limit = { has_global_flag = { flag = SP88_war_clock days > 364 } }
+   if = { limit = { NOT = { has_idea = SP88_crisis } } SP88_clear_exhaustion = yes add_ideas = SP88_crisis log = "SP88: exhaustion stage crisis" }
+  }
+  else_if = { limit = { has_global_flag = { flag = SP88_war_clock days > 269 } }
+   if = { limit = { NOT = { has_idea = SP88_exhaustion } } SP88_clear_exhaustion = yes add_ideas = SP88_exhaustion log = "SP88: exhaustion stage exhaustion" }
+  }
+  else_if = { limit = { has_global_flag = { flag = SP88_war_clock days > 179 } }
+   if = { limit = { NOT = { has_idea = SP88_protracted } } SP88_clear_exhaustion = yes add_ideas = SP88_protracted log = "SP88: exhaustion stage protracted" }
+  }
+  else_if = { limit = { always = yes }
+   if = { limit = { NOT = { has_idea = SP88_split } } SP88_clear_exhaustion = yes add_ideas = SP88_split log = "SP88: exhaustion stage split" }
+  }
+  if = { limit = { SP88_can_collapse_RSF = yes NOT = { has_country_flag = SP88_pending_RSF } } set_country_flag = { flag = SP88_pending_RSF days = 2 } country_event = { id = sp88.1 days = 1 } }
+  if = { limit = { SP88_can_collapse_WHT = yes NOT = { has_country_flag = SP88_pending_WHT } } set_country_flag = { flag = SP88_pending_WHT days = 2 } country_event = { id = sp88.2 days = 1 } }
+  if = { limit = { SP88_can_collapse_FER = yes NOT = { has_country_flag = SP88_pending_FER } } set_country_flag = { flag = SP88_pending_FER days = 2 } country_event = { id = sp88.3 days = 1 } }
+ }
+ else = {
+  if = { limit = { has_idea = SP88_mobile_war } remove_ideas = SP88_mobile_war }
+  SP88_clear_exhaustion = yes
+ }
+}

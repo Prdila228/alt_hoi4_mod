@@ -13,7 +13,7 @@ state = {
 		owner = SOV
 		add_core_of = WHT
 		victory_points = {
-			4705 1 
+			4705 22 
 		}
 		buildings = {
 			infrastructure = 2

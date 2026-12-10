@@ -1,0 +1,8 @@
+ideas = { country = {
+ SP88_mobile_war = { picture = SP36_idea_3877287aeb4a80 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.20 army_defence_factor = -0.15 army_speed_factor = 0.15 supply_consumption_factor = -0.25 army_org_regain = 0.15 org_loss_when_moving = -0.20 planning_speed = 0.30 ai_focus_naval_factor = -0.75 ai_focus_aggressive_factor = 0.30 } }
+ SP88_split = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { surrender_limit = -0.10 stability_factor = -0.05 } }
+ SP88_protracted = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { surrender_limit = -0.20 stability_factor = -0.10 } }
+ SP88_exhaustion = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { surrender_limit = -0.35 stability_factor = -0.20 } }
+ SP88_crisis = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { surrender_limit = -0.50 stability_factor = -0.30 } }
+ SP88_collapse = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { surrender_limit = -0.65 stability_factor = -0.40 } }
+} }

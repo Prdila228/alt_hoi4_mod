@@ -1,7 +1,7 @@
-version="0.64"
+version="0.88"
 tags={
 	"Alternative History"
 	"Gameplay"
 }
-name="The Sixtus Peace: 1936 (v0.64 The Russian State)"
+name="The Sixtus Peace: 1936 (v0.88 War of Reunification)"
 supported_version="1.20.*"

@@ -1,0 +1,7 @@
+v0.88 War of Reunification
+- Added active-war-only mobile warfare spirit and five non-stacking exhaustion tiers based on global war elapsed days.
+- Increased 15 city victory-point values (permanent scenario balance; no ownership changes).
+- Added aggressive frontline AI and land logistics production priorities.
+- Added revalidated hidden collapse events; same rival must control all three city provinces; excluded outside wars and faction members.
+- Shortened 45 wartime focus durations to 7/14/21 days. Postwar focus tree and existing war mechanics unchanged.
+- Kazan remains independent Tatarstan, so Samara replaces it. No hard deadline guaranteeing a war end. Engine testing required.

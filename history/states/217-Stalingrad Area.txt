@@ -13,7 +13,7 @@ state = {
 		add_core_of = SOV
 
 		victory_points = {
-			3529 30 # Stalingrad
+			3529 35 # Stalingrad
 		}
 
 		buildings = {

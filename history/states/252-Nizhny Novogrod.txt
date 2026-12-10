@@ -10,7 +10,7 @@ state={
 		owner = SOV
 		add_core_of = RSF
 		victory_points = {
-			11375 10
+			11375 22
 		}
 		buildings = {
 			infrastructure = 3 #was: 5
