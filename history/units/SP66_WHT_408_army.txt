@@ -1,5 +1,0 @@
-units = {
- division = { name = "1. Белая стрелковая дивизия" location = 957 division_template = "Белая стрелковая дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
- division = { name = "2. Белая стрелковая дивизия" location = 957 division_template = "Белая стрелковая дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
- division = { name = "3. Белая стрелковая дивизия" location = 957 division_template = "Белая стрелковая дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
-}

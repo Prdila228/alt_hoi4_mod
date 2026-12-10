@@ -1,0 +1,17 @@
+add_namespace = sp40
+
+country_event = { id = sp40.50 title = sp40.50.t desc = sp40.50.d is_triggered_only = yes option = { name = sp40.50.a } }
+
+country_event = { id = sp40.51 title = sp40.51.t desc = sp40.51.d is_triggered_only = yes option = { name = sp40.51.a } }
+
+country_event = { id = sp40.52 title = sp40.52.t desc = sp40.52.d is_triggered_only = yes option = { name = sp40.52.a } }
+
+country_event = { id = sp40.53 title = sp40.53.t desc = sp40.53.d is_triggered_only = yes option = { name = sp40.53.a } }
+
+country_event = { id = sp40.54 title = sp40.54.t desc = sp40.54.d is_triggered_only = yes option = { name = sp40.54.a } }
+
+country_event = { id = sp40.55 title = sp40.55.t desc = sp40.55.d is_triggered_only = yes option = { name = sp40.55.a } }
+
+country_event = { id = sp40.56 title = sp40.56.t desc = sp40.56.d is_triggered_only = yes option = { name = sp40.56.a } }
+
+country_event = { id = sp40.57 title = sp40.57.t desc = sp40.57.d is_triggered_only = yes option = { name = sp40.57.a } }

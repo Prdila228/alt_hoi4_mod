@@ -24,7 +24,7 @@
  SP64_RUS_cells:0 "Revolutionary Committees"
  SP64_RUS_cells_desc:0 "Prepare the revolutionary forces for an armed confrontation."
  SP64_RUS_october:0 "The Second October"
- SP64_RUS_october_desc:0 "The struggle for power becomes a civil war."
+ SP64_RUS_october_desc:0 "The revolutionary committees are ready. Russia will break into the RSFSR, the Siberian Salvation Government and the national republics. No war is declared by this focus."
  SP64_RUS_reintegration:0 "The Reunification Programme"
  SP64_RUS_reintegration_desc:0 "Reintegrate the dependencies and settle the Polish question."
  SP64_RUS_junta_party:0 "Russian Military Junta"
@@ -160,3 +160,4 @@
  SP64_GGG_SUBJECT_communism:0 "Galician Governorate-General"
  SP64_GGG_SUBJECT_communism_DEF:0 "Galician Governorate-General"
  SP64_GGG_SUBJECT_communism_ADJ:0 "Galician"
+

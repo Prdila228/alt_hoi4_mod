@@ -436,7 +436,7 @@ focus_tree = {
 
  focus = { id = SP53_GER_hungary icon = GFX_SP55_goal_e1c7e4f7f0ecad x = 10 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { country_exists = HUN NOT = { has_war_with = HUN } } cancel_if_invalid = yes ai_will_do = { factor = 60 }  completion_reward = { HUN = { country_event = { id = sp53.1 } } } }
 
- focus = { id = SP53_GER_campaign_POL icon = GFX_SP55_goal_417b32ba88d6ab x = 12 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { country_exists = POL NOT = { is_in_faction_with = POL } } cancel_if_invalid = yes ai_will_do = { factor = 60 } bypass = { NOT = { country_exists = POL } } completion_reward = { create_wargoal = { type = annex_everything target = POL } } }
+ focus = { id = SP53_GER_campaign_POL icon = GFX_SP55_goal_417b32ba88d6ab x = 12 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { SP84_germany_united = yes country_exists = POL NOT = { is_in_faction_with = POL } } cancel_if_invalid = yes ai_will_do = { factor = 60 } bypass = { NOT = { country_exists = POL } } completion_reward = { create_wargoal = { type = annex_everything target = POL } } }
 
  focus = { id = SP53_GER_campaign_SOV icon = GFX_SP55_goal_3e663b2faaa111 x = 14 y = 17 cost = 5 prerequisite = { focus = SP53_GER_continental_victory } available = { country_exists = SOV NOT = { is_in_faction_with = SOV } } cancel_if_invalid = yes ai_will_do = { factor = 60 } bypass = { NOT = { country_exists = SOV } } completion_reward = { create_wargoal = { type = annex_everything target = SOV } } }
 

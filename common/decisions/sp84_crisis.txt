@@ -1,0 +1,17 @@
+SP84_white_crisis = {
+ SP84_hold_perm = {
+  icon = generic_political_discourse allowed = { original_tag = WHT } activation = { always = no } available = { always = no }
+  days_mission_timeout = 120 fire_only_once = yes selectable_mission = no
+  cancel_trigger = { OR = { NOT = { country_exists = RSF } country_exists = FER } }
+  complete_effect = { }
+  timeout_effect = {
+   set_global_flag = SP84_collapse_resolved
+   if = { limit = { NOT = { controls_state = 398 } NOT = { country_exists = FER } country_exists = RSF owns_state = 563 }
+    log = "SP84: Perm deadline failed; Far Eastern Republic secedes"
+    release = FER
+    if = { limit = { country_exists = FER } FER = { set_country_flag = SP84_far_east_released SP80_queue_army = yes } add_stability = -0.10 }
+   }
+   else = { add_stability = 0.05 }
+  }
+ }
+}

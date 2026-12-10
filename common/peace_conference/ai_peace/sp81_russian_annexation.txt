@@ -1,0 +1,32 @@
+peace_ai_desires = {
+ SP81_annex_rival = {
+  peace_action_type = take_states
+  enable = {
+   has_global_flag = SP81_war_started
+   OR = {
+    AND = { ROOT = { tag = RSF } ROOT.FROM.FROM = { tag = WHT } ROOT.FROM = { tag = RSF } }
+    AND = { ROOT = { tag = WHT } ROOT.FROM.FROM = { tag = RSF } ROOT.FROM = { tag = WHT } }
+    AND = { ROOT = { tag = FER } ROOT.FROM.FROM = { tag = RSF } ROOT.FROM = { tag = FER } }
+    AND = { ROOT = { tag = FER } ROOT.FROM.FROM = { tag = WHT } ROOT.FROM = { tag = FER } }
+    AND = { ROOT = { tag = RSF } ROOT.FROM.FROM = { tag = FER } ROOT.FROM = { tag = RSF } }
+    AND = { ROOT = { tag = WHT } ROOT.FROM.FROM = { tag = FER } ROOT.FROM = { tag = WHT } }
+   }
+  }
+  ai_desire = 10000
+ }
+ SP81_no_rival_puppets_or_liberation = {
+  peace_action_type = { puppet liberate force_government }
+  enable = {
+   has_global_flag = SP81_war_started
+   OR = {
+    AND = { ROOT = { tag = RSF } ROOT.FROM.FROM = { tag = WHT } }
+    AND = { ROOT = { tag = WHT } ROOT.FROM.FROM = { tag = RSF } }
+    AND = { ROOT = { tag = FER } ROOT.FROM.FROM = { tag = RSF } }
+    AND = { ROOT = { tag = FER } ROOT.FROM.FROM = { tag = WHT } }
+    AND = { ROOT = { tag = RSF } ROOT.FROM.FROM = { tag = FER } }
+    AND = { ROOT = { tag = WHT } ROOT.FROM.FROM = { tag = FER } }
+   }
+  }
+  ai_desire = -10000
+ }
+}

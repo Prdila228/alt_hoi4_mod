@@ -1,0 +1,4 @@
+ideas = { country = {
+ SP84_FER_republic = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.05 war_support_factor = 0.05 } }
+ SP84_FER_democratic = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = yes } removal_cost = -1 modifier = { political_power_factor = 0.10 stability_factor = 0.10 } }
+} }

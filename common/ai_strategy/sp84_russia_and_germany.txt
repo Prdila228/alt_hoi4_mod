@@ -1,0 +1,13 @@
+SP84_prussia_wait_for_union = {
+ enable = { OR = { original_tag = GER original_tag = PRE } NOT = { SP84_germany_united = yes } country_exists = POL }
+ abort = { OR = { SP84_germany_united = yes NOT = { country_exists = POL } } }
+ ai_strategy = { type = declare_war id = POL value = -1000 }
+ ai_strategy = { type = conquer id = POL value = -1000 }
+ ai_strategy = { type = antagonize id = POL value = -1000 }
+}
+SP84_FER_reunify = {
+ enable = { original_tag = FER has_country_flag = SP84_far_east_joined SP84_russian_conflict = yes }
+ abort = { NOT = { SP84_russian_conflict = yes } }
+ ai_strategy = { type = conquer id = RSF value = 200 }
+ ai_strategy = { type = conquer id = WHT value = 200 }
+}

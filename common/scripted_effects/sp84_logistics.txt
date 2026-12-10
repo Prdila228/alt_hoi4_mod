@@ -1,0 +1,392 @@
+SP84_start_logistics = {
+ if = { limit = { NOT = { has_country_flag = SP84_logistics_ready } }
+  set_country_flag = SP84_logistics_ready
+  if = { limit = { num_of_military_factories < 1 } add_offsite_building = { type = arms_factory level = 1 } }
+  set_technology = { basic_train = 1 tech_trucks = 1 tech_support = 1 gw_artillery = 1 basic_machine_tools = 1 }
+  if = { limit = { original_tag = ARM }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = ARM }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = ARM }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = ARM }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = ARM }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = ARM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = ARM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = ARM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = ARM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = ARM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = AZR }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = AZR }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = AZR }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = AZR }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = AZR }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = AZR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = AZR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = AZR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = AZR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = AZR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = BLR }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = BLR }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = BLR }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = BLR }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = BLR }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = BLR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = BLR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = BLR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = BLR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = BLR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = BSK }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = BSK }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = BSK }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = BSK }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = BSK }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = BSK } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = BSK } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = BSK } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = BSK } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = BSK } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = CHU }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = CHU }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = CHU }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = CHU }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = CHU }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = CHU } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = CHU } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = CHU } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = CHU } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = CHU } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = CIN }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = CIN }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = CIN }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = CIN }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = CIN }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = CIN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = CIN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = CIN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = CIN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = CIN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = CRI }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = CRI }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = CRI }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = CRI }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = CRI }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = CRI } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = CRI } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = CRI } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = CRI } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = CRI } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = DAG }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = DAG }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = DAG }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = DAG }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = DAG }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = DAG } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = DAG } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = DAG } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = DAG } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = DAG } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = EST }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = EST }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = EST }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = EST }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = EST }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = EST } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = EST } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = EST } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = EST } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = EST } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = FIN }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = FIN }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = FIN }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = FIN }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = FIN }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = FIN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = FIN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = FIN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = FIN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = FIN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = GEO }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = GEO }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = GEO }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = GEO }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = GEO }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = GEO } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = GEO } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = GEO } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = GEO } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = GEO } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = GGG }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = GGG }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = GGG }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = GGG }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = GGG }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = GGG } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = GGG } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = GGG } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = GGG } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = GGG } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = KAL }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = KAL }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = KAL }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = KAL }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = KAL }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = KAL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = KAL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = KAL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = KAL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = KAL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = KAR }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = KAR }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = KAR }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = KAR }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = KAR }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = KAR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = KAR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = KAR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = KAR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = KAR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = KAZ }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = KAZ }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = KAZ }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = KAZ }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = KAZ }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = KAZ } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = KAZ } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = KAZ } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = KAZ } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = KAZ } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = KBK }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = KBK }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = KBK }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = KBK }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = KBK }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = KBK } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = KBK } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = KBK } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = KBK } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = KBK } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = KOM }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = KOM }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = KOM }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = KOM }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = KOM }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = KOM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = KOM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = KOM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = KOM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = KOM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = KYR }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = KYR }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = KYR }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = KYR }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = KYR }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = KYR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = KYR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = KYR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = KYR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = KYR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = LAT }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = LAT }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = LAT }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = LAT }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = LAT }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = LAT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = LAT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = LAT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = LAT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = LAT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = LIT }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = LIT }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = LIT }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = LIT }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = LIT }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = LIT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = LIT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = LIT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = LIT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = LIT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = MEL }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = MEL }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = MEL }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = MEL }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = MEL }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = MEL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = MEL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = MEL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = MEL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = MEL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = MOL }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = MOL }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = MOL }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = MOL }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = MOL }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = MOL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = MOL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = MOL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = MOL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = MOL } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = NEN }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = NEN }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = NEN }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = NEN }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = NEN }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = NEN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = NEN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = NEN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = NEN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = NEN } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = NOA }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = NOA }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = NOA }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = NOA }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = NOA }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = NOA } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = NOA } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = NOA } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = NOA } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = NOA } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = RSF }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 100 producer = RSF }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 300 producer = RSF }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 200 producer = RSF }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 100 producer = RSF }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = RSF } requested_factories = 4 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = RSF } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = RSF } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = RSF } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = RSF } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = TAJ }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = TAJ }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = TAJ }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = TAJ }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = TAJ }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = TAJ } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = TAJ } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = TAJ } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = TAJ } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = TAJ } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = TAT }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = TAT }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = TAT }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = TAT }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = TAT }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = TAT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = TAT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = TAT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = TAT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = TAT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = TMS }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = TMS }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = TMS }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = TMS }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = TMS }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = TMS } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = TMS } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = TMS } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = TMS } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = TMS } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = UDM }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = UDM }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = UDM }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = UDM }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = UDM }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = UDM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = UDM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = UDM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = UDM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = UDM } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = UKR }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 45 producer = UKR }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 135 producer = UKR }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 90 producer = UKR }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 45 producer = UKR }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = UKR } requested_factories = 4 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = UKR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = UKR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = UKR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = UKR } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = UZB }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = UZB }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = UZB }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = UZB }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = UZB }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = UZB } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = UZB } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = UZB } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = UZB } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = UZB } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = VGE }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = VGE }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = VGE }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = VGE }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = VGE }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = VGE } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = VGE } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = VGE } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = VGE } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = VGE } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = WHT }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 100 producer = WHT }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 300 producer = WHT }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 200 producer = WHT }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 100 producer = WHT }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = WHT } requested_factories = 4 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = WHT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = WHT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = WHT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = WHT } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = FER }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 45 producer = FER }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 135 producer = FER }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 90 producer = FER }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 45 producer = FER }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = FER } requested_factories = 4 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = FER } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = FER } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = FER } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = FER } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+  else_if = { limit = { original_tag = KUB }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = KUB }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 60 producer = KUB }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 40 producer = KUB }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 20 producer = KUB }
+   add_equipment_production = { equipment = { type = infantry_equipment_1 creator = KUB } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = train_equipment_1 creator = KUB } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = support_equipment_1 creator = KUB } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = artillery_equipment_1 creator = KUB } requested_factories = 1 progress = 0.0 efficiency = 50 }
+   add_equipment_production = { equipment = { type = motorized_equipment_1 creator = KUB } requested_factories = 1 progress = 0.0 efficiency = 50 }
+  }
+ }
+}

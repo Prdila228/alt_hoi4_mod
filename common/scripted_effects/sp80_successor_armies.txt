@@ -1,0 +1,460 @@
+# Country scope. No native civil war, dynamic country, or new war.
+SP80_queue_army = {
+ if = { limit = { NOT = { has_country_flag = SP80_army_pending } NOT = { has_country_flag = SP80_army_formed } }
+  set_country_flag = SP80_army_pending
+  set_country_flag = { flag = SP80_army_delay days = 1 }
+ }
+}
+SP80_form_army = {
+ if = { limit = { has_country_flag = SP80_army_pending NOT = { has_country_flag = SP80_army_formed } }
+  set_country_flag = SP80_army_formed
+  clr_country_flag = SP80_army_pending
+  clr_country_flag = SP80_army_delay
+  if = { limit = { original_tag = ARM }
+   log = "SP80: forming ARM army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_ARM_templates"
+   add_manpower = 3600
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 540 producer = ARM }
+   if = { limit = { owns_state = 230 controls_state = 230 } 230 = { create_unit = { division = "name = \"ARM National Infantry Division\" division_template = \"ARM: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = ARM count = 2 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"ARM National Infantry Division\" division_template = \"ARM: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = ARM count = 2 } } }
+   if = { limit = { owns_state = 230 controls_state = 230 } 230 = { create_unit = { division = "name = \"ARM Reserve Brigade\" division_template = \"ARM: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = ARM count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"ARM Reserve Brigade\" division_template = \"ARM: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = ARM count = 1 } } }
+   log = "SP80: ARM army formation completed"
+  }
+  else_if = { limit = { original_tag = AZR }
+   log = "SP80: forming AZR army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_AZR_templates"
+   add_manpower = 3600
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 540 producer = AZR }
+   if = { limit = { owns_state = 229 controls_state = 229 } 229 = { create_unit = { division = "name = \"AZR National Infantry Division\" division_template = \"AZR: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = AZR count = 2 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"AZR National Infantry Division\" division_template = \"AZR: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = AZR count = 2 } } }
+   if = { limit = { owns_state = 229 controls_state = 229 } 229 = { create_unit = { division = "name = \"AZR Reserve Brigade\" division_template = \"AZR: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = AZR count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"AZR Reserve Brigade\" division_template = \"AZR: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = AZR count = 1 } } }
+   log = "SP80: AZR army formation completed"
+  }
+  else_if = { limit = { original_tag = BLR }
+   log = "SP80: forming BLR army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_BLR_templates"
+   add_manpower = 8400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1260 producer = BLR }
+   if = { limit = { owns_state = 206 controls_state = 206 } 206 = { create_unit = { division = "name = \"BLR National Infantry Division\" division_template = \"BLR: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = BLR count = 3 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"BLR National Infantry Division\" division_template = \"BLR: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = BLR count = 3 } } }
+   if = { limit = { owns_state = 204 controls_state = 204 } 204 = { create_unit = { division = "name = \"BLR National Infantry Division\" division_template = \"BLR: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = BLR count = 2 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"BLR National Infantry Division\" division_template = \"BLR: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = BLR count = 2 } } }
+   if = { limit = { owns_state = 206 controls_state = 206 } 206 = { create_unit = { division = "name = \"BLR Reserve Brigade\" division_template = \"BLR: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = BLR count = 2 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"BLR Reserve Brigade\" division_template = \"BLR: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = BLR count = 2 } } }
+   log = "SP80: BLR army formation completed"
+  }
+  else_if = { limit = { original_tag = BSK }
+   log = "SP80: forming BSK army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_BSK_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = BSK }
+   if = { limit = { owns_state = 651 controls_state = 651 } 651 = { create_unit = { division = "name = \"BSK National Infantry Division\" division_template = \"BSK: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = BSK count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"BSK National Infantry Division\" division_template = \"BSK: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = BSK count = 1 } } }
+   if = { limit = { owns_state = 651 controls_state = 651 } 651 = { create_unit = { division = "name = \"BSK Reserve Brigade\" division_template = \"BSK: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = BSK count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"BSK Reserve Brigade\" division_template = \"BSK: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = BSK count = 1 } } }
+   log = "SP80: BSK army formation completed"
+  }
+  else_if = { limit = { original_tag = CHU }
+   log = "SP80: forming CHU army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_CHU_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = CHU }
+   if = { limit = { owns_state = 256 controls_state = 256 } 256 = { create_unit = { division = "name = \"CHU National Infantry Division\" division_template = \"CHU: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = CHU count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"CHU National Infantry Division\" division_template = \"CHU: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = CHU count = 1 } } }
+   if = { limit = { owns_state = 256 controls_state = 256 } 256 = { create_unit = { division = "name = \"CHU Reserve Brigade\" division_template = \"CHU: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = CHU count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"CHU Reserve Brigade\" division_template = \"CHU: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = CHU count = 1 } } }
+   log = "SP80: CHU army formation completed"
+  }
+  else_if = { limit = { original_tag = CIN }
+   log = "SP80: forming CIN army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_CIN_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = CIN }
+   if = { limit = { owns_state = 821 controls_state = 821 } 821 = { create_unit = { division = "name = \"CIN National Infantry Division\" division_template = \"CIN: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = CIN count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"CIN National Infantry Division\" division_template = \"CIN: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = CIN count = 1 } } }
+   if = { limit = { owns_state = 821 controls_state = 821 } 821 = { create_unit = { division = "name = \"CIN Reserve Brigade\" division_template = \"CIN: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = CIN count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"CIN Reserve Brigade\" division_template = \"CIN: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = CIN count = 1 } } }
+   log = "SP80: CIN army formation completed"
+  }
+  else_if = { limit = { original_tag = CRI }
+   log = "SP80: forming CRI army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_CRI_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = CRI }
+   if = { limit = { owns_state = 137 controls_state = 137 } 137 = { create_unit = { division = "name = \"CRI National Infantry Division\" division_template = \"CRI: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = CRI count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"CRI National Infantry Division\" division_template = \"CRI: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = CRI count = 1 } } }
+   if = { limit = { owns_state = 137 controls_state = 137 } 137 = { create_unit = { division = "name = \"CRI Reserve Brigade\" division_template = \"CRI: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = CRI count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"CRI Reserve Brigade\" division_template = \"CRI: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = CRI count = 1 } } }
+   log = "SP80: CRI army formation completed"
+  }
+  else_if = { limit = { original_tag = DAG }
+   log = "SP80: forming DAG army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_DAG_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = DAG }
+   if = { limit = { owns_state = 232 controls_state = 232 } 232 = { create_unit = { division = "name = \"DAG National Infantry Division\" division_template = \"DAG: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = DAG count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"DAG National Infantry Division\" division_template = \"DAG: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = DAG count = 1 } } }
+   if = { limit = { owns_state = 232 controls_state = 232 } 232 = { create_unit = { division = "name = \"DAG Reserve Brigade\" division_template = \"DAG: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = DAG count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"DAG Reserve Brigade\" division_template = \"DAG: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = DAG count = 1 } } }
+   log = "SP80: DAG army formation completed"
+  }
+  else_if = { limit = { original_tag = EST }
+   log = "SP80: forming EST army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_EST_templates"
+   add_manpower = 3600
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 540 producer = EST }
+   if = { limit = { owns_state = 13 controls_state = 13 } 13 = { create_unit = { division = "name = \"EST National Infantry Division\" division_template = \"EST: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = EST count = 2 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"EST National Infantry Division\" division_template = \"EST: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = EST count = 2 } } }
+   if = { limit = { owns_state = 13 controls_state = 13 } 13 = { create_unit = { division = "name = \"EST Reserve Brigade\" division_template = \"EST: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = EST count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"EST Reserve Brigade\" division_template = \"EST: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = EST count = 1 } } }
+   log = "SP80: EST army formation completed"
+  }
+  else_if = { limit = { original_tag = FIN }
+   log = "SP80: forming FIN army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_FIN_templates"
+   add_manpower = 7200
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1080 producer = FIN }
+   if = { limit = { owns_state = 111 controls_state = 111 } 111 = { create_unit = { division = "name = \"FIN National Infantry Division\" division_template = \"FIN: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = FIN count = 4 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"FIN National Infantry Division\" division_template = \"FIN: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = FIN count = 4 } } }
+   if = { limit = { owns_state = 111 controls_state = 111 } 111 = { create_unit = { division = "name = \"FIN Reserve Brigade\" division_template = \"FIN: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = FIN count = 2 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"FIN Reserve Brigade\" division_template = \"FIN: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = FIN count = 2 } } }
+   log = "SP80: FIN army formation completed"
+  }
+  else_if = { limit = { original_tag = GEO }
+   log = "SP80: forming GEO army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_GEO_templates"
+   add_manpower = 3600
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 540 producer = GEO }
+   if = { limit = { owns_state = 231 controls_state = 231 } 231 = { create_unit = { division = "name = \"GEO National Infantry Division\" division_template = \"GEO: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = GEO count = 2 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"GEO National Infantry Division\" division_template = \"GEO: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = GEO count = 2 } } }
+   if = { limit = { owns_state = 231 controls_state = 231 } 231 = { create_unit = { division = "name = \"GEO Reserve Brigade\" division_template = \"GEO: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = GEO count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"GEO Reserve Brigade\" division_template = \"GEO: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = GEO count = 1 } } }
+   log = "SP80: GEO army formation completed"
+  }
+  else_if = { limit = { original_tag = GGG }
+   log = "SP80: forming GGG army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_GGG_templates"
+   add_manpower = 4800
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 720 producer = GGG }
+   if = { limit = { owns_state = 91 controls_state = 91 } 91 = { create_unit = { division = "name = \"GGG National Infantry Division\" division_template = \"Галицийская национальная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = GGG count = 3 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"GGG National Infantry Division\" division_template = \"Галицийская национальная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = GGG count = 3 } } }
+   if = { limit = { owns_state = 91 controls_state = 91 } 91 = { create_unit = { division = "name = \"GGG Reserve Brigade\" division_template = \"Галицийская резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = GGG count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"GGG Reserve Brigade\" division_template = \"Галицийская резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = GGG count = 1 } } }
+   log = "SP80: GGG army formation completed"
+  }
+  else_if = { limit = { original_tag = KAL }
+   log = "SP80: forming KAL army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_KAL_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = KAL }
+   if = { limit = { owns_state = 237 controls_state = 237 } 237 = { create_unit = { division = "name = \"KAL National Infantry Division\" division_template = \"KAL: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAL count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"KAL National Infantry Division\" division_template = \"KAL: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAL count = 1 } } }
+   if = { limit = { owns_state = 237 controls_state = 237 } 237 = { create_unit = { division = "name = \"KAL Reserve Brigade\" division_template = \"KAL: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAL count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"KAL Reserve Brigade\" division_template = \"KAL: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAL count = 1 } } }
+   log = "SP80: KAL army formation completed"
+  }
+  else_if = { limit = { original_tag = KAR }
+   log = "SP80: forming KAR army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_KAR_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = KAR }
+   if = { limit = { owns_state = 216 controls_state = 216 } 216 = { create_unit = { division = "name = \"KAR National Infantry Division\" division_template = \"KAR: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAR count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"KAR National Infantry Division\" division_template = \"KAR: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAR count = 1 } } }
+   if = { limit = { owns_state = 216 controls_state = 216 } 216 = { create_unit = { division = "name = \"KAR Reserve Brigade\" division_template = \"KAR: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAR count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"KAR Reserve Brigade\" division_template = \"KAR: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAR count = 1 } } }
+   log = "SP80: KAR army formation completed"
+  }
+  else_if = { limit = { original_tag = KAZ }
+   log = "SP80: forming KAZ army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_KAZ_templates"
+   add_manpower = 9600
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1440 producer = KAZ }
+   if = { limit = { owns_state = 586 controls_state = 586 } 586 = { create_unit = { division = "name = \"KAZ National Infantry Division\" division_template = \"KAZ: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAZ count = 3 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"KAZ National Infantry Division\" division_template = \"KAZ: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAZ count = 3 } } }
+   if = { limit = { owns_state = 590 controls_state = 590 } 590 = { create_unit = { division = "name = \"KAZ National Infantry Division\" division_template = \"KAZ: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAZ count = 2 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"KAZ National Infantry Division\" division_template = \"KAZ: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAZ count = 2 } } }
+   if = { limit = { owns_state = 586 controls_state = 586 } 586 = { create_unit = { division = "name = \"KAZ Reserve Brigade\" division_template = \"KAZ: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAZ count = 3 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"KAZ Reserve Brigade\" division_template = \"KAZ: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KAZ count = 3 } } }
+   log = "SP80: KAZ army formation completed"
+  }
+  else_if = { limit = { original_tag = KBK }
+   log = "SP80: forming KBK army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_KBK_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = KBK }
+   if = { limit = { owns_state = 827 controls_state = 827 } 827 = { create_unit = { division = "name = \"KBK National Infantry Division\" division_template = \"KBK: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KBK count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"KBK National Infantry Division\" division_template = \"KBK: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KBK count = 1 } } }
+   if = { limit = { owns_state = 827 controls_state = 827 } 827 = { create_unit = { division = "name = \"KBK Reserve Brigade\" division_template = \"KBK: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KBK count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"KBK Reserve Brigade\" division_template = \"KBK: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KBK count = 1 } } }
+   log = "SP80: KBK army formation completed"
+  }
+  else_if = { limit = { original_tag = KOM }
+   log = "SP80: forming KOM army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_KOM_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = KOM }
+   if = { limit = { owns_state = 397 controls_state = 397 } 397 = { create_unit = { division = "name = \"KOM National Infantry Division\" division_template = \"KOM: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KOM count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"KOM National Infantry Division\" division_template = \"KOM: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KOM count = 1 } } }
+   if = { limit = { owns_state = 397 controls_state = 397 } 397 = { create_unit = { division = "name = \"KOM Reserve Brigade\" division_template = \"KOM: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KOM count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"KOM Reserve Brigade\" division_template = \"KOM: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KOM count = 1 } } }
+   log = "SP80: KOM army formation completed"
+  }
+  else_if = { limit = { original_tag = KYR }
+   log = "SP80: forming KYR army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_KYR_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = KYR }
+   if = { limit = { owns_state = 732 controls_state = 732 } 732 = { create_unit = { division = "name = \"KYR National Infantry Division\" division_template = \"KYR: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KYR count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"KYR National Infantry Division\" division_template = \"KYR: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KYR count = 1 } } }
+   if = { limit = { owns_state = 732 controls_state = 732 } 732 = { create_unit = { division = "name = \"KYR Reserve Brigade\" division_template = \"KYR: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KYR count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"KYR Reserve Brigade\" division_template = \"KYR: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = KYR count = 1 } } }
+   log = "SP80: KYR army formation completed"
+  }
+  else_if = { limit = { original_tag = LAT }
+   log = "SP80: forming LAT army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_LAT_templates"
+   add_manpower = 3600
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 540 producer = LAT }
+   if = { limit = { owns_state = 808 controls_state = 808 } 808 = { create_unit = { division = "name = \"LAT National Infantry Division\" division_template = \"LAT: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = LAT count = 2 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"LAT National Infantry Division\" division_template = \"LAT: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = LAT count = 2 } } }
+   if = { limit = { owns_state = 808 controls_state = 808 } 808 = { create_unit = { division = "name = \"LAT Reserve Brigade\" division_template = \"LAT: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = LAT count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"LAT Reserve Brigade\" division_template = \"LAT: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = LAT count = 1 } } }
+   log = "SP80: LAT army formation completed"
+  }
+  else_if = { limit = { original_tag = LIT }
+   log = "SP80: forming LIT army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_LIT_templates"
+   add_manpower = 4800
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 720 producer = LIT }
+   if = { limit = { owns_state = 11 controls_state = 11 } 11 = { create_unit = { division = "name = \"LIT National Infantry Division\" division_template = \"LIT: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = LIT count = 3 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"LIT National Infantry Division\" division_template = \"LIT: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = LIT count = 3 } } }
+   if = { limit = { owns_state = 11 controls_state = 11 } 11 = { create_unit = { division = "name = \"LIT Reserve Brigade\" division_template = \"LIT: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = LIT count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"LIT Reserve Brigade\" division_template = \"LIT: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = LIT count = 1 } } }
+   log = "SP80: LIT army formation completed"
+  }
+  else_if = { limit = { original_tag = MEL }
+   log = "SP80: forming MEL army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_MEL_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = MEL }
+   if = { limit = { owns_state = 833 controls_state = 833 } 833 = { create_unit = { division = "name = \"MEL National Infantry Division\" division_template = \"MEL: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = MEL count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"MEL National Infantry Division\" division_template = \"MEL: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = MEL count = 1 } } }
+   if = { limit = { owns_state = 833 controls_state = 833 } 833 = { create_unit = { division = "name = \"MEL Reserve Brigade\" division_template = \"MEL: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = MEL count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"MEL Reserve Brigade\" division_template = \"MEL: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = MEL count = 1 } } }
+   log = "SP80: MEL army formation completed"
+  }
+  else_if = { limit = { original_tag = MOL }
+   log = "SP80: forming MOL army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_MOL_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = MOL }
+   if = { limit = { owns_state = 78 controls_state = 78 } 78 = { create_unit = { division = "name = \"MOL National Infantry Division\" division_template = \"MOL: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = MOL count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"MOL National Infantry Division\" division_template = \"MOL: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = MOL count = 1 } } }
+   if = { limit = { owns_state = 78 controls_state = 78 } 78 = { create_unit = { division = "name = \"MOL Reserve Brigade\" division_template = \"MOL: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = MOL count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"MOL Reserve Brigade\" division_template = \"MOL: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = MOL count = 1 } } }
+   log = "SP80: MOL army formation completed"
+  }
+  else_if = { limit = { original_tag = NEN }
+   log = "SP80: forming NEN army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_NEN_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = NEN }
+   if = { limit = { owns_state = 825 controls_state = 825 } 825 = { create_unit = { division = "name = \"NEN National Infantry Division\" division_template = \"NEN: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = NEN count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"NEN National Infantry Division\" division_template = \"NEN: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = NEN count = 1 } } }
+   if = { limit = { owns_state = 825 controls_state = 825 } 825 = { create_unit = { division = "name = \"NEN Reserve Brigade\" division_template = \"NEN: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = NEN count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"NEN Reserve Brigade\" division_template = \"NEN: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = NEN count = 1 } } }
+   log = "SP80: NEN army formation completed"
+  }
+  else_if = { limit = { original_tag = NOA }
+   log = "SP80: forming NOA army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_NOA_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = NOA }
+   if = { limit = { owns_state = 828 controls_state = 828 } 828 = { create_unit = { division = "name = \"NOA National Infantry Division\" division_template = \"NOA: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = NOA count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"NOA National Infantry Division\" division_template = \"NOA: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = NOA count = 1 } } }
+   if = { limit = { owns_state = 828 controls_state = 828 } 828 = { create_unit = { division = "name = \"NOA Reserve Brigade\" division_template = \"NOA: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = NOA count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"NOA Reserve Brigade\" division_template = \"NOA: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = NOA count = 1 } } }
+   log = "SP80: NOA army formation completed"
+  }
+  else_if = { limit = { original_tag = RSF }
+   log = "SP80: forming RSF army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_RSF_templates"
+   add_manpower = 43200
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 6480 producer = RSF }
+   if = { limit = { owns_state = 219 controls_state = 219 } 219 = { create_unit = { division = "name = \"RSF National Infantry Division\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"RSF National Infantry Division\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   if = { limit = { owns_state = 195 controls_state = 195 } 195 = { create_unit = { division = "name = \"RSF National Infantry Division\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"RSF National Infantry Division\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   if = { limit = { owns_state = 233 controls_state = 233 } 233 = { create_unit = { division = "name = \"RSF National Infantry Division\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"RSF National Infantry Division\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   if = { limit = { owns_state = 251 controls_state = 251 } 251 = { create_unit = { division = "name = \"RSF National Infantry Division\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"RSF National Infantry Division\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   if = { limit = { owns_state = 253 controls_state = 253 } 253 = { create_unit = { division = "name = \"RSF National Infantry Division\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"RSF National Infantry Division\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   if = { limit = { owns_state = 205 controls_state = 205 } 205 = { create_unit = { division = "name = \"RSF National Infantry Division\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"RSF National Infantry Division\" division_template = \"Красная стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   if = { limit = { owns_state = 219 controls_state = 219 } 219 = { create_unit = { division = "name = \"RSF Reserve Brigade\" division_template = \"Красная резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"RSF Reserve Brigade\" division_template = \"Красная резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   if = { limit = { owns_state = 195 controls_state = 195 } 195 = { create_unit = { division = "name = \"RSF Reserve Brigade\" division_template = \"Красная резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"RSF Reserve Brigade\" division_template = \"Красная резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   if = { limit = { owns_state = 233 controls_state = 233 } 233 = { create_unit = { division = "name = \"RSF Reserve Brigade\" division_template = \"Красная резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"RSF Reserve Brigade\" division_template = \"Красная резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = RSF count = 4 } } }
+   log = "SP80: RSF army formation completed"
+  }
+  else_if = { limit = { original_tag = TAJ }
+   log = "SP80: forming TAJ army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_TAJ_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = TAJ }
+   if = { limit = { owns_state = 742 controls_state = 742 } 742 = { create_unit = { division = "name = \"TAJ National Infantry Division\" division_template = \"TAJ: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = TAJ count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"TAJ National Infantry Division\" division_template = \"TAJ: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = TAJ count = 1 } } }
+   if = { limit = { owns_state = 742 controls_state = 742 } 742 = { create_unit = { division = "name = \"TAJ Reserve Brigade\" division_template = \"TAJ: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = TAJ count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"TAJ Reserve Brigade\" division_template = \"TAJ: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = TAJ count = 1 } } }
+   log = "SP80: TAJ army formation completed"
+  }
+  else_if = { limit = { original_tag = TAT }
+   log = "SP80: forming TAT army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_TAT_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = TAT }
+   if = { limit = { owns_state = 249 controls_state = 249 } 249 = { create_unit = { division = "name = \"TAT National Infantry Division\" division_template = \"TAT: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = TAT count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"TAT National Infantry Division\" division_template = \"TAT: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = TAT count = 1 } } }
+   if = { limit = { owns_state = 249 controls_state = 249 } 249 = { create_unit = { division = "name = \"TAT Reserve Brigade\" division_template = \"TAT: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = TAT count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"TAT Reserve Brigade\" division_template = \"TAT: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = TAT count = 1 } } }
+   log = "SP80: TAT army formation completed"
+  }
+  else_if = { limit = { original_tag = TMS }
+   log = "SP80: forming TMS army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_TMS_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = TMS }
+   if = { limit = { owns_state = 584 controls_state = 584 } 584 = { create_unit = { division = "name = \"TMS National Infantry Division\" division_template = \"TMS: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = TMS count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"TMS National Infantry Division\" division_template = \"TMS: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = TMS count = 1 } } }
+   if = { limit = { owns_state = 584 controls_state = 584 } 584 = { create_unit = { division = "name = \"TMS Reserve Brigade\" division_template = \"TMS: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = TMS count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"TMS Reserve Brigade\" division_template = \"TMS: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = TMS count = 1 } } }
+   log = "SP80: TMS army formation completed"
+  }
+  else_if = { limit = { original_tag = UDM }
+   log = "SP80: forming UDM army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_UDM_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = UDM }
+   if = { limit = { owns_state = 399 controls_state = 399 } 399 = { create_unit = { division = "name = \"UDM National Infantry Division\" division_template = \"UDM: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UDM count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"UDM National Infantry Division\" division_template = \"UDM: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UDM count = 1 } } }
+   if = { limit = { owns_state = 399 controls_state = 399 } 399 = { create_unit = { division = "name = \"UDM Reserve Brigade\" division_template = \"UDM: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UDM count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"UDM Reserve Brigade\" division_template = \"UDM: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UDM count = 1 } } }
+   log = "SP80: UDM army formation completed"
+  }
+  else_if = { limit = { original_tag = UKR }
+   log = "SP80: forming UKR army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_UKR_templates"
+   add_manpower = 16800
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2520 producer = UKR }
+   if = { limit = { owns_state = 202 controls_state = 202 } 202 = { create_unit = { division = "name = \"UKR National Infantry Division\" division_template = \"Украинская национальная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UKR count = 4 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"UKR National Infantry Division\" division_template = \"Украинская национальная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UKR count = 4 } } }
+   if = { limit = { owns_state = 193 controls_state = 193 } 193 = { create_unit = { division = "name = \"UKR National Infantry Division\" division_template = \"Украинская национальная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UKR count = 3 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"UKR National Infantry Division\" division_template = \"Украинская национальная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UKR count = 3 } } }
+   if = { limit = { owns_state = 221 controls_state = 221 } 221 = { create_unit = { division = "name = \"UKR National Infantry Division\" division_template = \"Украинская национальная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UKR count = 3 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"UKR National Infantry Division\" division_template = \"Украинская национальная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UKR count = 3 } } }
+   if = { limit = { owns_state = 202 controls_state = 202 } 202 = { create_unit = { division = "name = \"UKR Reserve Brigade\" division_template = \"Украинская резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UKR count = 4 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"UKR Reserve Brigade\" division_template = \"Украинская резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UKR count = 4 } } }
+   log = "SP80: UKR army formation completed"
+  }
+  else_if = { limit = { original_tag = UZB }
+   log = "SP80: forming UZB army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_UZB_templates"
+   add_manpower = 6000
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 900 producer = UZB }
+   if = { limit = { owns_state = 405 controls_state = 405 } 405 = { create_unit = { division = "name = \"UZB National Infantry Division\" division_template = \"UZB: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UZB count = 3 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"UZB National Infantry Division\" division_template = \"UZB: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UZB count = 3 } } }
+   if = { limit = { owns_state = 405 controls_state = 405 } 405 = { create_unit = { division = "name = \"UZB Reserve Brigade\" division_template = \"UZB: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UZB count = 2 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"UZB Reserve Brigade\" division_template = \"UZB: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = UZB count = 2 } } }
+   log = "SP80: UZB army formation completed"
+  }
+  else_if = { limit = { original_tag = VGE }
+   log = "SP80: forming VGE army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_VGE_templates"
+   add_manpower = 2400
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 360 producer = VGE }
+   if = { limit = { owns_state = 829 controls_state = 829 } 829 = { create_unit = { division = "name = \"VGE National Infantry Division\" division_template = \"VGE: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = VGE count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"VGE National Infantry Division\" division_template = \"VGE: Национальная пехотная дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = VGE count = 1 } } }
+   if = { limit = { owns_state = 829 controls_state = 829 } 829 = { create_unit = { division = "name = \"VGE Reserve Brigade\" division_template = \"VGE: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = VGE count = 1 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"VGE Reserve Brigade\" division_template = \"VGE: Резервная пехотная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = VGE count = 1 } } }
+   log = "SP80: VGE army formation completed"
+  }
+  else_if = { limit = { original_tag = WHT }
+   log = "SP80: forming WHT army"
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP80_WHT_templates"
+   add_manpower = 105000
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 14500 producer = WHT }
+   if = { limit = { owns_state = 570 controls_state = 570 } 570 = { create_unit = { division = "name = \"WHT National Infantry Division\" division_template = \"Сибирская стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = WHT count = 9 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"WHT National Infantry Division\" division_template = \"Сибирская стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = WHT count = 9 } } }
+   if = { limit = { owns_state = 563 controls_state = 563 } 563 = { create_unit = { division = "name = \"WHT National Infantry Division\" division_template = \"Сибирская стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = WHT count = 9 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"WHT National Infantry Division\" division_template = \"Сибирская стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = WHT count = 9 } } }
+   if = { limit = { owns_state = 564 controls_state = 564 } 564 = { create_unit = { division = "name = \"WHT National Infantry Division\" division_template = \"Сибирская стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = WHT count = 9 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"WHT National Infantry Division\" division_template = \"Сибирская стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = WHT count = 9 } } }
+   if = { limit = { owns_state = 409 controls_state = 409 } 409 = { create_unit = { division = "name = \"WHT National Infantry Division\" division_template = \"Сибирская стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = WHT count = 9 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"WHT National Infantry Division\" division_template = \"Сибирская стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = WHT count = 9 } } }
+   if = { limit = { owns_state = 570 controls_state = 570 } 570 = { create_unit = { division = "name = \"WHT Reserve Brigade\" division_template = \"Сибирская резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = WHT count = 8 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"WHT Reserve Brigade\" division_template = \"Сибирская резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = WHT count = 8 } } }
+   if = { limit = { owns_state = 563 controls_state = 563 } 563 = { create_unit = { division = "name = \"WHT Reserve Brigade\" division_template = \"Сибирская резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = WHT count = 8 } } }
+   else = { random_owned_controlled_state = { create_unit = { division = "name = \"WHT Reserve Brigade\" division_template = \"Сибирская резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.1" owner = WHT count = 8 } } }
+   log = "SP80: WHT army formation completed"
+  }
+  else_if = { limit = { original_tag = FER }
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP84_FER_templates"
+   add_manpower = 91000
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 10500 producer = FER }
+   random_owned_controlled_state = { create_unit = { division = "name = \"FER Стрелковая дивизия\" division_template = \"FER: Стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.15" owner = FER count = 10 } }
+   random_owned_controlled_state = { create_unit = { division = "name = \"FER Резервная бригада\" division_template = \"FER: Резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.15" owner = FER count = 4 } }
+  }
+
+  else_if = { limit = { original_tag = KUB }
+   set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+   load_oob = "SP84_KUB_templates"
+   add_manpower = 32500
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3750 producer = KUB }
+   random_owned_controlled_state = { create_unit = { division = "name = \"KUB Стрелковая дивизия\" division_template = \"KUB: Стрелковая дивизия\" start_equipment_factor = 0.9 start_experience_factor = 0.15" owner = KUB count = 3 } }
+   random_owned_controlled_state = { create_unit = { division = "name = \"KUB Резервная бригада\" division_template = \"KUB: Резервная бригада\" start_equipment_factor = 0.9 start_experience_factor = 0.15" owner = KUB count = 2 } }
+  }
+
+  SP84_start_logistics = yes
+
+ }
+}

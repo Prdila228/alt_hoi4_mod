@@ -1,9 +1,0 @@
-add_namespace = sp65
-country_event = { id = sp65.1 timeout_days = 14 title = sp65.1.t desc = sp65.1.d is_triggered_only = yes
- option = { name = sp65.accept ai_chance = { factor = 35  } 86 = { clr_state_flag = SP65_pending_86 } if = { limit = { owns_state = 86 } FROM = { transfer_state = 86 add_state_core = 86 } } }
- option = { name = sp65.refuse ai_chance = { factor = 65 } 86 = { clr_state_flag = SP65_pending_86 } if = { limit = { owns_state = 86 } FROM = { create_wargoal = { type = take_state_focus target = POL generator = { 86 } } } } }
-}
-country_event = { id = sp65.2 timeout_days = 14 title = sp65.2.t desc = sp65.2.d is_triggered_only = yes
- option = { name = sp65.accept ai_chance = { factor = 35  } 807 = { clr_state_flag = SP65_pending_807 } if = { limit = { owns_state = 807 } FROM = { transfer_state = 807 add_state_core = 807 } } }
- option = { name = sp65.refuse ai_chance = { factor = 65 } 807 = { clr_state_flag = SP65_pending_807 } if = { limit = { owns_state = 807 } FROM = { create_wargoal = { type = take_state_focus target = POL generator = { 807 } } } } }
-}

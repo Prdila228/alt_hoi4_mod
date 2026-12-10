@@ -1,0 +1,9 @@
+add_namespace = sp84
+country_event = {
+ id = sp84.1 title = sp84.1.t desc = sp84.1.d is_triggered_only = yes
+ option = { name = sp84.1.stay ai_chance = { factor = 100 } }
+ option = { name = sp84.1.switch ai_chance = { factor = 0 } trigger = { country_exists = FER is_ai = no FER = { is_ai = yes } }
+  if = { limit = { original_tag = WHT } FER = { change_tag_from = WHT } }
+  else_if = { limit = { original_tag = RSF } FER = { change_tag_from = RSF } }
+ }
+}

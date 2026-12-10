@@ -1,0 +1,122 @@
+characters = {
+ SP74_RSF_rykov = {
+  name = SP74_RSF_rykov
+  portraits = { civilian = { large = "GFX_portrait_SOV_aleksey_rykov" small = "GFX_SP82_advisor_RSF_rykov" } }
+  advisor = { slot = political_advisor idea_token = SP74_RSF_rykov_advisor allowed = { original_tag = RSF } traits = { captain_of_industry } cost = 150 }
+ }
+ SP74_RSF_tomsky = {
+  name = SP74_RSF_tomsky
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_RSF_tomsky" } }
+  advisor = { slot = political_advisor idea_token = SP74_RSF_tomsky_advisor allowed = { original_tag = RSF } traits = { silent_workhorse } cost = 150 }
+ }
+ SP74_RSF_sokolnikov = {
+  name = SP74_RSF_sokolnikov
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_2" small = "GFX_SP82_advisor_RSF_sokolnikov" } }
+  advisor = { slot = political_advisor idea_token = SP74_RSF_sokolnikov_advisor allowed = { original_tag = RSF } traits = { captain_of_industry } cost = 150 }
+ }
+ SP74_RSF_kollontai = {
+  name = SP74_RSF_kollontai
+  gender = female
+  portraits = { civilian = { large = "GFX_portrait_SOV_aleksandra_kollontay" small = "GFX_SP82_advisor_RSF_kollontai" } }
+  advisor = { slot = political_advisor idea_token = SP74_RSF_kollontai_advisor allowed = { original_tag = RSF } traits = { popular_figurehead } cost = 150 }
+ }
+ SP74_RSF_tupolev = {
+  name = SP74_RSF_tupolev
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_3" small = "GFX_SP82_advisor_RSF_tupolev" } }
+  advisor = { slot = political_advisor idea_token = SP74_RSF_tupolev_advisor allowed = { original_tag = RSF } traits = { war_industrialist } cost = 150 }
+ }
+ SP74_RSF_tukhachevsky = {
+  name = SP74_RSF_tukhachevsky
+  portraits = { civilian = { large = "GFX_portrait_SOV_mikhail_tukhachevsky" small = "GFX_SP82_advisor_RSF_tukhachevsky" } army = { large = "GFX_portrait_SOV_mikhail_tukhachevsky" small = "GFX_SP82_advisor_RSF_tukhachevsky" } }
+  field_marshal = { skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
+  advisor = { slot = army_chief idea_token = SP74_RSF_tukhachevsky_advisor allowed = { original_tag = RSF } traits = { army_chief_offensive_2 } cost = 150 }
+ }
+ SP74_RSF_shaposhnikov = {
+  name = SP74_RSF_shaposhnikov
+  portraits = { civilian = { large = "GFX_portrait_SOV_boris_shaposhnikov" small = "GFX_SP82_advisor_RSF_shaposhnikov" } army = { large = "GFX_portrait_SOV_boris_shaposhnikov" small = "GFX_SP82_advisor_RSF_shaposhnikov" } }
+  field_marshal = { skill = 4 attack_skill = 3 defense_skill = 4 planning_skill = 4 logistics_skill = 3 }
+  advisor = { slot = army_chief idea_token = SP74_RSF_shaposhnikov_advisor allowed = { original_tag = RSF } traits = { army_chief_defensive_2 } cost = 150 }
+ }
+ SP74_RSF_zhukov = {
+  name = SP74_RSF_zhukov
+  portraits = { civilian = { large = "GFX_portrait_SOV_georgy_zhukov" small = "GFX_idea_georgy_zhukov" } army = { large = "GFX_portrait_SOV_georgy_zhukov" small = "GFX_idea_georgy_zhukov" } }
+  corps_commander = { skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
+  advisor = { slot = high_command ledger = army idea_token = SP74_RSF_zhukov_advisor allowed = { original_tag = RSF } traits = { army_armored_2 } cost = 150 }
+ }
+ SP74_RSF_rokossovsky = {
+  name = SP74_RSF_rokossovsky
+  portraits = { civilian = { large = "GFX_portrait_SOV_konstantin_rokossovsky" small = "GFX_SP82_advisor_RSF_rokossovsky" } army = { large = "GFX_portrait_SOV_konstantin_rokossovsky" small = "GFX_SP82_advisor_RSF_rokossovsky" } }
+  corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
+  advisor = { slot = high_command ledger = army idea_token = SP74_RSF_rokossovsky_advisor allowed = { original_tag = RSF } traits = { army_infantry_2 } cost = 150 }
+ }
+ SP74_RSF_konev = {
+  name = SP74_RSF_konev
+  portraits = { civilian = { large = "GFX_portrait_SOV_ivan_konev" small = "GFX_SP82_advisor_RSF_konev" } army = { large = "GFX_portrait_SOV_ivan_konev" small = "GFX_SP82_advisor_RSF_konev" } }
+  corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 2 }
+ }
+ SP74_RSF_vasilevsky = {
+  name = SP74_RSF_vasilevsky
+  portraits = { civilian = { large = "GFX_portrait_SOV_aleksandr_vasilevsky" small = "GFX_SP82_advisor_RSF_vasilevsky" } army = { large = "GFX_portrait_SOV_aleksandr_vasilevsky" small = "GFX_SP82_advisor_RSF_vasilevsky" } }
+  corps_commander = { skill = 3 attack_skill = 2 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
+  advisor = { slot = high_command ledger = army idea_token = SP74_RSF_vasilevsky_advisor allowed = { original_tag = RSF } traits = { army_logistics_2 } cost = 150 }
+ }
+ SP74_WHT_struve = {
+  name = SP74_WHT_struve
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_struve" } }
+  advisor = { slot = political_advisor idea_token = SP74_WHT_struve_advisor allowed = { original_tag = WHT } traits = { captain_of_industry } cost = 150 }
+ }
+ SP74_WHT_maklakov = {
+  name = SP74_WHT_maklakov
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_2" small = "GFX_SP82_advisor_WHT_maklakov" } }
+  advisor = { slot = political_advisor idea_token = SP74_WHT_maklakov_advisor allowed = { original_tag = WHT } traits = { silent_workhorse } cost = 150 }
+ }
+ SP74_WHT_prokopovich = {
+  name = SP74_WHT_prokopovich
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_3" small = "GFX_SP82_advisor_WHT_prokopovich" } }
+  advisor = { slot = political_advisor idea_token = SP74_WHT_prokopovich_advisor allowed = { original_tag = WHT } traits = { captain_of_industry } cost = 150 }
+ }
+ SP74_WHT_sikorsky = {
+  name = SP74_WHT_sikorsky
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_sikorsky" } }
+  advisor = { slot = political_advisor idea_token = SP74_WHT_sikorsky_advisor allowed = { original_tag = WHT } traits = { war_industrialist } cost = 150 }
+ }
+ SP74_WHT_avksentiev = {
+  name = SP74_WHT_avksentiev
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_avksentiev" } }
+  advisor = { slot = political_advisor idea_token = SP74_WHT_avksentiev_advisor allowed = { original_tag = WHT } traits = { popular_figurehead } cost = 150 }
+ }
+ SP74_WHT_miller = {
+  name = SP74_WHT_miller
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_miller" } army = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_miller" } }
+  field_marshal = { skill = 4 attack_skill = 3 defense_skill = 4 planning_skill = 4 logistics_skill = 3 }
+  advisor = { slot = army_chief idea_token = SP74_WHT_miller_advisor allowed = { original_tag = WHT } traits = { army_chief_defensive_2 } cost = 150 }
+ }
+ SP74_WHT_lukomsky = {
+  name = SP74_WHT_lukomsky
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_2" small = "GFX_SP82_advisor_WHT_lukomsky" } army = { large = "GFX_portrait_generic_land_europe_2" small = "GFX_SP82_advisor_WHT_lukomsky" } }
+  field_marshal = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
+  advisor = { slot = army_chief idea_token = SP74_WHT_lukomsky_advisor allowed = { original_tag = WHT } traits = { army_chief_offensive_2 } cost = 150 }
+ }
+ SP74_WHT_voitsehovsky = {
+  name = SP74_WHT_voitsehovsky
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_3" small = "GFX_SP82_advisor_WHT_voitsehovsky" } army = { large = "GFX_portrait_generic_land_europe_3" small = "GFX_SP82_advisor_WHT_voitsehovsky" } }
+  corps_commander = { skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
+  advisor = { slot = high_command ledger = army idea_token = SP74_WHT_voitsehovsky_advisor allowed = { original_tag = WHT } traits = { army_infantry_2 } cost = 150 }
+ }
+ SP74_WHT_molchanov = {
+  name = SP74_WHT_molchanov
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_molchanov" } army = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_molchanov" } }
+  corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 4 }
+  advisor = { slot = high_command ledger = army idea_token = SP74_WHT_molchanov_advisor allowed = { original_tag = WHT } traits = { army_logistics_2 } cost = 150 }
+ }
+ SP74_WHT_kislitsin = {
+  name = SP74_WHT_kislitsin
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_kislitsin" } army = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_kislitsin" } }
+  corps_commander = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 3 }
+ }
+ SP74_WHT_sakharov = {
+  name = SP74_WHT_sakharov
+  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_sakharov" } army = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_sakharov" } }
+  corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 2 logistics_skill = 3 }
+ }
+}

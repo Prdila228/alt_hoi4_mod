@@ -1,2 +1,0 @@
-WHT = "countries/White Russia.txt"
-DNC = "countries/Don Host.txt"

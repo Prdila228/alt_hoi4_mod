@@ -1,0 +1,58 @@
+SP81_russian_war_category = {
+ SP81_RSF_countdown = {
+  icon = generic_political_discourse
+  allowed = { original_tag = RSF }
+  activation = { always = no }
+  available = { always = no }
+  days_mission_timeout = 50
+  fire_only_once = yes
+  selectable_mission = no
+  war_with_on_timeout = WHT
+  cancel_trigger = { OR = { NOT = { country_exists = WHT } has_global_flag = SP81_war_started has_war_with = WHT } }
+  complete_effect = { }
+  timeout_effect = {
+   if = {
+    limit = {
+     has_global_flag = SP81_countdown_started
+     NOT = { has_global_flag = SP81_war_started }
+     NOT = { country_exists = SOV }
+     country_exists = WHT
+     NOT = { has_war_with = WHT }
+    }
+    log = "SP81: RSF countdown expired; declaring war on WHT"
+    SP85_prepare_russian_war = yes
+    declare_war_on = { target = WHT type = annex_everything }
+    if = { limit = { has_war_with = WHT } set_global_flag = SP81_war_started log = "SP81: Russian war started" SP86_galician_reunification = yes }
+    else = { log = "SP81: war declaration did not establish war" }
+   }
+  }
+ }
+ SP81_WHT_countdown = {
+  icon = generic_political_discourse
+  allowed = { original_tag = WHT }
+  activation = { always = no }
+  available = { always = no }
+  days_mission_timeout = 50
+  fire_only_once = yes
+  selectable_mission = no
+  war_with_on_timeout = RSF
+  cancel_trigger = { OR = { NOT = { country_exists = RSF } has_global_flag = SP81_war_started has_war_with = RSF } }
+  complete_effect = { }
+  timeout_effect = {
+   if = {
+    limit = {
+     has_global_flag = SP81_countdown_started
+     NOT = { has_global_flag = SP81_war_started }
+     NOT = { country_exists = SOV }
+     country_exists = RSF
+     NOT = { has_war_with = RSF }
+    }
+    log = "SP81: WHT countdown expired; declaring war on RSF"
+    SP85_prepare_russian_war = yes
+    declare_war_on = { target = RSF type = annex_everything }
+    if = { limit = { has_war_with = RSF } set_global_flag = SP81_war_started log = "SP81: Russian war started" SP86_galician_reunification = yes }
+    else = { log = "SP81: war declaration did not establish war" }
+   }
+  }
+ }
+}

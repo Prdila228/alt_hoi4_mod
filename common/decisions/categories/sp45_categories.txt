@@ -1,2 +1,2 @@
-SP45_red_campaigns = { allowed = { original_tag = RSF } visible = { has_government = communism has_country_flag = SP40_red_victory NOT = { has_civil_war = yes } has_completed_focus = SP45_SOV_red_offensive } }
-SP45_red_diplomacy = { allowed = { original_tag = RSF } visible = { has_government = communism has_country_flag = SP40_red_victory NOT = { has_civil_war = yes } has_completed_focus = SP45_SOV_international } }
+SP45_red_campaigns = { allowed = { original_tag = RSF } visible = { has_government = communism has_completed_focus = SP77_RSF_foundation NOT = { has_civil_war = yes } has_completed_focus = SP45_SOV_red_offensive } }
+SP45_red_diplomacy = { allowed = { original_tag = RSF } visible = { has_government = communism has_completed_focus = SP77_RSF_foundation NOT = { has_civil_war = yes } has_completed_focus = SP45_SOV_international } }

@@ -1,7 +1,0 @@
-Sixtus Peace v0.66 - Civil War Repair
-- Replaced direct creation of inactive countries with guarded core release; retained exact territories, SOV player tag, colours, white puppets and staggered secessions.
-- Separated revolution, white release, government switch, military deployments and diplomatic steps through 52 hidden events. Replaced create_unit with standard, guarded OOB loading. All stages log SP66 markers. Removed transfer_units_fraction while investigating SIGFPE; white army receives its own newly raised divisions. Red army retains original units for now.
-- Moved all SP65 historical character recruitment into country history. Reuse existing vanilla portraits for Baltic states, Georgia, Finland and Armenia when available. Other missing portraits use existing generic fallbacks; original separate portrait archive was not accessible.
-- Added 19 Ukraine and 16 GGG focuses, starting templates and GGG divisions; fixed starting governor role/ideology. Reused supplied custom focus artwork already included in the mod.
-- Fixed logged invalid modifiers and effect, removed unregistered Kerensky history scope.
-- Requires a fresh game. Static validation only: HOI4 engine test required.

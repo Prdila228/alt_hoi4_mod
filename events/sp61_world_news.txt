@@ -7,17 +7,8 @@ news_event = { id = sp61_news.5 title = sp61_news.5.t desc = sp61_news.5.d pictu
 news_event = { id = sp61_news.6 title = sp61_news.6.t desc = sp61_news.6.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
 news_event = { id = sp61_news.7 title = sp61_news.7.t desc = sp61_news.7.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
 news_event = { id = sp61_news.8 title = sp61_news.8.t desc = sp61_news.8.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
-news_event = { id = sp61_news.9 title = sp61_news.9.t desc = sp61_news.9.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
 news_event = { id = sp61_news.10 title = sp61_news.10.t desc = sp61_news.10.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
-news_event = { id = sp61_news.11 title = sp61_news.11.t desc = sp61_news.11.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
 news_event = { id = sp61_news.12 title = sp61_news.12.t desc = sp61_news.12.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
-news_event = { id = sp61_news.13 title = sp61_news.13.t desc = sp61_news.13.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
-news_event = { id = sp61_news.14 title = sp61_news.14.t desc = sp61_news.14.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
-news_event = { id = sp61_news.15 title = sp61_news.15.t desc = sp61_news.15.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
-news_event = { id = sp61_news.16 title = sp61_news.16.t desc = sp61_news.16.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
-news_event = { id = sp61_news.17 title = sp61_news.17.t desc = sp61_news.17.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
-news_event = { id = sp61_news.18 title = sp61_news.18.t desc = sp61_news.18.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
-news_event = { id = sp61_news.19 title = sp61_news.19.t desc = sp61_news.19.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
 news_event = { id = sp61_news.20 title = sp61_news.20.t desc = sp61_news.20.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
 news_event = { id = sp61_news.21 title = sp61_news.21.t desc = sp61_news.21.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }
 news_event = { id = sp61_news.22 title = sp61_news.22.t desc = sp61_news.22.d picture = GFX_news_event_001 is_triggered_only = yes major = yes option = { name = SP61_news_ack } }

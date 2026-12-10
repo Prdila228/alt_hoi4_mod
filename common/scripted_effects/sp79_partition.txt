@@ -1,0 +1,402 @@
+# Ordinary static-tag partition. Scope: SOV. No native civil war, dynamic country, or declaration of war.
+
+SP79_release_RSF = {
+ log = "SP79: release RSF"
+ if = { limit = { NOT = { country_exists = RSF } any_owned_state = { is_core_of = RSF } } release = RSF }
+ if = { limit = { country_exists = RSF }
+  if = { limit = { owns_state = 195 } RSF = { transfer_state = 195 } }
+  if = { limit = { owns_state = 205 } RSF = { transfer_state = 205 } }
+  if = { limit = { owns_state = 208 } RSF = { transfer_state = 208 } }
+  if = { limit = { owns_state = 209 } RSF = { transfer_state = 209 } }
+  if = { limit = { owns_state = 210 } RSF = { transfer_state = 210 } }
+  if = { limit = { owns_state = 213 } RSF = { transfer_state = 213 } }
+  if = { limit = { owns_state = 214 } RSF = { transfer_state = 214 } }
+  if = { limit = { owns_state = 217 } RSF = { transfer_state = 217 } }
+  if = { limit = { owns_state = 218 } RSF = { transfer_state = 218 } }
+  if = { limit = { owns_state = 219 } RSF = { transfer_state = 219 } }
+  if = { limit = { owns_state = 220 } RSF = { transfer_state = 220 } }
+  if = { limit = { owns_state = 222 } RSF = { transfer_state = 222 } }
+  if = { limit = { owns_state = 223 } RSF = { transfer_state = 223 } }
+  if = { limit = { owns_state = 224 } RSF = { transfer_state = 224 } }
+  if = { limit = { owns_state = 233 } RSF = { transfer_state = 233 } }
+  if = { limit = { owns_state = 235 } RSF = { transfer_state = 235 } }
+  if = { limit = { owns_state = 236 } RSF = { transfer_state = 236 } }
+  if = { limit = { owns_state = 238 } RSF = { transfer_state = 238 } }
+  if = { limit = { owns_state = 239 } RSF = { transfer_state = 239 } }
+  if = { limit = { owns_state = 240 } RSF = { transfer_state = 240 } }
+  if = { limit = { owns_state = 242 } RSF = { transfer_state = 242 } }
+  if = { limit = { owns_state = 243 } RSF = { transfer_state = 243 } }
+  if = { limit = { owns_state = 244 } RSF = { transfer_state = 244 } }
+  if = { limit = { owns_state = 245 } RSF = { transfer_state = 245 } }
+  if = { limit = { owns_state = 246 } RSF = { transfer_state = 246 } }
+  if = { limit = { owns_state = 247 } RSF = { transfer_state = 247 } }
+  if = { limit = { owns_state = 248 } RSF = { transfer_state = 248 } }
+  if = { limit = { owns_state = 250 } RSF = { transfer_state = 250 } }
+  if = { limit = { owns_state = 251 } RSF = { transfer_state = 251 } }
+  if = { limit = { owns_state = 252 } RSF = { transfer_state = 252 } }
+  if = { limit = { owns_state = 253 } RSF = { transfer_state = 253 } }
+  if = { limit = { owns_state = 254 } RSF = { transfer_state = 254 } }
+  if = { limit = { owns_state = 255 } RSF = { transfer_state = 255 } }
+  if = { limit = { owns_state = 257 } RSF = { transfer_state = 257 } }
+  if = { limit = { owns_state = 258 } RSF = { transfer_state = 258 } }
+  if = { limit = { owns_state = 260 } RSF = { transfer_state = 260 } }
+  if = { limit = { owns_state = 263 } RSF = { transfer_state = 263 } }
+  if = { limit = { owns_state = 264 } RSF = { transfer_state = 264 } }
+  if = { limit = { owns_state = 265 } RSF = { transfer_state = 265 } }
+  if = { limit = { owns_state = 351 } RSF = { transfer_state = 351 } }
+  if = { limit = { owns_state = 398 } RSF = { transfer_state = 398 } }
+  if = { limit = { owns_state = 400 } RSF = { transfer_state = 400 } }
+  if = { limit = { owns_state = 401 } RSF = { transfer_state = 401 } }
+  if = { limit = { owns_state = 879 } RSF = { transfer_state = 879 } }
+  if = { limit = { owns_state = 880 } RSF = { transfer_state = 880 } }
+ }
+}
+
+SP79_release_WHT = {
+ log = "SP79: release WHT"
+ if = { limit = { NOT = { country_exists = WHT } any_owned_state = { is_core_of = WHT } } release = WHT }
+ if = { limit = { country_exists = WHT }
+  if = { limit = { owns_state = 40 } WHT = { transfer_state = 40 } }
+  if = { limit = { owns_state = 403 } WHT = { transfer_state = 403 } }
+  if = { limit = { owns_state = 408 } WHT = { transfer_state = 408 } }
+  if = { limit = { owns_state = 409 } WHT = { transfer_state = 409 } }
+  if = { limit = { owns_state = 516 } WHT = { transfer_state = 516 } }
+  if = { limit = { owns_state = 560 } WHT = { transfer_state = 560 } }
+  if = { limit = { owns_state = 561 } WHT = { transfer_state = 561 } }
+  if = { limit = { owns_state = 562 } WHT = { transfer_state = 562 } }
+  if = { limit = { owns_state = 563 } WHT = { transfer_state = 563 } }
+  if = { limit = { owns_state = 564 } WHT = { transfer_state = 564 } }
+  if = { limit = { owns_state = 565 } WHT = { transfer_state = 565 } }
+  if = { limit = { owns_state = 566 } WHT = { transfer_state = 566 } }
+  if = { limit = { owns_state = 567 } WHT = { transfer_state = 567 } }
+  if = { limit = { owns_state = 568 } WHT = { transfer_state = 568 } }
+  if = { limit = { owns_state = 569 } WHT = { transfer_state = 569 } }
+  if = { limit = { owns_state = 570 } WHT = { transfer_state = 570 } }
+  if = { limit = { owns_state = 571 } WHT = { transfer_state = 571 } }
+  if = { limit = { owns_state = 572 } WHT = { transfer_state = 572 } }
+  if = { limit = { owns_state = 573 } WHT = { transfer_state = 573 } }
+  if = { limit = { owns_state = 574 } WHT = { transfer_state = 574 } }
+  if = { limit = { owns_state = 575 } WHT = { transfer_state = 575 } }
+  if = { limit = { owns_state = 576 } WHT = { transfer_state = 576 } }
+  if = { limit = { owns_state = 577 } WHT = { transfer_state = 577 } }
+  if = { limit = { owns_state = 578 } WHT = { transfer_state = 578 } }
+  if = { limit = { owns_state = 579 } WHT = { transfer_state = 579 } }
+  if = { limit = { owns_state = 580 } WHT = { transfer_state = 580 } }
+  if = { limit = { owns_state = 581 } WHT = { transfer_state = 581 } }
+  if = { limit = { owns_state = 582 } WHT = { transfer_state = 582 } }
+  if = { limit = { owns_state = 637 } WHT = { transfer_state = 637 } }
+  if = { limit = { owns_state = 644 } WHT = { transfer_state = 644 } }
+  if = { limit = { owns_state = 653 } WHT = { transfer_state = 653 } }
+  if = { limit = { owns_state = 654 } WHT = { transfer_state = 654 } }
+  if = { limit = { owns_state = 655 } WHT = { transfer_state = 655 } }
+  if = { limit = { owns_state = 657 } WHT = { transfer_state = 657 } }
+  if = { limit = { owns_state = 822 } WHT = { transfer_state = 822 } }
+  if = { limit = { owns_state = 824 } WHT = { transfer_state = 824 } }
+  if = { limit = { owns_state = 874 } WHT = { transfer_state = 874 } }
+  if = { limit = { owns_state = 875 } WHT = { transfer_state = 875 } }
+  if = { limit = { owns_state = 876 } WHT = { transfer_state = 876 } }
+  if = { limit = { owns_state = 877 } WHT = { transfer_state = 877 } }
+  if = { limit = { owns_state = 878 } WHT = { transfer_state = 878 } }
+ }
+}
+
+SP79_release_UKR = {
+ log = "SP79: release UKR"
+ if = { limit = { NOT = { country_exists = UKR } any_owned_state = { is_core_of = UKR } } release = UKR }
+ if = { limit = { country_exists = UKR }
+  if = { limit = { owns_state = 192 } UKR = { transfer_state = 192 } }
+  if = { limit = { owns_state = 196 } UKR = { transfer_state = 196 } }
+  if = { limit = { owns_state = 197 } UKR = { transfer_state = 197 } }
+  if = { limit = { owns_state = 200 } UKR = { transfer_state = 200 } }
+  if = { limit = { owns_state = 221 } UKR = { transfer_state = 221 } }
+  if = { limit = { owns_state = 226 } UKR = { transfer_state = 226 } }
+  if = { limit = { owns_state = 227 } UKR = { transfer_state = 227 } }
+  if = { limit = { owns_state = 228 } UKR = { transfer_state = 228 } }
+  if = { limit = { owns_state = 834 } UKR = { transfer_state = 834 } }
+ }
+}
+
+SP79_release_BLR = {
+ log = "SP79: release BLR"
+ if = { limit = { NOT = { country_exists = BLR } any_owned_state = { is_core_of = BLR } } release = BLR }
+ if = { limit = { country_exists = BLR }
+  if = { limit = { owns_state = 94 } BLR = { transfer_state = 94 } }
+  if = { limit = { owns_state = 95 } BLR = { transfer_state = 95 } }
+  if = { limit = { owns_state = 96 } BLR = { transfer_state = 96 } }
+  if = { limit = { owns_state = 194 } BLR = { transfer_state = 194 } }
+  if = { limit = { owns_state = 204 } BLR = { transfer_state = 204 } }
+  if = { limit = { owns_state = 206 } BLR = { transfer_state = 206 } }
+  if = { limit = { owns_state = 207 } BLR = { transfer_state = 207 } }
+  if = { limit = { owns_state = 241 } BLR = { transfer_state = 241 } }
+ }
+}
+
+SP79_release_EST = {
+ log = "SP79: release EST"
+ if = { limit = { NOT = { country_exists = EST } any_owned_state = { is_core_of = EST } } release = EST }
+ if = { limit = { country_exists = EST }
+  if = { limit = { owns_state = 13 } EST = { transfer_state = 13 } }
+  if = { limit = { owns_state = 191 } EST = { transfer_state = 191 } }
+  if = { limit = { owns_state = 811 } EST = { transfer_state = 811 } }
+  if = { limit = { owns_state = 812 } EST = { transfer_state = 812 } }
+  if = { limit = { owns_state = 813 } EST = { transfer_state = 813 } }
+ }
+}
+
+SP79_release_LAT = {
+ log = "SP79: release LAT"
+ if = { limit = { NOT = { country_exists = LAT } any_owned_state = { is_core_of = LAT } } release = LAT }
+ if = { limit = { country_exists = LAT }
+  if = { limit = { owns_state = 12 } LAT = { transfer_state = 12 } }
+  if = { limit = { owns_state = 190 } LAT = { transfer_state = 190 } }
+  if = { limit = { owns_state = 808 } LAT = { transfer_state = 808 } }
+  if = { limit = { owns_state = 809 } LAT = { transfer_state = 809 } }
+  if = { limit = { owns_state = 810 } LAT = { transfer_state = 810 } }
+ }
+}
+
+SP79_release_LIT = {
+ log = "SP79: release LIT"
+ if = { limit = { NOT = { country_exists = LIT } any_owned_state = { is_core_of = LIT } } release = LIT }
+ if = { limit = { country_exists = LIT }
+  if = { limit = { owns_state = 11 } LIT = { transfer_state = 11 } }
+  if = { limit = { owns_state = 189 } LIT = { transfer_state = 189 } }
+  if = { limit = { owns_state = 784 } LIT = { transfer_state = 784 } }
+  if = { limit = { owns_state = 815 } LIT = { transfer_state = 815 } }
+ }
+}
+
+SP79_release_ARM = {
+ log = "SP79: release ARM"
+ if = { limit = { NOT = { country_exists = ARM } any_owned_state = { is_core_of = ARM } } release = ARM }
+ if = { limit = { country_exists = ARM }
+  if = { limit = { owns_state = 230 } ARM = { transfer_state = 230 } }
+  if = { limit = { owns_state = 1084 } ARM = { transfer_state = 1084 } }
+ }
+}
+
+SP79_release_AZR = {
+ log = "SP79: release AZR"
+ if = { limit = { NOT = { country_exists = AZR } any_owned_state = { is_core_of = AZR } } release = AZR }
+ if = { limit = { country_exists = AZR }
+  if = { limit = { owns_state = 229 } AZR = { transfer_state = 229 } }
+ }
+}
+
+SP79_release_GEO = {
+ log = "SP79: release GEO"
+ if = { limit = { NOT = { country_exists = GEO } any_owned_state = { is_core_of = GEO } } release = GEO }
+ if = { limit = { country_exists = GEO }
+  if = { limit = { owns_state = 231 } GEO = { transfer_state = 231 } }
+  if = { limit = { owns_state = 826 } GEO = { transfer_state = 826 } }
+ }
+}
+
+SP79_release_KAZ = {
+ log = "SP79: release KAZ"
+ if = { limit = { NOT = { country_exists = KAZ } any_owned_state = { is_core_of = KAZ } } release = KAZ }
+ if = { limit = { country_exists = KAZ }
+  if = { limit = { owns_state = 402 } KAZ = { transfer_state = 402 } }
+  if = { limit = { owns_state = 404 } KAZ = { transfer_state = 404 } }
+  if = { limit = { owns_state = 406 } KAZ = { transfer_state = 406 } }
+  if = { limit = { owns_state = 407 } KAZ = { transfer_state = 407 } }
+  if = { limit = { owns_state = 583 } KAZ = { transfer_state = 583 } }
+  if = { limit = { owns_state = 586 } KAZ = { transfer_state = 586 } }
+  if = { limit = { owns_state = 587 } KAZ = { transfer_state = 587 } }
+  if = { limit = { owns_state = 588 } KAZ = { transfer_state = 588 } }
+  if = { limit = { owns_state = 589 } KAZ = { transfer_state = 589 } }
+  if = { limit = { owns_state = 590 } KAZ = { transfer_state = 590 } }
+  if = { limit = { owns_state = 881 } KAZ = { transfer_state = 881 } }
+  if = { limit = { owns_state = 882 } KAZ = { transfer_state = 882 } }
+ }
+}
+
+SP79_release_UZB = {
+ log = "SP79: release UZB"
+ if = { limit = { NOT = { country_exists = UZB } any_owned_state = { is_core_of = UZB } } release = UZB }
+ if = { limit = { country_exists = UZB }
+  if = { limit = { owns_state = 405 } UZB = { transfer_state = 405 } }
+  if = { limit = { owns_state = 585 } UZB = { transfer_state = 585 } }
+  if = { limit = { owns_state = 823 } UZB = { transfer_state = 823 } }
+  if = { limit = { owns_state = 830 } UZB = { transfer_state = 830 } }
+  if = { limit = { owns_state = 831 } UZB = { transfer_state = 831 } }
+ }
+}
+
+SP79_release_KYR = {
+ log = "SP79: release KYR"
+ if = { limit = { NOT = { country_exists = KYR } any_owned_state = { is_core_of = KYR } } release = KYR }
+ if = { limit = { country_exists = KYR }
+  if = { limit = { owns_state = 732 } KYR = { transfer_state = 732 } }
+ }
+ if = { limit = { country_exists = KYR KYR = { owns_state = 732 NOT = { owns_state = 586 } } } KYR = { set_capital = { state = 732 remember_old_capital = no } } }
+}
+
+SP79_release_TAJ = {
+ log = "SP79: release TAJ"
+ if = { limit = { NOT = { country_exists = TAJ } any_owned_state = { is_core_of = TAJ } } release = TAJ }
+ if = { limit = { country_exists = TAJ }
+  if = { limit = { owns_state = 742 } TAJ = { transfer_state = 742 } }
+ }
+}
+
+SP79_release_TMS = {
+ log = "SP79: release TMS"
+ if = { limit = { NOT = { country_exists = TMS } any_owned_state = { is_core_of = TMS } } release = TMS }
+ if = { limit = { country_exists = TMS }
+  if = { limit = { owns_state = 584 } TMS = { transfer_state = 584 } }
+  if = { limit = { owns_state = 832 } TMS = { transfer_state = 832 } }
+ }
+}
+
+SP79_release_MOL = {
+ log = "SP79: release MOL"
+ if = { limit = { NOT = { country_exists = MOL } any_owned_state = { is_core_of = MOL } } release = MOL }
+ if = { limit = { country_exists = MOL }
+  if = { limit = { owns_state = 78 } MOL = { transfer_state = 78 } }
+  if = { limit = { owns_state = 766 } MOL = { transfer_state = 766 } }
+ }
+}
+
+SP79_release_CRI = {
+ log = "SP79: release CRI"
+ if = { limit = { NOT = { country_exists = CRI } any_owned_state = { is_core_of = CRI } } release = CRI }
+ if = { limit = { country_exists = CRI }
+  if = { limit = { owns_state = 137 } CRI = { transfer_state = 137 } }
+ }
+}
+
+SP79_release_KAR = {
+ log = "SP79: release KAR"
+ if = { limit = { NOT = { country_exists = KAR } any_owned_state = { is_core_of = KAR } } release = KAR }
+ if = { limit = { country_exists = KAR }
+  if = { limit = { owns_state = 215 } KAR = { transfer_state = 215 } }
+  if = { limit = { owns_state = 216 } KAR = { transfer_state = 216 } }
+ }
+}
+
+SP79_release_KOM = {
+ log = "SP79: release KOM"
+ if = { limit = { NOT = { country_exists = KOM } any_owned_state = { is_core_of = KOM } } release = KOM }
+ if = { limit = { country_exists = KOM }
+  if = { limit = { owns_state = 262 } KOM = { transfer_state = 262 } }
+  if = { limit = { owns_state = 397 } KOM = { transfer_state = 397 } }
+ }
+}
+
+SP79_release_BSK = {
+ log = "SP79: release BSK"
+ if = { limit = { NOT = { country_exists = BSK } any_owned_state = { is_core_of = BSK } } release = BSK }
+ if = { limit = { country_exists = BSK }
+  if = { limit = { owns_state = 651 } BSK = { transfer_state = 651 } }
+ }
+}
+
+SP79_release_CHU = {
+ log = "SP79: release CHU"
+ if = { limit = { NOT = { country_exists = CHU } any_owned_state = { is_core_of = CHU } } release = CHU }
+ if = { limit = { country_exists = CHU }
+  if = { limit = { owns_state = 256 } CHU = { transfer_state = 256 } }
+ }
+}
+
+SP79_release_CIN = {
+ log = "SP79: release CIN"
+ if = { limit = { NOT = { country_exists = CIN } any_owned_state = { is_core_of = CIN } } release = CIN }
+ if = { limit = { country_exists = CIN }
+  if = { limit = { owns_state = 821 } CIN = { transfer_state = 821 } }
+ }
+}
+
+SP79_release_DAG = {
+ log = "SP79: release DAG"
+ if = { limit = { NOT = { country_exists = DAG } any_owned_state = { is_core_of = DAG } } release = DAG }
+ if = { limit = { country_exists = DAG }
+  if = { limit = { owns_state = 232 } DAG = { transfer_state = 232 } }
+ }
+}
+
+SP79_release_KAL = {
+ log = "SP79: release KAL"
+ if = { limit = { NOT = { country_exists = KAL } any_owned_state = { is_core_of = KAL } } release = KAL }
+ if = { limit = { country_exists = KAL }
+  if = { limit = { owns_state = 237 } KAL = { transfer_state = 237 } }
+ }
+}
+
+SP79_release_KBK = {
+ log = "SP79: release KBK"
+ if = { limit = { NOT = { country_exists = KBK } any_owned_state = { is_core_of = KBK } } release = KBK }
+ if = { limit = { country_exists = KBK }
+  if = { limit = { owns_state = 827 } KBK = { transfer_state = 827 } }
+ }
+}
+
+SP79_release_MEL = {
+ log = "SP79: release MEL"
+ if = { limit = { NOT = { country_exists = MEL } any_owned_state = { is_core_of = MEL } } release = MEL }
+ if = { limit = { country_exists = MEL }
+  if = { limit = { owns_state = 833 } MEL = { transfer_state = 833 } }
+ }
+}
+
+SP79_release_NEN = {
+ log = "SP79: release NEN"
+ if = { limit = { NOT = { country_exists = NEN } any_owned_state = { is_core_of = NEN } } release = NEN }
+ if = { limit = { country_exists = NEN }
+  if = { limit = { owns_state = 825 } NEN = { transfer_state = 825 } }
+ }
+}
+
+SP79_release_NOA = {
+ log = "SP79: release NOA"
+ if = { limit = { NOT = { country_exists = NOA } any_owned_state = { is_core_of = NOA } } release = NOA }
+ if = { limit = { country_exists = NOA }
+  if = { limit = { owns_state = 828 } NOA = { transfer_state = 828 } }
+ }
+}
+
+SP79_release_TAT = {
+ log = "SP79: release TAT"
+ if = { limit = { NOT = { country_exists = TAT } any_owned_state = { is_core_of = TAT } } release = TAT }
+ if = { limit = { country_exists = TAT }
+  if = { limit = { owns_state = 249 } TAT = { transfer_state = 249 } }
+ }
+}
+
+SP79_release_UDM = {
+ log = "SP79: release UDM"
+ if = { limit = { NOT = { country_exists = UDM } any_owned_state = { is_core_of = UDM } } release = UDM }
+ if = { limit = { country_exists = UDM }
+  if = { limit = { owns_state = 399 } UDM = { transfer_state = 399 } }
+ }
+}
+
+SP79_release_VGE = {
+ log = "SP79: release VGE"
+ if = { limit = { NOT = { country_exists = VGE } any_owned_state = { is_core_of = VGE } } release = VGE }
+ if = { limit = { country_exists = VGE }
+  if = { limit = { owns_state = 829 } VGE = { transfer_state = 829 } }
+ }
+}
+
+SP79_free_UKR = {
+ if = { limit = { country_exists = UKR UKR = { is_subject_of = SOV } }
+  set_autonomy = { target = UKR autonomy_state = autonomy_free end_wars = no }
+  UKR = { drop_cosmetic_tag = yes }
+ }
+}
+
+SP79_free_FIN = {
+ if = { limit = { country_exists = FIN FIN = { is_subject_of = SOV } }
+  set_autonomy = { target = FIN autonomy_state = autonomy_free end_wars = no }
+  FIN = { drop_cosmetic_tag = yes }
+ }
+}
+
+SP79_free_GGG = {
+ if = { limit = { country_exists = GGG GGG = { is_subject_of = SOV } }
+  set_autonomy = { target = GGG autonomy_state = autonomy_free end_wars = no }
+  GGG = { drop_cosmetic_tag = yes }
+ }
+}

@@ -6,17 +6,8 @@ SP61_news_german_war = { if = { limit = { NOT = { has_global_flag = SP61_reporte
 SP61_news_rhine_victory = { if = { limit = { NOT = { has_global_flag = SP61_reported_rhine_victory } } set_global_flag = SP61_reported_rhine_victory news_event = { id = sp61_news.6 } } }
 SP61_news_cologne_settlement = { if = { limit = { NOT = { has_global_flag = SP61_reported_cologne_settlement } } set_global_flag = SP61_reported_cologne_settlement news_event = { id = sp61_news.7 } } }
 SP61_news_european_project = { if = { limit = { NOT = { has_global_flag = SP61_reported_european_project } } set_global_flag = SP61_reported_european_project news_event = { id = sp61_news.8 } } }
-SP61_news_russian_civil_war = { if = { limit = { NOT = { has_global_flag = SP61_reported_russian_civil_war } } set_global_flag = SP61_reported_russian_civil_war news_event = { id = sp61_news.9 } } }
 SP61_news_russian_monarchy = { if = { limit = { NOT = { has_global_flag = SP61_reported_russian_monarchy } } set_global_flag = SP61_reported_russian_monarchy news_event = { id = sp61_news.10 } } }
-SP61_news_red_victory = { if = { limit = { NOT = { has_global_flag = SP61_reported_red_victory } } set_global_flag = SP61_reported_red_victory news_event = { id = sp61_news.11 } } }
 SP61_news_russian_settlement = { if = { limit = { NOT = { has_global_flag = SP61_reported_russian_settlement } } set_global_flag = SP61_reported_russian_settlement news_event = { id = sp61_news.12 } } }
-SP61_news_independence_ukr = { if = { limit = { NOT = { has_global_flag = SP61_reported_independence_ukr } } set_global_flag = SP61_reported_independence_ukr news_event = { id = sp61_news.13 } } }
-SP61_news_independence_blr = { if = { limit = { NOT = { has_global_flag = SP61_reported_independence_blr } } set_global_flag = SP61_reported_independence_blr news_event = { id = sp61_news.14 } } }
-SP61_news_independence_kaz = { if = { limit = { NOT = { has_global_flag = SP61_reported_independence_kaz } } set_global_flag = SP61_reported_independence_kaz news_event = { id = sp61_news.15 } } }
-SP61_news_independence_uzb = { if = { limit = { NOT = { has_global_flag = SP61_reported_independence_uzb } } set_global_flag = SP61_reported_independence_uzb news_event = { id = sp61_news.16 } } }
-SP61_news_independence_tms = { if = { limit = { NOT = { has_global_flag = SP61_reported_independence_tms } } set_global_flag = SP61_reported_independence_tms news_event = { id = sp61_news.17 } } }
-SP61_news_independence_taj = { if = { limit = { NOT = { has_global_flag = SP61_reported_independence_taj } } set_global_flag = SP61_reported_independence_taj news_event = { id = sp61_news.18 } } }
-SP61_news_independence_kyr = { if = { limit = { NOT = { has_global_flag = SP61_reported_independence_kyr } } set_global_flag = SP61_reported_independence_kyr news_event = { id = sp61_news.19 } } }
 SP61_news_hungary = { if = { limit = { NOT = { has_global_flag = SP61_reported_hungary } } set_global_flag = SP61_reported_hungary news_event = { id = sp61_news.20 } } }
 SP61_news_danubia = { if = { limit = { NOT = { has_global_flag = SP61_reported_danubia } } set_global_flag = SP61_reported_danubia news_event = { id = sp61_news.21 } } }
 SP61_news_austrian_councils = { if = { limit = { NOT = { has_global_flag = SP61_reported_austrian_councils } } set_global_flag = SP61_reported_austrian_councils news_event = { id = sp61_news.22 } } }

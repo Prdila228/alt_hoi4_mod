@@ -1,0 +1,1 @@
+SP84_white_crisis = { icon = generic_political_discourse allowed = { original_tag = WHT } visible = { has_global_flag = SP84_collapse_timer NOT = { has_global_flag = SP84_collapse_resolved } } }

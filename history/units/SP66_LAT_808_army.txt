@@ -1,6 +1,0 @@
-units = {
- division = { name = "1. Латвийская пехотная дивизия" location = 9340 division_template = "Латвийская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
- division = { name = "2. Латвийская пехотная дивизия" location = 9340 division_template = "Латвийская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
- division = { name = "3. Латвийская пехотная дивизия" location = 9340 division_template = "Латвийская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
- division = { name = "4. Латвийская пехотная дивизия" location = 9340 division_template = "Латвийская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
-}

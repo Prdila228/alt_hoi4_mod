@@ -1,0 +1,18 @@
+spriteTypes = {
+ spriteType = { name = "GFX_RSF_motorized_equipment_1_medium" texturefile = "gfx/interface/technologies/SOV_motorized_equipment_1.dds" }
+ spriteType = { name = "GFX_RSF_gw_artillery_medium" texturefile = "gfx/interface/technologies/Art_1_comintern.dds" }
+ spriteType = { name = "GFX_RSF_artillery1_medium" texturefile = "gfx/interface/technologies/Art_2_comintern.dds" }
+ spriteType = { name = "GFX_RSF_artillery4_medium" texturefile = "gfx/interface/technologies/Art_3_comintern.dds" }
+ spriteType = { name = "GFX_RSF_artillery_equipment_1_medium" texturefile = "gfx/interface/technologies/Art_1_comintern.dds" }
+ spriteType = { name = "GFX_RSF_artillery_equipment_2_medium" texturefile = "gfx/interface/technologies/Art_2_comintern.dds" }
+ spriteType = { name = "GFX_RSF_artillery_equipment_3_medium" texturefile = "gfx/interface/technologies/Art_3_comintern.dds" }
+ spriteType = { name = "GFX_RSF_motorised_infantry_medium" texturefile = "gfx/interface/technologies/SOV_motorized_equipment_1.dds" }
+ spriteType = { name = "GFX_WHT_motorized_equipment_1_medium" texturefile = "gfx/interface/technologies/SOV_motorized_equipment_1.dds" }
+ spriteType = { name = "GFX_WHT_gw_artillery_medium" texturefile = "gfx/interface/technologies/Art_1_comintern.dds" }
+ spriteType = { name = "GFX_WHT_artillery1_medium" texturefile = "gfx/interface/technologies/Art_2_comintern.dds" }
+ spriteType = { name = "GFX_WHT_artillery4_medium" texturefile = "gfx/interface/technologies/Art_3_comintern.dds" }
+ spriteType = { name = "GFX_WHT_artillery_equipment_1_medium" texturefile = "gfx/interface/technologies/Art_1_comintern.dds" }
+ spriteType = { name = "GFX_WHT_artillery_equipment_2_medium" texturefile = "gfx/interface/technologies/Art_2_comintern.dds" }
+ spriteType = { name = "GFX_WHT_artillery_equipment_3_medium" texturefile = "gfx/interface/technologies/Art_3_comintern.dds" }
+ spriteType = { name = "GFX_WHT_motorised_infantry_medium" texturefile = "gfx/interface/technologies/SOV_motorized_equipment_1.dds" }
+}

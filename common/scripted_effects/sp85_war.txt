@@ -1,0 +1,29 @@
+SP85_prepare_russian_war = {
+ if = { limit = { country_exists = RSF country_exists = WHT NOT = { has_global_flag = SP85_orenburg_transferred } }
+  if = { limit = { RSF = { owns_state = 652 } } WHT = { transfer_state = 652 } }
+  if = { limit = { WHT = { owns_state = 652 } } 652 = { add_core_of = WHT } set_global_flag = SP85_orenburg_transferred }
+ }
+}
+
+# Galicia reunites with Ukraine only after the Russian war is underway.
+# Callable from either countdown and the existing daily war check.
+SP86_galician_reunification = {
+ if = {
+  limit = {
+   has_global_flag = SP81_partition_retired
+   NOT = { has_global_flag = SP86_galicia_reunited }
+   NOT = { country_exists = SOV }
+   country_exists = RSF
+   country_exists = WHT
+   RSF = { has_war_with = WHT }
+   country_exists = UKR
+   country_exists = GGG
+  }
+  UKR = { annex_country = { target = GGG transfer_troops = yes } }
+  if = {
+   limit = { NOT = { country_exists = GGG } }
+   set_global_flag = SP86_galicia_reunited
+   log = "SP86: Galicia reunited with Ukraine"
+  }
+ }
+}

@@ -1,7 +1,0 @@
-division_template = { name = "Азербайджанская пехотная дивизия" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } } }
-units = {
- division = { name = "1. Азербайджанская пехотная дивизия" location = 7661 division_template = "Азербайджанская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
- division = { name = "2. Азербайджанская пехотная дивизия" location = 7661 division_template = "Азербайджанская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
- division = { name = "3. Азербайджанская пехотная дивизия" location = 7661 division_template = "Азербайджанская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
- division = { name = "4. Азербайджанская пехотная дивизия" location = 7661 division_template = "Азербайджанская пехотная дивизия" start_equipment_factor = 0.85 start_experience_factor = 0.15 }
-}

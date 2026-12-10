@@ -1,0 +1,10 @@
+SP81_russian_war_category = {
+ icon = generic_political_discourse
+ allowed = { OR = { original_tag = RSF original_tag = WHT } }
+ visible = {
+  has_global_flag = SP81_countdown_started
+  country_exists = RSF
+  country_exists = WHT
+  NOT = { has_global_flag = SP81_war_started }
+ }
+}

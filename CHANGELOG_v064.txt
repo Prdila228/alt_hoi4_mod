@@ -1,8 +1,0 @@
-v0.64 - The Russian State
-Based on v0.63 with exact state history modifications from the user's sixtus_v060.zip.
-Galicia, Ukraine and Finland are Russian subjects. GGG has a special autonomy state.
-Denikin leads the Russian military junta. The monarchist and permanent military directorate branches share territorial reintegration decisions. Subjects can accept or refuse (AI always accepts; refusal releases the subject and starts a war).
-The communist branch triggers a native civil war and switches to its own focus tree.
-Poland has the restored white-red flag, new name and corrected starting unit locations.
-Russian localisation expanded: all current custom focus titles and both Russian focus trees translated. Remaining older entries are documented in SP64_RUSSIAN_TRANSLATION_REMAINING.csv; localisation is not complete.
-No engine execution performed.
