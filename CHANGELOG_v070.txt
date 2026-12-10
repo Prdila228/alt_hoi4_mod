@@ -1,0 +1,71 @@
+v0.70 Civil War Rebuild
+- Removes 94 hidden events sp66/sp67 and replaces their effects with 59 daily steps.
+- Separates territorial release, political transition, army creation, autonomy alignment, hostilities.
+- Exact release whitelist: temporarily suppresses unwanted owned cores, restores them after release.
+- ROM acceptance only sets a flag; transfers happen on ROM daily pulse.
+- No runtime character recruitment or new leader-role creation.
+- War declarations guard existence, independence, factions and capitulation; White puppets join the existing war.
+- Restores vanilla paratrooper raid definitions; retains no-paranoia fix.
+- Logs each stage as SP70 BEGIN/END.
+- Requires new campaign. Static validation only; HOI4 runtime not available.
+
+Stages:
+01 White capital release
+02 White government
+03 Siberian partition 1
+04 Siberian partition 2
+05 Siberian partition 3
+06 Siberian partition 4
+07 RSFSR government
+08 RSFSR focus tree
+09 White army
+10 Red army
+11 Galicia independence
+12 Galicia White alignment
+13 FIN territorial release
+14 FIN government and army
+15 DNC territorial release
+16 DNC government and army
+17 CRI territorial release
+18 CRI government and army
+19 UKR territorial release
+20 UKR government and army
+21 BLR territorial release
+22 BLR government and army
+23 EST territorial release
+24 EST government and army
+25 LAT territorial release
+26 LAT government and army
+27 LIT territorial release
+28 LIT government and army
+29 Romanian decision
+30 KAZ territorial release
+31 KAZ government and army
+32 UZB territorial release
+33 UZB government and army
+34 KYR territorial release
+35 KYR government and army
+36 TAJ territorial release
+37 TAJ government and army
+38 TMS territorial release
+39 TMS government and army
+40 ARM territorial release
+41 ARM government and army
+42 GEO territorial release
+43 GEO government and army
+44 AZR territorial release
+45 AZR government and army
+46 White Red hostilities
+47 DNC joins White war
+48 CRI joins White war
+49 TMS joins White war
+50 UKR independence war
+51 BLR independence war
+52 EST independence war
+53 LAT independence war
+54 LIT independence war
+55 KAZ independence war
+56 UZB independence war
+57 KYR independence war
+58 TAJ independence war
+59 Civil war setup complete

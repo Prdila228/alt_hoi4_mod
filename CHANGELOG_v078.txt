@@ -1,0 +1,5 @@
+v0.78 RSF Core Fix
+- State IDs 205 (Kaluga) and 233 (Sochi) already contained RSF cores in history.
+- Added a guarded on_startup hook to ensure both cores after initialization.
+- No starting ownership, country registration, focus or revolution changes.
+- Requires a new campaign.

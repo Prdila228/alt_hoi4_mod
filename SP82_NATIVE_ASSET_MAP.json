@@ -1,0 +1,125 @@
+{
+  "base": {
+    "motorized_equipment_1_medium": "SOV_motorized_equipment_1.dds",
+    "gw_artillery_medium": "Art_1_comintern.dds",
+    "artillery1_medium": "Art_2_comintern.dds",
+    "artillery4_medium": "Art_3_comintern.dds",
+    "artillery_equipment_1_medium": "Art_1_comintern.dds",
+    "artillery_equipment_2_medium": "Art_2_comintern.dds",
+    "artillery_equipment_3_medium": "Art_3_comintern.dds",
+    "motorised_infantry_medium": "SOV_motorized_equipment_1.dds"
+  },
+  "characters": {
+    "rykov": [
+      "aleksey_rykov",
+      "alexei_rykov",
+      "alexey_rykov"
+    ],
+    "tomsky": [
+      "mikhail_tomsky"
+    ],
+    "sokolnikov": [
+      "grigory_sokolnikov",
+      "grigori_sokolnikov"
+    ],
+    "kollontai": [
+      "aleksandra_kollontay",
+      "aleksandra_kollontai",
+      "alexandra_kollontai"
+    ],
+    "tupolev": [
+      "andrei_tupolev",
+      "andrey_tupolev"
+    ],
+    "tukhachevsky": [
+      "mikhail_tukhachevsky"
+    ],
+    "shaposhnikov": [
+      "boris_shaposhnikov"
+    ],
+    "zhukov": [
+      "georgy_zhukov",
+      "georgi_zhukov"
+    ],
+    "rokossovsky": [
+      "konstantin_rokossovsky"
+    ],
+    "konev": [
+      "ivan_konev"
+    ],
+    "vasilevsky": [
+      "aleksandr_vasilevsky",
+      "alexander_vasilevsky"
+    ],
+    "struve": [
+      "pyotr_struve",
+      "petr_struve",
+      "peter_struve"
+    ],
+    "maklakov": [
+      "vasily_maklakov",
+      "vasiliy_maklakov"
+    ],
+    "prokopovich": [
+      "sergey_prokopovich",
+      "sergei_prokopovich"
+    ],
+    "sikorsky": [
+      "igor_sikorsky",
+      "igor_sikorski"
+    ],
+    "avksentiev": [
+      "nikolay_avksentiev",
+      "nikolai_avksentiev",
+      "nikolay_avksentyev"
+    ],
+    "miller": [
+      "evgeny_miller",
+      "yevgeny_miller",
+      "evgenii_miller"
+    ],
+    "lukomsky": [
+      "aleksandr_lukomsky",
+      "alexander_lukomsky"
+    ],
+    "voitsehovsky": [
+      "sergey_voitsehovsky",
+      "sergei_wojciechowski",
+      "sergey_voytsekhovsky"
+    ],
+    "molchanov": [
+      "viktorin_molchanov"
+    ],
+    "kislitsin": [
+      "vladimir_kislitsin",
+      "vladimir_kislitsyn"
+    ],
+    "sakharov": [
+      "konstantin_sakharov"
+    ]
+  },
+  "fallback_small": {
+    "rykov": "GFX_idea_SP36_idea_81d274720c46b2",
+    "tomsky": "GFX_idea_SP36_idea_729d0033dae28b",
+    "sokolnikov": "GFX_idea_SP36_idea_277245a7efa711",
+    "kollontai": "GFX_idea_SP36_idea_6b97e402502486",
+    "tupolev": "GFX_idea_SP36_idea_81d274720c46b2",
+    "tukhachevsky": "GFX_idea_SP36_idea_3877287aeb4a80",
+    "shaposhnikov": "GFX_idea_SP36_idea_7f0a0e1b40cf4a",
+    "zhukov": "GFX_idea_SP36_idea_3877287aeb4a80",
+    "rokossovsky": "GFX_idea_SP36_idea_3877287aeb4a80",
+    "konev": "GFX_idea_SP36_idea_3877287aeb4a80",
+    "vasilevsky": "GFX_idea_SP36_idea_4b2043dcc38bf9",
+    "struve": "GFX_idea_SP36_idea_81d274720c46b2",
+    "maklakov": "GFX_idea_SP36_idea_efd8479506e234",
+    "prokopovich": "GFX_idea_SP36_idea_277245a7efa711",
+    "sikorsky": "GFX_idea_SP36_idea_81d274720c46b2",
+    "avksentiev": "GFX_idea_SP36_idea_6b97e402502486",
+    "miller": "GFX_idea_SP36_idea_7f0a0e1b40cf4a",
+    "lukomsky": "GFX_idea_SP36_idea_3877287aeb4a80",
+    "voitsehovsky": "GFX_idea_SP36_idea_3877287aeb4a80",
+    "molchanov": "GFX_idea_SP36_idea_4b2043dcc38bf9",
+    "kislitsin": "GFX_idea_SP36_idea_3877287aeb4a80",
+    "sakharov": "GFX_idea_SP36_idea_3877287aeb4a80"
+  }
+}

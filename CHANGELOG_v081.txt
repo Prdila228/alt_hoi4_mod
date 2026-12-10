@@ -1,0 +1,2 @@
+v0.81 - The War for Russia
+Both successor states receive synchronized 50-day missions after the partition and army formation. Timeout directly declares an ordinary annex_everything war, with duplicate guards. Peace AI strongly prioritizes direct annexation of its rival, strongly disfavors puppeting, liberation and government change, and receives a 60% cost discount when taking the rival's states. No forced annexation during capitulation, no vanilla civil war, no changes to starting ownership or armies. Engine execution and peace AI require in-game testing.

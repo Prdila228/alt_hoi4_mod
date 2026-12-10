@@ -1,0 +1,7 @@
+New country GGG (Galician Governorate-General).
+Starting states 89 and 91, capital 91. Existing SOV/POL/UKR cores retained; GGG cores added.
+Independent; no puppet, faction, or guarantee scripted.
+Starting leader Dmitry Markov (historical Galician Russophile; democratic subideology is alternate-history design).
+Portrait is a generic placeholder from leaders 2/Generic/Portrait_Europe_Generic_new_9.png, NOT an authenticated likeness of Markov.
+No starting divisions added; a basic infantry template is supplied.
+Flags are exact copies of corresponding SOV flags, and map/UI colors match SOV.

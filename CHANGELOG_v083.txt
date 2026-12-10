@@ -1,0 +1,8 @@
+v0.83 Restoration of Russia
+- Postwar category: available only after SP81_war_started, SOV retired, rival tag gone, and victor owns Moscow (219) and Novosibirsk (570).
+- 2 repeatable 60-day core integration decisions, one per victor, 100 PP. Only controlled, owned rival/SOV core states are affected.
+- 62 repeatable 50 PP diplomatic ultimatums, one per breakaway per winner. 120-day per-target cooldown, one pending at a time. AI accepts; player may refuse without war or war goal. Targets must be independent, at peace, and not in a different faction.
+- 2 custom autonomy states, with overlord map colour, economic and military contributions, and country-specific localisation. Existing icons reused. No new country or cosmetic tags.
+- Removed seven old RSF focus war-goal rewards in SP40_SOV_reunite_republics.
+- Starting map, partition, armies, and 50-day war unchanged.
+Static validation only. In-game verification required.

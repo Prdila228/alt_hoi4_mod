@@ -1,0 +1,6 @@
+v0.57 Frontier Crises
+Romanian tree: reflowed all 58 coordinates, removed shine suffixes from icons, moved continuous panel.
+Rhine: 15 neutral-development focuses and 6 European enforcement focuses, 20 military campaign decisions, 4 national spirits, HOL tag correction.
+Romania: 3 native border conflict decisions with verified state adjacency and explicit winner transfers.
+Russia: 94 state-specific demands, 188 fallback escalation/withdrawal decisions; all 4 political paths. Shared 30-day diplomatic cooldown; strength_ratio.
+English/Russian localisation for all new content. Existing map and history unchanged. Static checks only; in-game behavior untested.

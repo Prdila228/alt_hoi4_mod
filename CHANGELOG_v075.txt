@@ -1,0 +1,8 @@
+v0.75 Static Country Repair
+- Register all ordinary tags in 01_sixtus_static_countries.txt before vanilla zz_dynamic_countries.txt; removed old registrations.
+- Explicit RGB country colours.
+- Recruit all RSF/WHT characters before setting politics; standard oob assignment.
+- Re-encoded 30 flag files as uncompressed 32-bit BGRA TGA.
+- Temporarily use default template counters; retain templates and artwork files.
+- No starting territorial ownership or core changes; revolution remains disabled.
+- Static checks only; in-game test required.

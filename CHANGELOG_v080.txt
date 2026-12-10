@@ -1,0 +1,7 @@
+v0.80 Successor Armies
+- Replaced side-selection decisions with one triggered event after SP65_RUS_plan.
+- The final communist focus removes all existing SOV land divisions without refund; final annexation does not transfer troops.
+- Added a shared opening focus, auto-completed on the successor's daily update after formation, for all 33 partition participants.
+- Each receives two additional templates and a scaled army (161 new divisions/brigades in total), with owned/controlled-state spawn guards.
+- Existing armies of non-SOV countries are retained. The starting map and country histories are unchanged. No war is declared.
+- No direct engine test possible; see SP80 diagnostic messages in game.log.

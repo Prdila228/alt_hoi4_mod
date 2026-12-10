@@ -1,0 +1,7 @@
+Changed script files with balanced braces: 13
+Unique staged event IDs and references: 94
+Siberian states: 41 (capital release + 40 transfers)
+Name pools: 55
+Invalid modifier instances corrected: 5
+Map scan: 1086 states, no duplicate state province assignments, no ownerless states, no mismatched starting capitals in provided history.
+Runtime not tested.
