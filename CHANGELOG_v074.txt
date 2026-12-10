@@ -1,8 +1,0 @@
-v0.74 Dormant Russian Governments
-RSF: 44 selected western Russian-majority states; WHT: 41 eastern Siberian/Far Eastern states. No starting owner changed.
-RSF and WHT existing unique country tags reused; no revolution, release, transfer, war or player switch introduced.
-Both tags: 5 template-only OOBs per country, 5 political advisors and 6 military leaders (including staff roles), 3 research slots, technology and name pools, localized equipment. Existing historical leader portraits preserved.
-White flag is an alternate-history adaptation of the 1918 white/green Siberian banner, with Russian tricolor canton; red flag is based on 1918–1937 RSFSR red/gold initials.
-Research and equipment art is custom silhouette fallback, not an exact reproduction of vanilla textures. Optional local importer can mirror actual installed Soviet sprites for both tags. Eastern European graphical cultures retained for 3D units; exact vanilla 3D Soviet DLC models are not copied. Some portraits use generic placeholders.
-No in-game validation; no automatic independence. New cores may enable manual release via ordinary diplomacy.
-10 distinct custom division counters, isolated from existing vanilla counters. Optional importer aliases installed Soviet art; not run in this container.

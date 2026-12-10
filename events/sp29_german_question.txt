@@ -44,16 +44,16 @@ country_event = {
  title = sp29.6.t
  desc = sp29.6.d
  is_triggered_only = yes
- option = { name = sp29.6.a0 ai_chance = { factor = 0 } GER = { annex_country = { target = WGR transfer_troops = yes } } }
- option = { name = sp29.6.a1 ai_chance = { factor = 100 } add_stability = 0.03 GER = { add_political_power = -25 set_country_flag = SP46_rhine_refused } }
+ option = { name = sp29.6.a0 ai_chance = { factor = 100 } if = { limit = { country_exists = GER country_exists = WGR } GER = { annex_country = { target = WGR transfer_troops = yes } } } }
+ option = { name = sp29.6.a1 ai_chance = { factor = 0 } add_stability = 0.03 GER = { add_political_power = -25 set_country_flag = SP46_rhine_refused } }
 }
 country_event = {
  id = sp29.7
  title = sp29.7.t
  desc = sp29.7.d
  is_triggered_only = yes
- option = { name = sp29.7.a0 ai_chance = { factor = 100 } GER = { create_wargoal = { type = annex_everything target = WGR } } add_war_support = 0.05 }
- option = { name = sp29.7.a1 ai_chance = { factor = 0 } GER = { annex_country = { target = WGR transfer_troops = yes } } }
+ option = { name = sp29.7.a0 ai_chance = { factor = 0 } GER = { create_wargoal = { type = annex_everything target = WGR } } add_war_support = 0.05 }
+ option = { name = sp29.7.a1 ai_chance = { factor = 100 } if = { limit = { country_exists = GER country_exists = WGR } GER = { annex_country = { target = WGR transfer_troops = yes } } } }
 }
 country_event = {
  id = sp29.8
@@ -115,8 +115,8 @@ country_event = {
  title = sp29.26.t
  desc = sp29.26.d
  is_triggered_only = yes
- option = { name = sp29.26.a0 ai_chance = { factor = 100 } WGR = { set_country_flag = SP29_rhine_offer_refused add_political_power = 25 create_wargoal = { type = annex_everything target = GER } country_event = { id = sp47.1 } } }
- option = { name = sp29.26.a1 ai_chance = { factor = 0 } WGR = { annex_country = { target = GER transfer_troops = yes } } }
+ option = { name = sp29.26.a0 ai_chance = { factor = 0 } WGR = { set_country_flag = SP29_rhine_offer_refused add_political_power = 25 create_wargoal = { type = annex_everything target = GER } country_event = { id = sp47.1 } } }
+ option = { name = sp29.26.a1 ai_chance = { factor = 100 } if = { limit = { country_exists = WGR country_exists = GER } WGR = { annex_country = { target = GER transfer_troops = yes } } } }
 }
 country_event = {
  id = sp29.27
@@ -148,8 +148,8 @@ country_event = {
  desc = sp29.9.d
  is_triggered_only = yes
  trigger = { original_tag = BAY country_exists = GER has_global_flag = SP29_rhine_collapsed }
- option = { name = sp29.9.a0 ai_chance = { factor = 45 } GER = { annex_country = { target = BAY transfer_troops = yes } } }
- option = { name = sp29.9.a1 ai_chance = { factor = 55 } add_stability = 0.04 GER = { add_political_power = -10 } }
+ option = { name = sp29.9.a0 ai_chance = { factor = 100 } if = { limit = { country_exists = GER country_exists = BAY } GER = { annex_country = { target = BAY transfer_troops = yes } } } }
+ option = { name = sp29.9.a1 ai_chance = { factor = 0 } add_stability = 0.04 GER = { add_political_power = -10 } }
 }
 
 country_event = {
@@ -158,8 +158,8 @@ country_event = {
  desc = sp29.9.d
  is_triggered_only = yes
  trigger = { original_tag = WUR country_exists = GER has_global_flag = SP29_rhine_collapsed }
- option = { name = sp29.9.a0 ai_chance = { factor = 45 } GER = { annex_country = { target = WUR transfer_troops = yes } } }
- option = { name = sp29.9.a1 ai_chance = { factor = 55 } add_stability = 0.04 GER = { add_political_power = -10 } }
+ option = { name = sp29.9.a0 ai_chance = { factor = 100 } if = { limit = { country_exists = GER country_exists = WUR } GER = { annex_country = { target = WUR transfer_troops = yes } } } }
+ option = { name = sp29.9.a1 ai_chance = { factor = 0 } add_stability = 0.04 GER = { add_political_power = -10 } }
 }
 
 country_event = {
@@ -168,8 +168,8 @@ country_event = {
  desc = sp29.9.d
  is_triggered_only = yes
  trigger = { original_tag = HES country_exists = GER has_global_flag = SP29_rhine_collapsed }
- option = { name = sp29.9.a0 ai_chance = { factor = 45 } GER = { annex_country = { target = HES transfer_troops = yes } } }
- option = { name = sp29.9.a1 ai_chance = { factor = 55 } add_stability = 0.04 GER = { add_political_power = -10 } }
+ option = { name = sp29.9.a0 ai_chance = { factor = 100 } if = { limit = { country_exists = GER country_exists = HES } GER = { annex_country = { target = HES transfer_troops = yes } } } }
+ option = { name = sp29.9.a1 ai_chance = { factor = 0 } add_stability = 0.04 GER = { add_political_power = -10 } }
 }
 
 country_event = {
@@ -178,8 +178,8 @@ country_event = {
  desc = sp29.9.d
  is_triggered_only = yes
  trigger = { original_tag = HAN country_exists = GER has_global_flag = SP29_rhine_collapsed }
- option = { name = sp29.9.a0 ai_chance = { factor = 45 } GER = { annex_country = { target = HAN transfer_troops = yes } } }
- option = { name = sp29.9.a1 ai_chance = { factor = 55 } add_stability = 0.04 GER = { add_political_power = -10 } }
+ option = { name = sp29.9.a0 ai_chance = { factor = 100 } if = { limit = { country_exists = GER country_exists = HAN } GER = { annex_country = { target = HAN transfer_troops = yes } } } }
+ option = { name = sp29.9.a1 ai_chance = { factor = 0 } add_stability = 0.04 GER = { add_political_power = -10 } }
 }
 
 country_event = {
@@ -188,8 +188,8 @@ country_event = {
  desc = sp29.9.d
  is_triggered_only = yes
  trigger = { original_tag = RHI country_exists = GER has_global_flag = SP29_rhine_collapsed }
- option = { name = sp29.9.a0 ai_chance = { factor = 45 } GER = { annex_country = { target = RHI transfer_troops = yes } } }
- option = { name = sp29.9.a1 ai_chance = { factor = 55 } add_stability = 0.04 GER = { add_political_power = -10 } }
+ option = { name = sp29.9.a0 ai_chance = { factor = 100 } if = { limit = { country_exists = GER country_exists = RHI } GER = { annex_country = { target = RHI transfer_troops = yes } } } }
+ option = { name = sp29.9.a1 ai_chance = { factor = 0 } add_stability = 0.04 GER = { add_political_power = -10 } }
 }
 
 country_event = {
@@ -198,6 +198,6 @@ country_event = {
  desc = sp29.9.d
  is_triggered_only = yes
  trigger = { original_tag = THU country_exists = GER has_global_flag = SP29_rhine_collapsed }
- option = { name = sp29.9.a0 ai_chance = { factor = 45 } GER = { annex_country = { target = THU transfer_troops = yes } } }
- option = { name = sp29.9.a1 ai_chance = { factor = 55 } add_stability = 0.04 GER = { add_political_power = -10 } }
+ option = { name = sp29.9.a0 ai_chance = { factor = 100 } if = { limit = { country_exists = GER country_exists = THU } GER = { annex_country = { target = THU transfer_troops = yes } } } }
+ option = { name = sp29.9.a1 ai_chance = { factor = 0 } add_stability = 0.04 GER = { add_political_power = -10 } }
 }

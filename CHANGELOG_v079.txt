@@ -1,8 +1,0 @@
-v0.79 Russian Partition
-- Choose RSF or WHT via zero-cost decisions after Plan Armed Uprising, before Second October.
-- Second October starts a guarded daily static-tag release sequence; no civil-war effect, event chain or war declaration.
-- RSF/WHT retain their existing cores; release other regions according to the existing state cores, resolving overlapping claims in favor of RSF/WHT and the main regional republics.
-- UKR, FIN, GGG receive independence if still SOV subjects.
-- Player switch occurs before the old SOV tag is annexed by RSF; its original army passes to RSF, no new units are generated.
-- Starting map, country registrations and histories unchanged.
-- Requires a new game; not engine-tested.

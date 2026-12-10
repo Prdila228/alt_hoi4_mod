@@ -89,22 +89,6 @@ on_actions = {
   else_if = {
    limit = { has_country_flag = SP79_partition_volga }
    clr_country_flag = SP79_partition_volga
-   SP79_release_KAR = yes
-   if = { limit = { country_exists = KAR } KAR = { SP80_queue_army = yes } }
-   SP79_release_KOM = yes
-   if = { limit = { country_exists = KOM } KOM = { SP80_queue_army = yes } }
-   SP79_release_BSK = yes
-   if = { limit = { country_exists = BSK } BSK = { SP80_queue_army = yes } }
-   SP79_release_CHU = yes
-   if = { limit = { country_exists = CHU } CHU = { SP80_queue_army = yes } }
-   SP79_release_MEL = yes
-   if = { limit = { country_exists = MEL } MEL = { SP80_queue_army = yes } }
-   SP79_release_NEN = yes
-   if = { limit = { country_exists = NEN } NEN = { SP80_queue_army = yes } }
-   SP79_release_TAT = yes
-   if = { limit = { country_exists = TAT } TAT = { SP80_queue_army = yes } }
-   SP79_release_UDM = yes
-   if = { limit = { country_exists = UDM } UDM = { SP80_queue_army = yes } }
    SP79_release_VGE = yes
    if = { limit = { country_exists = VGE } VGE = { SP80_queue_army = yes } }
    set_country_flag = SP79_partition_switch
@@ -125,6 +109,7 @@ on_actions = {
  # Finalize from the surviving country, never from a country being annexed.
  on_daily_RSF = { effect = {
   SP88_update_wartime = yes
+  SP91_RSF_update_attrition = yes
    if = { limit = { SP83_has_won_russia = yes NOT = { has_country_flag = SP85_victory_logged } } set_country_flag = SP85_victory_logged log = "SP85: RSF restoration unlocked" }
   every_subject_country = { limit = { has_country_flag = SP83_RSF_subject NOT = { has_autonomy_state = autonomy_sp83_soviet_republic } NOT = { has_country_flag = SP85_autonomy_retry } } set_country_flag = SP85_autonomy_retry RSF = { set_autonomy = { target = PREV autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 } } }
   if = {
@@ -145,6 +130,7 @@ on_actions = {
    log = "SP79: retiring original SOV tag"
    SOV = { delete_unit = { disband = no } }
    annex_country = { target = SOV transfer_troops = no }
+   if = { limit = { owns_state = 652 } 652 = { add_core_of = RSF remove_core_of = WHT } }
    log = "SP79: partition complete"
    set_global_flag = SP81_partition_retired
   }

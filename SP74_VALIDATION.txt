@@ -1,1 +1,0 @@
-Static checks passed: 85 state history files, {'WHT': 41, 'RSF': 44}; all state owners unchanged; zero RSF/WHT owned states; 22 new named characters; 10 template-only divisions; all flag sizes; sprite texture references; no changed events, on-actions, scripted effects, focus trees or decisions. Vanilla sprite importer compiled but not executed; no HOI4 engine test.

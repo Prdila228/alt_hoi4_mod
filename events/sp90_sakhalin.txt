@@ -1,0 +1,77 @@
+add_namespace = sp90
+
+country_event = {
+ id = sp90.1
+ title = sp90.1.t
+ desc = sp90.1.d
+ picture = GFX_report_event_royal_visit
+ is_triggered_only = yes
+ timeout_days = 14
+ trigger = { tag = JAP country_exists = RSF RSF = { has_country_flag = SP90_RSF_sakhalin_pending } owns_state = 655 }
+ option = {
+  name = sp90.accept
+  ai_chance = { factor = 100 }
+  if = {
+   limit = { owns_state = 655 controls_state = 655 has_war = no country_exists = RSF RSF = { SP83_has_won_russia = yes has_war = no has_country_flag = SP90_RSF_sakhalin_pending } }
+   RSF = { transfer_state = 655 }
+   if = { limit = { 655 = { is_owned_by = RSF } } 655 = { add_core_of = RSF } log = "SP90: Japan returned Northern Sakhalin to RSF" }
+  }
+  if = { limit = { country_exists = RSF } RSF = { clr_country_flag = SP90_RSF_sakhalin_pending } }
+ }
+ option = {
+  name = sp90.refuse
+  ai_chance = { factor = 0 }
+  if = { limit = { country_exists = RSF } RSF = { clr_country_flag = SP90_RSF_sakhalin_pending } }
+ }
+}
+
+country_event = {
+ id = sp90.2
+ title = sp90.2.t
+ desc = sp90.2.d
+ picture = GFX_report_event_royal_visit
+ is_triggered_only = yes
+ timeout_days = 14
+ trigger = { tag = JAP country_exists = WHT WHT = { has_country_flag = SP90_WHT_sakhalin_pending } owns_state = 655 }
+ option = {
+  name = sp90.accept
+  ai_chance = { factor = 100 }
+  if = {
+   limit = { owns_state = 655 controls_state = 655 has_war = no country_exists = WHT WHT = { SP83_has_won_russia = yes has_war = no has_country_flag = SP90_WHT_sakhalin_pending } }
+   WHT = { transfer_state = 655 }
+   if = { limit = { 655 = { is_owned_by = WHT } } 655 = { add_core_of = WHT } log = "SP90: Japan returned Northern Sakhalin to WHT" }
+  }
+  if = { limit = { country_exists = WHT } WHT = { clr_country_flag = SP90_WHT_sakhalin_pending } }
+ }
+ option = {
+  name = sp90.refuse
+  ai_chance = { factor = 0 }
+  if = { limit = { country_exists = WHT } WHT = { clr_country_flag = SP90_WHT_sakhalin_pending } }
+ }
+}
+
+country_event = {
+ id = sp90.3
+ title = sp90.3.t
+ desc = sp90.3.d
+ picture = GFX_report_event_royal_visit
+ is_triggered_only = yes
+ timeout_days = 14
+ trigger = { tag = JAP country_exists = FER FER = { has_country_flag = SP90_FER_sakhalin_pending } owns_state = 655 }
+ option = {
+  name = sp90.accept
+  ai_chance = { factor = 100 }
+  if = {
+   limit = { owns_state = 655 controls_state = 655 has_war = no country_exists = FER FER = { SP83_has_won_russia = yes has_war = no has_country_flag = SP90_FER_sakhalin_pending } }
+   FER = { transfer_state = 655 }
+   if = { limit = { 655 = { is_owned_by = FER } } 655 = { add_core_of = FER } log = "SP90: Japan returned Northern Sakhalin to FER" }
+  }
+  if = { limit = { country_exists = FER } FER = { clr_country_flag = SP90_FER_sakhalin_pending } }
+ }
+ option = {
+  name = sp90.refuse
+  ai_chance = { factor = 0 }
+  if = { limit = { country_exists = FER } FER = { clr_country_flag = SP90_FER_sakhalin_pending } }
+ }
+}
+

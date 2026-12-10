@@ -1,4 +1,0 @@
-V0.69 Raid Diagnostic (based on v0.68)
-Reported crash markers: LastRead: select_event_option (1); LastScript: common/raids/paratrooper_raids.txt:338: has_war_with.
-The inherited base-game paratrooper raid definition file is shadowed by a comment-only file of the same relative path. Other raid definitions and custom civil-war mechanics are not modified. This is a diagnostic workaround, not a confirmed root-cause repair. The installed vanilla raid script is not available here, so the individual line could not be inspected. Other vanilla content that references these raid definitions may be affected.
-Install as a separate version, disable older entries, start a new campaign. Reproduce the same event selection and report the full new crash metadata plus game.log/error.log, including the event title and date. Steam launch options: -debug -crash_data_log.

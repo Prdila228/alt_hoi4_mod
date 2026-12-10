@@ -1,8 +1,0 @@
-v0.85 The Russian Republic
-- Victory detection no longer depends on SP81_war_started. Own and control Moscow and Novosibirsk, and have no remaining independent Russian rival.
-- 62 older ultimatum events corrected with a fallback puppet effect and explicit autonomy retry; removed shared pending lock.
-- FER renamed Russian Republic, new tricolor with a navy hoist. 54 focuses, 32 new focuses, 11 new spirits.
-- FER: 32 diplomatic offers, 32 optional accession decisions, late land integration. Six dominions: Ukraine, Belarus, Estonia, Latvia, Lithuania, Finland. Other recipients become puppets. AI leaves dominions autonomous; human player can negotiate accession. No wargoals.
-- Siberia 36 infantry divisions, 16 reserves, 105000 manpower and 14500 rifles at formation. Orenburg state 652 moves to WHT on the war declaration/first war tick.
-- Vanilla Siberian formable category suppression included; the exact installed vanilla category could not be checked. If visible, run DISABLE_VANILLA_SIBERIA.command with Python 3, then restart the game. It scans installed game scripts and copies targeted overrides into the mod, never edits the game.
-- Start new campaign. Static validation only; HOI4 runtime not available.

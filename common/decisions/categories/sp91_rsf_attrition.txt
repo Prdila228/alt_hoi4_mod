@@ -1,0 +1,5 @@
+SP91_RSF_attrition_category = {
+ icon = generic_political_discourse
+ allowed = { original_tag = RSF }
+ visible = { SP88_active_russian_war = yes has_capitulated = no }
+}

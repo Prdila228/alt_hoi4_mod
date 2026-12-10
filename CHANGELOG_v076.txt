@@ -1,6 +1,0 @@
-v0.76 Revolutionary Preparations
-- RSF cores added: Kaluga (205), Sochi/Caucasus Mountains (233).
-- Restored 10 communist preparation focuses and three underground decisions.
-- Second October only sets SP76_revolution_prepared and displays a tooltip. No civil-war event, transfer, release or change of government.
-- AI does not choose the unfinished communist branch by default.
-- v0.75 static country registrations unchanged.

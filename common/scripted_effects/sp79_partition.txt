@@ -49,6 +49,27 @@ SP79_release_RSF = {
   if = { limit = { owns_state = 401 } RSF = { transfer_state = 401 } }
   if = { limit = { owns_state = 879 } RSF = { transfer_state = 879 } }
   if = { limit = { owns_state = 880 } RSF = { transfer_state = 880 } }
+  # SP89: keep the northern and Volga autonomous regions inside RSF.
+  if = { limit = { owns_state = 215 } RSF = { transfer_state = 215 } }
+  if = { limit = { RSF = { owns_state = 215 } } 215 = { add_core_of = RSF } }
+  if = { limit = { owns_state = 216 } RSF = { transfer_state = 216 } }
+  if = { limit = { RSF = { owns_state = 216 } } 216 = { add_core_of = RSF } }
+  if = { limit = { owns_state = 249 } RSF = { transfer_state = 249 } }
+  if = { limit = { RSF = { owns_state = 249 } } 249 = { add_core_of = RSF } }
+  if = { limit = { owns_state = 256 } RSF = { transfer_state = 256 } }
+  if = { limit = { RSF = { owns_state = 256 } } 256 = { add_core_of = RSF } }
+  if = { limit = { owns_state = 262 } RSF = { transfer_state = 262 } }
+  if = { limit = { RSF = { owns_state = 262 } } 262 = { add_core_of = RSF } }
+  if = { limit = { owns_state = 397 } RSF = { transfer_state = 397 } }
+  if = { limit = { RSF = { owns_state = 397 } } 397 = { add_core_of = RSF } }
+  if = { limit = { owns_state = 399 } RSF = { transfer_state = 399 } }
+  if = { limit = { RSF = { owns_state = 399 } } 399 = { add_core_of = RSF } }
+  if = { limit = { owns_state = 651 } RSF = { transfer_state = 651 } }
+  if = { limit = { RSF = { owns_state = 651 } } 651 = { add_core_of = RSF } }
+  if = { limit = { owns_state = 825 } RSF = { transfer_state = 825 } }
+  if = { limit = { RSF = { owns_state = 825 } } 825 = { add_core_of = RSF } }
+  if = { limit = { owns_state = 833 } RSF = { transfer_state = 833 } }
+  if = { limit = { RSF = { owns_state = 833 } } 833 = { add_core_of = RSF } }
  }
 }
 
@@ -266,40 +287,6 @@ SP79_release_CRI = {
  }
 }
 
-SP79_release_KAR = {
- log = "SP79: release KAR"
- if = { limit = { NOT = { country_exists = KAR } any_owned_state = { is_core_of = KAR } } release = KAR }
- if = { limit = { country_exists = KAR }
-  if = { limit = { owns_state = 215 } KAR = { transfer_state = 215 } }
-  if = { limit = { owns_state = 216 } KAR = { transfer_state = 216 } }
- }
-}
-
-SP79_release_KOM = {
- log = "SP79: release KOM"
- if = { limit = { NOT = { country_exists = KOM } any_owned_state = { is_core_of = KOM } } release = KOM }
- if = { limit = { country_exists = KOM }
-  if = { limit = { owns_state = 262 } KOM = { transfer_state = 262 } }
-  if = { limit = { owns_state = 397 } KOM = { transfer_state = 397 } }
- }
-}
-
-SP79_release_BSK = {
- log = "SP79: release BSK"
- if = { limit = { NOT = { country_exists = BSK } any_owned_state = { is_core_of = BSK } } release = BSK }
- if = { limit = { country_exists = BSK }
-  if = { limit = { owns_state = 651 } BSK = { transfer_state = 651 } }
- }
-}
-
-SP79_release_CHU = {
- log = "SP79: release CHU"
- if = { limit = { NOT = { country_exists = CHU } any_owned_state = { is_core_of = CHU } } release = CHU }
- if = { limit = { country_exists = CHU }
-  if = { limit = { owns_state = 256 } CHU = { transfer_state = 256 } }
- }
-}
-
 SP79_release_CIN = {
  log = "SP79: release CIN"
  if = { limit = { NOT = { country_exists = CIN } any_owned_state = { is_core_of = CIN } } release = CIN }
@@ -332,43 +319,11 @@ SP79_release_KBK = {
  }
 }
 
-SP79_release_MEL = {
- log = "SP79: release MEL"
- if = { limit = { NOT = { country_exists = MEL } any_owned_state = { is_core_of = MEL } } release = MEL }
- if = { limit = { country_exists = MEL }
-  if = { limit = { owns_state = 833 } MEL = { transfer_state = 833 } }
- }
-}
-
-SP79_release_NEN = {
- log = "SP79: release NEN"
- if = { limit = { NOT = { country_exists = NEN } any_owned_state = { is_core_of = NEN } } release = NEN }
- if = { limit = { country_exists = NEN }
-  if = { limit = { owns_state = 825 } NEN = { transfer_state = 825 } }
- }
-}
-
 SP79_release_NOA = {
  log = "SP79: release NOA"
  if = { limit = { NOT = { country_exists = NOA } any_owned_state = { is_core_of = NOA } } release = NOA }
  if = { limit = { country_exists = NOA }
   if = { limit = { owns_state = 828 } NOA = { transfer_state = 828 } }
- }
-}
-
-SP79_release_TAT = {
- log = "SP79: release TAT"
- if = { limit = { NOT = { country_exists = TAT } any_owned_state = { is_core_of = TAT } } release = TAT }
- if = { limit = { country_exists = TAT }
-  if = { limit = { owns_state = 249 } TAT = { transfer_state = 249 } }
- }
-}
-
-SP79_release_UDM = {
- log = "SP79: release UDM"
- if = { limit = { NOT = { country_exists = UDM } any_owned_state = { is_core_of = UDM } } release = UDM }
- if = { limit = { country_exists = UDM }
-  if = { limit = { owns_state = 399 } UDM = { transfer_state = 399 } }
  }
 }
 

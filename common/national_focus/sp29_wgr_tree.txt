@@ -121,7 +121,7 @@ focus_tree = {
  x = 20
  y = 6
  cost = 5
- ai_will_do = { factor = 200 }
+ ai_will_do = { factor = 200 modifier = { factor = 0 GER = { is_ai = yes has_government = neutrality } } }
  prerequisite = { focus = SP29_WGR_appeal }
  mutually_exclusive = { focus = SP29_WGR_offer }
  available = { has_global_flag = SP29_rhine_saved country_exists = GER }

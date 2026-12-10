@@ -1,0 +1,10 @@
+ideas = { country = {
+ SP91_RSF_attrition_1 = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = 0.10 army_attack_factor = -0.08 army_defence_factor = -0.08 } }
+ SP91_RSF_attrition_2 = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = 0.20 army_attack_factor = -0.16 army_defence_factor = -0.16 } }
+ SP91_RSF_attrition_3 = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = 0.30 army_attack_factor = -0.24 army_defence_factor = -0.24 } }
+ SP91_RSF_attrition_4 = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = 0.40 army_attack_factor = -0.32 army_defence_factor = -0.32 } }
+ SP91_RSF_attrition_5 = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = 0.50 army_attack_factor = -0.40 army_defence_factor = -0.40 } }
+ SP91_RSF_attrition_6 = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = 0.60 army_attack_factor = -0.48 army_defence_factor = -0.48 } }
+ SP91_RSF_attrition_7 = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = 0.70 army_attack_factor = -0.56 army_defence_factor = -0.56 } }
+ SP91_RSF_attrition_8 = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = 0.80 army_attack_factor = -0.64 army_defence_factor = -0.64 } }
+} }

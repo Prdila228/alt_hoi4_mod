@@ -1,5 +1,0 @@
-Portrait: Ivan Innokentyevich Serebrennikov, photograph from the 1930s. Unknown photographer. Wikimedia Commons marks it public domain.
-https://commons.wikimedia.org/wiki/File:Серебренников_И.И._в_1930-е.png
-Source: N. N. Ablazhei, Sibirskoe oblastnichestvo v emigratsii (2003), p. 296; State Archive of the Russian Federation.
-Alternate historical photograph: https://commons.wikimedia.org/wiki/File:Иван_Иннокентьевич_Серебренников.jpg
-Download access was unavailable during packaging. The included command downloads and converts the original photograph on the player's computer. Run it before starting the game, or run python3 INSTALL_SEREBRENNIKOV_PORTRAIT.py /path/to/downloaded/photo.png. On macOS it can use sips without Pillow; on other systems Pillow is required. No unrelated portrait is substituted. Until installation, the previous vanilla generic portrait remains active.

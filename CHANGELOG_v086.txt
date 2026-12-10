@@ -1,2 +1,0 @@
-v0.86 Galician Reunification
-At the start of the RSF-WHT war, Ukraine annexes GGG with troop transfer. All existing Ukrainian cores and starting state ownership are unchanged. No additional war declaration is made. One-time global flag and daily fallback.
