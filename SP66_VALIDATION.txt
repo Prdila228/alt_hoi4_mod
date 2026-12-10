@@ -1,6 +1,0 @@
-Changed text files checked for balanced braces: 95
-Focus IDs and registered icons checked: 132
-Civil war OOB deployment blocks: 29 (112 divisions)
-Hidden event IDs checked: 52
-No runtime recruit_character, transfer_units_fraction or create_unit in SP40 civil war scripted effect.
-No HOI4 runtime available: engine behavior unverified.

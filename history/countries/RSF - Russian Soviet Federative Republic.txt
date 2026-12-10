@@ -1,0 +1,24 @@
+# Dormant country history. No state ownership, release, war, or player switch.
+capital = 219
+set_research_slots = 3
+set_stability = 0.55
+set_war_support = 0.50
+set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 tech_support = 1 tech_engineers = 1 tech_recon = 1 tech_mountaineers = 1 tech_trucks = 1 motorised_infantry = 1 gw_artillery = 1 basic_train = 1 electronic_mechanical_engineering = 1 basic_machine_tools = 1 construction1 = 1 }
+if = { limit = { has_dlc = "No Step Back" } set_technology = { gwtank_chassis = 1 basic_light_tank_chassis = 1 } else = { set_technology = { gwtank = 1 basic_light_tank = 1 } } }
+recruit_character = SP71_RSF_bukharin
+recruit_character = SP74_RSF_rykov
+recruit_character = SP74_RSF_tomsky
+recruit_character = SP74_RSF_sokolnikov
+recruit_character = SP74_RSF_kollontai
+recruit_character = SP74_RSF_tupolev
+recruit_character = SP74_RSF_tukhachevsky
+recruit_character = SP74_RSF_shaposhnikov
+recruit_character = SP74_RSF_zhukov
+recruit_character = SP74_RSF_rokossovsky
+recruit_character = SP74_RSF_konev
+recruit_character = SP74_RSF_vasilevsky
+set_politics = { ruling_party = communism elections_allowed = no election_frequency = 48 last_election = "1932.1.1" }
+set_popularities = { communism = 80 neutrality = 15 democratic = 5 fascism = 0 }
+set_party_name = { ideology = communism name = SP74_RSF_party long_name = SP74_RSF_party_long }
+oob = "SP74_RSF_templates"
+add_ideas = { SP65_red_mobilisation SP65_red_disruption }
