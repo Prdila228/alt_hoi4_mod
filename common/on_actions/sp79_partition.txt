@@ -386,6 +386,7 @@ on_actions = {
  } }
  on_daily_FER = { effect = {
   SP88_update_wartime = yes
+  SP92_FER_update_momentum = yes
    if = { limit = { SP83_has_won_russia = yes NOT = { has_country_flag = SP85_victory_logged } } set_country_flag = SP85_victory_logged log = "SP85: FER restoration unlocked" }
   if = { limit = { has_country_flag = SP80_army_pending NOT = { has_country_flag = SP80_army_delay } NOT = { has_country_flag = SP80_army_formed } NOT = { has_completed_focus = SP80_form_national_army } any_owned_state = { is_controlled_by = FER } } complete_national_focus = SP80_form_national_army }
   if = { limit = { has_country_flag = SP84_far_east_released has_country_flag = SP80_army_formed NOT = { has_country_flag = SP84_FER_ready } }

@@ -1,0 +1,10 @@
+ideas = { country = {
+ SP92_FER_momentum_1 = { picture = SP36_idea_3877287aeb4a80 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.06 supply_consumption_factor = -0.04 army_speed_factor = 0.04 } }
+ SP92_FER_momentum_2 = { picture = SP36_idea_3877287aeb4a80 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.12 supply_consumption_factor = -0.08 army_speed_factor = 0.08 } }
+ SP92_FER_momentum_3 = { picture = SP36_idea_3877287aeb4a80 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.18 supply_consumption_factor = -0.12 army_speed_factor = 0.12 } }
+ SP92_FER_momentum_4 = { picture = SP36_idea_3877287aeb4a80 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.24 supply_consumption_factor = -0.16 army_speed_factor = 0.16 } }
+ SP92_FER_momentum_5 = { picture = SP36_idea_3877287aeb4a80 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.30 supply_consumption_factor = -0.20 army_speed_factor = 0.20 } }
+ SP92_FER_momentum_6 = { picture = SP36_idea_3877287aeb4a80 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.36 supply_consumption_factor = -0.24 army_speed_factor = 0.24 } }
+ SP92_FER_momentum_7 = { picture = SP36_idea_3877287aeb4a80 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.42 supply_consumption_factor = -0.28 army_speed_factor = 0.28 } }
+ SP92_FER_momentum_8 = { picture = SP36_idea_3877287aeb4a80 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.48 supply_consumption_factor = -0.32 army_speed_factor = 0.32 } }
+} }

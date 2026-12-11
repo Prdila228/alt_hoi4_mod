@@ -4,7 +4,7 @@ SP91_RSF_attrition_category = {
   allowed = { original_tag = RSF }
   activation = { always = no }
   available = { always = no }
-  days_mission_timeout = 100
+  days_mission_timeout = 50
   fire_only_once = yes
   selectable_mission = no
   cancel_trigger = { OR = { NOT = { SP88_active_russian_war = yes } has_capitulated = yes } }
@@ -23,7 +23,7 @@ SP91_RSF_attrition_category = {
   allowed = { original_tag = RSF }
   activation = { always = no }
   available = { always = no }
-  days_mission_timeout = 100
+  days_mission_timeout = 50
   fire_only_once = yes
   selectable_mission = no
   cancel_trigger = { OR = { NOT = { SP88_active_russian_war = yes } has_capitulated = yes } }
@@ -42,7 +42,7 @@ SP91_RSF_attrition_category = {
   allowed = { original_tag = RSF }
   activation = { always = no }
   available = { always = no }
-  days_mission_timeout = 100
+  days_mission_timeout = 50
   fire_only_once = yes
   selectable_mission = no
   cancel_trigger = { OR = { NOT = { SP88_active_russian_war = yes } has_capitulated = yes } }
@@ -61,7 +61,7 @@ SP91_RSF_attrition_category = {
   allowed = { original_tag = RSF }
   activation = { always = no }
   available = { always = no }
-  days_mission_timeout = 100
+  days_mission_timeout = 50
   fire_only_once = yes
   selectable_mission = no
   cancel_trigger = { OR = { NOT = { SP88_active_russian_war = yes } has_capitulated = yes } }
@@ -80,7 +80,7 @@ SP91_RSF_attrition_category = {
   allowed = { original_tag = RSF }
   activation = { always = no }
   available = { always = no }
-  days_mission_timeout = 100
+  days_mission_timeout = 50
   fire_only_once = yes
   selectable_mission = no
   cancel_trigger = { OR = { NOT = { SP88_active_russian_war = yes } has_capitulated = yes } }
@@ -99,7 +99,7 @@ SP91_RSF_attrition_category = {
   allowed = { original_tag = RSF }
   activation = { always = no }
   available = { always = no }
-  days_mission_timeout = 100
+  days_mission_timeout = 50
   fire_only_once = yes
   selectable_mission = no
   cancel_trigger = { OR = { NOT = { SP88_active_russian_war = yes } has_capitulated = yes } }
@@ -118,7 +118,7 @@ SP91_RSF_attrition_category = {
   allowed = { original_tag = RSF }
   activation = { always = no }
   available = { always = no }
-  days_mission_timeout = 100
+  days_mission_timeout = 50
   fire_only_once = yes
   selectable_mission = no
   cancel_trigger = { OR = { NOT = { SP88_active_russian_war = yes } has_capitulated = yes } }
@@ -137,7 +137,7 @@ SP91_RSF_attrition_category = {
   allowed = { original_tag = RSF }
   activation = { always = no }
   available = { always = no }
-  days_mission_timeout = 100
+  days_mission_timeout = 50
   fire_only_once = yes
   selectable_mission = no
   cancel_trigger = { OR = { NOT = { SP88_active_russian_war = yes } has_capitulated = yes } }

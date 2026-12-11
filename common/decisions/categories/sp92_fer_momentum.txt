@@ -1,0 +1,5 @@
+SP92_FER_momentum_category = {
+ icon = generic_political_discourse
+ allowed = { original_tag = FER }
+ visible = { SP88_active_russian_war = yes has_capitulated = no }
+}

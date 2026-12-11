@@ -1,0 +1,21 @@
+SP92_FER_clear_momentum = {
+ if = { limit = { has_idea = SP92_FER_momentum_1 } remove_ideas = SP92_FER_momentum_1 }
+ if = { limit = { has_idea = SP92_FER_momentum_2 } remove_ideas = SP92_FER_momentum_2 }
+ if = { limit = { has_idea = SP92_FER_momentum_3 } remove_ideas = SP92_FER_momentum_3 }
+ if = { limit = { has_idea = SP92_FER_momentum_4 } remove_ideas = SP92_FER_momentum_4 }
+ if = { limit = { has_idea = SP92_FER_momentum_5 } remove_ideas = SP92_FER_momentum_5 }
+ if = { limit = { has_idea = SP92_FER_momentum_6 } remove_ideas = SP92_FER_momentum_6 }
+ if = { limit = { has_idea = SP92_FER_momentum_7 } remove_ideas = SP92_FER_momentum_7 }
+ if = { limit = { has_idea = SP92_FER_momentum_8 } remove_ideas = SP92_FER_momentum_8 }
+}
+SP92_FER_update_momentum = {
+ if = {
+  limit = { SP88_active_russian_war = yes has_capitulated = no }
+  if = { limit = { NOT = { has_country_flag = SP92_FER_momentum_started } }
+   set_country_flag = SP92_FER_momentum_started
+   activate_mission = SP92_FER_momentum_timer_1
+   log = "SP92: FER 50-day momentum countdown started"
+  }
+ }
+ else = { SP92_FER_clear_momentum = yes }
+}
