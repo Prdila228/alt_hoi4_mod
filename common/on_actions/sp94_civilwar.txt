@@ -4,14 +4,26 @@ on_actions = {
   if = { limit = { has_country_flag = SP94_initialized SP95_RSF_postwar = yes } remove_ideas = { SP94_RSF_army SP94_RSF_industry SP95_RSF_army_reorganising SP95_RSF_rail_service SP96_red_push SP96_red_defence } }
  
   SP97_momentum_tick = yes
- } }
+ 
+if = { limit = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized has_war_with = WHT owns_state = 219 controls_state = 219 NOT = { has_country_flag = SP101_air_created } }
+  set_country_flag = SP101_air_created
+  if = { limit = { has_dlc = "By Blood Alone" } set_technology = { iw_small_airframe = 1 aa_lmg = 1 engines_1 = 1 } create_equipment_variant = { name = "I-15 Red Fighter" type = small_plane_airframe_0 modules = { fixed_main_weapon_slot = light_mg_4x engine_type_slot = engine_1_1x special_type_slot_1 = empty } } load_oob = "SP101_RSF_air_bba" }
+  else = { set_technology = { early_fighter = 1 } load_oob = "SP101_RSF_air_legacy" }
+ }
+} }
  on_daily_WHT = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
   if = { limit = { has_global_flag = SP94_revolution_started country_exists = RSF has_war_with = RSF NOT = { has_country_flag = SP94_perm_timer } } set_country_flag = SP94_perm_timer activate_mission = SP84_hold_perm }
   if = { limit = { has_country_flag = SP94_perm_timer NOT = { has_war_with = RSF } } remove_ideas = { SP94_WHT_army SP96_white_push SP96_denikin_command SP96_council_army SP96_white_supply } }
  
   SP97_momentum_tick = yes
- } }
+ 
+if = { limit = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized has_war_with = RSF owns_state = 570 controls_state = 570 NOT = { has_country_flag = SP101_air_created } }
+  set_country_flag = SP101_air_created
+  if = { limit = { has_dlc = "By Blood Alone" } set_technology = { iw_small_airframe = 1 aa_lmg = 1 engines_1 = 1 } create_equipment_variant = { name = "I-15 Russian Fighter" type = small_plane_airframe_0 modules = { fixed_main_weapon_slot = light_mg_4x engine_type_slot = engine_1_1x special_type_slot_1 = empty } } load_oob = "SP101_WHT_air_bba" }
+  else = { set_technology = { early_fighter = 1 } load_oob = "SP101_WHT_air_legacy" }
+ }
+} }
  on_daily_UKR = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started is_subject = no } SP94_init_successor = yes }
  } }
@@ -44,9 +56,8 @@ on_actions = {
  } }
  on_daily_CRI = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
- 
-  if = { limit = { has_global_flag = SP94_revolution_started country_exists = WHT is_in_faction_with = WHT NOT = { has_country_flag = SP97_crimea_event } } set_country_flag = SP97_crimea_event country_event = { id = sp97.5 } }
- } }
+
+} }
  on_daily_DAG = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
  } }

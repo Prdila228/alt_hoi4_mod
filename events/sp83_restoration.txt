@@ -9,22 +9,13 @@ country_event = { id = sp83.902 title = sp83.902.t desc = sp83.902.d is_triggere
 country_event = { id = sp83.903 title = sp83.903.t desc = sp83.903.d is_triggered_only = yes option = { name = sp83.903.a } }
 
 country_event = { id = sp83.1 title = sp83.1.t desc = sp83.1.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = ARM country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_ARM } }
- option = { name = sp83.1.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = ARM }
-   country_event = { id = sp83.1001 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_ARM } }
+ option = { name = sp83.1.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_ARM days = 30 } puppet = ARM set_autonomy = { target = ARM autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.1.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_ARM }
-  }
+ option = { name = sp83.1.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_ARM }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1001 hidden = yes is_triggered_only = yes
@@ -36,22 +27,13 @@ country_event = { id = sp83.1001 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.2 title = sp83.2.t desc = sp83.2.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = AZR country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_AZR } }
- option = { name = sp83.2.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = AZR }
-   country_event = { id = sp83.1002 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_AZR } }
+ option = { name = sp83.2.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_AZR days = 30 } puppet = AZR set_autonomy = { target = AZR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.2.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_AZR }
-  }
+ option = { name = sp83.2.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_AZR }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1002 hidden = yes is_triggered_only = yes
@@ -63,22 +45,13 @@ country_event = { id = sp83.1002 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.3 title = sp83.3.t desc = sp83.3.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = BLR country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_BLR } }
- option = { name = sp83.3.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = BLR }
-   country_event = { id = sp83.1003 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_BLR } }
+ option = { name = sp83.3.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_BLR days = 30 } puppet = BLR set_autonomy = { target = BLR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.3.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_BLR }
-  }
+ option = { name = sp83.3.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_BLR }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1003 hidden = yes is_triggered_only = yes
@@ -90,22 +63,13 @@ country_event = { id = sp83.1003 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.4 title = sp83.4.t desc = sp83.4.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = BSK country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_BSK } }
- option = { name = sp83.4.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = BSK }
-   country_event = { id = sp83.1004 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_BSK } }
+ option = { name = sp83.4.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_BSK days = 30 } puppet = BSK set_autonomy = { target = BSK autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.4.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_BSK }
-  }
+ option = { name = sp83.4.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_BSK }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1004 hidden = yes is_triggered_only = yes
@@ -117,22 +81,13 @@ country_event = { id = sp83.1004 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.5 title = sp83.5.t desc = sp83.5.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = CHU country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_CHU } }
- option = { name = sp83.5.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = CHU }
-   country_event = { id = sp83.1005 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_CHU } }
+ option = { name = sp83.5.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_CHU days = 30 } puppet = CHU set_autonomy = { target = CHU autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.5.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_CHU }
-  }
+ option = { name = sp83.5.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_CHU }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1005 hidden = yes is_triggered_only = yes
@@ -144,22 +99,13 @@ country_event = { id = sp83.1005 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.6 title = sp83.6.t desc = sp83.6.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = CIN country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_CIN } }
- option = { name = sp83.6.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = CIN }
-   country_event = { id = sp83.1006 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_CIN } }
+ option = { name = sp83.6.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_CIN days = 30 } puppet = CIN set_autonomy = { target = CIN autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.6.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_CIN }
-  }
+ option = { name = sp83.6.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_CIN }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1006 hidden = yes is_triggered_only = yes
@@ -171,22 +117,13 @@ country_event = { id = sp83.1006 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.7 title = sp83.7.t desc = sp83.7.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = CRI country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_CRI } }
- option = { name = sp83.7.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = CRI }
-   country_event = { id = sp83.1007 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_CRI } }
+ option = { name = sp83.7.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_CRI days = 30 } puppet = CRI set_autonomy = { target = CRI autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.7.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_CRI }
-  }
+ option = { name = sp83.7.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_CRI }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1007 hidden = yes is_triggered_only = yes
@@ -198,22 +135,13 @@ country_event = { id = sp83.1007 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.8 title = sp83.8.t desc = sp83.8.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = DAG country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_DAG } }
- option = { name = sp83.8.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = DAG }
-   country_event = { id = sp83.1008 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_DAG } }
+ option = { name = sp83.8.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_DAG days = 30 } puppet = DAG set_autonomy = { target = DAG autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.8.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_DAG }
-  }
+ option = { name = sp83.8.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_DAG }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1008 hidden = yes is_triggered_only = yes
@@ -225,22 +153,13 @@ country_event = { id = sp83.1008 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.9 title = sp83.9.t desc = sp83.9.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = EST country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_EST } }
- option = { name = sp83.9.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = EST }
-   country_event = { id = sp83.1009 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_EST } }
+ option = { name = sp83.9.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_EST days = 30 } puppet = EST set_autonomy = { target = EST autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.9.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_EST }
-  }
+ option = { name = sp83.9.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_EST }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1009 hidden = yes is_triggered_only = yes
@@ -252,22 +171,13 @@ country_event = { id = sp83.1009 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.10 title = sp83.10.t desc = sp83.10.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = FIN country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_FIN } }
- option = { name = sp83.10.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = FIN }
-   country_event = { id = sp83.1010 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_FIN } }
+ option = { name = sp83.10.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_FIN days = 30 } puppet = FIN set_autonomy = { target = FIN autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.10.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_FIN }
-  }
+ option = { name = sp83.10.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_FIN }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1010 hidden = yes is_triggered_only = yes
@@ -279,22 +189,13 @@ country_event = { id = sp83.1010 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.11 title = sp83.11.t desc = sp83.11.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = GEO country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_GEO } }
- option = { name = sp83.11.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = GEO }
-   country_event = { id = sp83.1011 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_GEO } }
+ option = { name = sp83.11.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_GEO days = 30 } puppet = GEO set_autonomy = { target = GEO autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.11.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_GEO }
-  }
+ option = { name = sp83.11.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_GEO }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1011 hidden = yes is_triggered_only = yes
@@ -306,22 +207,13 @@ country_event = { id = sp83.1011 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.12 title = sp83.12.t desc = sp83.12.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = GGG country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_GGG } }
- option = { name = sp83.12.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = GGG }
-   country_event = { id = sp83.1012 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_GGG } }
+ option = { name = sp83.12.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_GGG days = 30 } puppet = GGG set_autonomy = { target = GGG autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.12.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_GGG }
-  }
+ option = { name = sp83.12.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_GGG }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1012 hidden = yes is_triggered_only = yes
@@ -333,22 +225,13 @@ country_event = { id = sp83.1012 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.13 title = sp83.13.t desc = sp83.13.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KAL country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_KAL } }
- option = { name = sp83.13.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = KAL }
-   country_event = { id = sp83.1013 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_KAL } }
+ option = { name = sp83.13.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_KAL days = 30 } puppet = KAL set_autonomy = { target = KAL autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.13.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_KAL }
-  }
+ option = { name = sp83.13.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_KAL }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1013 hidden = yes is_triggered_only = yes
@@ -360,22 +243,13 @@ country_event = { id = sp83.1013 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.14 title = sp83.14.t desc = sp83.14.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KAR country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_KAR } }
- option = { name = sp83.14.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = KAR }
-   country_event = { id = sp83.1014 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_KAR } }
+ option = { name = sp83.14.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_KAR days = 30 } puppet = KAR set_autonomy = { target = KAR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.14.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_KAR }
-  }
+ option = { name = sp83.14.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_KAR }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1014 hidden = yes is_triggered_only = yes
@@ -387,22 +261,13 @@ country_event = { id = sp83.1014 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.15 title = sp83.15.t desc = sp83.15.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KAZ country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_KAZ } }
- option = { name = sp83.15.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = KAZ }
-   country_event = { id = sp83.1015 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_KAZ } }
+ option = { name = sp83.15.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_KAZ days = 30 } puppet = KAZ set_autonomy = { target = KAZ autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.15.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_KAZ }
-  }
+ option = { name = sp83.15.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_KAZ }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1015 hidden = yes is_triggered_only = yes
@@ -414,22 +279,13 @@ country_event = { id = sp83.1015 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.16 title = sp83.16.t desc = sp83.16.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KBK country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_KBK } }
- option = { name = sp83.16.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = KBK }
-   country_event = { id = sp83.1016 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_KBK } }
+ option = { name = sp83.16.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_KBK days = 30 } puppet = KBK set_autonomy = { target = KBK autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.16.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_KBK }
-  }
+ option = { name = sp83.16.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_KBK }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1016 hidden = yes is_triggered_only = yes
@@ -441,22 +297,13 @@ country_event = { id = sp83.1016 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.17 title = sp83.17.t desc = sp83.17.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KOM country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_KOM } }
- option = { name = sp83.17.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = KOM }
-   country_event = { id = sp83.1017 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_KOM } }
+ option = { name = sp83.17.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_KOM days = 30 } puppet = KOM set_autonomy = { target = KOM autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.17.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_KOM }
-  }
+ option = { name = sp83.17.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_KOM }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1017 hidden = yes is_triggered_only = yes
@@ -468,22 +315,13 @@ country_event = { id = sp83.1017 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.18 title = sp83.18.t desc = sp83.18.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KYR country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_KYR } }
- option = { name = sp83.18.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = KYR }
-   country_event = { id = sp83.1018 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_KYR } }
+ option = { name = sp83.18.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_KYR days = 30 } puppet = KYR set_autonomy = { target = KYR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.18.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_KYR }
-  }
+ option = { name = sp83.18.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_KYR }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1018 hidden = yes is_triggered_only = yes
@@ -495,22 +333,13 @@ country_event = { id = sp83.1018 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.19 title = sp83.19.t desc = sp83.19.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = LAT country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_LAT } }
- option = { name = sp83.19.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = LAT }
-   country_event = { id = sp83.1019 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_LAT } }
+ option = { name = sp83.19.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_LAT days = 30 } puppet = LAT set_autonomy = { target = LAT autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.19.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_LAT }
-  }
+ option = { name = sp83.19.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_LAT }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1019 hidden = yes is_triggered_only = yes
@@ -522,22 +351,13 @@ country_event = { id = sp83.1019 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.20 title = sp83.20.t desc = sp83.20.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = LIT country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_LIT } }
- option = { name = sp83.20.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = LIT }
-   country_event = { id = sp83.1020 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_LIT } }
+ option = { name = sp83.20.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_LIT days = 30 } puppet = LIT set_autonomy = { target = LIT autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.20.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_LIT }
-  }
+ option = { name = sp83.20.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_LIT }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1020 hidden = yes is_triggered_only = yes
@@ -549,22 +369,13 @@ country_event = { id = sp83.1020 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.21 title = sp83.21.t desc = sp83.21.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = MEL country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_MEL } }
- option = { name = sp83.21.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = MEL }
-   country_event = { id = sp83.1021 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_MEL } }
+ option = { name = sp83.21.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_MEL days = 30 } puppet = MEL set_autonomy = { target = MEL autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.21.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_MEL }
-  }
+ option = { name = sp83.21.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_MEL }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1021 hidden = yes is_triggered_only = yes
@@ -576,22 +387,13 @@ country_event = { id = sp83.1021 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.22 title = sp83.22.t desc = sp83.22.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = MOL country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_MOL } }
- option = { name = sp83.22.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = MOL }
-   country_event = { id = sp83.1022 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_MOL } }
+ option = { name = sp83.22.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_MOL days = 30 } puppet = MOL set_autonomy = { target = MOL autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.22.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_MOL }
-  }
+ option = { name = sp83.22.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_MOL }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1022 hidden = yes is_triggered_only = yes
@@ -603,22 +405,13 @@ country_event = { id = sp83.1022 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.23 title = sp83.23.t desc = sp83.23.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = NEN country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_NEN } }
- option = { name = sp83.23.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = NEN }
-   country_event = { id = sp83.1023 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_NEN } }
+ option = { name = sp83.23.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_NEN days = 30 } puppet = NEN set_autonomy = { target = NEN autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.23.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_NEN }
-  }
+ option = { name = sp83.23.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_NEN }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1023 hidden = yes is_triggered_only = yes
@@ -630,22 +423,13 @@ country_event = { id = sp83.1023 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.24 title = sp83.24.t desc = sp83.24.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = NOA country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_NOA } }
- option = { name = sp83.24.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = NOA }
-   country_event = { id = sp83.1024 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_NOA } }
+ option = { name = sp83.24.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_NOA days = 30 } puppet = NOA set_autonomy = { target = NOA autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.24.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_NOA }
-  }
+ option = { name = sp83.24.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_NOA }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1024 hidden = yes is_triggered_only = yes
@@ -657,22 +441,13 @@ country_event = { id = sp83.1024 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.25 title = sp83.25.t desc = sp83.25.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = TAJ country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_TAJ } }
- option = { name = sp83.25.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = TAJ }
-   country_event = { id = sp83.1025 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_TAJ } }
+ option = { name = sp83.25.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_TAJ days = 30 } puppet = TAJ set_autonomy = { target = TAJ autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.25.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_TAJ }
-  }
+ option = { name = sp83.25.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_TAJ }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1025 hidden = yes is_triggered_only = yes
@@ -684,22 +459,13 @@ country_event = { id = sp83.1025 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.26 title = sp83.26.t desc = sp83.26.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = TAT country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_TAT } }
- option = { name = sp83.26.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = TAT }
-   country_event = { id = sp83.1026 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_TAT } }
+ option = { name = sp83.26.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_TAT days = 30 } puppet = TAT set_autonomy = { target = TAT autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.26.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_TAT }
-  }
+ option = { name = sp83.26.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_TAT }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1026 hidden = yes is_triggered_only = yes
@@ -711,22 +477,13 @@ country_event = { id = sp83.1026 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.27 title = sp83.27.t desc = sp83.27.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = TMS country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_TMS } }
- option = { name = sp83.27.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = TMS }
-   country_event = { id = sp83.1027 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_TMS } }
+ option = { name = sp83.27.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_TMS days = 30 } puppet = TMS set_autonomy = { target = TMS autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.27.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_TMS }
-  }
+ option = { name = sp83.27.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_TMS }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1027 hidden = yes is_triggered_only = yes
@@ -738,22 +495,13 @@ country_event = { id = sp83.1027 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.28 title = sp83.28.t desc = sp83.28.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = UDM country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_UDM } }
- option = { name = sp83.28.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = UDM }
-   country_event = { id = sp83.1028 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_UDM } }
+ option = { name = sp83.28.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_UDM days = 30 } puppet = UDM set_autonomy = { target = UDM autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.28.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_UDM }
-  }
+ option = { name = sp83.28.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_UDM }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1028 hidden = yes is_triggered_only = yes
@@ -765,22 +513,13 @@ country_event = { id = sp83.1028 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.29 title = sp83.29.t desc = sp83.29.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = UKR country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_UKR } }
- option = { name = sp83.29.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = UKR }
-   country_event = { id = sp83.1029 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_UKR } }
+ option = { name = sp83.29.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_UKR days = 30 } puppet = UKR set_autonomy = { target = UKR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.29.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_UKR }
-  }
+ option = { name = sp83.29.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_UKR }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1029 hidden = yes is_triggered_only = yes
@@ -792,22 +531,13 @@ country_event = { id = sp83.1029 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.30 title = sp83.30.t desc = sp83.30.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = UZB country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_UZB } }
- option = { name = sp83.30.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = UZB }
-   country_event = { id = sp83.1030 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_UZB } }
+ option = { name = sp83.30.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_UZB days = 30 } puppet = UZB set_autonomy = { target = UZB autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.30.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_UZB }
-  }
+ option = { name = sp83.30.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_UZB }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1030 hidden = yes is_triggered_only = yes
@@ -819,22 +549,13 @@ country_event = { id = sp83.1030 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.31 title = sp83.31.t desc = sp83.31.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = VGE country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_VGE } }
- option = { name = sp83.31.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = VGE }
-   country_event = { id = sp83.1031 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_VGE } }
+ option = { name = sp83.31.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_VGE days = 30 } puppet = VGE set_autonomy = { target = VGE autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.31.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_VGE }
-  }
+ option = { name = sp83.31.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_VGE }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1031 hidden = yes is_triggered_only = yes
@@ -846,22 +567,13 @@ country_event = { id = sp83.1031 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.101 title = sp83.101.t desc = sp83.101.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = ARM country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_ARM } }
- option = { name = sp83.101.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = ARM }
-   country_event = { id = sp83.1101 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_ARM } }
+ option = { name = sp83.101.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_ARM days = 30 } puppet = ARM set_autonomy = { target = ARM autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.101.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_ARM }
-  }
+ option = { name = sp83.101.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_ARM }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1101 hidden = yes is_triggered_only = yes
@@ -873,22 +585,13 @@ country_event = { id = sp83.1101 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.102 title = sp83.102.t desc = sp83.102.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = AZR country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_AZR } }
- option = { name = sp83.102.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = AZR }
-   country_event = { id = sp83.1102 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_AZR } }
+ option = { name = sp83.102.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_AZR days = 30 } puppet = AZR set_autonomy = { target = AZR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.102.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_AZR }
-  }
+ option = { name = sp83.102.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_AZR }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1102 hidden = yes is_triggered_only = yes
@@ -900,22 +603,13 @@ country_event = { id = sp83.1102 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.103 title = sp83.103.t desc = sp83.103.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = BLR country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_BLR } }
- option = { name = sp83.103.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = BLR }
-   country_event = { id = sp83.1103 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_BLR } }
+ option = { name = sp83.103.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_BLR days = 30 } puppet = BLR set_autonomy = { target = BLR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.103.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_BLR }
-  }
+ option = { name = sp83.103.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_BLR }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1103 hidden = yes is_triggered_only = yes
@@ -927,22 +621,13 @@ country_event = { id = sp83.1103 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.104 title = sp83.104.t desc = sp83.104.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = BSK country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_BSK } }
- option = { name = sp83.104.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = BSK }
-   country_event = { id = sp83.1104 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_BSK } }
+ option = { name = sp83.104.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_BSK days = 30 } puppet = BSK set_autonomy = { target = BSK autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.104.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_BSK }
-  }
+ option = { name = sp83.104.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_BSK }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1104 hidden = yes is_triggered_only = yes
@@ -954,22 +639,13 @@ country_event = { id = sp83.1104 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.105 title = sp83.105.t desc = sp83.105.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = CHU country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_CHU } }
- option = { name = sp83.105.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = CHU }
-   country_event = { id = sp83.1105 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_CHU } }
+ option = { name = sp83.105.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_CHU days = 30 } puppet = CHU set_autonomy = { target = CHU autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.105.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_CHU }
-  }
+ option = { name = sp83.105.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_CHU }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1105 hidden = yes is_triggered_only = yes
@@ -981,22 +657,13 @@ country_event = { id = sp83.1105 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.106 title = sp83.106.t desc = sp83.106.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = CIN country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_CIN } }
- option = { name = sp83.106.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = CIN }
-   country_event = { id = sp83.1106 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_CIN } }
+ option = { name = sp83.106.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_CIN days = 30 } puppet = CIN set_autonomy = { target = CIN autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.106.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_CIN }
-  }
+ option = { name = sp83.106.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_CIN }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1106 hidden = yes is_triggered_only = yes
@@ -1008,22 +675,13 @@ country_event = { id = sp83.1106 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.107 title = sp83.107.t desc = sp83.107.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = CRI country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_CRI } }
- option = { name = sp83.107.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = CRI }
-   country_event = { id = sp83.1107 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_CRI } }
+ option = { name = sp83.107.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_CRI days = 30 } puppet = CRI set_autonomy = { target = CRI autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.107.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_CRI }
-  }
+ option = { name = sp83.107.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_CRI }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1107 hidden = yes is_triggered_only = yes
@@ -1035,22 +693,13 @@ country_event = { id = sp83.1107 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.108 title = sp83.108.t desc = sp83.108.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = DAG country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_DAG } }
- option = { name = sp83.108.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = DAG }
-   country_event = { id = sp83.1108 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_DAG } }
+ option = { name = sp83.108.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_DAG days = 30 } puppet = DAG set_autonomy = { target = DAG autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.108.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_DAG }
-  }
+ option = { name = sp83.108.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_DAG }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1108 hidden = yes is_triggered_only = yes
@@ -1062,22 +711,13 @@ country_event = { id = sp83.1108 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.109 title = sp83.109.t desc = sp83.109.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = EST country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_EST } }
- option = { name = sp83.109.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = EST }
-   country_event = { id = sp83.1109 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_EST } }
+ option = { name = sp83.109.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_EST days = 30 } puppet = EST set_autonomy = { target = EST autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.109.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_EST }
-  }
+ option = { name = sp83.109.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_EST }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1109 hidden = yes is_triggered_only = yes
@@ -1089,22 +729,13 @@ country_event = { id = sp83.1109 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.110 title = sp83.110.t desc = sp83.110.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = FIN country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_FIN } }
- option = { name = sp83.110.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = FIN }
-   country_event = { id = sp83.1110 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_FIN } }
+ option = { name = sp83.110.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_FIN days = 30 } puppet = FIN set_autonomy = { target = FIN autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.110.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_FIN }
-  }
+ option = { name = sp83.110.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_FIN }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1110 hidden = yes is_triggered_only = yes
@@ -1116,22 +747,13 @@ country_event = { id = sp83.1110 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.111 title = sp83.111.t desc = sp83.111.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = GEO country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_GEO } }
- option = { name = sp83.111.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = GEO }
-   country_event = { id = sp83.1111 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_GEO } }
+ option = { name = sp83.111.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_GEO days = 30 } puppet = GEO set_autonomy = { target = GEO autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.111.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_GEO }
-  }
+ option = { name = sp83.111.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_GEO }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1111 hidden = yes is_triggered_only = yes
@@ -1143,22 +765,13 @@ country_event = { id = sp83.1111 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.112 title = sp83.112.t desc = sp83.112.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = GGG country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_GGG } }
- option = { name = sp83.112.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = GGG }
-   country_event = { id = sp83.1112 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_GGG } }
+ option = { name = sp83.112.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_GGG days = 30 } puppet = GGG set_autonomy = { target = GGG autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.112.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_GGG }
-  }
+ option = { name = sp83.112.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_GGG }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1112 hidden = yes is_triggered_only = yes
@@ -1170,22 +783,13 @@ country_event = { id = sp83.1112 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.113 title = sp83.113.t desc = sp83.113.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KAL country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_KAL } }
- option = { name = sp83.113.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = KAL }
-   country_event = { id = sp83.1113 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_KAL } }
+ option = { name = sp83.113.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_KAL days = 30 } puppet = KAL set_autonomy = { target = KAL autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.113.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_KAL }
-  }
+ option = { name = sp83.113.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_KAL }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1113 hidden = yes is_triggered_only = yes
@@ -1197,22 +801,13 @@ country_event = { id = sp83.1113 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.114 title = sp83.114.t desc = sp83.114.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KAR country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_KAR } }
- option = { name = sp83.114.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = KAR }
-   country_event = { id = sp83.1114 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_KAR } }
+ option = { name = sp83.114.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_KAR days = 30 } puppet = KAR set_autonomy = { target = KAR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.114.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_KAR }
-  }
+ option = { name = sp83.114.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_KAR }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1114 hidden = yes is_triggered_only = yes
@@ -1224,22 +819,13 @@ country_event = { id = sp83.1114 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.115 title = sp83.115.t desc = sp83.115.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KAZ country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_KAZ } }
- option = { name = sp83.115.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = KAZ }
-   country_event = { id = sp83.1115 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_KAZ } }
+ option = { name = sp83.115.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_KAZ days = 30 } puppet = KAZ set_autonomy = { target = KAZ autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.115.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_KAZ }
-  }
+ option = { name = sp83.115.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_KAZ }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1115 hidden = yes is_triggered_only = yes
@@ -1251,22 +837,13 @@ country_event = { id = sp83.1115 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.116 title = sp83.116.t desc = sp83.116.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KBK country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_KBK } }
- option = { name = sp83.116.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = KBK }
-   country_event = { id = sp83.1116 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_KBK } }
+ option = { name = sp83.116.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_KBK days = 30 } puppet = KBK set_autonomy = { target = KBK autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.116.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_KBK }
-  }
+ option = { name = sp83.116.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_KBK }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1116 hidden = yes is_triggered_only = yes
@@ -1278,22 +855,13 @@ country_event = { id = sp83.1116 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.117 title = sp83.117.t desc = sp83.117.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KOM country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_KOM } }
- option = { name = sp83.117.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = KOM }
-   country_event = { id = sp83.1117 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_KOM } }
+ option = { name = sp83.117.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_KOM days = 30 } puppet = KOM set_autonomy = { target = KOM autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.117.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_KOM }
-  }
+ option = { name = sp83.117.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_KOM }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1117 hidden = yes is_triggered_only = yes
@@ -1305,22 +873,13 @@ country_event = { id = sp83.1117 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.118 title = sp83.118.t desc = sp83.118.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KYR country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_KYR } }
- option = { name = sp83.118.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = KYR }
-   country_event = { id = sp83.1118 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_KYR } }
+ option = { name = sp83.118.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_KYR days = 30 } puppet = KYR set_autonomy = { target = KYR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.118.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_KYR }
-  }
+ option = { name = sp83.118.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_KYR }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1118 hidden = yes is_triggered_only = yes
@@ -1332,22 +891,13 @@ country_event = { id = sp83.1118 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.119 title = sp83.119.t desc = sp83.119.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = LAT country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_LAT } }
- option = { name = sp83.119.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = LAT }
-   country_event = { id = sp83.1119 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_LAT } }
+ option = { name = sp83.119.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_LAT days = 30 } puppet = LAT set_autonomy = { target = LAT autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.119.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_LAT }
-  }
+ option = { name = sp83.119.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_LAT }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1119 hidden = yes is_triggered_only = yes
@@ -1359,22 +909,13 @@ country_event = { id = sp83.1119 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.120 title = sp83.120.t desc = sp83.120.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = LIT country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_LIT } }
- option = { name = sp83.120.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = LIT }
-   country_event = { id = sp83.1120 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_LIT } }
+ option = { name = sp83.120.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_LIT days = 30 } puppet = LIT set_autonomy = { target = LIT autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.120.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_LIT }
-  }
+ option = { name = sp83.120.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_LIT }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1120 hidden = yes is_triggered_only = yes
@@ -1386,22 +927,13 @@ country_event = { id = sp83.1120 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.121 title = sp83.121.t desc = sp83.121.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = MEL country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_MEL } }
- option = { name = sp83.121.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = MEL }
-   country_event = { id = sp83.1121 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_MEL } }
+ option = { name = sp83.121.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_MEL days = 30 } puppet = MEL set_autonomy = { target = MEL autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.121.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_MEL }
-  }
+ option = { name = sp83.121.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_MEL }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1121 hidden = yes is_triggered_only = yes
@@ -1413,22 +945,13 @@ country_event = { id = sp83.1121 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.122 title = sp83.122.t desc = sp83.122.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = MOL country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_MOL } }
- option = { name = sp83.122.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = MOL }
-   country_event = { id = sp83.1122 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_MOL } }
+ option = { name = sp83.122.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_MOL days = 30 } puppet = MOL set_autonomy = { target = MOL autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.122.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_MOL }
-  }
+ option = { name = sp83.122.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_MOL }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1122 hidden = yes is_triggered_only = yes
@@ -1440,22 +963,13 @@ country_event = { id = sp83.1122 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.123 title = sp83.123.t desc = sp83.123.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = NEN country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_NEN } }
- option = { name = sp83.123.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = NEN }
-   country_event = { id = sp83.1123 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_NEN } }
+ option = { name = sp83.123.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_NEN days = 30 } puppet = NEN set_autonomy = { target = NEN autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.123.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_NEN }
-  }
+ option = { name = sp83.123.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_NEN }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1123 hidden = yes is_triggered_only = yes
@@ -1467,22 +981,13 @@ country_event = { id = sp83.1123 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.124 title = sp83.124.t desc = sp83.124.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = NOA country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_NOA } }
- option = { name = sp83.124.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = NOA }
-   country_event = { id = sp83.1124 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_NOA } }
+ option = { name = sp83.124.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_NOA days = 30 } puppet = NOA set_autonomy = { target = NOA autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.124.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_NOA }
-  }
+ option = { name = sp83.124.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_NOA }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1124 hidden = yes is_triggered_only = yes
@@ -1494,22 +999,13 @@ country_event = { id = sp83.1124 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.125 title = sp83.125.t desc = sp83.125.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = TAJ country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_TAJ } }
- option = { name = sp83.125.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = TAJ }
-   country_event = { id = sp83.1125 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_TAJ } }
+ option = { name = sp83.125.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_TAJ days = 30 } puppet = TAJ set_autonomy = { target = TAJ autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.125.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_TAJ }
-  }
+ option = { name = sp83.125.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_TAJ }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1125 hidden = yes is_triggered_only = yes
@@ -1521,22 +1017,13 @@ country_event = { id = sp83.1125 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.126 title = sp83.126.t desc = sp83.126.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = TAT country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_TAT } }
- option = { name = sp83.126.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = TAT }
-   country_event = { id = sp83.1126 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_TAT } }
+ option = { name = sp83.126.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_TAT days = 30 } puppet = TAT set_autonomy = { target = TAT autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.126.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_TAT }
-  }
+ option = { name = sp83.126.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_TAT }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1126 hidden = yes is_triggered_only = yes
@@ -1548,22 +1035,13 @@ country_event = { id = sp83.1126 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.127 title = sp83.127.t desc = sp83.127.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = TMS country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_TMS } }
- option = { name = sp83.127.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = TMS }
-   country_event = { id = sp83.1127 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_TMS } }
+ option = { name = sp83.127.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_TMS days = 30 } puppet = TMS set_autonomy = { target = TMS autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.127.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_TMS }
-  }
+ option = { name = sp83.127.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_TMS }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1127 hidden = yes is_triggered_only = yes
@@ -1575,22 +1053,13 @@ country_event = { id = sp83.1127 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.128 title = sp83.128.t desc = sp83.128.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = UDM country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_UDM } }
- option = { name = sp83.128.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = UDM }
-   country_event = { id = sp83.1128 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_UDM } }
+ option = { name = sp83.128.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_UDM days = 30 } puppet = UDM set_autonomy = { target = UDM autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.128.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_UDM }
-  }
+ option = { name = sp83.128.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_UDM }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1128 hidden = yes is_triggered_only = yes
@@ -1602,22 +1071,13 @@ country_event = { id = sp83.1128 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.129 title = sp83.129.t desc = sp83.129.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = UKR country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_UKR } }
- option = { name = sp83.129.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = UKR }
-   country_event = { id = sp83.1129 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_UKR } }
+ option = { name = sp83.129.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_UKR days = 30 } puppet = UKR set_autonomy = { target = UKR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.129.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_UKR }
-  }
+ option = { name = sp83.129.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_UKR }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1129 hidden = yes is_triggered_only = yes
@@ -1629,22 +1089,13 @@ country_event = { id = sp83.1129 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.130 title = sp83.130.t desc = sp83.130.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = UZB country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_UZB } }
- option = { name = sp83.130.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = UZB }
-   country_event = { id = sp83.1130 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_UZB } }
+ option = { name = sp83.130.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_UZB days = 30 } puppet = UZB set_autonomy = { target = UZB autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.130.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_UZB }
-  }
+ option = { name = sp83.130.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_UZB }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1130 hidden = yes is_triggered_only = yes
@@ -1656,22 +1107,13 @@ country_event = { id = sp83.1130 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.131 title = sp83.131.t desc = sp83.131.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = VGE country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_VGE } }
- option = { name = sp83.131.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = VGE }
-   country_event = { id = sp83.1131 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_VGE } }
+ option = { name = sp83.131.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_VGE days = 30 } puppet = VGE set_autonomy = { target = VGE autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.131.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_VGE }
-  }
+ option = { name = sp83.131.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_VGE }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1131 hidden = yes is_triggered_only = yes
@@ -1683,22 +1125,13 @@ country_event = { id = sp83.1131 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.200 title = sp83.200.t desc = sp83.200.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = DON country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_DON } }
- option = { name = sp83.200.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = DON }
-   country_event = { id = sp83.1200 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_DON } }
+ option = { name = sp83.200.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_DON days = 30 } puppet = DON set_autonomy = { target = DON autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.200.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_DON }
-  }
+ option = { name = sp83.200.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_DON }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1200 hidden = yes is_triggered_only = yes
@@ -1710,22 +1143,13 @@ country_event = { id = sp83.1200 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.201 title = sp83.201.t desc = sp83.201.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KUB country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_KUB } }
- option = { name = sp83.201.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = KUB }
-   country_event = { id = sp83.1201 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_KUB } }
+ option = { name = sp83.201.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_KUB days = 30 } puppet = KUB set_autonomy = { target = KUB autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.201.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_KUB }
-  }
+ option = { name = sp83.201.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_KUB }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1201 hidden = yes is_triggered_only = yes
@@ -1737,22 +1161,13 @@ country_event = { id = sp83.1201 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.202 title = sp83.202.t desc = sp83.202.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = MLR country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_MLR } }
- option = { name = sp83.202.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = MLR }
-   country_event = { id = sp83.1202 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_MLR } }
+ option = { name = sp83.202.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_MLR days = 30 } puppet = MLR set_autonomy = { target = MLR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.202.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_MLR }
-  }
+ option = { name = sp83.202.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_MLR }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1202 hidden = yes is_triggered_only = yes
@@ -1764,22 +1179,13 @@ country_event = { id = sp83.1202 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.203 title = sp83.203.t desc = sp83.203.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = USR country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_USR } }
- option = { name = sp83.203.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = USR }
-   country_event = { id = sp83.1203 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_USR } }
+ option = { name = sp83.203.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_USR days = 30 } puppet = USR set_autonomy = { target = USR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.203.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_USR }
-  }
+ option = { name = sp83.203.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_USR }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1203 hidden = yes is_triggered_only = yes
@@ -1791,22 +1197,13 @@ country_event = { id = sp83.1203 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.204 title = sp83.204.t desc = sp83.204.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = TSR country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_TSR } }
- option = { name = sp83.204.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = TSR }
-   country_event = { id = sp83.1204 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_TSR } }
+ option = { name = sp83.204.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_TSR days = 30 } puppet = TSR set_autonomy = { target = TSR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.204.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_TSR }
-  }
+ option = { name = sp83.204.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_TSR }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1204 hidden = yes is_triggered_only = yes
@@ -1818,22 +1215,13 @@ country_event = { id = sp83.1204 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.205 title = sp83.205.t desc = sp83.205.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = ZKS country_exists = RSF RSF = { has_country_flag = SP83_RSF_pending_ZKS } }
- option = { name = sp83.205.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = RSF } } 
-  if = { limit = { country_exists = RSF is_subject = no has_war = no RSF = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_RSF_subject
-   RSF = { puppet = ZKS }
-   country_event = { id = sp83.1205 days = 1 }
-  }
-  else = { RSF = { clr_country_flag = SP83_RSF_pending_ZKS } }
+ option = { name = sp83.205.a trigger = { country_exists = RSF is_subject = no has_war = no NOT = { has_war_with = RSF } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = RSF } } leave_faction = yes }
+  set_country_flag = SP83_RSF_subject
+  RSF = { set_country_flag = { flag = SP101_accepted_RSF_ZKS days = 30 } puppet = ZKS set_autonomy = { target = ZKS autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.205.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = RSF is_subject = no RSF = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_RSF
-   RSF = { clr_country_flag = SP83_RSF_pending_ZKS }
-  }
+ option = { name = sp83.205.b ai_chance = { factor = 15 } RSF = { clr_country_flag = SP83_RSF_pending_ZKS }
+  if = { limit = { country_exists = RSF is_subject = no } set_country_flag = SP100_refused_RSF }
  }
 }
 country_event = { id = sp83.1205 hidden = yes is_triggered_only = yes
@@ -1845,22 +1233,13 @@ country_event = { id = sp83.1205 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.240 title = sp83.240.t desc = sp83.240.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = DON country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_DON } }
- option = { name = sp83.240.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = DON }
-   country_event = { id = sp83.1240 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_DON } }
+ option = { name = sp83.240.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_DON days = 30 } puppet = DON set_autonomy = { target = DON autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.240.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_DON }
-  }
+ option = { name = sp83.240.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_DON }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1240 hidden = yes is_triggered_only = yes
@@ -1872,22 +1251,13 @@ country_event = { id = sp83.1240 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.241 title = sp83.241.t desc = sp83.241.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = KUB country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_KUB } }
- option = { name = sp83.241.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = KUB }
-   country_event = { id = sp83.1241 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_KUB } }
+ option = { name = sp83.241.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_KUB days = 30 } puppet = KUB set_autonomy = { target = KUB autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.241.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_KUB }
-  }
+ option = { name = sp83.241.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_KUB }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1241 hidden = yes is_triggered_only = yes
@@ -1899,22 +1269,13 @@ country_event = { id = sp83.1241 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.242 title = sp83.242.t desc = sp83.242.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = MLR country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_MLR } }
- option = { name = sp83.242.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = MLR }
-   country_event = { id = sp83.1242 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_MLR } }
+ option = { name = sp83.242.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_MLR days = 30 } puppet = MLR set_autonomy = { target = MLR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.242.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_MLR }
-  }
+ option = { name = sp83.242.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_MLR }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1242 hidden = yes is_triggered_only = yes
@@ -1926,22 +1287,13 @@ country_event = { id = sp83.1242 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.243 title = sp83.243.t desc = sp83.243.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = USR country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_USR } }
- option = { name = sp83.243.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = USR }
-   country_event = { id = sp83.1243 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_USR } }
+ option = { name = sp83.243.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_USR days = 30 } puppet = USR set_autonomy = { target = USR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.243.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_USR }
-  }
+ option = { name = sp83.243.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_USR }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1243 hidden = yes is_triggered_only = yes
@@ -1953,22 +1305,13 @@ country_event = { id = sp83.1243 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.244 title = sp83.244.t desc = sp83.244.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = TSR country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_TSR } }
- option = { name = sp83.244.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = TSR }
-   country_event = { id = sp83.1244 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_TSR } }
+ option = { name = sp83.244.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_TSR days = 30 } puppet = TSR set_autonomy = { target = TSR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.244.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_TSR }
-  }
+ option = { name = sp83.244.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_TSR }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1244 hidden = yes is_triggered_only = yes
@@ -1980,22 +1323,13 @@ country_event = { id = sp83.1244 hidden = yes is_triggered_only = yes
 }
 
 country_event = { id = sp83.245 title = sp83.245.t desc = sp83.245.d picture = GFX_report_event_royal_visit is_triggered_only = yes
- trigger = { tag = ZKS country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_ZKS } }
- option = { name = sp83.245.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = WHT } } 
-  if = { limit = { country_exists = WHT is_subject = no has_war = no WHT = { SP83_has_won_russia = yes } }
-   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
-   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   set_country_flag = SP83_WHT_subject
-   WHT = { puppet = ZKS }
-   country_event = { id = sp83.1245 days = 1 }
-  }
-  else = { WHT = { clr_country_flag = SP83_WHT_pending_ZKS } }
+ option = { name = sp83.245.a trigger = { country_exists = WHT is_subject = no has_war = no NOT = { has_war_with = WHT } } ai_chance = { factor = 85 }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes NOT = { is_in_faction_with = WHT } } leave_faction = yes }
+  set_country_flag = SP83_WHT_subject
+  WHT = { set_country_flag = { flag = SP101_accepted_WHT_ZKS days = 30 } puppet = ZKS set_autonomy = { target = ZKS autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
  }
- option = { name = sp83.245.b ai_chance = { factor = 15 }
-  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes } }
-   set_country_flag = SP100_refused_WHT
-   WHT = { clr_country_flag = SP83_WHT_pending_ZKS }
-  }
+ option = { name = sp83.245.b ai_chance = { factor = 15 } WHT = { clr_country_flag = SP83_WHT_pending_ZKS }
+  if = { limit = { country_exists = WHT is_subject = no } set_country_flag = SP100_refused_WHT }
  }
 }
 country_event = { id = sp83.1245 hidden = yes is_triggered_only = yes

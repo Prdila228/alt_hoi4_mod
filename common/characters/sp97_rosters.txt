@@ -1,11 +1,11 @@
 characters = {
- SP97_RSF_dybenko = { name = SP97_RSF_dybenko portraits = { army = { large = "GFX_SP95_portrait_b56ea8074ffa" } } corps_commander = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 } }
- SP97_RSF_budyonny = { name = SP97_RSF_budyonny portraits = { army = { large = "GFX_SP95_portrait_2fcbdf7698b6" } } field_marshal = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 } }
+ SP97_RSF_dybenko = { name = SP97_RSF_dybenko portraits = { army = { large = "GFX_SP101_dybenko" } } corps_commander = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 } }
+ SP97_RSF_budyonny = { name = SP97_RSF_budyonny portraits = { army = { large = "GFX_SP101_budyonny" } } field_marshal = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 } }
  SP97_RSF_voroshilov = { name = SP97_RSF_voroshilov portraits = { army = { large = "GFX_SP97_voroshilov" } } field_marshal = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 } }
- SP97_RSF_timoshenko = { name = SP97_RSF_timoshenko portraits = { army = { large = "GFX_SP95_portrait_2fcbdf7698b6" } } corps_commander = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 } }
- SP97_RSF_meretskov = { name = SP97_RSF_meretskov portraits = { army = { large = "GFX_SP95_portrait_2fcbdf7698b6" } } corps_commander = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 } }
- SP97_RSF_malinovsky = { name = SP97_RSF_malinovsky portraits = { army = { large = "GFX_SP95_portrait_2fcbdf7698b6" } } corps_commander = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 } }
- SP97_RSF_vatutin = { name = SP97_RSF_vatutin portraits = { army = { large = "GFX_SP95_portrait_2fcbdf7698b6" } } corps_commander = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 } }
+ SP97_RSF_timoshenko = { name = SP97_RSF_timoshenko portraits = { army = { large = "GFX_SP101_timoshenko" } } corps_commander = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 } }
+ SP97_RSF_meretskov = { name = SP97_RSF_meretskov portraits = { army = { large = "GFX_SP101_meretskov" } } corps_commander = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 } }
+ SP97_RSF_malinovsky = { name = SP97_RSF_malinovsky portraits = { army = { large = "GFX_SP101_malinovsky" } } corps_commander = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 } }
+ SP97_RSF_vatutin = { name = SP97_RSF_vatutin portraits = { army = { large = "GFX_SP101_vatutin" } } corps_commander = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 2 } }
  SP97_UKR_vynnychenko = { name = SP97_UKR_vynnychenko portraits = { civilian = { large = "GFX_SP97_vynnychenko" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
  SP97_UKR_shulhyn = { name = SP97_UKR_shulhyn portraits = { civilian = { large = "GFX_SP97_shulhyn" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
 }

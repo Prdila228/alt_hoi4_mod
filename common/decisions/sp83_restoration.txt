@@ -171,7 +171,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_ARM = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = ARM ARM = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = ARM ARM = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_ARM } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = ARM } country_exists = ARM ARM = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_ARM } NOT = { has_country_flag = SP101_accepted_RSF_ARM } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_ARM days = 30 } ARM = { country_event = { id = sp83.1 } } }
   ai_will_do = { factor = 100 }
@@ -179,7 +179,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_AZR = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = AZR AZR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = AZR AZR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_AZR } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = AZR } country_exists = AZR AZR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_AZR } NOT = { has_country_flag = SP101_accepted_RSF_AZR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_AZR days = 30 } AZR = { country_event = { id = sp83.2 } } }
   ai_will_do = { factor = 100 }
@@ -187,7 +187,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_BLR = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = BLR BLR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = BLR BLR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_BLR } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = BLR } country_exists = BLR BLR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_BLR } NOT = { has_country_flag = SP101_accepted_RSF_BLR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_BLR days = 30 } BLR = { country_event = { id = sp83.3 } } }
   ai_will_do = { factor = 100 }
@@ -195,7 +195,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_BSK = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = BSK BSK = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = BSK BSK = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_BSK } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = BSK } country_exists = BSK BSK = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_BSK } NOT = { has_country_flag = SP101_accepted_RSF_BSK } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_BSK days = 30 } BSK = { country_event = { id = sp83.4 } } }
   ai_will_do = { factor = 100 }
@@ -203,7 +203,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_CHU = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = CHU CHU = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = CHU CHU = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_CHU } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = CHU } country_exists = CHU CHU = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_CHU } NOT = { has_country_flag = SP101_accepted_RSF_CHU } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_CHU days = 30 } CHU = { country_event = { id = sp83.5 } } }
   ai_will_do = { factor = 100 }
@@ -211,7 +211,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_CIN = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = CIN CIN = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = CIN CIN = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_CIN } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = CIN } country_exists = CIN CIN = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_CIN } NOT = { has_country_flag = SP101_accepted_RSF_CIN } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_CIN days = 30 } CIN = { country_event = { id = sp83.6 } } }
   ai_will_do = { factor = 100 }
@@ -219,7 +219,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_CRI = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = CRI CRI = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = CRI CRI = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_CRI } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = CRI } country_exists = CRI CRI = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_CRI } NOT = { has_country_flag = SP101_accepted_RSF_CRI } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_CRI days = 30 } CRI = { country_event = { id = sp83.7 } } }
   ai_will_do = { factor = 100 }
@@ -227,7 +227,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_DAG = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = DAG DAG = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = DAG DAG = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_DAG } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = DAG } country_exists = DAG DAG = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_DAG } NOT = { has_country_flag = SP101_accepted_RSF_DAG } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_DAG days = 30 } DAG = { country_event = { id = sp83.8 } } }
   ai_will_do = { factor = 100 }
@@ -235,7 +235,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_EST = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = EST EST = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = EST EST = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_EST } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = EST } country_exists = EST EST = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_EST } NOT = { has_country_flag = SP101_accepted_RSF_EST } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_EST days = 30 } EST = { country_event = { id = sp83.9 } } }
   ai_will_do = { factor = 100 }
@@ -243,7 +243,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_FIN = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = FIN FIN = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = FIN FIN = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_FIN } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = FIN } country_exists = FIN FIN = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_FIN } NOT = { has_country_flag = SP101_accepted_RSF_FIN } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_FIN days = 30 } FIN = { country_event = { id = sp83.10 } } }
   ai_will_do = { factor = 100 }
@@ -251,7 +251,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_GEO = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = GEO GEO = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = GEO GEO = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_GEO } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = GEO } country_exists = GEO GEO = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_GEO } NOT = { has_country_flag = SP101_accepted_RSF_GEO } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_GEO days = 30 } GEO = { country_event = { id = sp83.11 } } }
   ai_will_do = { factor = 100 }
@@ -259,7 +259,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_GGG = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = GGG GGG = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = GGG GGG = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_GGG } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = GGG } country_exists = GGG GGG = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_GGG } NOT = { has_country_flag = SP101_accepted_RSF_GGG } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_GGG days = 30 } GGG = { country_event = { id = sp83.12 } } }
   ai_will_do = { factor = 100 }
@@ -267,7 +267,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_KAL = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = KAL KAL = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = KAL KAL = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KAL } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = KAL } country_exists = KAL KAL = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KAL } NOT = { has_country_flag = SP101_accepted_RSF_KAL } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_KAL days = 30 } KAL = { country_event = { id = sp83.13 } } }
   ai_will_do = { factor = 100 }
@@ -275,7 +275,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_KAR = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = KAR KAR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = KAR KAR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KAR } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = KAR } country_exists = KAR KAR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KAR } NOT = { has_country_flag = SP101_accepted_RSF_KAR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_KAR days = 30 } KAR = { country_event = { id = sp83.14 } } }
   ai_will_do = { factor = 100 }
@@ -283,7 +283,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_KAZ = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = KAZ KAZ = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = KAZ KAZ = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KAZ } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = KAZ } country_exists = KAZ KAZ = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KAZ } NOT = { has_country_flag = SP101_accepted_RSF_KAZ } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_KAZ days = 30 } KAZ = { country_event = { id = sp83.15 } } }
   ai_will_do = { factor = 100 }
@@ -291,7 +291,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_KBK = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = KBK KBK = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = KBK KBK = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KBK } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = KBK } country_exists = KBK KBK = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KBK } NOT = { has_country_flag = SP101_accepted_RSF_KBK } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_KBK days = 30 } KBK = { country_event = { id = sp83.16 } } }
   ai_will_do = { factor = 100 }
@@ -299,7 +299,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_KOM = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = KOM KOM = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = KOM KOM = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KOM } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = KOM } country_exists = KOM KOM = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KOM } NOT = { has_country_flag = SP101_accepted_RSF_KOM } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_KOM days = 30 } KOM = { country_event = { id = sp83.17 } } }
   ai_will_do = { factor = 100 }
@@ -307,7 +307,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_KYR = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = KYR KYR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = KYR KYR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KYR } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = KYR } country_exists = KYR KYR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KYR } NOT = { has_country_flag = SP101_accepted_RSF_KYR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_KYR days = 30 } KYR = { country_event = { id = sp83.18 } } }
   ai_will_do = { factor = 100 }
@@ -315,7 +315,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_LAT = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = LAT LAT = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = LAT LAT = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_LAT } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = LAT } country_exists = LAT LAT = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_LAT } NOT = { has_country_flag = SP101_accepted_RSF_LAT } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_LAT days = 30 } LAT = { country_event = { id = sp83.19 } } }
   ai_will_do = { factor = 100 }
@@ -323,7 +323,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_LIT = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = LIT LIT = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = LIT LIT = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_LIT } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = LIT } country_exists = LIT LIT = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_LIT } NOT = { has_country_flag = SP101_accepted_RSF_LIT } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_LIT days = 30 } LIT = { country_event = { id = sp83.20 } } }
   ai_will_do = { factor = 100 }
@@ -331,7 +331,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_MEL = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = MEL MEL = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = MEL MEL = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_MEL } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = MEL } country_exists = MEL MEL = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_MEL } NOT = { has_country_flag = SP101_accepted_RSF_MEL } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_MEL days = 30 } MEL = { country_event = { id = sp83.21 } } }
   ai_will_do = { factor = 100 }
@@ -339,7 +339,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_MOL = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = MOL MOL = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = MOL MOL = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_MOL } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = MOL } country_exists = MOL MOL = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_MOL } NOT = { has_country_flag = SP101_accepted_RSF_MOL } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_MOL days = 30 } MOL = { country_event = { id = sp83.22 } } }
   ai_will_do = { factor = 100 }
@@ -347,7 +347,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_NEN = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = NEN NEN = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = NEN NEN = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_NEN } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = NEN } country_exists = NEN NEN = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_NEN } NOT = { has_country_flag = SP101_accepted_RSF_NEN } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_NEN days = 30 } NEN = { country_event = { id = sp83.23 } } }
   ai_will_do = { factor = 100 }
@@ -355,7 +355,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_NOA = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = NOA NOA = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = NOA NOA = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_NOA } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = NOA } country_exists = NOA NOA = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_NOA } NOT = { has_country_flag = SP101_accepted_RSF_NOA } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_NOA days = 30 } NOA = { country_event = { id = sp83.24 } } }
   ai_will_do = { factor = 100 }
@@ -363,7 +363,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_TAJ = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = TAJ TAJ = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = TAJ TAJ = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_TAJ } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = TAJ } country_exists = TAJ TAJ = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_TAJ } NOT = { has_country_flag = SP101_accepted_RSF_TAJ } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_TAJ days = 30 } TAJ = { country_event = { id = sp83.25 } } }
   ai_will_do = { factor = 100 }
@@ -371,7 +371,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_TAT = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = TAT TAT = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = TAT TAT = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_TAT } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = TAT } country_exists = TAT TAT = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_TAT } NOT = { has_country_flag = SP101_accepted_RSF_TAT } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_TAT days = 30 } TAT = { country_event = { id = sp83.26 } } }
   ai_will_do = { factor = 100 }
@@ -379,7 +379,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_TMS = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = TMS TMS = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = TMS TMS = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_TMS } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = TMS } country_exists = TMS TMS = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_TMS } NOT = { has_country_flag = SP101_accepted_RSF_TMS } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_TMS days = 30 } TMS = { country_event = { id = sp83.27 } } }
   ai_will_do = { factor = 100 }
@@ -387,7 +387,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_UDM = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = UDM UDM = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = UDM UDM = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_UDM } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = UDM } country_exists = UDM UDM = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_UDM } NOT = { has_country_flag = SP101_accepted_RSF_UDM } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_UDM days = 30 } UDM = { country_event = { id = sp83.28 } } }
   ai_will_do = { factor = 100 }
@@ -395,7 +395,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_UKR = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = UKR UKR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = UKR UKR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_UKR } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = UKR } country_exists = UKR UKR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_UKR } NOT = { has_country_flag = SP101_accepted_RSF_UKR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_UKR days = 30 } UKR = { country_event = { id = sp83.29 } } }
   ai_will_do = { factor = 100 }
@@ -403,7 +403,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_UZB = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = UZB UZB = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = UZB UZB = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_UZB } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = UZB } country_exists = UZB UZB = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_UZB } NOT = { has_country_flag = SP101_accepted_RSF_UZB } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_UZB days = 30 } UZB = { country_event = { id = sp83.30 } } }
   ai_will_do = { factor = 100 }
@@ -411,7 +411,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_VGE = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = VGE VGE = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = VGE VGE = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_VGE } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = VGE } country_exists = VGE VGE = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_VGE } NOT = { has_country_flag = SP101_accepted_RSF_VGE } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_VGE days = 30 } VGE = { country_event = { id = sp83.31 } } }
   ai_will_do = { factor = 100 }
@@ -419,7 +419,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_ARM = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } country_exists = ARM ARM = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } has_war = no country_exists = ARM ARM = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_ARM } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } NOT = { has_war_with = ARM } country_exists = ARM ARM = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_ARM } NOT = { has_country_flag = SP101_accepted_WHT_ARM } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_ARM days = 30 } ARM = { country_event = { id = sp83.101 } } }
   ai_will_do = { factor = 100 }
@@ -427,7 +427,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_AZR = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } country_exists = AZR AZR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } has_war = no country_exists = AZR AZR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_AZR } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } NOT = { has_war_with = AZR } country_exists = AZR AZR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_AZR } NOT = { has_country_flag = SP101_accepted_WHT_AZR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_AZR days = 30 } AZR = { country_event = { id = sp83.102 } } }
   ai_will_do = { factor = 100 }
@@ -435,7 +435,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_BLR = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for1 has_completed_focus = SP96_WHT_gov_for3 } country_exists = BLR BLR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for1 has_completed_focus = SP96_WHT_gov_for3 } has_war = no country_exists = BLR BLR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_BLR } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for1 has_completed_focus = SP96_WHT_gov_for3 } NOT = { has_war_with = BLR } country_exists = BLR BLR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_BLR } NOT = { has_country_flag = SP101_accepted_WHT_BLR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_BLR days = 30 } BLR = { country_event = { id = sp83.103 } } }
   ai_will_do = { factor = 100 }
@@ -443,7 +443,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_BSK = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } country_exists = BSK BSK = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } has_war = no country_exists = BSK BSK = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_BSK } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } NOT = { has_war_with = BSK } country_exists = BSK BSK = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_BSK } NOT = { has_country_flag = SP101_accepted_WHT_BSK } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_BSK days = 30 } BSK = { country_event = { id = sp83.104 } } }
   ai_will_do = { factor = 100 }
@@ -451,7 +451,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_CHU = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } country_exists = CHU CHU = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } has_war = no country_exists = CHU CHU = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_CHU } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } NOT = { has_war_with = CHU } country_exists = CHU CHU = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_CHU } NOT = { has_country_flag = SP101_accepted_WHT_CHU } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_CHU days = 30 } CHU = { country_event = { id = sp83.105 } } }
   ai_will_do = { factor = 100 }
@@ -459,7 +459,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_CIN = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } country_exists = CIN CIN = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } has_war = no country_exists = CIN CIN = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_CIN } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } NOT = { has_war_with = CIN } country_exists = CIN CIN = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_CIN } NOT = { has_country_flag = SP101_accepted_WHT_CIN } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_CIN days = 30 } CIN = { country_event = { id = sp83.106 } } }
   ai_will_do = { factor = 100 }
@@ -467,7 +467,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_CRI = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } country_exists = CRI CRI = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } has_war = no country_exists = CRI CRI = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_CRI } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } NOT = { has_war_with = CRI } country_exists = CRI CRI = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_CRI } NOT = { has_country_flag = SP101_accepted_WHT_CRI } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_CRI days = 30 } CRI = { country_event = { id = sp83.107 } } }
   ai_will_do = { factor = 100 }
@@ -475,7 +475,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_DAG = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } country_exists = DAG DAG = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } has_war = no country_exists = DAG DAG = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_DAG } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } NOT = { has_war_with = DAG } country_exists = DAG DAG = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_DAG } NOT = { has_country_flag = SP101_accepted_WHT_DAG } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_DAG days = 30 } DAG = { country_event = { id = sp83.108 } } }
   ai_will_do = { factor = 100 }
@@ -483,7 +483,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_EST = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } country_exists = EST EST = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } has_war = no country_exists = EST EST = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_EST } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } NOT = { has_war_with = EST } country_exists = EST EST = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_EST } NOT = { has_country_flag = SP101_accepted_WHT_EST } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_EST days = 30 } EST = { country_event = { id = sp83.109 } } }
   ai_will_do = { factor = 100 }
@@ -491,7 +491,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_FIN = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } country_exists = FIN FIN = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } has_war = no country_exists = FIN FIN = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_FIN } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } NOT = { has_war_with = FIN } country_exists = FIN FIN = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_FIN } NOT = { has_country_flag = SP101_accepted_WHT_FIN } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_FIN days = 30 } FIN = { country_event = { id = sp83.110 } } }
   ai_will_do = { factor = 100 }
@@ -499,7 +499,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_GEO = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } country_exists = GEO GEO = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } has_war = no country_exists = GEO GEO = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_GEO } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } NOT = { has_war_with = GEO } country_exists = GEO GEO = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_GEO } NOT = { has_country_flag = SP101_accepted_WHT_GEO } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_GEO days = 30 } GEO = { country_event = { id = sp83.111 } } }
   ai_will_do = { factor = 100 }
@@ -507,7 +507,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_GGG = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } country_exists = GGG GGG = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } has_war = no country_exists = GGG GGG = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_GGG } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } NOT = { has_war_with = GGG } country_exists = GGG GGG = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_GGG } NOT = { has_country_flag = SP101_accepted_WHT_GGG } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_GGG days = 30 } GGG = { country_event = { id = sp83.112 } } }
   ai_will_do = { factor = 100 }
@@ -515,7 +515,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_KAL = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } country_exists = KAL KAL = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } has_war = no country_exists = KAL KAL = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KAL } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } NOT = { has_war_with = KAL } country_exists = KAL KAL = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KAL } NOT = { has_country_flag = SP101_accepted_WHT_KAL } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_KAL days = 30 } KAL = { country_event = { id = sp83.113 } } }
   ai_will_do = { factor = 100 }
@@ -523,7 +523,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_KAR = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } country_exists = KAR KAR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } has_war = no country_exists = KAR KAR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KAR } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } NOT = { has_war_with = KAR } country_exists = KAR KAR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KAR } NOT = { has_country_flag = SP101_accepted_WHT_KAR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_KAR days = 30 } KAR = { country_event = { id = sp83.114 } } }
   ai_will_do = { factor = 100 }
@@ -531,7 +531,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_KAZ = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } country_exists = KAZ KAZ = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } has_war = no country_exists = KAZ KAZ = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KAZ } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } NOT = { has_war_with = KAZ } country_exists = KAZ KAZ = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KAZ } NOT = { has_country_flag = SP101_accepted_WHT_KAZ } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_KAZ days = 30 } KAZ = { country_event = { id = sp83.115 } } }
   ai_will_do = { factor = 100 }
@@ -539,7 +539,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_KBK = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } country_exists = KBK KBK = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } has_war = no country_exists = KBK KBK = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KBK } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } NOT = { has_war_with = KBK } country_exists = KBK KBK = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KBK } NOT = { has_country_flag = SP101_accepted_WHT_KBK } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_KBK days = 30 } KBK = { country_event = { id = sp83.116 } } }
   ai_will_do = { factor = 100 }
@@ -547,7 +547,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_KOM = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } country_exists = KOM KOM = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } has_war = no country_exists = KOM KOM = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KOM } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } NOT = { has_war_with = KOM } country_exists = KOM KOM = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KOM } NOT = { has_country_flag = SP101_accepted_WHT_KOM } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_KOM days = 30 } KOM = { country_event = { id = sp83.117 } } }
   ai_will_do = { factor = 100 }
@@ -555,7 +555,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_KYR = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } country_exists = KYR KYR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } has_war = no country_exists = KYR KYR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KYR } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } NOT = { has_war_with = KYR } country_exists = KYR KYR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KYR } NOT = { has_country_flag = SP101_accepted_WHT_KYR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_KYR days = 30 } KYR = { country_event = { id = sp83.118 } } }
   ai_will_do = { factor = 100 }
@@ -563,7 +563,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_LAT = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } country_exists = LAT LAT = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } has_war = no country_exists = LAT LAT = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_LAT } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } NOT = { has_war_with = LAT } country_exists = LAT LAT = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_LAT } NOT = { has_country_flag = SP101_accepted_WHT_LAT } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_LAT days = 30 } LAT = { country_event = { id = sp83.119 } } }
   ai_will_do = { factor = 100 }
@@ -571,7 +571,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_LIT = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } country_exists = LIT LIT = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } has_war = no country_exists = LIT LIT = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_LIT } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for3 has_completed_focus = SP96_WHT_gov_for4 } NOT = { has_war_with = LIT } country_exists = LIT LIT = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_LIT } NOT = { has_country_flag = SP101_accepted_WHT_LIT } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_LIT days = 30 } LIT = { country_event = { id = sp83.120 } } }
   ai_will_do = { factor = 100 }
@@ -579,7 +579,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_MEL = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } country_exists = MEL MEL = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } has_war = no country_exists = MEL MEL = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_MEL } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } NOT = { has_war_with = MEL } country_exists = MEL MEL = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_MEL } NOT = { has_country_flag = SP101_accepted_WHT_MEL } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_MEL days = 30 } MEL = { country_event = { id = sp83.121 } } }
   ai_will_do = { factor = 100 }
@@ -587,7 +587,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_MOL = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for1 has_completed_focus = SP96_WHT_gov_for3 } country_exists = MOL MOL = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for1 has_completed_focus = SP96_WHT_gov_for3 } has_war = no country_exists = MOL MOL = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_MOL } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for1 has_completed_focus = SP96_WHT_gov_for3 } NOT = { has_war_with = MOL } country_exists = MOL MOL = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_MOL } NOT = { has_country_flag = SP101_accepted_WHT_MOL } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_MOL days = 30 } MOL = { country_event = { id = sp83.122 } } }
   ai_will_do = { factor = 100 }
@@ -595,7 +595,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_NEN = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } country_exists = NEN NEN = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } has_war = no country_exists = NEN NEN = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_NEN } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } NOT = { has_war_with = NEN } country_exists = NEN NEN = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_NEN } NOT = { has_country_flag = SP101_accepted_WHT_NEN } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_NEN days = 30 } NEN = { country_event = { id = sp83.123 } } }
   ai_will_do = { factor = 100 }
@@ -603,7 +603,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_NOA = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } country_exists = NOA NOA = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } has_war = no country_exists = NOA NOA = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_NOA } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } NOT = { has_war_with = NOA } country_exists = NOA NOA = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_NOA } NOT = { has_country_flag = SP101_accepted_WHT_NOA } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_NOA days = 30 } NOA = { country_event = { id = sp83.124 } } }
   ai_will_do = { factor = 100 }
@@ -611,7 +611,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_TAJ = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } country_exists = TAJ TAJ = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } has_war = no country_exists = TAJ TAJ = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_TAJ } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } NOT = { has_war_with = TAJ } country_exists = TAJ TAJ = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_TAJ } NOT = { has_country_flag = SP101_accepted_WHT_TAJ } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_TAJ days = 30 } TAJ = { country_event = { id = sp83.125 } } }
   ai_will_do = { factor = 100 }
@@ -619,7 +619,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_TAT = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } country_exists = TAT TAT = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } has_war = no country_exists = TAT TAT = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_TAT } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } NOT = { has_war_with = TAT } country_exists = TAT TAT = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_TAT } NOT = { has_country_flag = SP101_accepted_WHT_TAT } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_TAT days = 30 } TAT = { country_event = { id = sp83.126 } } }
   ai_will_do = { factor = 100 }
@@ -627,7 +627,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_TMS = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } country_exists = TMS TMS = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } has_war = no country_exists = TMS TMS = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_TMS } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } NOT = { has_war_with = TMS } country_exists = TMS TMS = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_TMS } NOT = { has_country_flag = SP101_accepted_WHT_TMS } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_TMS days = 30 } TMS = { country_event = { id = sp83.127 } } }
   ai_will_do = { factor = 100 }
@@ -635,7 +635,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_UDM = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } country_exists = UDM UDM = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } has_war = no country_exists = UDM UDM = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_UDM } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } NOT = { has_war_with = UDM } country_exists = UDM UDM = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_UDM } NOT = { has_country_flag = SP101_accepted_WHT_UDM } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_UDM days = 30 } UDM = { country_event = { id = sp83.128 } } }
   ai_will_do = { factor = 100 }
@@ -643,7 +643,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_UKR = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } country_exists = UKR UKR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } has_war = no country_exists = UKR UKR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_UKR } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } NOT = { has_war_with = UKR } country_exists = UKR UKR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_UKR } NOT = { has_country_flag = SP101_accepted_WHT_UKR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_UKR days = 30 } UKR = { country_event = { id = sp83.129 } } }
   ai_will_do = { factor = 100 }
@@ -651,7 +651,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_UZB = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } country_exists = UZB UZB = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } has_war = no country_exists = UZB UZB = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_UZB } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } NOT = { has_war_with = UZB } country_exists = UZB UZB = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_UZB } NOT = { has_country_flag = SP101_accepted_WHT_UZB } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_UZB days = 30 } UZB = { country_event = { id = sp83.130 } } }
   ai_will_do = { factor = 100 }
@@ -659,7 +659,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_VGE = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for1 has_completed_focus = SP96_WHT_gov_for3 } country_exists = VGE VGE = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for1 has_completed_focus = SP96_WHT_gov_for3 } has_war = no country_exists = VGE VGE = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_VGE } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for1 has_completed_focus = SP96_WHT_gov_for3 } NOT = { has_war_with = VGE } country_exists = VGE VGE = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_VGE } NOT = { has_country_flag = SP101_accepted_WHT_VGE } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_VGE days = 30 } VGE = { country_event = { id = sp83.131 } } }
   ai_will_do = { factor = 100 }
@@ -667,7 +667,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_DON = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = DON DON = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = DON DON = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_DON } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = DON } country_exists = DON DON = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_DON } NOT = { has_country_flag = SP101_accepted_RSF_DON } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_DON days = 30 } DON = { country_event = { id = sp83.200 } } }
   ai_will_do = { factor = 100 }
@@ -675,7 +675,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_KUB = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = KUB KUB = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = KUB KUB = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KUB } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = KUB } country_exists = KUB KUB = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_KUB } NOT = { has_country_flag = SP101_accepted_RSF_KUB } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_KUB days = 30 } KUB = { country_event = { id = sp83.201 } } }
   ai_will_do = { factor = 100 }
@@ -683,7 +683,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_MLR = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = MLR MLR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = MLR MLR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_MLR } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = MLR } country_exists = MLR MLR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_MLR } NOT = { has_country_flag = SP101_accepted_RSF_MLR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_MLR days = 30 } MLR = { country_event = { id = sp83.202 } } }
   ai_will_do = { factor = 100 }
@@ -691,7 +691,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_USR = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = USR USR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = USR USR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_USR } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = USR } country_exists = USR USR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_USR } NOT = { has_country_flag = SP101_accepted_RSF_USR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_USR days = 30 } USR = { country_event = { id = sp83.203 } } }
   ai_will_do = { factor = 100 }
@@ -699,7 +699,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_TSR = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = TSR TSR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = TSR TSR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_TSR } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = TSR } country_exists = TSR TSR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_TSR } NOT = { has_country_flag = SP101_accepted_RSF_TSR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_TSR days = 30 } TSR = { country_event = { id = sp83.204 } } }
   ai_will_do = { factor = 100 }
@@ -707,7 +707,7 @@ SP83_restoration = {
  SP83_RSF_ultimatum_ZKS = {
   icon = generic_political_discourse allowed = { original_tag = RSF }
   visible = { SP83_has_won_russia = yes  country_exists = ZKS ZKS = { is_subject = no } }
-  available = { SP83_has_won_russia = yes  has_war = no country_exists = ZKS ZKS = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_ZKS } }
+  available = { SP83_has_won_russia = yes  NOT = { has_war_with = ZKS } country_exists = ZKS ZKS = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_RSF_pending_ZKS } NOT = { has_country_flag = SP101_accepted_RSF_ZKS } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_RSF_pending_ZKS days = 30 } ZKS = { country_event = { id = sp83.205 } } }
   ai_will_do = { factor = 100 }
@@ -715,7 +715,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_DON = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } country_exists = DON DON = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } has_war = no country_exists = DON DON = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_DON } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } NOT = { has_war_with = DON } country_exists = DON DON = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_DON } NOT = { has_country_flag = SP101_accepted_WHT_DON } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_DON days = 30 } DON = { country_event = { id = sp83.240 } } }
   ai_will_do = { factor = 100 }
@@ -723,7 +723,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_KUB = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } country_exists = KUB KUB = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } has_war = no country_exists = KUB KUB = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KUB } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for4 has_completed_focus = SP96_WHT_gov_for1 } NOT = { has_war_with = KUB } country_exists = KUB KUB = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_KUB } NOT = { has_country_flag = SP101_accepted_WHT_KUB } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_KUB days = 30 } KUB = { country_event = { id = sp83.241 } } }
   ai_will_do = { factor = 100 }
@@ -731,7 +731,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_MLR = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } country_exists = MLR MLR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } has_war = no country_exists = MLR MLR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_MLR } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } NOT = { has_war_with = MLR } country_exists = MLR MLR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_MLR } NOT = { has_country_flag = SP101_accepted_WHT_MLR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_MLR days = 30 } MLR = { country_event = { id = sp83.242 } } }
   ai_will_do = { factor = 100 }
@@ -739,7 +739,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_USR = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } country_exists = USR USR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } has_war = no country_exists = USR USR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_USR } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } NOT = { has_war_with = USR } country_exists = USR USR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_USR } NOT = { has_country_flag = SP101_accepted_WHT_USR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_USR days = 30 } USR = { country_event = { id = sp83.243 } } }
   ai_will_do = { factor = 100 }
@@ -747,7 +747,7 @@ SP83_restoration = {
  SP83_WHT_ultimatum_TSR = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } country_exists = TSR TSR = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } has_war = no country_exists = TSR TSR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_TSR } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } NOT = { has_war_with = TSR } country_exists = TSR TSR = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_TSR } NOT = { has_country_flag = SP101_accepted_WHT_TSR } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_TSR days = 30 } TSR = { country_event = { id = sp83.244 } } }
   ai_will_do = { factor = 100 }
@@ -755,9 +755,11 @@ SP83_restoration = {
  SP83_WHT_ultimatum_ZKS = {
   icon = generic_political_discourse allowed = { original_tag = WHT }
   visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } country_exists = ZKS ZKS = { is_subject = no } }
-  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } has_war = no country_exists = ZKS ZKS = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_ZKS } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for5 has_completed_focus = SP96_WHT_gov_for5 } NOT = { has_war_with = ZKS } country_exists = ZKS ZKS = { is_subject = no has_war = no } NOT = { has_country_flag = SP83_WHT_pending_ZKS } NOT = { has_country_flag = SP101_accepted_WHT_ZKS } }
   cost = 50 fire_only_once = no days_re_enable = 120
   complete_effect = { set_country_flag = { flag = SP83_WHT_pending_ZKS days = 30 } ZKS = { country_event = { id = sp83.245 } } }
   ai_will_do = { factor = 100 }
  }
+ SP101_RSF_integrate_GGG = { icon = generic_political_discourse allowed = { original_tag = RSF } visible = { SP83_has_won_russia = yes country_exists = GGG GGG = { is_subject_of = RSF }  } available = { SP83_has_won_russia = yes country_exists = GGG GGG = { is_subject_of = RSF has_war = no }  } cost = 50 days_remove = 30 fire_only_once = yes remove_effect = { if = { limit = { country_exists = GGG GGG = { is_subject_of = RSF } } GGG = { every_owned_state = { add_core_of = RSF } } annex_country = { target = GGG transfer_troops = yes } } } ai_will_do = { factor = 100 } }
+ SP101_WHT_integrate_GGG = { icon = generic_political_discourse allowed = { original_tag = WHT } visible = { SP83_has_won_russia = yes country_exists = GGG GGG = { is_subject_of = WHT } OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } } available = { SP83_has_won_russia = yes country_exists = GGG GGG = { is_subject_of = WHT has_war = no } OR = { has_completed_focus = SP96_WHT_den_for2 has_completed_focus = SP96_WHT_gov_for2 } } cost = 50 days_remove = 30 fire_only_once = yes remove_effect = { if = { limit = { country_exists = GGG GGG = { is_subject_of = WHT } } GGG = { every_owned_state = { add_core_of = WHT } } annex_country = { target = GGG transfer_troops = yes } } } ai_will_do = { factor = 100 } }
 }

@@ -91,7 +91,7 @@ focus_tree = { id = SP84_WHT_tree country = { factor = 0 modifier = { add = 1000
   available = { SP83_has_won_russia = yes NOT = { has_country_flag = SP94_perm_failed } } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { set_country_flag = SP100_SP96_WHT_den_for1_unlocked }
  }
  focus = { id = SP96_WHT_den_for2 icon = GFX_SP100_goal_b2efc076c3fa60 x = 36 y = 3 cost = 4 prerequisite = { focus = SP96_WHT_den_for1 } 
-  available = { SP83_has_won_russia = yes NOT = { has_country_flag = SP94_perm_failed } } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { set_country_flag = SP100_SP96_WHT_den_for2_unlocked }
+  available = { SP83_has_won_russia = yes NOT = { has_country_flag = SP94_perm_failed } } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { set_country_flag = SP100_SP96_WHT_den_for2_unlocked if = { limit = { country_exists = UKR UKR = { is_subject = no has_war = no } NOT = { has_war_with = UKR } } set_country_flag = { flag = SP83_WHT_pending_UKR days = 30 } UKR = { country_event = { id = sp83.129 } } }  if = { limit = { country_exists = GGG has_global_flag = SP94_wupr_created GGG = { is_subject = no has_war = no } NOT = { has_war_with = GGG } } set_country_flag = { flag = SP83_WHT_pending_GGG days = 30 } GGG = { country_event = { id = sp83.112 } } } }
  }
  focus = { id = SP96_WHT_den_for3 icon = GFX_SP100_goal_196c868c949bd9 x = 36 y = 4 cost = 4 prerequisite = { focus = SP96_WHT_den_for2 } 
   available = { SP83_has_won_russia = yes NOT = { has_country_flag = SP94_perm_failed } } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { set_country_flag = SP100_SP96_WHT_den_for3_unlocked }
@@ -130,7 +130,7 @@ focus_tree = { id = SP84_WHT_tree country = { factor = 0 modifier = { add = 1000
   available = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { set_country_flag = SP100_SP96_WHT_gov_for1_unlocked }
  }
  focus = { id = SP96_WHT_gov_for2 icon = GFX_SP100_goal_3ef18cec564a53 x = 46 y = 3 cost = 4 prerequisite = { focus = SP96_WHT_gov_for1 } 
-  available = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { set_country_flag = SP100_SP96_WHT_gov_for2_unlocked }
+  available = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { set_country_flag = SP100_SP96_WHT_gov_for2_unlocked if = { limit = { country_exists = UKR UKR = { is_subject = no has_war = no } NOT = { has_war_with = UKR } } set_country_flag = { flag = SP83_WHT_pending_UKR days = 30 } UKR = { country_event = { id = sp83.129 } } }  if = { limit = { country_exists = GGG has_global_flag = SP94_wupr_created GGG = { is_subject = no has_war = no } NOT = { has_war_with = GGG } } set_country_flag = { flag = SP83_WHT_pending_GGG days = 30 } GGG = { country_event = { id = sp83.112 } } } }
  }
  focus = { id = SP96_WHT_gov_for3 icon = GFX_SP100_goal_ed5172ce9dc1f7 x = 46 y = 4 cost = 4 prerequisite = { focus = SP96_WHT_gov_for2 } 
   available = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { set_country_flag = SP100_SP96_WHT_gov_for3_unlocked }

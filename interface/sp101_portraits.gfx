@@ -1,0 +1,35 @@
+spriteTypes = {
+spriteType = { name = "GFX_SP101_dybenko" texturefile = "gfx/leaders/SP101/dybenko.dds" }
+spriteType = { name = "GFX_SP101_budyonny" texturefile = "gfx/leaders/SP101/budyonny.dds" }
+spriteType = { name = "GFX_SP101_timoshenko" texturefile = "gfx/leaders/SP101/timoshenko.dds" }
+spriteType = { name = "GFX_SP101_meretskov" texturefile = "gfx/leaders/SP101/meretskov.dds" }
+spriteType = { name = "GFX_SP101_malinovsky" texturefile = "gfx/leaders/SP101/malinovsky.dds" }
+spriteType = { name = "GFX_SP101_vatutin" texturefile = "gfx/leaders/SP101/vatutin.dds" }
+spriteType = { name = "GFX_SP101_tukhachevsky" texturefile = "gfx/leaders/SP101/tukhachevsky.dds" }
+spriteType = { name = "GFX_SP101_shaposhnikov" texturefile = "gfx/leaders/SP101/shaposhnikov.dds" }
+spriteType = { name = "GFX_SP101_zhukov" texturefile = "gfx/leaders/SP101/zhukov.dds" }
+spriteType = { name = "GFX_SP101_rokossovsky" texturefile = "gfx/leaders/SP101/rokossovsky.dds" }
+spriteType = { name = "GFX_SP101_konev" texturefile = "gfx/leaders/SP101/konev.dds" }
+spriteType = { name = "GFX_SP101_vasilevsky" texturefile = "gfx/leaders/SP101/vasilevsky.dds" }
+spriteType = { name = "GFX_SP101_miller" texturefile = "gfx/leaders/SP101/miller.dds" }
+spriteType = { name = "GFX_SP101_lukomsky" texturefile = "gfx/leaders/SP101/lukomsky.dds" }
+spriteType = { name = "GFX_SP101_uborevich" texturefile = "gfx/leaders/SP101/uborevich.dds" }
+spriteType = { name = "GFX_SP101_yakir" texturefile = "gfx/leaders/SP101/yakir.dds" }
+spriteType = { name = "GFX_SP101_bredov" texturefile = "gfx/leaders/SP101/bredov.dds" }
+spriteType = { name = "GFX_SP101_abramov" texturefile = "gfx/leaders/SP101/abramov.dds" }
+spriteType = { name = "GFX_SP101_shteifon" texturefile = "gfx/leaders/SP101/shteifon.dds" }
+spriteType = { name = "GFX_SP101_vitkovsky" texturefile = "gfx/leaders/SP101/vitkovsky.dds" }
+spriteType = { name = "GFX_SP101_naumenko" texturefile = "gfx/leaders/SP101/naumenko.dds" }
+spriteType = { name = "GFX_SP101_molchanov" texturefile = "gfx/leaders/SP101/molchanov.dds" }
+spriteType = { name = "GFX_SP101_kislitsin" texturefile = "gfx/leaders/SP101/kislitsin.dds" }
+spriteType = { name = "GFX_SP101_blyukher" texturefile = "gfx/leaders/SP101/blyukher.dds" }
+spriteType = { name = "GFX_SP101_skorodumov" texturefile = "gfx/leaders/SP101/skorodumov.dds" }
+spriteType = { name = "GFX_SP101_shkuro" texturefile = "gfx/leaders/SP101/shkuro.dds" }
+spriteType = { name = "GFX_SP101_primakov" texturefile = "gfx/leaders/SP101/primakov.dds" }
+spriteType = { name = "GFX_SP101_tarkovsky" texturefile = "gfx/leaders/SP101/tarkovsky.dds" }
+spriteType = { name = "GFX_SP101_bela_kun" texturefile = "gfx/leaders/SP101/bela_kun.dds" }
+
+spriteType = { name = "GFX_SP101_stalin" texturefile = "gfx/leaders/SP101/stalin.dds" }
+spriteType = { name = "GFX_SP101_voitsehovsky" texturefile = "gfx/leaders/SP101/voitsehovsky.dds" }
+spriteType = { name = "GFX_SP101_dieterichs" texturefile = "gfx/leaders/SP101/dieterichs.dds" }
+}

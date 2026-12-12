@@ -180,7 +180,7 @@ focus_tree = {
  prerequisite = { focus = SP29_GER_talks focus = SP29_GER_pressure focus = SP29_GER_delegates focus = SP29_GER_coercion }
  available = { controls_state = 42 controls_state = 50 controls_state = 51 controls_state = 52 controls_state = 53 controls_state = 54 controls_state = 55 controls_state = 56 controls_state = 57 controls_state = 59 controls_state = 60 controls_state = 978 }
  cancel_if_invalid = yes
- completion_reward = { set_cosmetic_tag = SP29_GERMAN_UNION add_stability = 0.08 add_state_core = 42 add_state_core = 50 add_state_core = 51 add_state_core = 52 add_state_core = 53 add_state_core = 54 add_state_core = 55 add_state_core = 56 add_state_core = 57 add_state_core = 59 add_state_core = 60 add_state_core = 978 remove_ideas = GM_rhenish_question  SP61_news_prussian_union = yes }
+ completion_reward = { set_cosmetic_tag = SP29_GERMAN_UNION add_state_core = 86 add_state_core = 807 add_stability = 0.08 add_state_core = 42 add_state_core = 50 add_state_core = 51 add_state_core = 52 add_state_core = 53 add_state_core = 54 add_state_core = 55 add_state_core = 56 add_state_core = 57 add_state_core = 59 add_state_core = 60 add_state_core = 978 remove_ideas = GM_rhenish_question  SP61_news_prussian_union = yes }
  }
  focus = {
  id = SP29_GER_budget icon = GFX_SP55_goal_96d960bdf6de86
