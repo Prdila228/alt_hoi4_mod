@@ -1,166 +1,89 @@
-focus_tree = { id = sp26_eng_tree country = { factor = 0 modifier = { add = 1000000 original_tag = ENG } } default = no reset_on_civilwar = no
-focus = { id = SP99_ENG_econ1 icon = GFX_goal_generic_construction x = 2 y = 0 cost = 5
- ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = industrial_complex level = 3 } }
-}
-focus = { id = SP99_ENG_econ2 icon = GFX_goal_generic_construction x = 0 y = 1 cost = 5
- prerequisite = { focus = SP99_ENG_econ1 }
- ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = industrial_complex level = 3 } add_stability = 0.03 }
-}
-focus = { id = SP99_ENG_econ3 icon = GFX_goal_generic_construction x = 4 y = 1 cost = 5
- prerequisite = { focus = SP99_ENG_econ1 }
- ai_will_do = { factor = 30 } completion_reward = { capital_scope = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } add_equipment_to_stockpile = { type = train_equipment amount = 35 producer = ENG } }
-}
-focus = { id = SP99_ENG_econ4 icon = GFX_goal_generic_construction x = 2 y = 2 cost = 5
- prerequisite = { focus = SP99_ENG_econ2 }
- prerequisite = { focus = SP99_ENG_econ3 }
- ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = arms_factory level = 3 } }
-}
-focus = { id = SP99_ENG_econ5 icon = GFX_goal_generic_construction x = 0 y = 3 cost = 5
- prerequisite = { focus = SP99_ENG_econ4 }
- ai_will_do = { factor = 30 } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 45 producer = ENG } add_offsite_building = { type = industrial_complex level = 2 } }
-}
-focus = { id = SP99_ENG_econ6 icon = GFX_goal_generic_construction x = 4 y = 3 cost = 5
- prerequisite = { focus = SP99_ENG_econ4 }
- ai_will_do = { factor = 30 } completion_reward = { add_research_slot = 1 add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } }
-}
-focus = { id = SP99_ENG_econ7 icon = GFX_goal_generic_construction x = 2 y = 4 cost = 7
- prerequisite = { focus = SP99_ENG_econ5 }
- prerequisite = { focus = SP99_ENG_econ6 }
- ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = arms_factory level = 4 } add_offsite_building = { type = industrial_complex level = 3 } }
-}
-focus = { id = SP99_ENG_econ8 icon = GFX_goal_generic_construction x = 2 y = 5 cost = 7
- prerequisite = { focus = SP99_ENG_econ7 }
- ai_will_do = { factor = 30 } completion_reward = { add_ideas = SP99_ENG_industry add_offsite_building = { type = industrial_complex level = 3 } }
-}
-focus = { id = SP99_ENG_army1 icon = GFX_goal_generic_army_doctrines x = 12 y = 0 cost = 5
- ai_will_do = { factor = 25 } completion_reward = { army_experience = 25 add_command_power = 20 }
-}
-focus = { id = SP99_ENG_army2 icon = GFX_goal_generic_army_doctrines x = 10 y = 1 cost = 5
- prerequisite = { focus = SP99_ENG_army1 }
- ai_will_do = { factor = 25 } completion_reward = { add_manpower = 30000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2500 producer = ENG } }
-}
-focus = { id = SP99_ENG_army3 icon = GFX_goal_generic_army_doctrines x = 14 y = 1 cost = 5
- prerequisite = { focus = SP99_ENG_army1 }
- ai_will_do = { factor = 25 } completion_reward = { add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 350 producer = ENG } army_experience = 20 }
-}
-focus = { id = SP99_ENG_army4 icon = GFX_goal_generic_army_doctrines x = 12 y = 2 cost = 5
- prerequisite = { focus = SP99_ENG_army2 }
- prerequisite = { focus = SP99_ENG_army3 }
- ai_will_do = { factor = 25 } completion_reward = { add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 500 producer = ENG } add_offsite_building = { type = arms_factory level = 2 } }
-}
-focus = { id = SP99_ENG_army5 icon = GFX_goal_generic_army_doctrines x = 10 y = 3 cost = 5
- prerequisite = { focus = SP99_ENG_army4 }
- ai_will_do = { factor = 25 } completion_reward = { add_equipment_to_stockpile = { type = train_equipment amount = 50 producer = ENG } add_equipment_to_stockpile = { type = support_equipment_1 amount = 400 producer = ENG } }
-}
-focus = { id = SP99_ENG_army6 icon = GFX_goal_generic_army_doctrines x = 14 y = 3 cost = 5
- prerequisite = { focus = SP99_ENG_army4 }
- ai_will_do = { factor = 25 } completion_reward = { army_experience = 50 add_war_support = 0.05 }
-}
-focus = { id = SP99_ENG_army7 icon = GFX_goal_generic_army_doctrines x = 12 y = 4 cost = 7
- prerequisite = { focus = SP99_ENG_army5 }
- prerequisite = { focus = SP99_ENG_army6 }
- ai_will_do = { factor = 25 } completion_reward = { add_ideas = SP99_ENG_army add_manpower = 30000 }
-}
-focus = { id = SP99_ENG_navy1 icon = GFX_goal_generic_navy_doctrines_tactics x = 22 y = 0 cost = 5
- ai_will_do = { factor = 12 } completion_reward = { navy_experience = 30 add_offsite_building = { type = dockyard level = 2 } }
-}
-focus = { id = SP99_ENG_navy2 icon = GFX_goal_generic_navy_doctrines_tactics x = 20 y = 1 cost = 5
- prerequisite = { focus = SP99_ENG_navy1 }
- ai_will_do = { factor = 12 } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 100 producer = ENG } navy_experience = 20 }
-}
-focus = { id = SP99_ENG_navy3 icon = GFX_goal_generic_navy_doctrines_tactics x = 24 y = 1 cost = 5
- prerequisite = { focus = SP99_ENG_navy1 }
- ai_will_do = { factor = 12 } completion_reward = { add_offsite_building = { type = dockyard level = 3 } }
-}
-focus = { id = SP99_ENG_navy4 icon = GFX_goal_generic_navy_doctrines_tactics x = 22 y = 2 cost = 5
- prerequisite = { focus = SP99_ENG_navy2 }
- prerequisite = { focus = SP99_ENG_navy3 }
- ai_will_do = { factor = 12 } completion_reward = { navy_experience = 35 add_equipment_to_stockpile = { type = convoy amount = 50 producer = ENG } }
-}
-focus = { id = SP99_ENG_navy5 icon = GFX_goal_generic_navy_doctrines_tactics x = 20 y = 3 cost = 5
- prerequisite = { focus = SP99_ENG_navy4 }
- ai_will_do = { factor = 12 } completion_reward = { navy_experience = 50 air_experience = 20 }
-}
-focus = { id = SP99_ENG_navy6 icon = GFX_goal_generic_navy_doctrines_tactics x = 24 y = 3 cost = 5
- prerequisite = { focus = SP99_ENG_navy4 }
- ai_will_do = { factor = 12 } completion_reward = { add_offsite_building = { type = dockyard level = 4 } navy_experience = 25 }
-}
-focus = { id = SP99_ENG_navy7 icon = GFX_goal_generic_navy_doctrines_tactics x = 22 y = 4 cost = 7
- prerequisite = { focus = SP99_ENG_navy5 }
- prerequisite = { focus = SP99_ENG_navy6 }
- ai_will_do = { factor = 12 } completion_reward = { add_ideas = SP99_ENG_fleet }
-}
-focus = { id = SP99_ENG_air1 icon = GFX_goal_generic_air_doctrine x = 32 y = 0 cost = 5
- ai_will_do = { factor = 10 } completion_reward = { air_experience = 30 }
-}
-focus = { id = SP99_ENG_air2 icon = GFX_goal_generic_air_doctrine x = 30 y = 1 cost = 5
- prerequisite = { focus = SP99_ENG_air1 }
- ai_will_do = { factor = 10 } completion_reward = { air_experience = 30 add_war_support = 0.03 }
-}
-focus = { id = SP99_ENG_air3 icon = GFX_goal_generic_air_doctrine x = 34 y = 1 cost = 5
- prerequisite = { focus = SP99_ENG_air1 }
- ai_will_do = { factor = 10 } completion_reward = { air_experience = 45 add_offsite_building = { type = arms_factory level = 2 } }
-}
-focus = { id = SP99_ENG_air4 icon = GFX_goal_generic_air_doctrine x = 32 y = 2 cost = 5
- prerequisite = { focus = SP99_ENG_air2 }
- prerequisite = { focus = SP99_ENG_air3 }
- ai_will_do = { factor = 10 } completion_reward = { add_ideas = SP99_ENG_air add_offsite_building = { type = arms_factory level = 3 } }
-}
-focus = { id = SP99_ENG_politics icon = GFX_goal_generic_political_pressure x = 43 y = 0 cost = 5
- ai_will_do = { factor = 50 } completion_reward = { remove_ideas = SP26_ENG_crisis add_political_power = 75 }
-}
-focus = { id = SP99_ENG_pol1_1 icon = GFX_goal_generic_political_pressure x = 39 y = 1 cost = 7
- prerequisite = { focus = SP99_ENG_politics }
- mutually_exclusive = { focus = SP99_ENG_pol2_1 }
- ai_will_do = { factor = 25 modifier = { factor = 8 is_historical_focus_on = yes } } completion_reward = { add_stability = 0.05 if = { limit = { is_in_faction = no } set_rule = { can_create_factions = yes } create_faction = SP99_ENG_alliance } }
-}
-focus = { id = SP99_ENG_pol1_2 icon = GFX_goal_generic_political_pressure x = 39 y = 2 cost = 5
- prerequisite = { focus = SP99_ENG_pol1_1 }
- ai_will_do = { factor = 25 } completion_reward = { add_political_power = 100 add_ideas = SP99_ENG_commonwealth }
-}
-focus = { id = SP99_ENG_pol1_3 icon = GFX_goal_generic_political_pressure x = 39 y = 3 cost = 5
- prerequisite = { focus = SP99_ENG_pol1_2 }
- ai_will_do = { factor = 25 } completion_reward = { if = { limit = { country_exists = HOL NOT = { has_war_with = HOL } } give_guarantee = HOL } if = { limit = { country_exists = BEL NOT = { has_war_with = BEL } } give_guarantee = BEL } }
-}
-focus = { id = SP99_ENG_pol1_4 icon = GFX_goal_generic_political_pressure x = 39 y = 4 cost = 5
- prerequisite = { focus = SP99_ENG_pol1_3 }
- ai_will_do = { factor = 25 } completion_reward = { add_manpower = 35000 add_equipment_to_stockpile = { type = convoy amount = 80 producer = ENG } }
-}
-focus = { id = SP99_ENG_pol1_5 icon = GFX_goal_generic_political_pressure x = 39 y = 5 cost = 5
- prerequisite = { focus = SP99_ENG_pol1_4 }
- 
- ai_will_do = { factor = 25 } completion_reward = { add_war_support = 0.10 if = { limit = { country_exists = GER GER = { has_government = fascism } NOT = { has_war_with = GER } NOT = { is_in_faction_with = GER } } create_wargoal = { type = annex_everything target = GER } } }
-}
-focus = { id = SP99_ENG_pol1_6 icon = GFX_goal_generic_political_pressure x = 39 y = 6 cost = 5
- prerequisite = { focus = SP99_ENG_pol1_5 }
- ai_will_do = { factor = 25 } completion_reward = { add_ideas = SP99_ENG_army add_command_power = 30 }
-}
-focus = { id = SP99_ENG_pol2_1 icon = GFX_goal_generic_political_pressure x = 47 y = 1 cost = 7
- prerequisite = { focus = SP99_ENG_politics }
- available = { country_exists = FRA NOT = { has_war_with = FRA } } cancel_if_invalid = yes
- mutually_exclusive = { focus = SP99_ENG_pol1_1 }
- ai_will_do = { factor = 25 modifier = { factor = 0 is_historical_focus_on = yes } } completion_reward = { add_stability = 0.03 }
-}
-focus = { id = SP99_ENG_pol2_2 icon = GFX_goal_generic_political_pressure x = 47 y = 2 cost = 5
- prerequisite = { focus = SP99_ENG_pol2_1 }
- available = { has_war = no FRA = { has_war = no } } cancel_if_invalid = yes
- ai_will_do = { factor = 25 } completion_reward = { FRA = { country_event = { id = sp99.4 } } }
-}
-focus = { id = SP99_ENG_pol2_3 icon = GFX_goal_generic_political_pressure x = 47 y = 3 cost = 5
- prerequisite = { focus = SP99_ENG_pol2_2 }
- available = { is_in_faction_with = FRA } cancel_if_invalid = yes
- ai_will_do = { factor = 25 } completion_reward = { army_experience = 25 add_war_support = 0.08 }
-}
-focus = { id = SP99_ENG_pol2_4 icon = GFX_goal_generic_political_pressure x = 47 y = 4 cost = 5
- prerequisite = { focus = SP99_ENG_pol2_3 }
- ai_will_do = { factor = 25 } completion_reward = { add_offsite_building = { type = arms_factory level = 3 } add_political_power = 50 }
-}
-focus = { id = SP99_ENG_pol2_5 icon = GFX_goal_generic_political_pressure x = 47 y = 5 cost = 5
- prerequisite = { focus = SP99_ENG_pol2_4 }
- ai_will_do = { factor = 25 } completion_reward = { if = { limit = { country_exists = BEL NOT = { has_war_with = BEL } } give_guarantee = BEL } if = { limit = { country_exists = HOL NOT = { has_war_with = HOL } } give_guarantee = HOL } }
-}
-focus = { id = SP99_ENG_pol2_6 icon = GFX_goal_generic_political_pressure x = 47 y = 6 cost = 5
- prerequisite = { focus = SP99_ENG_pol2_5 }
- ai_will_do = { factor = 25 } completion_reward = { add_ideas = SP99_ENG_commonwealth add_stability = 0.08 }
-}
+focus_tree = { id = sp26_eng_tree country = { factor = 0 modifier = { add = 1000000 original_tag = ENG } } default = no reset_on_civilwar = no continuous_focus_position = { x = 0 y = 1900 }
+ focus = { id = SP100_ENG_e0 icon = GFX_SP100_goal_bab85116fa48cb x = 6 y = 0 cost = 3    ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_fiscal } }
+ focus = { id = SP100_ENG_e1_1 icon = GFX_SP100_goal_c35180757a7a0f x = 0 y = 1 cost = 4 prerequisite = { focus = SP100_ENG_e0 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 132 } 132 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_e1_2 icon = GFX_SP100_goal_d845fd87cf60a4 x = 0 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_e1_1 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 122 } 122 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 122 } 122 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_e1_3 icon = GFX_SP100_goal_878cf7ca591d8a x = -1 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_e1_2 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 128 } 128 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } } }
+ focus = { id = SP100_ENG_e1_4 icon = GFX_SP100_goal_a04e1bcdbe4e67 x = 1 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_e1_2 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 131 } 131 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 131 } 131 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_e1_5 icon = GFX_SP100_goal_6c53ac95cf623e x = 0 y = 4 cost = 5 prerequisite = { focus = SP100_ENG_e1_3 } prerequisite = { focus = SP100_ENG_e1_4 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_credit } }
+ focus = { id = SP100_ENG_e1_6 icon = GFX_SP100_goal_60eda2f5dd0f73 x = 0 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_e1_5 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 128 } 128 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_e2_1 icon = GFX_SP100_goal_22bc6c5f0ca03e x = 6 y = 1 cost = 4 prerequisite = { focus = SP100_ENG_e0 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_sterling } }
+ focus = { id = SP100_ENG_e2_2 icon = GFX_SP100_goal_1334a9743769f0 x = 6 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_e2_1 }   ai_will_do = { factor = 30  } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 60 producer = ENG } if = { limit = { country_exists = CAN NOT = { has_war_with = CAN } } CAN = { country_event = { id = sp100.1 } } } } }
+ focus = { id = SP100_ENG_e2_3 icon = GFX_SP100_goal_96e0c1ff4a91d8 x = 5 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_e2_2 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 132 } 132 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = dockyard level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_e2_4 icon = GFX_SP100_goal_1a2ea537490352 x = 7 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_e2_2 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 133 } 133 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = dockyard level = 2 instant_build = yes } } } add_tech_bonus = { bonus = 0.5 uses = 1 category = naval_equipment } } }
+ focus = { id = SP100_ENG_e2_5 icon = GFX_SP100_goal_292af2bc94d2df x = 6 y = 4 cost = 5 prerequisite = { focus = SP100_ENG_e2_3 } prerequisite = { focus = SP100_ENG_e2_4 }   ai_will_do = { factor = 30  } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 80 producer = ENG } if = { limit = { owns_state = 127 } 127 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = dockyard level = 1 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_e2_6 icon = GFX_SP100_goal_c5c2cd3d913a89 x = 6 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_e2_5 }   ai_will_do = { factor = 30  } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 2 category = electronics } if = { limit = { owns_state = 126 } 126 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_e3_1 icon = GFX_SP100_goal_da9ed03c476c52 x = 12 y = 1 cost = 4 prerequisite = { focus = SP100_ENG_e0 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 130 } 130 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } add_stability = 0.04 } }
+ focus = { id = SP100_ENG_e3_2 icon = GFX_SP100_goal_d04adc207e61a6 x = 12 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_e3_1 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 125 } 125 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } add_ideas = SP100_ENG_food } }
+ focus = { id = SP100_ENG_e3_3 icon = GFX_SP100_goal_abbd28078089ff x = 11 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_e3_2 }   ai_will_do = { factor = 30  } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 2 category = industry } } }
+ focus = { id = SP100_ENG_e3_4 icon = GFX_SP100_goal_04869b8e359d4a x = 13 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_e3_2 }   ai_will_do = { factor = 30  } completion_reward = { add_tech_bonus = { bonus = 0.75 uses = 1 category = electronics } } }
+ focus = { id = SP100_ENG_e3_5 icon = GFX_SP100_goal_4a5f6ebef1b932 x = 12 y = 4 cost = 5 prerequisite = { focus = SP100_ENG_e3_3 } prerequisite = { focus = SP100_ENG_e3_4 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 127 } 127 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_e3_6 icon = GFX_SP100_goal_5b5f8fe41faf06 x = 12 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_e3_5 }   ai_will_do = { factor = 30  } completion_reward = { add_research_slot = 1 } }
+ focus = { id = SP100_ENG_ef1 icon = GFX_SP100_goal_d2f3908c638cc4 x = 0 y = 6 cost = 5 prerequisite = { focus = SP100_ENG_e1_6 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_workshop } }
+ focus = { id = SP100_ENG_ef2 icon = GFX_SP100_goal_7bfc43b58802fc x = 6 y = 6 cost = 5 prerequisite = { focus = SP100_ENG_e2_6 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = AST NOT = { has_war_with = AST } } AST = { country_event = { id = sp100.2 } } } if = { limit = { country_exists = NZL NOT = { has_war_with = NZL } } NZL = { country_event = { id = sp100.3 } } } } }
+ focus = { id = SP100_ENG_ef3 icon = GFX_SP100_goal_8bde774a3b4fec x = 12 y = 6 cost = 5 prerequisite = { focus = SP100_ENG_e3_6 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 126 } 126 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } add_equipment_to_stockpile = { type = train_equipment_1 amount = 50 producer = ENG } } }
+ focus = { id = SP100_ENG_ef4 icon = GFX_SP100_goal_666ca92e636f90 x = 6 y = 7 cost = 6 prerequisite = { focus = SP100_ENG_ef1 } prerequisite = { focus = SP100_ENG_ef2 } prerequisite = { focus = SP100_ENG_ef3 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 126 } 126 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 133 } 133 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = dockyard level = 2 instant_build = yes } } } add_ideas = SP100_ENG_prosperity } }
+ focus = { id = SP100_ENG_m0 icon = GFX_SP100_goal_d6a8c5be0a18ab x = 26 y = 0 cost = 3    ai_will_do = { factor = 30  } completion_reward = { army_experience = 15 navy_experience = 20 } }
+ focus = { id = SP100_ENG_m1_1 icon = GFX_SP100_goal_c4119fcd2e1cf8 x = 20 y = 1 cost = 4 prerequisite = { focus = SP100_ENG_m0 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_professional } }
+ focus = { id = SP100_ENG_m1_2 icon = GFX_SP100_goal_3701e7d9f87a43 x = 20 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_m1_1 }   ai_will_do = { factor = 30  } completion_reward = { army_experience = 30 add_tech_bonus = { bonus = 0.5 uses = 1 category = land_doctrine } } }
+ focus = { id = SP100_ENG_m1_3 icon = GFX_SP100_goal_43a1a3967ea2a7 x = 19 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_m1_2 }   ai_will_do = { factor = 30  } completion_reward = { add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 600 producer = ENG } add_tech_bonus = { bonus = 0.5 uses = 1 category = infantry_weapons } } }
+ focus = { id = SP100_ENG_m1_4 icon = GFX_SP100_goal_d44e81cdeab154 x = 21 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_m1_2 }   ai_will_do = { factor = 30  } completion_reward = { add_manpower = 85000 add_ideas = SP100_ENG_reserve } }
+ focus = { id = SP100_ENG_m1_5 icon = GFX_SP100_goal_7fa3b0af7275b9 x = 20 y = 4 cost = 5 prerequisite = { focus = SP100_ENG_m1_3 } prerequisite = { focus = SP100_ENG_m1_4 }   ai_will_do = { factor = 30  } completion_reward = { add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 400 producer = ENG } add_equipment_to_stockpile = { type = support_equipment_1 amount = 300 producer = ENG } } }
+ focus = { id = SP100_ENG_m1_6 icon = GFX_SP100_goal_10741cfb09cc56 x = 20 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_m1_5 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_bef army_experience = 30 } }
+ focus = { id = SP100_ENG_m2_1 icon = GFX_SP100_goal_02f38cdf92047d x = 26 y = 1 cost = 4 prerequisite = { focus = SP100_ENG_m0 }   ai_will_do = { factor = 30  } completion_reward = { navy_experience = 30 add_ideas = SP100_ENG_fleet } }
+ focus = { id = SP100_ENG_m2_2 icon = GFX_SP100_goal_88c6d20766b517 x = 26 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_m2_1 }   ai_will_do = { factor = 30  } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 100 producer = ENG } add_tech_bonus = { bonus = 0.5 uses = 2 category = naval_equipment } } }
+ focus = { id = SP100_ENG_m2_3 icon = GFX_SP100_goal_748e59694350f6 x = 25 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_m2_2 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 120 } 120 = { add_building_construction = { type = naval_base level = 2 instant_build = yes } } } if = { limit = { owns_state = 120 } 120 = { add_building_construction = { type = air_base level = 1 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_m2_4 icon = GFX_SP100_goal_5c99dc70f37008 x = 27 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_m2_2 }   ai_will_do = { factor = 30  } completion_reward = { navy_experience = 40 add_tech_bonus = { bonus = 0.75 uses = 1 category = naval_equipment } } }
+ focus = { id = SP100_ENG_m2_5 icon = GFX_SP100_goal_bb04ad84b70b72 x = 26 y = 4 cost = 5 prerequisite = { focus = SP100_ENG_m2_3 } prerequisite = { focus = SP100_ENG_m2_4 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 133 } 133 = { add_extra_state_shared_building_slots = 3 add_building_construction = { type = dockyard level = 3 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_m2_6 icon = GFX_SP100_goal_7123bcf1ddc8a3 x = 26 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_m2_5 }   ai_will_do = { factor = 30  } completion_reward = { air_experience = 30 add_ideas = SP100_ENG_faa } }
+ focus = { id = SP100_ENG_m3_1 icon = GFX_SP100_goal_0f556b19789e2f x = 32 y = 1 cost = 4 prerequisite = { focus = SP100_ENG_m0 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 126 } 126 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } } } if = { limit = { owns_state = 127 } 127 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_m3_2 icon = GFX_SP100_goal_2acfc25427a229 x = 32 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_m3_1 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 127 } 127 = { add_building_construction = { type = radar_station level = 2 instant_build = yes } } } add_tech_bonus = { bonus = 0.5 uses = 2 category = electronics } } }
+ focus = { id = SP100_ENG_m3_3 icon = GFX_SP100_goal_b2ba01c9cb7a4c x = 31 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_m3_2 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 125 } 125 = { add_building_construction = { type = air_base level = 2 instant_build = yes } } } if = { limit = { owns_state = 127 } 127 = { add_building_construction = { type = air_base level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_m3_4 icon = GFX_SP100_goal_c7ecd70ea89d9c x = 33 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_m3_2 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_airraid } }
+ focus = { id = SP100_ENG_m3_5 icon = GFX_SP100_goal_78d7b8d7f6553b x = 32 y = 4 cost = 5 prerequisite = { focus = SP100_ENG_m3_3 } prerequisite = { focus = SP100_ENG_m3_4 }   ai_will_do = { factor = 30  } completion_reward = { air_experience = 40 add_ideas = SP100_ENG_pilots } }
+ focus = { id = SP100_ENG_m3_6 icon = GFX_SP100_goal_cd1ab8d4cdea90 x = 32 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_m3_5 }   ai_will_do = { factor = 30  } completion_reward = { air_experience = 35 if = { limit = { owns_state = 129 } 129 = { add_building_construction = { type = air_base level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_mf1 icon = GFX_SP100_goal_cf4469d2d3a128 x = 20 y = 6 cost = 5 prerequisite = { focus = SP100_ENG_m1_6 }   ai_will_do = { factor = 30  } completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 5000 producer = ENG } add_equipment_to_stockpile = { type = train_equipment_1 amount = 50 producer = ENG } } }
+ focus = { id = SP100_ENG_mf2 icon = GFX_SP100_goal_6f6d1fbfe70a3d x = 26 y = 6 cost = 5 prerequisite = { focus = SP100_ENG_m2_6 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_atlantic if = { limit = { owns_state = 132 } 132 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = dockyard level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_mf3 icon = GFX_SP100_goal_73099f6939939e x = 32 y = 6 cost = 5 prerequisite = { focus = SP100_ENG_m3_6 }   ai_will_do = { factor = 30  } completion_reward = { add_tech_bonus = { bonus = 0.75 uses = 1 category = electronics } army_experience = 15 navy_experience = 15 } }
+ focus = { id = SP100_ENG_mf4 icon = GFX_SP100_goal_78bf0aa8e085fe x = 26 y = 7 cost = 6 prerequisite = { focus = SP100_ENG_mf1 } prerequisite = { focus = SP100_ENG_mf2 } prerequisite = { focus = SP100_ENG_mf3 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_combined } }
+ focus = { id = SP100_ENG_p0 icon = GFX_SP100_goal_d0f7cc00b71b2c x = 64 y = 0 cost = 3    ai_will_do = { factor = 30  } completion_reward = { add_stability = 0.02 } }
+ focus = { id = SP100_ENG_p0_0 icon = GFX_SP100_goal_b70f21b14c8bcb x = 40 y = 1 cost = 3 prerequisite = { focus = SP100_ENG_p0 } mutually_exclusive = { focus = SP100_ENG_p1_0 focus = SP100_ENG_p2_0 focus = SP100_ENG_p3_0 focus = SP100_ENG_p4_0 }  ai_will_do = { factor = 30 modifier = { factor = 15 has_government = democratic } modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = democratic } } } completion_reward = { set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 neutrality = 10 communism = 10 fascism = 10 } set_country_flag = SP100_ENG_westminster } }
+ focus = { id = SP100_ENG_p0_1 icon = GFX_SP100_goal_f6400e4fdbd838 x = 38 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_p0_0 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_independent } }
+ focus = { id = SP100_ENG_p0_2 icon = GFX_SP100_goal_914721bbd23e95 x = 42 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_p0_0 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = CAN NOT = { has_war_with = CAN } } CAN = { country_event = { id = sp100.4 } } } if = { limit = { country_exists = AST NOT = { has_war_with = AST } } AST = { country_event = { id = sp100.5 } } } } }
+ focus = { id = SP100_ENG_p0_3 icon = GFX_SP100_goal_c3fe941b4ce997 x = 38 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_p0_1 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = BEL NOT = { has_war_with = BEL } } give_guarantee = BEL } if = { limit = { country_exists = HOL NOT = { has_war_with = HOL } } give_guarantee = HOL } } }
+ focus = { id = SP100_ENG_p0_4 icon = GFX_SP100_goal_0706b8e1a61732 x = 42 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_p0_2 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { is_in_faction = no } set_rule = { can_create_factions = yes } create_faction = SP100_ENG_p0_4_faction } if = { limit = { country_exists = NZL NOT = { has_war_with = NZL } } NZL = { country_event = { id = sp100.6 } } } } }
+ focus = { id = SP100_ENG_p0_5 icon = GFX_SP100_goal_5d0ca005370d3b x = 40 y = 4 cost = 5 prerequisite = { focus = SP100_ENG_p0_3 } prerequisite = { focus = SP100_ENG_p0_4 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = USA NOT = { has_war_with = USA } } USA = { country_event = { id = sp100.7 } } } if = { limit = { country_exists = POL NOT = { has_war_with = POL } } POL = { country_event = { id = sp100.8 } } } } }
+ focus = { id = SP100_ENG_p0_6 icon = GFX_SP100_goal_0d3387928b0283 x = 38 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_p0_5 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = NOR NOT = { has_war_with = NOR } } give_guarantee = NOR } if = { limit = { country_exists = DEN NOT = { has_war_with = DEN } } give_guarantee = DEN } add_war_support = 0.05 } }
+ focus = { id = SP100_ENG_p0_7 icon = GFX_SP100_goal_0a2bc91a929e17 x = 42 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_p0_5 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = USA NOT = { has_war_with = USA } } USA = { country_event = { id = sp100.9 } } } add_ideas = SP100_ENG_partnership } }
+ focus = { id = SP100_ENG_p1_0 icon = GFX_SP100_goal_85c8a18d205633 x = 52 y = 1 cost = 3 prerequisite = { focus = SP100_ENG_p0 } mutually_exclusive = { focus = SP100_ENG_p0_0 focus = SP100_ENG_p2_0 focus = SP100_ENG_p3_0 focus = SP100_ENG_p4_0 }  ai_will_do = { factor = 30 modifier = { factor = 6 has_government = democratic } modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = democratic } } } completion_reward = { set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 neutrality = 10 communism = 10 fascism = 10 } set_country_flag = SP100_ENG_paris } }
+ focus = { id = SP100_ENG_p1_1 icon = GFX_SP100_goal_75a35c892a4eaa x = 50 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_p1_0 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = FRA NOT = { has_war_with = FRA } } FRA = { country_event = { id = sp100.10 } } } } }
+ focus = { id = SP100_ENG_p1_2 icon = GFX_SP100_goal_2eadcbef9a5a7b x = 54 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_p1_0 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { army_experience = 20 if = { limit = { country_exists = FRA NOT = { has_war_with = FRA } } FRA = { country_event = { id = sp100.11 } } } } }
+ focus = { id = SP100_ENG_p1_3 icon = GFX_SP100_goal_7e7964797b9b75 x = 50 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_p1_1 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = BEL NOT = { has_war_with = BEL } } give_guarantee = BEL } if = { limit = { country_exists = LUX NOT = { has_war_with = LUX } } give_guarantee = LUX } } }
+ focus = { id = SP100_ENG_p1_4 icon = GFX_SP100_goal_85ba444a15f4a4 x = 54 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_p1_2 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = FRA NOT = { has_war_with = FRA } } FRA = { country_event = { id = sp99.4 } } } } }
+ focus = { id = SP100_ENG_p1_5 icon = GFX_SP100_goal_f6d276c0bb2b1c x = 52 y = 4 cost = 5 prerequisite = { focus = SP100_ENG_p1_3 } prerequisite = { focus = SP100_ENG_p1_4 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_european } }
+ focus = { id = SP100_ENG_p1_6 icon = GFX_SP100_goal_93ae058c292a21 x = 50 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_p1_5 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { navy_experience = 30 if = { limit = { country_exists = FRA NOT = { has_war_with = FRA } } FRA = { country_event = { id = sp100.13 } } } } }
+ focus = { id = SP100_ENG_p1_7 icon = GFX_SP100_goal_fd1efc7c4b77ee x = 54 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_p1_5 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = WGR NOT = { has_war_with = WGR } } give_guarantee = WGR } add_war_support = 0.05 } }
+ focus = { id = SP100_ENG_p2_0 icon = GFX_SP100_goal_54a5e5722b94c5 x = 64 y = 1 cost = 3 prerequisite = { focus = SP100_ENG_p0 } mutually_exclusive = { focus = SP100_ENG_p0_0 focus = SP100_ENG_p1_0 focus = SP100_ENG_p3_0 focus = SP100_ENG_p4_0 }  ai_will_do = { factor = 30 modifier = { factor = 12 has_government = communism } modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = communism } } } completion_reward = { set_politics = { ruling_party = communism elections_allowed = no } set_popularities = { communism = 70 democratic = 10 neutrality = 10 fascism = 10 } set_country_flag = SP100_ENG_labour } }
+ focus = { id = SP100_ENG_p2_1 icon = GFX_SP100_goal_053f810f95a7b5 x = 62 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_p2_0 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_municipal } }
+ focus = { id = SP100_ENG_p2_2 icon = GFX_SP100_goal_c6d7fd6933f306 x = 66 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_p2_0 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { NOT = { country_exists = EGY } any_owned_state = { is_core_of = EGY } } release = EGY } else_if = { limit = { EGY = { is_subject_of = ROOT } } set_autonomy = { target = EGY autonomy_state = autonomy_free end_wars = no } } if = { limit = { NOT = { country_exists = RAJ } any_owned_state = { is_core_of = RAJ } } release = RAJ } else_if = { limit = { RAJ = { is_subject_of = ROOT } } set_autonomy = { target = RAJ autonomy_state = autonomy_free end_wars = no } } } }
+ focus = { id = SP100_ENG_p2_3 icon = GFX_SP100_goal_dae60261d46efa x = 62 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_p2_1 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = IRE owns_state = 119 } IRE = { transfer_state = 119 } } } }
+ focus = { id = SP100_ENG_p2_4 icon = GFX_SP100_goal_e35359e4ba1dc2 x = 66 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_p2_2 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { NOT = { country_exists = RAJ } any_owned_state = { is_core_of = RAJ } } release = RAJ } else_if = { limit = { RAJ = { is_subject_of = ROOT } } set_autonomy = { target = RAJ autonomy_state = autonomy_free end_wars = no } } if = { limit = { NOT = { country_exists = MAL } any_owned_state = { is_core_of = MAL } } release = MAL } else_if = { limit = { MAL = { is_subject_of = ROOT } } set_autonomy = { target = MAL autonomy_state = autonomy_free end_wars = no } } if = { limit = { NOT = { country_exists = SRL } any_owned_state = { is_core_of = SRL } } release = SRL } else_if = { limit = { SRL = { is_subject_of = ROOT } } set_autonomy = { target = SRL autonomy_state = autonomy_free end_wars = no } } } }
+ focus = { id = SP100_ENG_p2_5 icon = GFX_SP100_goal_4deb13ee4a147a x = 64 y = 4 cost = 5 prerequisite = { focus = SP100_ENG_p2_3 } prerequisite = { focus = SP100_ENG_p2_4 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { NOT = { country_exists = KEN } any_owned_state = { is_core_of = KEN } } release = KEN } else_if = { limit = { KEN = { is_subject_of = ROOT } } set_autonomy = { target = KEN autonomy_state = autonomy_free end_wars = no } } if = { limit = { NOT = { country_exists = UGA } any_owned_state = { is_core_of = UGA } } release = UGA } else_if = { limit = { UGA = { is_subject_of = ROOT } } set_autonomy = { target = UGA autonomy_state = autonomy_free end_wars = no } } if = { limit = { NOT = { country_exists = SUD } any_owned_state = { is_core_of = SUD } } release = SUD } else_if = { limit = { SUD = { is_subject_of = ROOT } } set_autonomy = { target = SUD autonomy_state = autonomy_free end_wars = no } } if = { limit = { NOT = { country_exists = NGA } any_owned_state = { is_core_of = NGA } } release = NGA } else_if = { limit = { NGA = { is_subject_of = ROOT } } set_autonomy = { target = NGA autonomy_state = autonomy_free end_wars = no } } } }
+ focus = { id = SP100_ENG_p2_6 icon = GFX_SP100_goal_10180156c4011f x = 62 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_p2_5 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { is_in_faction = no } set_rule = { can_create_factions = yes } create_faction = SP100_ENG_p2_6_faction } if = { limit = { country_exists = RSF NOT = { has_war_with = RSF } } RSF = { country_event = { id = sp100.14 } } } } }
+ focus = { id = SP100_ENG_p2_7 icon = GFX_SP100_goal_ed8efcf4038a55 x = 66 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_p2_5 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = FRA NOT = { has_war_with = FRA } } FRA = { country_event = { id = sp100.15 } } } add_equipment_to_stockpile = { type = convoy amount = 80 producer = ENG } } }
+ focus = { id = SP100_ENG_p3_0 icon = GFX_SP100_goal_c3e1254694d843 x = 76 y = 1 cost = 3 prerequisite = { focus = SP100_ENG_p0 } mutually_exclusive = { focus = SP100_ENG_p0_0 focus = SP100_ENG_p1_0 focus = SP100_ENG_p2_0 focus = SP100_ENG_p4_0 }  ai_will_do = { factor = 30 modifier = { factor = 12 has_government = neutrality } modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = neutrality } } } completion_reward = { set_politics = { ruling_party = neutrality elections_allowed = no } set_popularities = { neutrality = 70 democratic = 10 communism = 10 fascism = 10 } set_country_flag = SP100_ENG_imperial } }
+ focus = { id = SP100_ENG_p3_1 icon = GFX_SP100_goal_007f678fe2a8a7 x = 74 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_p3_0 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_crown } }
+ focus = { id = SP100_ENG_p3_2 icon = GFX_SP100_goal_3949f65c6f4499 x = 78 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_p3_0 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = CAN NOT = { has_war_with = CAN } } CAN = { country_event = { id = sp100.16 } } } if = { limit = { country_exists = AST NOT = { has_war_with = AST } } AST = { country_event = { id = sp100.17 } } } } }
+ focus = { id = SP100_ENG_p3_3 icon = GFX_SP100_goal_cceac35a68894a x = 74 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_p3_1 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_preference if = { limit = { country_exists = SAF NOT = { has_war_with = SAF } } SAF = { country_event = { id = sp100.18 } } } } }
+ focus = { id = SP100_ENG_p3_4 icon = GFX_SP100_goal_5fac81737ece0a x = 78 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_p3_2 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 447 } 447 = { add_building_construction = { type = naval_base level = 2 instant_build = yes } } } if = { limit = { owns_state = 453 } 453 = { add_building_construction = { type = bunker level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_p3_5 icon = GFX_SP100_goal_1a62dbd0b711ea x = 76 y = 4 cost = 5 prerequisite = { focus = SP100_ENG_p3_3 } prerequisite = { focus = SP100_ENG_p3_4 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { is_in_faction = no } set_rule = { can_create_factions = yes } create_faction = SP100_ENG_p3_5_faction } if = { limit = { country_exists = NZL NOT = { has_war_with = NZL } } NZL = { country_event = { id = sp100.19 } } } } }
+ focus = { id = SP100_ENG_p3_6 icon = GFX_SP100_goal_2adb998ae9f093 x = 74 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_p3_5 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = RAJ NOT = { has_war_with = RAJ } } RAJ = { country_event = { id = sp100.20 } } } add_manpower = 60000 } }
+ focus = { id = SP100_ENG_p3_7 icon = GFX_SP100_goal_3adcfdf7179a9e x = 78 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_p3_5 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_routes add_equipment_to_stockpile = { type = convoy amount = 100 producer = ENG } } }
+ focus = { id = SP100_ENG_p4_0 icon = GFX_SP100_goal_885dec07f9fd70 x = 88 y = 1 cost = 3 prerequisite = { focus = SP100_ENG_p0 } mutually_exclusive = { focus = SP100_ENG_p0_0 focus = SP100_ENG_p1_0 focus = SP100_ENG_p2_0 focus = SP100_ENG_p3_0 }  ai_will_do = { factor = 30 modifier = { factor = 12 has_government = fascism } modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = fascism } } } completion_reward = { set_politics = { ruling_party = fascism elections_allowed = no } set_popularities = { fascism = 70 democratic = 10 neutrality = 10 communism = 10 } set_country_flag = SP100_ENG_directorate } }
+ focus = { id = SP100_ENG_p4_1 icon = GFX_SP100_goal_aae086b0309b40 x = 86 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_p4_0 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_ENG_corporatism } }
+ focus = { id = SP100_ENG_p4_2 icon = GFX_SP100_goal_6584fe4256f9bd x = 90 y = 2 cost = 4 prerequisite = { focus = SP100_ENG_p4_0 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_manpower = 90000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3500 producer = ENG } } }
+ focus = { id = SP100_ENG_p4_3 icon = GFX_SP100_goal_260a6235866897 x = 86 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_p4_1 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 118 } 118 = { add_building_construction = { type = bunker level = 3 instant_build = yes } } } if = { limit = { owns_state = 118 } 118 = { add_building_construction = { type = coastal_bunker level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_ENG_p4_4 icon = GFX_SP100_goal_72c06a4f3a0f2a x = 90 y = 3 cost = 4 prerequisite = { focus = SP100_ENG_p4_2 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = IRE NOT = { has_war_with = IRE } NOT = { is_in_faction_with = IRE } } create_wargoal = { type = annex_everything target = IRE } } } }
+ focus = { id = SP100_ENG_p4_5 icon = GFX_SP100_goal_148cde08babb07 x = 88 y = 4 cost = 5 prerequisite = { focus = SP100_ENG_p4_3 } prerequisite = { focus = SP100_ENG_p4_4 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { is_in_faction = no } set_rule = { can_create_factions = yes } create_faction = SP100_ENG_p4_5_faction } if = { limit = { country_exists = GER NOT = { has_war_with = GER } } GER = { country_event = { id = sp100.21 } } } } }
+ focus = { id = SP100_ENG_p4_6 icon = GFX_SP100_goal_a9ea8396750c4d x = 86 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_p4_5 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = EGY NOT = { has_war_with = EGY } NOT = { is_in_faction_with = EGY } } create_wargoal = { type = annex_everything target = EGY } } if = { limit = { country_exists = RAJ NOT = { has_war_with = RAJ } NOT = { is_in_faction_with = RAJ } } create_wargoal = { type = annex_everything target = RAJ } } } }
+ focus = { id = SP100_ENG_p4_7 icon = GFX_SP100_goal_02c9c59d29a276 x = 90 y = 5 cost = 5 prerequisite = { focus = SP100_ENG_p4_5 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = ITA NOT = { has_war_with = ITA } } ITA = { country_event = { id = sp100.22 } } } add_war_support = 0.08 } }
 }

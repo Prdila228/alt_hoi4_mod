@@ -1,26 +1,26 @@
 focus_tree = { id = sp96_TSR_tree country = { factor = 0 modifier = { add = 1000005 original_tag = TSR } } default = no reset_on_civilwar = no continuous_focus_position = { x = 0 y = 1100 }
- focus = { id = SP96_TSR_0 icon = GFX_SP95_goal_3afcffff4f0c x = 6 y = 0 cost = 1  
+ focus = { id = SP96_TSR_0 icon = GFX_SP100_goal_58ae43528b0e0c x = 6 y = 0 cost = 1  
   available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_manpower = 16000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1800 producer = TSR }if = { limit = { owns_state = 742 controls_state = 742 } 742 = { create_unit = { division = "name = \"Krestiyanske Opolchenya\" division_template = \"Krestiyanske Opolchenya\" start_manpower_factor = 0.8 start_experience_factor = 0.1 start_equipment_factor = 0.85" owner = TSR count = 2 } } } }
  }
- focus = { id = SP96_TSR_1 icon = GFX_SP95_goal_8f335ab0d2ca x = 2 y = 1 cost = 1 prerequisite = { focus = SP96_TSR_0 } 
+ focus = { id = SP96_TSR_1 icon = GFX_SP100_goal_ab40deb39422be x = 2 y = 1 cost = 1 prerequisite = { focus = SP96_TSR_0 } 
   available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized has_war = yes } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 25 producer = TSR } add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 120 producer = TSR } if = { limit = { owns_state = 742 controls_state = 742 } 742 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } }
  }
- focus = { id = SP96_TSR_2 icon = GFX_SP95_goal_c99d977c3f8f x = 2 y = 2 cost = 1 prerequisite = { focus = SP96_TSR_1 } 
+ focus = { id = SP96_TSR_2 icon = GFX_SP100_goal_b9c66fe1ee3296 x = 2 y = 2 cost = 1 prerequisite = { focus = SP96_TSR_1 } 
   available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized has_war = yes } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2500 producer = TSR } if = { limit = { owns_state = 742 controls_state = 742 } 742 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } }
  }
- focus = { id = SP96_TSR_3 icon = GFX_SP95_goal_63405fbc1454 x = 6 y = 1 cost = 2 prerequisite = { focus = SP96_TSR_2 } 
+ focus = { id = SP96_TSR_3 icon = GFX_SP100_goal_9f104552a787bd x = 6 y = 1 cost = 2 prerequisite = { focus = SP96_TSR_2 } 
   available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_stability = 0.05 add_war_support = 0.08 }
  }
- focus = { id = SP96_TSR_4 icon = GFX_SP95_goal_8f335ab0d2ca x = 6 y = 2 cost = 1 prerequisite = { focus = SP96_TSR_3 } 
+ focus = { id = SP96_TSR_4 icon = GFX_SP100_goal_3f88e111a21c15 x = 6 y = 2 cost = 1 prerequisite = { focus = SP96_TSR_3 } 
   available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized has_war = yes } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_manpower = 12000 if = { limit = { owns_state = 742 controls_state = 742 } 742 = { create_unit = { division = "name = \"Krestiyanske Opolchenya\" division_template = \"Krestiyanske Opolchenya\" start_manpower_factor = 0.8 start_experience_factor = 0.1 start_equipment_factor = 0.85" owner = TSR count = 2 } } }add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1800 producer = TSR } }
  }
- focus = { id = SP96_TSR_5 icon = GFX_SP95_goal_f6ef091cff3c x = 6 y = 3 cost = 1 prerequisite = { focus = SP96_TSR_4 } 
+ focus = { id = SP96_TSR_5 icon = GFX_SP100_goal_bcbbcb88f994a9 x = 6 y = 3 cost = 1 prerequisite = { focus = SP96_TSR_4 } 
   available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized has_war = yes } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_timed_idea = { idea = SP96_TSR_offensive days = 240 } add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 150 producer = TSR } }
  }
- focus = { id = SP96_TSR_6 icon = GFX_SP95_goal_63405fbc1454 x = 10 y = 1 cost = 2 prerequisite = { focus = SP96_TSR_0 } 
+ focus = { id = SP96_TSR_6 icon = GFX_SP100_goal_b2cfb3d632a3c8 x = 10 y = 1 cost = 2 prerequisite = { focus = SP96_TSR_0 } 
   available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized has_war = no } cancel_if_invalid = yes ai_will_do = { factor = 50 } completion_reward = { add_stability = 0.07 if = { limit = { owns_state = 742 controls_state = 742 } 742 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } }
  }
- focus = { id = SP96_TSR_7 icon = GFX_SP95_goal_1011b8c0360c x = 10 y = 2 cost = 2 prerequisite = { focus = SP96_TSR_6 } 
+ focus = { id = SP96_TSR_7 icon = GFX_SP100_goal_e233988c53efb4 x = 10 y = 2 cost = 2 prerequisite = { focus = SP96_TSR_6 } 
   available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized has_war = no } cancel_if_invalid = yes ai_will_do = { factor = 50 } completion_reward = { every_owned_state = { limit = { OR = { is_core_of = TMS is_core_of = TSR is_core_of = ZKS is_core_of = UZB is_core_of = KYR } } add_core_of = TSR } add_stability = 0.05 }
  }
 }

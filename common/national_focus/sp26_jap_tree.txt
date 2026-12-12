@@ -1,165 +1,81 @@
-focus_tree = { id = sp26_jap_tree country = { factor = 0 modifier = { add = 1000000 original_tag = JAP } } default = no reset_on_civilwar = no
-focus = { id = SP99_JAP_econ1 icon = GFX_goal_generic_construction x = 2 y = 0 cost = 5
- ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = industrial_complex level = 3 } }
-}
-focus = { id = SP99_JAP_econ2 icon = GFX_goal_generic_construction x = 0 y = 1 cost = 5
- prerequisite = { focus = SP99_JAP_econ1 }
- ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = industrial_complex level = 3 } add_stability = 0.03 }
-}
-focus = { id = SP99_JAP_econ3 icon = GFX_goal_generic_construction x = 4 y = 1 cost = 5
- prerequisite = { focus = SP99_JAP_econ1 }
- ai_will_do = { factor = 30 } completion_reward = { capital_scope = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } add_equipment_to_stockpile = { type = train_equipment amount = 35 producer = JAP } }
-}
-focus = { id = SP99_JAP_econ4 icon = GFX_goal_generic_construction x = 2 y = 2 cost = 5
- prerequisite = { focus = SP99_JAP_econ2 }
- prerequisite = { focus = SP99_JAP_econ3 }
- ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = arms_factory level = 3 } }
-}
-focus = { id = SP99_JAP_econ5 icon = GFX_goal_generic_construction x = 0 y = 3 cost = 5
- prerequisite = { focus = SP99_JAP_econ4 }
- ai_will_do = { factor = 30 } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 45 producer = JAP } add_offsite_building = { type = industrial_complex level = 2 } }
-}
-focus = { id = SP99_JAP_econ6 icon = GFX_goal_generic_construction x = 4 y = 3 cost = 5
- prerequisite = { focus = SP99_JAP_econ4 }
- ai_will_do = { factor = 30 } completion_reward = { add_research_slot = 1 add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } }
-}
-focus = { id = SP99_JAP_econ7 icon = GFX_goal_generic_construction x = 2 y = 4 cost = 7
- prerequisite = { focus = SP99_JAP_econ5 }
- prerequisite = { focus = SP99_JAP_econ6 }
- ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = arms_factory level = 4 } add_offsite_building = { type = industrial_complex level = 3 } }
-}
-focus = { id = SP99_JAP_econ8 icon = GFX_goal_generic_construction x = 2 y = 5 cost = 7
- prerequisite = { focus = SP99_JAP_econ7 }
- ai_will_do = { factor = 30 } completion_reward = { add_ideas = SP99_JAP_industry add_offsite_building = { type = industrial_complex level = 3 } }
-}
-focus = { id = SP99_JAP_army1 icon = GFX_goal_generic_army_doctrines x = 12 y = 0 cost = 5
- ai_will_do = { factor = 25 } completion_reward = { army_experience = 25 add_command_power = 20 }
-}
-focus = { id = SP99_JAP_army2 icon = GFX_goal_generic_army_doctrines x = 10 y = 1 cost = 5
- prerequisite = { focus = SP99_JAP_army1 }
- ai_will_do = { factor = 25 } completion_reward = { add_manpower = 40000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2500 producer = JAP } }
-}
-focus = { id = SP99_JAP_army3 icon = GFX_goal_generic_army_doctrines x = 14 y = 1 cost = 5
- prerequisite = { focus = SP99_JAP_army1 }
- ai_will_do = { factor = 25 } completion_reward = { add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 350 producer = JAP } army_experience = 20 }
-}
-focus = { id = SP99_JAP_army4 icon = GFX_goal_generic_army_doctrines x = 12 y = 2 cost = 5
- prerequisite = { focus = SP99_JAP_army2 }
- prerequisite = { focus = SP99_JAP_army3 }
- ai_will_do = { factor = 25 } completion_reward = { add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 500 producer = JAP } add_offsite_building = { type = arms_factory level = 2 } }
-}
-focus = { id = SP99_JAP_army5 icon = GFX_goal_generic_army_doctrines x = 10 y = 3 cost = 5
- prerequisite = { focus = SP99_JAP_army4 }
- ai_will_do = { factor = 25 } completion_reward = { add_equipment_to_stockpile = { type = train_equipment amount = 50 producer = JAP } add_equipment_to_stockpile = { type = support_equipment_1 amount = 400 producer = JAP } }
-}
-focus = { id = SP99_JAP_army6 icon = GFX_goal_generic_army_doctrines x = 14 y = 3 cost = 5
- prerequisite = { focus = SP99_JAP_army4 }
- ai_will_do = { factor = 25 } completion_reward = { army_experience = 50 add_war_support = 0.05 }
-}
-focus = { id = SP99_JAP_army7 icon = GFX_goal_generic_army_doctrines x = 12 y = 4 cost = 7
- prerequisite = { focus = SP99_JAP_army5 }
- prerequisite = { focus = SP99_JAP_army6 }
- ai_will_do = { factor = 25 } completion_reward = { add_ideas = SP99_JAP_army add_manpower = 40000 }
-}
-focus = { id = SP99_JAP_navy1 icon = GFX_goal_generic_navy_doctrines_tactics x = 22 y = 0 cost = 5
- ai_will_do = { factor = 12 } completion_reward = { navy_experience = 30 add_offsite_building = { type = dockyard level = 2 } }
-}
-focus = { id = SP99_JAP_navy2 icon = GFX_goal_generic_navy_doctrines_tactics x = 20 y = 1 cost = 5
- prerequisite = { focus = SP99_JAP_navy1 }
- ai_will_do = { factor = 12 } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 100 producer = JAP } navy_experience = 20 }
-}
-focus = { id = SP99_JAP_navy3 icon = GFX_goal_generic_navy_doctrines_tactics x = 24 y = 1 cost = 5
- prerequisite = { focus = SP99_JAP_navy1 }
- ai_will_do = { factor = 12 } completion_reward = { add_offsite_building = { type = dockyard level = 3 } }
-}
-focus = { id = SP99_JAP_navy4 icon = GFX_goal_generic_navy_doctrines_tactics x = 22 y = 2 cost = 5
- prerequisite = { focus = SP99_JAP_navy2 }
- prerequisite = { focus = SP99_JAP_navy3 }
- ai_will_do = { factor = 12 } completion_reward = { navy_experience = 35 add_equipment_to_stockpile = { type = convoy amount = 50 producer = JAP } }
-}
-focus = { id = SP99_JAP_navy5 icon = GFX_goal_generic_navy_doctrines_tactics x = 20 y = 3 cost = 5
- prerequisite = { focus = SP99_JAP_navy4 }
- ai_will_do = { factor = 12 } completion_reward = { navy_experience = 50 air_experience = 20 }
-}
-focus = { id = SP99_JAP_navy6 icon = GFX_goal_generic_navy_doctrines_tactics x = 24 y = 3 cost = 5
- prerequisite = { focus = SP99_JAP_navy4 }
- ai_will_do = { factor = 12 } completion_reward = { add_offsite_building = { type = dockyard level = 4 } navy_experience = 25 }
-}
-focus = { id = SP99_JAP_navy7 icon = GFX_goal_generic_navy_doctrines_tactics x = 22 y = 4 cost = 7
- prerequisite = { focus = SP99_JAP_navy5 }
- prerequisite = { focus = SP99_JAP_navy6 }
- ai_will_do = { factor = 12 } completion_reward = { add_ideas = SP99_JAP_fleet }
-}
-focus = { id = SP99_JAP_air1 icon = GFX_goal_generic_air_doctrine x = 32 y = 0 cost = 5
- ai_will_do = { factor = 10 } completion_reward = { air_experience = 30 }
-}
-focus = { id = SP99_JAP_air2 icon = GFX_goal_generic_air_doctrine x = 30 y = 1 cost = 5
- prerequisite = { focus = SP99_JAP_air1 }
- ai_will_do = { factor = 10 } completion_reward = { air_experience = 30 add_war_support = 0.03 }
-}
-focus = { id = SP99_JAP_air3 icon = GFX_goal_generic_air_doctrine x = 34 y = 1 cost = 5
- prerequisite = { focus = SP99_JAP_air1 }
- ai_will_do = { factor = 10 } completion_reward = { air_experience = 45 add_offsite_building = { type = arms_factory level = 2 } }
-}
-focus = { id = SP99_JAP_air4 icon = GFX_goal_generic_air_doctrine x = 32 y = 2 cost = 5
- prerequisite = { focus = SP99_JAP_air2 }
- prerequisite = { focus = SP99_JAP_air3 }
- ai_will_do = { factor = 10 } completion_reward = { add_ideas = SP99_JAP_air add_offsite_building = { type = arms_factory level = 3 } }
-}
-focus = { id = SP99_JAP_politics icon = GFX_goal_generic_political_pressure x = 43 y = 0 cost = 5
- ai_will_do = { factor = 50 } completion_reward = { remove_ideas = SP26_JAP_crisis add_political_power = 75 }
-}
-focus = { id = SP99_JAP_pol1_1 icon = GFX_goal_generic_political_pressure x = 39 y = 1 cost = 7
- prerequisite = { focus = SP99_JAP_politics }
- mutually_exclusive = { focus = SP99_JAP_pol2_1 }
- ai_will_do = { factor = 25 modifier = { factor = 8 is_historical_focus_on = yes } } completion_reward = { set_politics = { ruling_party = fascism elections_allowed = no } set_popularities = { democratic = 10 neutrality = 10 fascism = 70 communism = 10 } promote_character = SP26_JAP_army_leader add_war_support = 0.10 }
-}
-focus = { id = SP99_JAP_pol1_2 icon = GFX_goal_generic_political_pressure x = 39 y = 2 cost = 5
- prerequisite = { focus = SP99_JAP_pol1_1 }
- ai_will_do = { factor = 25 } completion_reward = { add_ideas = SP99_JAP_expansion add_manpower = 50000 }
-}
-focus = { id = SP99_JAP_pol1_3 icon = GFX_goal_generic_political_pressure x = 39 y = 3 cost = 5
- prerequisite = { focus = SP99_JAP_pol1_2 }
- ai_will_do = { factor = 25 } completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 7000 producer = JAP } add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 400 producer = JAP } }
-}
-focus = { id = SP99_JAP_pol1_4 icon = GFX_goal_generic_political_pressure x = 39 y = 4 cost = 5
- prerequisite = { focus = SP99_JAP_pol1_3 }
- available = { country_exists = CHI NOT = { is_in_faction_with = CHI } } cancel_if_invalid = yes
- ai_will_do = { factor = 25 } completion_reward = { if = { limit = { country_exists = CHI NOT = { has_war_with = CHI } NOT = { is_in_faction_with = CHI } } create_wargoal = { type = annex_everything target = CHI } } }
-}
-focus = { id = SP99_JAP_pol1_5 icon = GFX_goal_generic_political_pressure x = 39 y = 5 cost = 5
- prerequisite = { focus = SP99_JAP_pol1_4 }
- ai_will_do = { factor = 25 } completion_reward = { if = { limit = { country_exists = CHI NOT = { has_war_with = CHI } NOT = { is_in_faction_with = CHI } } declare_war_on = { target = CHI type = annex_everything } } }
-}
-focus = { id = SP99_JAP_pol1_6 icon = GFX_goal_generic_political_pressure x = 39 y = 6 cost = 5
- prerequisite = { focus = SP99_JAP_pol1_5 }
- ai_will_do = { factor = 25 } completion_reward = { add_offsite_building = { type = arms_factory level = 5 } add_war_support = 0.07 }
-}
-focus = { id = SP99_JAP_pol2_1 icon = GFX_goal_generic_political_pressure x = 47 y = 1 cost = 7
- prerequisite = { focus = SP99_JAP_politics }
- mutually_exclusive = { focus = SP99_JAP_pol1_1 }
- ai_will_do = { factor = 25 modifier = { factor = 0 is_historical_focus_on = yes } } completion_reward = { set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 neutrality = 10 fascism = 10 communism = 10 } promote_character = SP26_JAP_diet_leader add_stability = 0.08 }
-}
-focus = { id = SP99_JAP_pol2_2 icon = GFX_goal_generic_political_pressure x = 47 y = 2 cost = 5
- prerequisite = { focus = SP99_JAP_pol2_1 }
- available = { country_exists = USA has_war = no } cancel_if_invalid = yes
- ai_will_do = { factor = 25 } completion_reward = { USA = { country_event = { id = sp99.6 } } }
-}
-focus = { id = SP99_JAP_pol2_3 icon = GFX_goal_generic_political_pressure x = 47 y = 3 cost = 5
- prerequisite = { focus = SP99_JAP_pol2_2 }
- ai_will_do = { factor = 25 } completion_reward = { add_ideas = SP99_JAP_pacific if = { limit = { country_exists = PHI NOT = { has_war_with = PHI } } give_guarantee = PHI } }
-}
-focus = { id = SP99_JAP_pol2_4 icon = GFX_goal_generic_political_pressure x = 47 y = 4 cost = 5
- prerequisite = { focus = SP99_JAP_pol2_3 }
- ai_will_do = { factor = 25 } completion_reward = { add_offsite_building = { type = industrial_complex level = 4 } add_stability = 0.04 }
-}
-focus = { id = SP99_JAP_pol2_5 icon = GFX_goal_generic_political_pressure x = 47 y = 5 cost = 5
- prerequisite = { focus = SP99_JAP_pol2_4 }
- available = { is_in_faction_with = USA } cancel_if_invalid = yes
- ai_will_do = { factor = 25 } completion_reward = { army_experience = 40 navy_experience = 40 }
-}
-focus = { id = SP99_JAP_pol2_6 icon = GFX_goal_generic_political_pressure x = 47 y = 6 cost = 5
- prerequisite = { focus = SP99_JAP_pol2_5 }
- ai_will_do = { factor = 25 } completion_reward = { add_research_slot = 1 add_stability = 0.06 }
-}
+focus_tree = { id = sp26_jap_tree country = { factor = 0 modifier = { add = 1000000 original_tag = JAP } } default = no reset_on_civilwar = no continuous_focus_position = { x = 0 y = 1900 }
+ focus = { id = SP100_JAP_e0 icon = GFX_SP100_goal_0fb9cf4d058d6e x = 6 y = 0 cost = 3    ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_review } }
+ focus = { id = SP100_JAP_e1_1 icon = GFX_SP100_goal_bdac8d4252a810 x = 0 y = 1 cost = 4 prerequisite = { focus = SP100_JAP_e0 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_zaibatsu } }
+ focus = { id = SP100_JAP_e1_2 icon = GFX_SP100_goal_6ab93a2d7b7071 x = 0 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_e1_1 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 531 } 531 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } if = { limit = { owns_state = 531 } 531 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_e1_3 icon = GFX_SP100_goal_3fad3eeac91f73 x = -1 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_e1_2 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 532 } 532 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } if = { limit = { owns_state = 532 } 532 = { add_building_construction = { type = air_base level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_e1_4 icon = GFX_SP100_goal_129f0820f6b8d0 x = 1 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_e1_2 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 528 } 528 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } } }
+ focus = { id = SP100_JAP_e1_5 icon = GFX_SP100_goal_8b6f5bd0357c07 x = 0 y = 4 cost = 5 prerequisite = { focus = SP100_JAP_e1_3 } prerequisite = { focus = SP100_JAP_e1_4 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 282 } 282 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 282 } 282 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_e1_6 icon = GFX_SP100_goal_32d1f217fac501 x = 0 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_e1_5 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_industrialboard } }
+ focus = { id = SP100_JAP_e2_1 icon = GFX_SP100_goal_bfb423d042b30d x = 6 y = 1 cost = 4 prerequisite = { focus = SP100_JAP_e0 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_rice } }
+ focus = { id = SP100_JAP_e2_2 icon = GFX_SP100_goal_fd11d2f146661d x = 6 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_e2_1 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 536 } 536 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 536 } 536 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_e2_3 icon = GFX_SP100_goal_b15321cab9a668 x = 5 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_e2_2 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 525 } 525 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 527 } 527 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } add_equipment_to_stockpile = { type = train_equipment_1 amount = 50 producer = JAP } } }
+ focus = { id = SP100_JAP_e2_4 icon = GFX_SP100_goal_aa0791fd257cd2 x = 7 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_e2_2 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 524 } 524 = { add_building_construction = { type = naval_base level = 2 instant_build = yes } } } if = { limit = { owns_state = 524 } 524 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_e2_5 icon = GFX_SP100_goal_fa0cdce040354f x = 6 y = 4 cost = 5 prerequisite = { focus = SP100_JAP_e2_3 } prerequisite = { focus = SP100_JAP_e2_4 }   ai_will_do = { factor = 30  } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 100 producer = JAP } if = { limit = { owns_state = 529 } 529 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = dockyard level = 1 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_e2_6 icon = GFX_SP100_goal_a88ecd8611b201 x = 6 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_e2_5 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = SIA NOT = { has_war_with = SIA } } SIA = { country_event = { id = sp100.43 } } } if = { limit = { country_exists = INS NOT = { has_war_with = INS } } INS = { country_event = { id = sp100.44 } } } } }
+ focus = { id = SP100_JAP_e3_1 icon = GFX_SP100_goal_360875744b51d7 x = 12 y = 1 cost = 4 prerequisite = { focus = SP100_JAP_e0 }   ai_will_do = { factor = 30  } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 2 category = electronics } } }
+ focus = { id = SP100_JAP_e3_2 icon = GFX_SP100_goal_889604fda0d251 x = 12 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_e3_1 }   ai_will_do = { factor = 30  } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 2 category = naval_equipment } } }
+ focus = { id = SP100_JAP_e3_3 icon = GFX_SP100_goal_da91317299f292 x = 11 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_e3_2 }   ai_will_do = { factor = 30  } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 2 category = industry } } }
+ focus = { id = SP100_JAP_e3_4 icon = GFX_SP100_goal_d51a3fd4f24ae7 x = 13 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_e3_2 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 282 } 282 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } } } add_tech_bonus = { bonus = 0.75 uses = 1 category = electronics } } }
+ focus = { id = SP100_JAP_e3_5 icon = GFX_SP100_goal_712dd622baddf5 x = 12 y = 4 cost = 5 prerequisite = { focus = SP100_JAP_e3_3 } prerequisite = { focus = SP100_JAP_e3_4 }   ai_will_do = { factor = 30  } completion_reward = { add_research_slot = 1 } }
+ focus = { id = SP100_JAP_e3_6 icon = GFX_SP100_goal_be8750a696977a x = 12 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_e3_5 }   ai_will_do = { factor = 30  } completion_reward = { add_research_slot = 1 } }
+ focus = { id = SP100_JAP_ef1 icon = GFX_SP100_goal_273f6c3f6ca891 x = 0 y = 6 cost = 5 prerequisite = { focus = SP100_JAP_e1_6 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 531 } 531 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } if = { limit = { owns_state = 532 } 532 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } add_ideas = SP100_JAP_self } }
+ focus = { id = SP100_JAP_ef2 icon = GFX_SP100_goal_82bcdcccfcb7b8 x = 6 y = 6 cost = 5 prerequisite = { focus = SP100_JAP_e2_6 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = USA NOT = { has_war_with = USA } } USA = { country_event = { id = sp100.45 } } } add_equipment_to_stockpile = { type = convoy amount = 80 producer = JAP } } }
+ focus = { id = SP100_JAP_ef3 icon = GFX_SP100_goal_8d231e89cd6fb1 x = 12 y = 6 cost = 5 prerequisite = { focus = SP100_JAP_e3_6 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 533 } 533 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 534 } 534 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 535 } 535 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_ef4 icon = GFX_SP100_goal_8758d371754ac3 x = 6 y = 7 cost = 6 prerequisite = { focus = SP100_JAP_ef1 } prerequisite = { focus = SP100_JAP_ef2 } prerequisite = { focus = SP100_JAP_ef3 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_system } }
+ focus = { id = SP100_JAP_m0 icon = GFX_SP100_goal_ad456f37e890d8 x = 26 y = 0 cost = 3    ai_will_do = { factor = 30  } completion_reward = { army_experience = 20 navy_experience = 20 } }
+ focus = { id = SP100_JAP_m1_1 icon = GFX_SP100_goal_958aafd8e9022d x = 20 y = 1 cost = 4 prerequisite = { focus = SP100_JAP_m0 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_field } }
+ focus = { id = SP100_JAP_m1_2 icon = GFX_SP100_goal_6f63c5cda23709 x = 20 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_m1_1 }   ai_will_do = { factor = 30  } completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 6500 producer = JAP } add_manpower = 100000 } }
+ focus = { id = SP100_JAP_m1_3 icon = GFX_SP100_goal_6f32cf5ece1408 x = 19 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_m1_2 }   ai_will_do = { factor = 30  } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 1 category = land_doctrine } add_equipment_to_stockpile = { type = support_equipment_1 amount = 400 producer = JAP } } }
+ focus = { id = SP100_JAP_m1_4 icon = GFX_SP100_goal_18fc99a27024ba x = 21 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_m1_2 }   ai_will_do = { factor = 30  } completion_reward = { add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 650 producer = JAP } add_equipment_to_stockpile = { type = train_equipment_1 amount = 70 producer = JAP } } }
+ focus = { id = SP100_JAP_m1_5 icon = GFX_SP100_goal_9aabf47fb6a2d8 x = 20 y = 4 cost = 5 prerequisite = { focus = SP100_JAP_m1_3 } prerequisite = { focus = SP100_JAP_m1_4 }   ai_will_do = { factor = 30  } completion_reward = { add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 500 producer = JAP } army_experience = 30 } }
+ focus = { id = SP100_JAP_m1_6 icon = GFX_SP100_goal_621cdbdda5ab2e x = 20 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_m1_5 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_expedition } }
+ focus = { id = SP100_JAP_m2_1 icon = GFX_SP100_goal_7426b0f980acfe x = 26 y = 1 cost = 4 prerequisite = { focus = SP100_JAP_m0 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_combined navy_experience = 30 } }
+ focus = { id = SP100_JAP_m2_2 icon = GFX_SP100_goal_39c99c5dd6b7a2 x = 26 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_m2_1 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 282 } 282 = { add_extra_state_shared_building_slots = 3 add_building_construction = { type = dockyard level = 3 instant_build = yes } } } if = { limit = { owns_state = 282 } 282 = { add_building_construction = { type = naval_base level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_m2_3 icon = GFX_SP100_goal_6facb7d9fce951 x = 25 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_m2_2 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 529 } 529 = { add_extra_state_shared_building_slots = 3 add_building_construction = { type = dockyard level = 3 instant_build = yes } } } add_tech_bonus = { bonus = 0.5 uses = 1 category = naval_equipment } } }
+ focus = { id = SP100_JAP_m2_4 icon = GFX_SP100_goal_c9c73b6c62bb7e x = 27 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_m2_2 }   ai_will_do = { factor = 30  } completion_reward = { air_experience = 35 navy_experience = 25 add_ideas = SP100_JAP_carriers } }
+ focus = { id = SP100_JAP_m2_5 icon = GFX_SP100_goal_45cf4f666df754 x = 26 y = 4 cost = 5 prerequisite = { focus = SP100_JAP_m2_3 } prerequisite = { focus = SP100_JAP_m2_4 }   ai_will_do = { factor = 30  } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 2 category = naval_equipment } navy_experience = 30 } }
+ focus = { id = SP100_JAP_m2_6 icon = GFX_SP100_goal_074dbb3ee36763 x = 26 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_m2_5 }   ai_will_do = { factor = 30  } completion_reward = { add_manpower = 30000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2500 producer = JAP } navy_experience = 20 } }
+ focus = { id = SP100_JAP_m3_1 icon = GFX_SP100_goal_a8773e0731df64 x = 32 y = 1 cost = 4 prerequisite = { focus = SP100_JAP_m0 }   ai_will_do = { factor = 30  } completion_reward = { air_experience = 20 if = { limit = { owns_state = 531 } 531 = { add_building_construction = { type = air_base level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_m3_2 icon = GFX_SP100_goal_5c620c20bb90ee x = 32 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_m3_1 }   ai_will_do = { factor = 30  } completion_reward = { air_experience = 30 add_tech_bonus = { bonus = 0.5 uses = 1 category = electronics } } }
+ focus = { id = SP100_JAP_m3_3 icon = GFX_SP100_goal_cd548f0d84d3b1 x = 31 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_m3_2 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 282 } 282 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } } } if = { limit = { owns_state = 531 } 531 = { add_building_construction = { type = anti_air_building level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_m3_4 icon = GFX_SP100_goal_80dee43a0494f6 x = 33 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_m3_2 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_airtraining } }
+ focus = { id = SP100_JAP_m3_5 icon = GFX_SP100_goal_16a0bc5e3f9a09 x = 32 y = 4 cost = 5 prerequisite = { focus = SP100_JAP_m3_3 } prerequisite = { focus = SP100_JAP_m3_4 }   ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 526 } 526 = { add_building_construction = { type = air_base level = 2 instant_build = yes } } } if = { limit = { owns_state = 646 } 646 = { add_building_construction = { type = air_base level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_m3_6 icon = GFX_SP100_goal_27510df080aa2a x = 32 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_m3_5 }   ai_will_do = { factor = 30  } completion_reward = { air_experience = 40 if = { limit = { owns_state = 532 } 532 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_mf1 icon = GFX_SP100_goal_bbf749112f4811 x = 20 y = 6 cost = 5 prerequisite = { focus = SP100_JAP_m1_6 }   ai_will_do = { factor = 30  } completion_reward = { add_manpower = 120000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 5000 producer = JAP } } }
+ focus = { id = SP100_JAP_mf2 icon = GFX_SP100_goal_259e90a21d5ad9 x = 26 y = 6 cost = 5 prerequisite = { focus = SP100_JAP_m2_6 }   ai_will_do = { factor = 30  } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 150 producer = JAP } add_ideas = SP100_JAP_supply } }
+ focus = { id = SP100_JAP_mf3 icon = GFX_SP100_goal_ccc30f6740dd48 x = 32 y = 6 cost = 5 prerequisite = { focus = SP100_JAP_m3_6 }   ai_will_do = { factor = 30  } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 2 category = electronics } air_experience = 20 } }
+ focus = { id = SP100_JAP_mf4 icon = GFX_SP100_goal_38e9445c7aebc2 x = 26 y = 7 cost = 6 prerequisite = { focus = SP100_JAP_mf1 } prerequisite = { focus = SP100_JAP_mf2 } prerequisite = { focus = SP100_JAP_mf3 }   ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_command } }
+ focus = { id = SP100_JAP_p0 icon = GFX_SP100_goal_1ef77e5b750649 x = 58 y = 0 cost = 3    ai_will_do = { factor = 30  } completion_reward = { add_stability = 0.02 } }
+ focus = { id = SP100_JAP_p0_0 icon = GFX_SP100_goal_1d97f024d88ac4 x = 40 y = 1 cost = 3 prerequisite = { focus = SP100_JAP_p0 } mutually_exclusive = { focus = SP100_JAP_p1_0 focus = SP100_JAP_p2_0 focus = SP100_JAP_p3_0 }  ai_will_do = { factor = 30 modifier = { factor = 12 has_government = fascism } modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = fascism } } } completion_reward = { set_politics = { ruling_party = fascism elections_allowed = no } set_popularities = { fascism = 70 democratic = 10 neutrality = 10 communism = 10 } set_country_flag = SP100_JAP_militarists } }
+ focus = { id = SP100_JAP_p0_1 icon = GFX_SP100_goal_2eaa8839cac1fd x = 38 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_p0_0 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_staff } }
+ focus = { id = SP100_JAP_p0_2 icon = GFX_SP100_goal_3fea713ca9f4e1 x = 42 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_p0_0 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = MAN NOT = { has_war_with = MAN } } MAN = { country_event = { id = sp100.46 } } } if = { limit = { country_exists = MEN NOT = { has_war_with = MEN } } MEN = { country_event = { id = sp100.47 } } } } }
+ focus = { id = SP100_JAP_p0_3 icon = GFX_SP100_goal_cff5e822169ccb x = 38 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_p0_1 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_manpower = 80000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 5000 producer = JAP } if = { limit = { owns_state = 609 } 609 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_p0_4 icon = GFX_SP100_goal_d6368b783d68d1 x = 42 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_p0_2 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 80 producer = JAP } add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 600 producer = JAP } } }
+ focus = { id = SP100_JAP_p0_5 icon = GFX_SP100_goal_c727a4a580e043 x = 40 y = 4 cost = 5 prerequisite = { focus = SP100_JAP_p0_3 } prerequisite = { focus = SP100_JAP_p0_4 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = CHI NOT = { has_war_with = CHI } NOT = { is_in_faction_with = CHI } } declare_war_on = { target = CHI type = annex_everything } } } }
+ focus = { id = SP100_JAP_p0_6 icon = GFX_SP100_goal_06091abaa00ac9 x = 38 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_p0_5 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { is_in_faction = no } set_rule = { can_create_factions = yes } create_faction = SP100_JAP_p0_6_faction } if = { limit = { country_exists = SIA NOT = { has_war_with = SIA } } SIA = { country_event = { id = sp100.48 } } } } }
+ focus = { id = SP100_JAP_p0_7 icon = GFX_SP100_goal_c43a62a82b7a9f x = 42 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_p0_5 }  available = { has_government = fascism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = INS NOT = { has_war_with = INS } NOT = { is_in_faction_with = INS } } create_wargoal = { type = annex_everything target = INS } } if = { limit = { country_exists = MAL NOT = { has_war_with = MAL } NOT = { is_in_faction_with = MAL } } create_wargoal = { type = annex_everything target = MAL } } } }
+ focus = { id = SP100_JAP_p1_0 icon = GFX_SP100_goal_0bf01133d56030 x = 52 y = 1 cost = 3 prerequisite = { focus = SP100_JAP_p0 } mutually_exclusive = { focus = SP100_JAP_p0_0 focus = SP100_JAP_p2_0 focus = SP100_JAP_p3_0 }  ai_will_do = { factor = 30 modifier = { factor = 12 has_government = democratic } modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = democratic } } } completion_reward = { set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 neutrality = 10 communism = 10 fascism = 10 } set_country_flag = SP100_JAP_parliament } }
+ focus = { id = SP100_JAP_p1_1 icon = GFX_SP100_goal_8224484e3b8783 x = 50 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_p1_0 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_civilian } }
+ focus = { id = SP100_JAP_p1_2 icon = GFX_SP100_goal_0ec18ee0194011 x = 54 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_p1_0 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = CHI NOT = { has_war_with = CHI } } CHI = { country_event = { id = sp100.49 } } } if = { limit = { country_exists = CHI NOT = { has_war_with = CHI } } give_guarantee = CHI } } }
+ focus = { id = SP100_JAP_p1_3 icon = GFX_SP100_goal_b51b52cb45c92d x = 50 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_p1_1 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = USA NOT = { has_war_with = USA } } USA = { country_event = { id = sp100.50 } } } navy_experience = 30 } }
+ focus = { id = SP100_JAP_p1_4 icon = GFX_SP100_goal_23de2d45c069bf x = 54 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_p1_2 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { NOT = { country_exists = KOR } any_owned_state = { is_core_of = KOR } } release = KOR } else_if = { limit = { KOR = { is_subject_of = ROOT } } set_autonomy = { target = KOR autonomy_state = autonomy_free end_wars = no } } } }
+ focus = { id = SP100_JAP_p1_5 icon = GFX_SP100_goal_075c9aa67ddd53 x = 52 y = 4 cost = 5 prerequisite = { focus = SP100_JAP_p1_3 } prerequisite = { focus = SP100_JAP_p1_4 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = USA NOT = { has_war_with = USA } } USA = { country_event = { id = sp99.6 } } } } }
+ focus = { id = SP100_JAP_p1_6 icon = GFX_SP100_goal_dc3925038c0360 x = 50 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_p1_5 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = AST NOT = { has_war_with = AST } } AST = { country_event = { id = sp100.52 } } } if = { limit = { country_exists = PHI NOT = { has_war_with = PHI } } PHI = { country_event = { id = sp100.53 } } } } }
+ focus = { id = SP100_JAP_p1_7 icon = GFX_SP100_goal_b00b111439d2dd x = 54 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_p1_5 }  available = { has_government = democratic } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_freetrade if = { limit = { country_exists = USA NOT = { has_war_with = USA } } USA = { country_event = { id = sp100.54 } } } } }
+ focus = { id = SP100_JAP_p2_0 icon = GFX_SP100_goal_5ffa2e378814e1 x = 64 y = 1 cost = 3 prerequisite = { focus = SP100_JAP_p0 } mutually_exclusive = { focus = SP100_JAP_p0_0 focus = SP100_JAP_p1_0 focus = SP100_JAP_p3_0 }  ai_will_do = { factor = 30 modifier = { factor = 12 has_government = neutrality } modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = neutrality } } } completion_reward = { set_politics = { ruling_party = neutrality elections_allowed = no } set_popularities = { neutrality = 70 democratic = 10 communism = 10 fascism = 10 } set_country_flag = SP100_JAP_emperor } }
+ focus = { id = SP100_JAP_p2_1 icon = GFX_SP100_goal_b52f1e55a30edd x = 62 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_p2_0 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_institutions } }
+ focus = { id = SP100_JAP_p2_2 icon = GFX_SP100_goal_a66cf46c30bc03 x = 66 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_p2_0 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = MAN NOT = { has_war_with = MAN } } MAN = { country_event = { id = sp100.55 } } } if = { limit = { country_exists = MEN NOT = { has_war_with = MEN } } give_guarantee = MEN } } }
+ focus = { id = SP100_JAP_p2_3 icon = GFX_SP100_goal_d5c3ee4a0dc0c4 x = 62 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_p2_1 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 100 producer = JAP } add_ideas = SP100_JAP_commerce } }
+ focus = { id = SP100_JAP_p2_4 icon = GFX_SP100_goal_6ba3472d94e9e8 x = 66 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_p2_2 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 527 } 527 = { add_building_construction = { type = bunker level = 2 instant_build = yes } } } if = { limit = { owns_state = 537 } 537 = { add_building_construction = { type = bunker level = 2 instant_build = yes } } } } }
+ focus = { id = SP100_JAP_p2_5 icon = GFX_SP100_goal_d87c3237333d45 x = 64 y = 4 cost = 5 prerequisite = { focus = SP100_JAP_p2_3 } prerequisite = { focus = SP100_JAP_p2_4 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { is_in_faction = no } set_rule = { can_create_factions = yes } create_faction = SP100_JAP_p2_5_faction } if = { limit = { country_exists = SIA NOT = { has_war_with = SIA } } SIA = { country_event = { id = sp100.56 } } } } }
+ focus = { id = SP100_JAP_p2_6 icon = GFX_SP100_goal_4e06f2ab966297 x = 62 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_p2_5 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { owns_state = 537 } 537 = { add_building_construction = { type = air_base level = 1 instant_build = yes } } } if = { limit = { owns_state = 527 } 527 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } } } add_war_support = 0.04 } }
+ focus = { id = SP100_JAP_p2_7 icon = GFX_SP100_goal_79f915d08a9dd5 x = 66 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_p2_5 }  available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_autonomy } }
+ focus = { id = SP100_JAP_p3_0 icon = GFX_SP100_goal_11fea81e2570c6 x = 76 y = 1 cost = 3 prerequisite = { focus = SP100_JAP_p0 } mutually_exclusive = { focus = SP100_JAP_p0_0 focus = SP100_JAP_p1_0 focus = SP100_JAP_p2_0 }  ai_will_do = { factor = 30 modifier = { factor = 12 has_government = communism } modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = communism } } } completion_reward = { set_politics = { ruling_party = communism elections_allowed = no } set_popularities = { communism = 70 democratic = 10 neutrality = 10 fascism = 10 } set_country_flag = SP100_JAP_revolution } }
+ focus = { id = SP100_JAP_p3_1 icon = GFX_SP100_goal_5c47ec9c4b2f1c x = 74 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_p3_0 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_collectivised } }
+ focus = { id = SP100_JAP_p3_2 icon = GFX_SP100_goal_cb22858fc4f06d x = 78 y = 2 cost = 4 prerequisite = { focus = SP100_JAP_p3_0 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_ideas = SP100_JAP_farmers } }
+ focus = { id = SP100_JAP_p3_3 icon = GFX_SP100_goal_72bd16c4debdfa x = 74 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_p3_1 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { NOT = { country_exists = KOR } any_owned_state = { is_core_of = KOR } } release = KOR } else_if = { limit = { KOR = { is_subject_of = ROOT } } set_autonomy = { target = KOR autonomy_state = autonomy_free end_wars = no } } } }
+ focus = { id = SP100_JAP_p3_4 icon = GFX_SP100_goal_6544b81d683f2d x = 78 y = 3 cost = 4 prerequisite = { focus = SP100_JAP_p3_2 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = PRC NOT = { has_war_with = PRC } } PRC = { country_event = { id = sp100.57 } } } if = { limit = { country_exists = PRC NOT = { has_war_with = PRC } } PRC = { country_event = { id = sp100.58 } } } } }
+ focus = { id = SP100_JAP_p3_5 icon = GFX_SP100_goal_48db5292c2042f x = 76 y = 4 cost = 5 prerequisite = { focus = SP100_JAP_p3_3 } prerequisite = { focus = SP100_JAP_p3_4 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { is_in_faction = no } set_rule = { can_create_factions = yes } create_faction = SP100_JAP_p3_5_faction } if = { limit = { country_exists = RSF NOT = { has_war_with = RSF } } RSF = { country_event = { id = sp100.59 } } } } }
+ focus = { id = SP100_JAP_p3_6 icon = GFX_SP100_goal_7ca7255ef8a224 x = 74 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_p3_5 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { if = { limit = { country_exists = INS NOT = { has_war_with = INS } NOT = { is_in_faction_with = INS } } create_wargoal = { type = annex_everything target = INS } } if = { limit = { country_exists = PHI NOT = { has_war_with = PHI } NOT = { is_in_faction_with = PHI } } create_wargoal = { type = annex_everything target = PHI } } } }
+ focus = { id = SP100_JAP_p3_7 icon = GFX_SP100_goal_341ddf424a2161 x = 78 y = 5 cost = 5 prerequisite = { focus = SP100_JAP_p3_5 }  available = { has_government = communism } cancel_if_invalid = yes ai_will_do = { factor = 30  } completion_reward = { add_manpower = 100000 add_ideas = SP100_JAP_peoples_army } }
 }

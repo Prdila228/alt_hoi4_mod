@@ -8,7 +8,7 @@ focus_tree = {
  reset_on_civilwar = no
 
 focus = {
-		id = GM_expand_industry icon = GFX_goal_generic_construction
+		id = GM_expand_industry icon = GFX_SP100_goal_05192fb26c065e
 		x = 3
 		y = 0
 		cost = 5
@@ -19,7 +19,7 @@ focus = {
 	}
 
 focus = {
-		id = GM_research_funding icon = GFX_SP36_goal_57aa7874940809
+		id = GM_research_funding icon = GFX_SP100_goal_58b7b319dec21a
 		x = 1
 		y = 1
 		cost = 5
@@ -31,7 +31,7 @@ focus = {
 	}
 
 focus = {
-		id = GM_infrastructure_drive icon = GFX_goal_generic_construct_civilian
+		id = GM_infrastructure_drive icon = GFX_SP100_goal_032991a27137f3
 		x = 5
 		y = 1
 		cost = 5
@@ -43,7 +43,7 @@ focus = {
 	}
 
 focus = {
-		id = GM_economic_mobilization icon = GFX_SP36_goal_fb7e6c2b33c147
+		id = GM_economic_mobilization icon = GFX_SP100_goal_95ce3d392abbf0
 		x = 3
 		y = 2
 		cost = 10
@@ -56,7 +56,7 @@ focus = {
 	}
 
 focus = {
-		id = GM_army_reform icon = GFX_goal_generic_army_doctrines
+		id = GM_army_reform icon = GFX_SP100_goal_bf10835ccd49a0
 		x = 11
 		y = 0
 		cost = 5
@@ -68,7 +68,7 @@ focus = {
 	}
 
 focus = {
-		id = GM_conscription_drive icon = GFX_SP36_goal_adb2a51a9fa5b9
+		id = GM_conscription_drive icon = GFX_SP100_goal_13cbf81defcc88
 		x = 9
 		y = 1
 		cost = 5
@@ -80,7 +80,7 @@ focus = {
 	}
 
 focus = {
-		id = GM_naval_program icon = GFX_goal_generic_navy_doctrines_tactics
+		id = GM_naval_program icon = GFX_SP100_goal_12086a43553e08
 		x = 13
 		y = 1
 		cost = 5
@@ -92,7 +92,7 @@ focus = {
 	}
 
 focus = {
-		id = GM_air_program icon = GFX_goal_generic_air_doctrine
+		id = GM_air_program icon = GFX_SP100_goal_389268005cd501
 		x = 11
 		y = 2
 		cost = 10
@@ -106,7 +106,7 @@ focus = {
 	}
 
 focus = {
-		id = GM_national_unity icon = GFX_goal_generic_improve_relations
+		id = GM_national_unity icon = GFX_SP100_goal_4787a9b0b83baf
 		x = 19
 		y = 0
 		cost = 5
@@ -118,7 +118,7 @@ focus = {
 	}
 
 focus = {
-		id = GM_propaganda_campaign icon = GFX_focus_research
+		id = GM_propaganda_campaign icon = GFX_SP100_goal_0e256773b69dd0
 		x = 17
 		y = 1
 		cost = 5
@@ -130,7 +130,7 @@ focus = {
 	}
 
 focus = {
-		id = GM_diplomatic_outreach icon = GFX_goal_generic_political_pressure
+		id = GM_diplomatic_outreach icon = GFX_SP100_goal_e24f3a1e88f254
 		x = 21
 		y = 1
 		cost = 5
@@ -142,7 +142,7 @@ focus = {
 	}
 
 focus = {
-		id = GM_stable_government icon = GFX_goal_generic_political_pressure
+		id = GM_stable_government icon = GFX_SP100_goal_a6804207bae59e
 		x = 19
 		y = 2
 		cost = 10
@@ -156,7 +156,7 @@ focus = {
 	}
 
 focus = {
- id = SP26_GEN_public_works icon = GFX_goal_generic_construction
+ id = SP26_GEN_public_works icon = GFX_SP100_goal_1a56f17fcc01aa
  x = 1
  y = 3
  cost = 5
@@ -166,7 +166,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_machine_tools icon = GFX_goal_generic_construction
+ id = SP26_GEN_machine_tools icon = GFX_SP100_goal_9086f7a6960cc2
  x = 5
  y = 3
  cost = 5
@@ -176,7 +176,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_engineering icon = GFX_goal_generic_scientific_exchange
+ id = SP26_GEN_engineering icon = GFX_SP100_goal_c0dbd2e9bfdf5e
  x = 3
  y = 4
  cost = 7
@@ -186,7 +186,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_staff_college icon = GFX_SP36_goal_adb2a51a9fa5b9
+ id = SP26_GEN_staff_college icon = GFX_SP100_goal_b066c5a76f44fc
  x = 9
  y = 3
  cost = 5
@@ -196,7 +196,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_supply_depots icon = GFX_goal_generic_construction
+ id = SP26_GEN_supply_depots icon = GFX_SP100_goal_e8bc15e43b0c73
  x = 13
  y = 3
  cost = 5
@@ -206,7 +206,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_joint_planning icon = GFX_SP36_goal_cd0bdbc92d4647
+ id = SP26_GEN_joint_planning icon = GFX_SP100_goal_9ae98c434f0fbb
  x = 11
  y = 4
  cost = 7
@@ -216,7 +216,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_civil_service icon = GFX_goal_generic_production
+ id = SP26_GEN_civil_service icon = GFX_SP100_goal_a33036a840004f
  x = 17
  y = 3
  cost = 5
@@ -226,7 +226,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_civil_defence icon = GFX_SP36_goal_3cc959901f4811
+ id = SP26_GEN_civil_defence icon = GFX_SP100_goal_1dc13b413f1a50
  x = 21
  y = 3
  cost = 5
@@ -236,7 +236,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_national_resilience icon = GFX_goal_generic_improve_relations
+ id = SP26_GEN_national_resilience icon = GFX_SP100_goal_7e7f10beb1e5d7
  x = 19
  y = 4
  cost = 7
@@ -246,7 +246,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_political_debate icon = GFX_SP36_goal_685dc663768d26
+ id = SP26_GEN_political_debate icon = GFX_SP100_goal_ac35d797ef69d0
  x = 19
  y = 5
  cost = 5
@@ -256,7 +256,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_choose_democratic icon = GFX_goal_generic_political_pressure
+ id = SP26_GEN_choose_democratic icon = GFX_SP100_goal_63405fbc1454de
  x = 7
  y = 6
  cost = 7
@@ -267,7 +267,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_settlement_democratic icon = GFX_SP36_goal_9dfade2a5a0911
+ id = SP26_GEN_settlement_democratic icon = GFX_SP100_goal_c63b872d53e227
  x = 7
  y = 7
  cost = 10
@@ -277,7 +277,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_choose_neutrality icon = GFX_goal_generic_improve_relations
+ id = SP26_GEN_choose_neutrality icon = GFX_SP100_goal_abdda77bfeee70
  x = 15
  y = 6
  cost = 7
@@ -288,7 +288,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_settlement_neutrality icon = GFX_goal_generic_improve_relations
+ id = SP26_GEN_settlement_neutrality icon = GFX_SP100_goal_3d8101afb87011
  x = 15
  y = 7
  cost = 10
@@ -298,7 +298,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_choose_communism icon = GFX_goal_support_communism
+ id = SP26_GEN_choose_communism icon = GFX_SP100_goal_f66a0a25cf1de2
  x = 23
  y = 6
  cost = 7
@@ -309,7 +309,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_settlement_communism icon = GFX_SP36_goal_36ef93470dbf1c
+ id = SP26_GEN_settlement_communism icon = GFX_SP100_goal_8745b74f804c16
  x = 23
  y = 7
  cost = 10
@@ -319,7 +319,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_choose_fascism icon = GFX_goal_generic_army_doctrines
+ id = SP26_GEN_choose_fascism icon = GFX_SP100_goal_df306b7e8ceaba
  x = 29
  y = 6
  cost = 7
@@ -330,7 +330,7 @@ focus = {
 }
 
 focus = {
- id = SP26_GEN_settlement_fascism icon = GFX_SP36_goal_adb2a51a9fa5b9
+ id = SP26_GEN_settlement_fascism icon = GFX_SP100_goal_3ddc92d5e94c7c
  x = 29
  y = 7
  cost = 10

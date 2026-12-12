@@ -1,0 +1,307 @@
+on_actions = {
+ on_daily_RSF = { effect = {
+if = { limit = { country_exists = ARM ARM = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = ARM } }
+   if = { limit = { is_in_faction_with = ARM is_faction_leader = yes } remove_from_faction = ARM }
+   if = { limit = { NOT = { is_in_faction_with = ARM } } declare_war_on = { target = ARM type = annex_everything } ARM = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = AZR AZR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = AZR } }
+   if = { limit = { is_in_faction_with = AZR is_faction_leader = yes } remove_from_faction = AZR }
+   if = { limit = { NOT = { is_in_faction_with = AZR } } declare_war_on = { target = AZR type = annex_everything } AZR = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = BLR BLR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = BLR } }
+   if = { limit = { is_in_faction_with = BLR is_faction_leader = yes } remove_from_faction = BLR }
+   if = { limit = { NOT = { is_in_faction_with = BLR } } declare_war_on = { target = BLR type = annex_everything } BLR = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = BSK BSK = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = BSK } }
+   if = { limit = { is_in_faction_with = BSK is_faction_leader = yes } remove_from_faction = BSK }
+   if = { limit = { NOT = { is_in_faction_with = BSK } } declare_war_on = { target = BSK type = annex_everything } BSK = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = CHU CHU = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = CHU } }
+   if = { limit = { is_in_faction_with = CHU is_faction_leader = yes } remove_from_faction = CHU }
+   if = { limit = { NOT = { is_in_faction_with = CHU } } declare_war_on = { target = CHU type = annex_everything } CHU = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = CIN CIN = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = CIN } }
+   if = { limit = { is_in_faction_with = CIN is_faction_leader = yes } remove_from_faction = CIN }
+   if = { limit = { NOT = { is_in_faction_with = CIN } } declare_war_on = { target = CIN type = annex_everything } CIN = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = CRI CRI = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = CRI } }
+   if = { limit = { is_in_faction_with = CRI is_faction_leader = yes } remove_from_faction = CRI }
+   if = { limit = { NOT = { is_in_faction_with = CRI } } declare_war_on = { target = CRI type = annex_everything } CRI = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = DAG DAG = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = DAG } }
+   if = { limit = { is_in_faction_with = DAG is_faction_leader = yes } remove_from_faction = DAG }
+   if = { limit = { NOT = { is_in_faction_with = DAG } } declare_war_on = { target = DAG type = annex_everything } DAG = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = EST EST = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = EST } }
+   if = { limit = { is_in_faction_with = EST is_faction_leader = yes } remove_from_faction = EST }
+   if = { limit = { NOT = { is_in_faction_with = EST } } declare_war_on = { target = EST type = annex_everything } EST = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = FIN FIN = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = FIN } }
+   if = { limit = { is_in_faction_with = FIN is_faction_leader = yes } remove_from_faction = FIN }
+   if = { limit = { NOT = { is_in_faction_with = FIN } } declare_war_on = { target = FIN type = annex_everything } FIN = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = GEO GEO = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = GEO } }
+   if = { limit = { is_in_faction_with = GEO is_faction_leader = yes } remove_from_faction = GEO }
+   if = { limit = { NOT = { is_in_faction_with = GEO } } declare_war_on = { target = GEO type = annex_everything } GEO = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = GGG GGG = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = GGG } }
+   if = { limit = { is_in_faction_with = GGG is_faction_leader = yes } remove_from_faction = GGG }
+   if = { limit = { NOT = { is_in_faction_with = GGG } } declare_war_on = { target = GGG type = annex_everything } GGG = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = KAL KAL = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KAL } }
+   if = { limit = { is_in_faction_with = KAL is_faction_leader = yes } remove_from_faction = KAL }
+   if = { limit = { NOT = { is_in_faction_with = KAL } } declare_war_on = { target = KAL type = annex_everything } KAL = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = KAR KAR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KAR } }
+   if = { limit = { is_in_faction_with = KAR is_faction_leader = yes } remove_from_faction = KAR }
+   if = { limit = { NOT = { is_in_faction_with = KAR } } declare_war_on = { target = KAR type = annex_everything } KAR = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = KAZ KAZ = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KAZ } }
+   if = { limit = { is_in_faction_with = KAZ is_faction_leader = yes } remove_from_faction = KAZ }
+   if = { limit = { NOT = { is_in_faction_with = KAZ } } declare_war_on = { target = KAZ type = annex_everything } KAZ = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = KBK KBK = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KBK } }
+   if = { limit = { is_in_faction_with = KBK is_faction_leader = yes } remove_from_faction = KBK }
+   if = { limit = { NOT = { is_in_faction_with = KBK } } declare_war_on = { target = KBK type = annex_everything } KBK = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = KOM KOM = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KOM } }
+   if = { limit = { is_in_faction_with = KOM is_faction_leader = yes } remove_from_faction = KOM }
+   if = { limit = { NOT = { is_in_faction_with = KOM } } declare_war_on = { target = KOM type = annex_everything } KOM = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = KYR KYR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KYR } }
+   if = { limit = { is_in_faction_with = KYR is_faction_leader = yes } remove_from_faction = KYR }
+   if = { limit = { NOT = { is_in_faction_with = KYR } } declare_war_on = { target = KYR type = annex_everything } KYR = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = LAT LAT = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = LAT } }
+   if = { limit = { is_in_faction_with = LAT is_faction_leader = yes } remove_from_faction = LAT }
+   if = { limit = { NOT = { is_in_faction_with = LAT } } declare_war_on = { target = LAT type = annex_everything } LAT = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = LIT LIT = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = LIT } }
+   if = { limit = { is_in_faction_with = LIT is_faction_leader = yes } remove_from_faction = LIT }
+   if = { limit = { NOT = { is_in_faction_with = LIT } } declare_war_on = { target = LIT type = annex_everything } LIT = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = MEL MEL = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = MEL } }
+   if = { limit = { is_in_faction_with = MEL is_faction_leader = yes } remove_from_faction = MEL }
+   if = { limit = { NOT = { is_in_faction_with = MEL } } declare_war_on = { target = MEL type = annex_everything } MEL = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = MOL MOL = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = MOL } }
+   if = { limit = { is_in_faction_with = MOL is_faction_leader = yes } remove_from_faction = MOL }
+   if = { limit = { NOT = { is_in_faction_with = MOL } } declare_war_on = { target = MOL type = annex_everything } MOL = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = NEN NEN = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = NEN } }
+   if = { limit = { is_in_faction_with = NEN is_faction_leader = yes } remove_from_faction = NEN }
+   if = { limit = { NOT = { is_in_faction_with = NEN } } declare_war_on = { target = NEN type = annex_everything } NEN = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = NOA NOA = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = NOA } }
+   if = { limit = { is_in_faction_with = NOA is_faction_leader = yes } remove_from_faction = NOA }
+   if = { limit = { NOT = { is_in_faction_with = NOA } } declare_war_on = { target = NOA type = annex_everything } NOA = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = TAJ TAJ = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TAJ } }
+   if = { limit = { is_in_faction_with = TAJ is_faction_leader = yes } remove_from_faction = TAJ }
+   if = { limit = { NOT = { is_in_faction_with = TAJ } } declare_war_on = { target = TAJ type = annex_everything } TAJ = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = TAT TAT = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TAT } }
+   if = { limit = { is_in_faction_with = TAT is_faction_leader = yes } remove_from_faction = TAT }
+   if = { limit = { NOT = { is_in_faction_with = TAT } } declare_war_on = { target = TAT type = annex_everything } TAT = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = TMS TMS = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TMS } }
+   if = { limit = { is_in_faction_with = TMS is_faction_leader = yes } remove_from_faction = TMS }
+   if = { limit = { NOT = { is_in_faction_with = TMS } } declare_war_on = { target = TMS type = annex_everything } TMS = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = UDM UDM = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UDM } }
+   if = { limit = { is_in_faction_with = UDM is_faction_leader = yes } remove_from_faction = UDM }
+   if = { limit = { NOT = { is_in_faction_with = UDM } } declare_war_on = { target = UDM type = annex_everything } UDM = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = UKR UKR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UKR } }
+   if = { limit = { is_in_faction_with = UKR is_faction_leader = yes } remove_from_faction = UKR }
+   if = { limit = { NOT = { is_in_faction_with = UKR } } declare_war_on = { target = UKR type = annex_everything } UKR = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = UZB UZB = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UZB } }
+   if = { limit = { is_in_faction_with = UZB is_faction_leader = yes } remove_from_faction = UZB }
+   if = { limit = { NOT = { is_in_faction_with = UZB } } declare_war_on = { target = UZB type = annex_everything } UZB = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = VGE VGE = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = VGE } }
+   if = { limit = { is_in_faction_with = VGE is_faction_leader = yes } remove_from_faction = VGE }
+   if = { limit = { NOT = { is_in_faction_with = VGE } } declare_war_on = { target = VGE type = annex_everything } VGE = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = DON DON = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = DON } }
+   if = { limit = { is_in_faction_with = DON is_faction_leader = yes } remove_from_faction = DON }
+   if = { limit = { NOT = { is_in_faction_with = DON } } declare_war_on = { target = DON type = annex_everything } DON = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = KUB KUB = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KUB } }
+   if = { limit = { is_in_faction_with = KUB is_faction_leader = yes } remove_from_faction = KUB }
+   if = { limit = { NOT = { is_in_faction_with = KUB } } declare_war_on = { target = KUB type = annex_everything } KUB = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = MLR MLR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = MLR } }
+   if = { limit = { is_in_faction_with = MLR is_faction_leader = yes } remove_from_faction = MLR }
+   if = { limit = { NOT = { is_in_faction_with = MLR } } declare_war_on = { target = MLR type = annex_everything } MLR = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = USR USR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = USR } }
+   if = { limit = { is_in_faction_with = USR is_faction_leader = yes } remove_from_faction = USR }
+   if = { limit = { NOT = { is_in_faction_with = USR } } declare_war_on = { target = USR type = annex_everything } USR = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = TSR TSR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TSR } }
+   if = { limit = { is_in_faction_with = TSR is_faction_leader = yes } remove_from_faction = TSR }
+   if = { limit = { NOT = { is_in_faction_with = TSR } } declare_war_on = { target = TSR type = annex_everything } TSR = { clr_country_flag = SP100_refused_RSF } }
+  }
+if = { limit = { country_exists = ZKS ZKS = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = ZKS } }
+   if = { limit = { is_in_faction_with = ZKS is_faction_leader = yes } remove_from_faction = ZKS }
+   if = { limit = { NOT = { is_in_faction_with = ZKS } } declare_war_on = { target = ZKS type = annex_everything } ZKS = { clr_country_flag = SP100_refused_RSF } }
+  }
+ } }
+ on_daily_WHT = { effect = {
+if = { limit = { country_exists = ARM ARM = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = ARM } }
+   if = { limit = { is_in_faction_with = ARM is_faction_leader = yes } remove_from_faction = ARM }
+   if = { limit = { NOT = { is_in_faction_with = ARM } } declare_war_on = { target = ARM type = annex_everything } ARM = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = AZR AZR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = AZR } }
+   if = { limit = { is_in_faction_with = AZR is_faction_leader = yes } remove_from_faction = AZR }
+   if = { limit = { NOT = { is_in_faction_with = AZR } } declare_war_on = { target = AZR type = annex_everything } AZR = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = BLR BLR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = BLR } }
+   if = { limit = { is_in_faction_with = BLR is_faction_leader = yes } remove_from_faction = BLR }
+   if = { limit = { NOT = { is_in_faction_with = BLR } } declare_war_on = { target = BLR type = annex_everything } BLR = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = BSK BSK = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = BSK } }
+   if = { limit = { is_in_faction_with = BSK is_faction_leader = yes } remove_from_faction = BSK }
+   if = { limit = { NOT = { is_in_faction_with = BSK } } declare_war_on = { target = BSK type = annex_everything } BSK = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = CHU CHU = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = CHU } }
+   if = { limit = { is_in_faction_with = CHU is_faction_leader = yes } remove_from_faction = CHU }
+   if = { limit = { NOT = { is_in_faction_with = CHU } } declare_war_on = { target = CHU type = annex_everything } CHU = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = CIN CIN = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = CIN } }
+   if = { limit = { is_in_faction_with = CIN is_faction_leader = yes } remove_from_faction = CIN }
+   if = { limit = { NOT = { is_in_faction_with = CIN } } declare_war_on = { target = CIN type = annex_everything } CIN = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = CRI CRI = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = CRI } }
+   if = { limit = { is_in_faction_with = CRI is_faction_leader = yes } remove_from_faction = CRI }
+   if = { limit = { NOT = { is_in_faction_with = CRI } } declare_war_on = { target = CRI type = annex_everything } CRI = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = DAG DAG = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = DAG } }
+   if = { limit = { is_in_faction_with = DAG is_faction_leader = yes } remove_from_faction = DAG }
+   if = { limit = { NOT = { is_in_faction_with = DAG } } declare_war_on = { target = DAG type = annex_everything } DAG = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = EST EST = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = EST } }
+   if = { limit = { is_in_faction_with = EST is_faction_leader = yes } remove_from_faction = EST }
+   if = { limit = { NOT = { is_in_faction_with = EST } } declare_war_on = { target = EST type = annex_everything } EST = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = FIN FIN = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = FIN } }
+   if = { limit = { is_in_faction_with = FIN is_faction_leader = yes } remove_from_faction = FIN }
+   if = { limit = { NOT = { is_in_faction_with = FIN } } declare_war_on = { target = FIN type = annex_everything } FIN = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = GEO GEO = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = GEO } }
+   if = { limit = { is_in_faction_with = GEO is_faction_leader = yes } remove_from_faction = GEO }
+   if = { limit = { NOT = { is_in_faction_with = GEO } } declare_war_on = { target = GEO type = annex_everything } GEO = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = GGG GGG = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = GGG } }
+   if = { limit = { is_in_faction_with = GGG is_faction_leader = yes } remove_from_faction = GGG }
+   if = { limit = { NOT = { is_in_faction_with = GGG } } declare_war_on = { target = GGG type = annex_everything } GGG = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = KAL KAL = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KAL } }
+   if = { limit = { is_in_faction_with = KAL is_faction_leader = yes } remove_from_faction = KAL }
+   if = { limit = { NOT = { is_in_faction_with = KAL } } declare_war_on = { target = KAL type = annex_everything } KAL = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = KAR KAR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KAR } }
+   if = { limit = { is_in_faction_with = KAR is_faction_leader = yes } remove_from_faction = KAR }
+   if = { limit = { NOT = { is_in_faction_with = KAR } } declare_war_on = { target = KAR type = annex_everything } KAR = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = KAZ KAZ = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KAZ } }
+   if = { limit = { is_in_faction_with = KAZ is_faction_leader = yes } remove_from_faction = KAZ }
+   if = { limit = { NOT = { is_in_faction_with = KAZ } } declare_war_on = { target = KAZ type = annex_everything } KAZ = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = KBK KBK = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KBK } }
+   if = { limit = { is_in_faction_with = KBK is_faction_leader = yes } remove_from_faction = KBK }
+   if = { limit = { NOT = { is_in_faction_with = KBK } } declare_war_on = { target = KBK type = annex_everything } KBK = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = KOM KOM = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KOM } }
+   if = { limit = { is_in_faction_with = KOM is_faction_leader = yes } remove_from_faction = KOM }
+   if = { limit = { NOT = { is_in_faction_with = KOM } } declare_war_on = { target = KOM type = annex_everything } KOM = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = KYR KYR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KYR } }
+   if = { limit = { is_in_faction_with = KYR is_faction_leader = yes } remove_from_faction = KYR }
+   if = { limit = { NOT = { is_in_faction_with = KYR } } declare_war_on = { target = KYR type = annex_everything } KYR = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = LAT LAT = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = LAT } }
+   if = { limit = { is_in_faction_with = LAT is_faction_leader = yes } remove_from_faction = LAT }
+   if = { limit = { NOT = { is_in_faction_with = LAT } } declare_war_on = { target = LAT type = annex_everything } LAT = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = LIT LIT = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = LIT } }
+   if = { limit = { is_in_faction_with = LIT is_faction_leader = yes } remove_from_faction = LIT }
+   if = { limit = { NOT = { is_in_faction_with = LIT } } declare_war_on = { target = LIT type = annex_everything } LIT = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = MEL MEL = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = MEL } }
+   if = { limit = { is_in_faction_with = MEL is_faction_leader = yes } remove_from_faction = MEL }
+   if = { limit = { NOT = { is_in_faction_with = MEL } } declare_war_on = { target = MEL type = annex_everything } MEL = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = MOL MOL = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = MOL } }
+   if = { limit = { is_in_faction_with = MOL is_faction_leader = yes } remove_from_faction = MOL }
+   if = { limit = { NOT = { is_in_faction_with = MOL } } declare_war_on = { target = MOL type = annex_everything } MOL = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = NEN NEN = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = NEN } }
+   if = { limit = { is_in_faction_with = NEN is_faction_leader = yes } remove_from_faction = NEN }
+   if = { limit = { NOT = { is_in_faction_with = NEN } } declare_war_on = { target = NEN type = annex_everything } NEN = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = NOA NOA = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = NOA } }
+   if = { limit = { is_in_faction_with = NOA is_faction_leader = yes } remove_from_faction = NOA }
+   if = { limit = { NOT = { is_in_faction_with = NOA } } declare_war_on = { target = NOA type = annex_everything } NOA = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = TAJ TAJ = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TAJ } }
+   if = { limit = { is_in_faction_with = TAJ is_faction_leader = yes } remove_from_faction = TAJ }
+   if = { limit = { NOT = { is_in_faction_with = TAJ } } declare_war_on = { target = TAJ type = annex_everything } TAJ = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = TAT TAT = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TAT } }
+   if = { limit = { is_in_faction_with = TAT is_faction_leader = yes } remove_from_faction = TAT }
+   if = { limit = { NOT = { is_in_faction_with = TAT } } declare_war_on = { target = TAT type = annex_everything } TAT = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = TMS TMS = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TMS } }
+   if = { limit = { is_in_faction_with = TMS is_faction_leader = yes } remove_from_faction = TMS }
+   if = { limit = { NOT = { is_in_faction_with = TMS } } declare_war_on = { target = TMS type = annex_everything } TMS = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = UDM UDM = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UDM } }
+   if = { limit = { is_in_faction_with = UDM is_faction_leader = yes } remove_from_faction = UDM }
+   if = { limit = { NOT = { is_in_faction_with = UDM } } declare_war_on = { target = UDM type = annex_everything } UDM = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = UKR UKR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UKR } }
+   if = { limit = { is_in_faction_with = UKR is_faction_leader = yes } remove_from_faction = UKR }
+   if = { limit = { NOT = { is_in_faction_with = UKR } } declare_war_on = { target = UKR type = annex_everything } UKR = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = UZB UZB = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UZB } }
+   if = { limit = { is_in_faction_with = UZB is_faction_leader = yes } remove_from_faction = UZB }
+   if = { limit = { NOT = { is_in_faction_with = UZB } } declare_war_on = { target = UZB type = annex_everything } UZB = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = VGE VGE = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = VGE } }
+   if = { limit = { is_in_faction_with = VGE is_faction_leader = yes } remove_from_faction = VGE }
+   if = { limit = { NOT = { is_in_faction_with = VGE } } declare_war_on = { target = VGE type = annex_everything } VGE = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = DON DON = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = DON } }
+   if = { limit = { is_in_faction_with = DON is_faction_leader = yes } remove_from_faction = DON }
+   if = { limit = { NOT = { is_in_faction_with = DON } } declare_war_on = { target = DON type = annex_everything } DON = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = KUB KUB = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KUB } }
+   if = { limit = { is_in_faction_with = KUB is_faction_leader = yes } remove_from_faction = KUB }
+   if = { limit = { NOT = { is_in_faction_with = KUB } } declare_war_on = { target = KUB type = annex_everything } KUB = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = MLR MLR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = MLR } }
+   if = { limit = { is_in_faction_with = MLR is_faction_leader = yes } remove_from_faction = MLR }
+   if = { limit = { NOT = { is_in_faction_with = MLR } } declare_war_on = { target = MLR type = annex_everything } MLR = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = USR USR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = USR } }
+   if = { limit = { is_in_faction_with = USR is_faction_leader = yes } remove_from_faction = USR }
+   if = { limit = { NOT = { is_in_faction_with = USR } } declare_war_on = { target = USR type = annex_everything } USR = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = TSR TSR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TSR } }
+   if = { limit = { is_in_faction_with = TSR is_faction_leader = yes } remove_from_faction = TSR }
+   if = { limit = { NOT = { is_in_faction_with = TSR } } declare_war_on = { target = TSR type = annex_everything } TSR = { clr_country_flag = SP100_refused_WHT } }
+  }
+if = { limit = { country_exists = ZKS ZKS = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = ZKS } }
+   if = { limit = { is_in_faction_with = ZKS is_faction_leader = yes } remove_from_faction = ZKS }
+   if = { limit = { NOT = { is_in_faction_with = ZKS } } declare_war_on = { target = ZKS type = annex_everything } ZKS = { clr_country_flag = SP100_refused_WHT } }
+  }
+ } }
+ on_daily_TSR = { effect = { SP100_turkestan_tick = yes } }
+ on_daily_ZKS = { effect = { SP100_turkestan_tick = yes } }
+ on_daily_TMS = { effect = { SP100_turkestan_tick = yes } }
+ on_daily_UZB = { effect = { SP100_turkestan_tick = yes } }
+ on_daily_KYR = { effect = { SP100_turkestan_tick = yes } }
+}

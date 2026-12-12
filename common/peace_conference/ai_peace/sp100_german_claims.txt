@@ -1,0 +1,12 @@
+peace_ai_desires = {
+ SP100_german_danzig_poznan = {
+  peace_action_type = take_states
+  enable = { ROOT = { OR = { original_tag = GER original_tag = PRE original_tag = WGR } } ROOT.FROM = { OR = { original_tag = GER original_tag = PRE original_tag = WGR } } ROOT.FROM.FROM.FROM = { OR = { state = 85 state = 86 } } }
+  ai_desire = 100000
+ }
+ SP100_german_no_polish_return = {
+  peace_action_type = { puppet liberate }
+  enable = { ROOT = { OR = { original_tag = GER original_tag = PRE original_tag = WGR } } ROOT.FROM = { OR = { original_tag = GER original_tag = PRE original_tag = WGR } } ROOT.FROM.FROM.FROM = { OR = { state = 85 state = 86 } } }
+  ai_desire = -100000
+ }
+}
