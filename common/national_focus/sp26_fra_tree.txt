@@ -180,7 +180,7 @@ focus_tree = {
         }
         completion_reward = {
             country_event = { id = sp94_fra.2008 }
-            set_politics = { ruling_party = democratic elections_allowed = yes }
+            set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 fascism = 10 neutrality = 10 communism = 10 }
             promote_character = SP26_FRA_start_leader
                         add_political_power = 75
         }
@@ -468,7 +468,7 @@ focus_tree = {
         }
         completion_reward = {
             country_event = { id = sp94_fra.2023 }
-            set_politics = { ruling_party = communism elections_allowed = yes }
+            set_politics = { ruling_party = communism elections_allowed = yes } set_popularities = { democratic = 10 fascism = 10 neutrality = 10 communism = 70 }
             promote_character = SP26_FRA_communist_leader
     }
 
@@ -696,7 +696,7 @@ focus_tree = {
         }
         completion_reward = {
             country_event = { id = sp94_fra.2038 }
-            set_politics = { ruling_party = fascism elections_allowed = no }
+            set_politics = { ruling_party = fascism elections_allowed = no } set_popularities = { democratic = 10 fascism = 70 neutrality = 10 communism = 10 }
             promote_character = SP26_FRA_nationists_leader
                         add_political_power = 75
         }
@@ -910,7 +910,7 @@ focus_tree = {
         }
         completion_reward = {
             country_event = { id = sp94_fra.2053 }
-            set_politics = { ruling_party = neutrality elections_allowed = no }
+            set_politics = { ruling_party = neutrality elections_allowed = no } set_popularities = { democratic = 10 fascism = 10 neutrality = 70 communism = 10 }
             promote_character = SP26_FRA_royalist_leader
     }
 

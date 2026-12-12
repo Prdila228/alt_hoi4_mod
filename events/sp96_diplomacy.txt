@@ -1,0 +1,11 @@
+add_namespace = sp96_diplomacy
+country_event = {
+ id = sp96_diplomacy.1 title = sp96_diplomacy.1.t desc = sp96_diplomacy.1.d picture = GFX_report_event_generic is_triggered_only = yes
+ option = { name = sp96_diplomacy.1.a ai_chance = { factor = 80 } if = { limit = { country_exists = RSF is_subject = no has_war = no is_in_faction = no } set_politics = { ruling_party = communism elections_allowed = no } RSF = { puppet = ROOT } } }
+ option = { name = sp96_diplomacy.1.b ai_chance = { factor = 20 } add_stability = 0.02 }
+}
+country_event = {
+ id = sp96_diplomacy.2 title = sp96_diplomacy.2.t desc = sp96_diplomacy.2.d picture = GFX_report_event_generic is_triggered_only = yes
+ option = { name = sp96_diplomacy.2.a ai_chance = { factor = 40 } set_politics = { ruling_party = communism elections_allowed = no } add_popularity = { ideology = communism popularity = 0.15 } }
+ option = { name = sp96_diplomacy.2.b ai_chance = { factor = 60 } add_stability = -0.05 if = { limit = { country_exists = RSF is_subject = no NOT = { is_in_faction_with = RSF } } RSF = { if = { limit = { NOT = { has_war_with = ROOT } } declare_war_on = { target = ROOT type = annex_everything } } } } }
+}

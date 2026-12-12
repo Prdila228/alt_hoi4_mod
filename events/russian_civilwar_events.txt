@@ -60,7 +60,9 @@ country_event = {
 
     option = {
         name = ukr.1.a
+        set_politics = { ruling_party = neutrality elections_allowed = no }
         promote_character = SP94_UKR_skoropadsky
+        set_country_flag = SP97_hetman
 		add_popularity = {
 			ideology = democratic
 			popularity = -0.15
@@ -69,17 +71,16 @@ country_event = {
     }
 	option = {
         name = ukr.1.b
-        promote_character = SP94_UKR_livytsky
+        
 		set_politics = {
 			ruling_party = democratic
 			elections_allowed = yes
 			last_election = "1935.12.17"
 			election_frequency = 48
 		}
-		add_popularity = {
-			ideology = democratic
-			popularity = 0.35
-		}
+		set_popularities = { democratic = 65 neutrality = 25 communism = 8 fascism = 2 }
+		promote_character = SP97_UKR_vynnychenko
+		set_country_flag = SP97_directory
 		add_stability = -0.05
     }
 }
@@ -185,7 +186,9 @@ country_event = {
 				}
 			}
 		}
-    }
+    
+		country_event = { id = sp97.1 days = 1 }
+	}
 }
 
 country_event = {
@@ -242,5 +245,7 @@ country_event = {
 				}
 			}
 		}
-    }
+    
+		country_event = { id = sp97.1 days = 1 } MLR = { country_event = { id = sp97.1 days = 1 } } set_global_flag = SP97_ukrainian_wars_started
+	}
 }

@@ -1,21 +1,37 @@
 on_actions = {
  on_daily_RSF = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
-  if = { limit = { has_country_flag = SP94_initialized SP95_RSF_postwar = yes } remove_ideas = { SP94_RSF_army SP94_RSF_industry SP95_RSF_army_reorganising SP95_RSF_rail_service } }
+  if = { limit = { has_country_flag = SP94_initialized SP95_RSF_postwar = yes } remove_ideas = { SP94_RSF_army SP94_RSF_industry SP95_RSF_army_reorganising SP95_RSF_rail_service SP96_red_push SP96_red_defence } }
+ 
+  SP97_momentum_tick = yes
  } }
  on_daily_WHT = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
   if = { limit = { has_global_flag = SP94_revolution_started country_exists = RSF has_war_with = RSF NOT = { has_country_flag = SP94_perm_timer } } set_country_flag = SP94_perm_timer activate_mission = SP84_hold_perm }
-  if = { limit = { has_country_flag = SP94_perm_timer NOT = { has_war_with = RSF } } remove_ideas = SP94_WHT_army }
+  if = { limit = { has_country_flag = SP94_perm_timer NOT = { has_war_with = RSF } } remove_ideas = { SP94_WHT_army SP96_white_push SP96_denikin_command SP96_council_army SP96_white_supply } }
+ 
+  SP97_momentum_tick = yes
  } }
  on_daily_UKR = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started is_subject = no } SP94_init_successor = yes }
  } }
  on_daily_USR = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ 
+  if = { limit = { has_global_flag = SP94_revolution_started NOT = { has_global_flag = SP97_regional_wait } NOT = { country_exists = UKR } NOT = { country_exists = MLR } owns_state = 202 NOT = { has_country_flag = SP97_regional_victory } } set_country_flag = SP97_regional_victory }
+ if = { limit = { has_country_flag = SP97_regional_victory NOT = { has_country_flag = SP97_aligned } } if = { limit = { country_exists = RSF NOT = { has_war_with = RSF } OR = { is_in_faction = no is_in_faction_with = RSF } OR = { is_subject = no is_subject_of = RSF } }
+ if = { limit = { is_subject = no } RSF = { puppet = USR } }
+ if = { limit = { is_subject_of = RSF } set_country_flag = SP97_aligned }
+} }
  } }
  on_daily_MLR = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ 
+  if = { limit = { has_global_flag = SP94_revolution_started NOT = { has_global_flag = SP97_regional_wait } NOT = { country_exists = UKR } NOT = { country_exists = USR } owns_state = 202 NOT = { has_country_flag = SP97_regional_victory } } set_country_flag = SP97_regional_victory }
+ if = { limit = { has_country_flag = SP97_regional_victory NOT = { has_country_flag = SP97_aligned } } if = { limit = { country_exists = WHT WHT = { NOT = { has_country_flag = SP98_white_split } } NOT = { has_war_with = WHT } OR = { is_in_faction = no is_in_faction_with = WHT } is_subject = no }
+ WHT = { if = { limit = { is_in_faction = no } create_faction = SP94_white_alliance } if = { limit = { MLR = { is_in_faction = no } } add_to_faction = MLR } }
+ if = { limit = { is_in_faction_with = WHT } set_country_flag = SP97_aligned }
+} }
  } }
  on_daily_BLR = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
@@ -28,6 +44,8 @@ on_actions = {
  } }
  on_daily_CRI = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ 
+  if = { limit = { has_global_flag = SP94_revolution_started country_exists = WHT is_in_faction_with = WHT NOT = { has_country_flag = SP97_crimea_event } } set_country_flag = SP97_crimea_event country_event = { id = sp97.5 } }
  } }
  on_daily_DAG = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
@@ -43,12 +61,24 @@ on_actions = {
  } }
  on_daily_ZKS = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ 
+  if = { limit = { has_global_flag = SP94_revolution_started NOT = { has_global_flag = SP97_regional_wait } NOT = { country_exists = TMS } NOT = { country_exists = TSR } NOT = { country_exists = UZB } NOT = { country_exists = KYR } owns_state = 584 owns_state = 742 owns_state = 1088 NOT = { has_country_flag = SP97_regional_victory } } set_country_flag = SP97_regional_victory }
+ if = { limit = { has_country_flag = SP97_regional_victory NOT = { has_country_flag = SP97_aligned } } if = { limit = { country_exists = WHT WHT = { NOT = { has_country_flag = SP98_white_split } } NOT = { has_war_with = WHT } OR = { is_in_faction = no is_in_faction_with = WHT } is_subject = no }
+ WHT = { if = { limit = { is_in_faction = no } create_faction = SP94_white_alliance } if = { limit = { ZKS = { is_in_faction = no } } add_to_faction = ZKS } }
+ if = { limit = { is_in_faction_with = WHT } set_country_flag = SP97_aligned }
+} }
  } }
  on_daily_TMS = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
  } }
  on_daily_TSR = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ 
+  if = { limit = { has_global_flag = SP94_revolution_started NOT = { has_global_flag = SP97_regional_wait } NOT = { country_exists = TMS } NOT = { country_exists = ZKS } NOT = { country_exists = UZB } NOT = { country_exists = KYR } owns_state = 584 owns_state = 742 owns_state = 1088 NOT = { has_country_flag = SP97_regional_victory } } set_country_flag = SP97_regional_victory }
+ if = { limit = { has_country_flag = SP97_regional_victory NOT = { has_country_flag = SP97_aligned } } if = { limit = { country_exists = RSF NOT = { has_war_with = RSF } OR = { is_in_faction = no is_in_faction_with = RSF } OR = { is_subject = no is_subject_of = RSF } }
+ if = { limit = { is_subject = no } RSF = { puppet = TSR } }
+ if = { limit = { is_subject_of = RSF } set_country_flag = SP97_aligned }
+} }
  } }
  on_daily_GGG = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started has_global_flag = SP94_wupr_created is_subject = no } SP94_init_successor = yes }

@@ -1,0 +1,34 @@
+SP98_wupr_white_peace = {
+ if = { limit = { has_war_with = POL country_exists = POL }
+  set_global_flag = SP98_wupr_resolved
+  white_peace = { tag = POL }
+ }
+}
+SP98_white_split_effect = {
+ if = { limit = { original_tag = WHT has_war_with = RSF NOT = { has_country_flag = SP98_white_split } }
+  set_country_flag = SP98_white_split
+  remove_ideas = { SP94_WHT_army SP96_white_push SP96_denikin_command SP96_council_army SP97_russian_momentum_1 SP97_russian_momentum_2 SP97_russian_momentum_3 SP97_russian_momentum_4 }
+  add_ideas = SP98_white_desertion
+  add_stability = -0.15
+  add_war_support = -0.15
+  every_subject_country = { set_country_flag = SP98_release_white }
+  every_country = {
+   limit = { has_country_flag = SP98_release_white }
+   clr_country_flag = SP98_release_white
+   WHT = { set_autonomy = { target = PREV autonomy_state = autonomy_free end_wars = no } }
+  }
+  if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
+  else_if = { limit = { is_in_faction = yes } leave_faction = yes }
+  if = { limit = { country_exists = DON } DON = { drop_cosmetic_tag = yes } }
+  if = { limit = { country_exists = KUB } KUB = { drop_cosmetic_tag = yes } }
+  country_event = { id = sp98.1 }
+ }
+}
+SP98_white_victory_name = {
+ if = { limit = { original_tag = WHT SP83_has_won_russia = yes NOT = { has_country_flag = SP98_victory_named } }
+  set_country_flag = SP98_victory_named
+  if = { limit = { has_country_flag = SP94_perm_failed } set_cosmetic_tag = SP98_WHT_REPUBLIC }
+  else = { set_cosmetic_tag = SP98_WHT_STATE }
+  remove_ideas = SP98_white_desertion
+ }
+}

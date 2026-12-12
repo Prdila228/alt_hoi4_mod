@@ -12,7 +12,7 @@ buildings = {
 			infrastructure = 2
 		}
 		victory_points = {
-			4724 18 
+			4724 8 
 		}
 		add_core_of = SOV
 	}

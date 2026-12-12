@@ -111,16 +111,15 @@ set_cosmetic_tag = SP64_UKR_SUBJECT
 set_politics = { ruling_party = neutrality elections_allowed = no }
 set_popularities = { neutrality = 65 democratic = 20 communism = 10 fascism = 5 }
 recruit_character = SP66_UKR_governor
-promote_character = SP66_UKR_governor
-if = { limit = { has_character = UKR_mykhailo_omelianovych_pavlenko }
- UKR_mykhailo_omelianovych_pavlenko = {
-  if = { limit = { NOT = { has_ideology_group = neutrality } } add_country_leader_role = { promote_leader = yes country_leader = { ideology = despotism expire = "1965.1.1" } } }
- }
- if = { limit = { NOT = { has_country_leader = { character = UKR_mykhailo_omelianovych_pavlenko ruling_only = yes } } } promote_character = UKR_mykhailo_omelianovych_pavlenko }
-}
+
 
 # Historical character available for this country, including manual release.
 recruit_character = SP65_UKR_leader
 add_manpower = 24000
 add_equipment_to_stockpile = { type = infantry_equipment amount = 5000 producer = UKR }
 add_ideas = SP66_UKR_administration
+
+# v0.96: starting head of state
+promote_character = SP94_UKR_skoropadsky
+recruit_character = SP97_UKR_vynnychenko
+recruit_character = SP97_UKR_shulhyn

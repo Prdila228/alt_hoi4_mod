@@ -1,0 +1,164 @@
+focus_tree = { id = sp99_chi_tree country = { factor = 0 modifier = { add = 1000000 original_tag = CHI } } default = no reset_on_civilwar = no
+focus = { id = SP99_CHI_econ1 icon = GFX_goal_generic_construction x = 2 y = 0 cost = 5
+ ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = industrial_complex level = 2 } }
+}
+focus = { id = SP99_CHI_econ2 icon = GFX_goal_generic_construction x = 0 y = 1 cost = 5
+ prerequisite = { focus = SP99_CHI_econ1 }
+ ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = industrial_complex level = 2 } add_stability = 0.03 }
+}
+focus = { id = SP99_CHI_econ3 icon = GFX_goal_generic_construction x = 4 y = 1 cost = 5
+ prerequisite = { focus = SP99_CHI_econ1 }
+ ai_will_do = { factor = 30 } completion_reward = { capital_scope = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } add_equipment_to_stockpile = { type = train_equipment amount = 35 producer = CHI } }
+}
+focus = { id = SP99_CHI_econ4 icon = GFX_goal_generic_construction x = 2 y = 2 cost = 5
+ prerequisite = { focus = SP99_CHI_econ2 }
+ prerequisite = { focus = SP99_CHI_econ3 }
+ ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = arms_factory level = 2 } }
+}
+focus = { id = SP99_CHI_econ5 icon = GFX_goal_generic_construction x = 0 y = 3 cost = 5
+ prerequisite = { focus = SP99_CHI_econ4 }
+ ai_will_do = { factor = 30 } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 45 producer = CHI } add_offsite_building = { type = industrial_complex level = 2 } }
+}
+focus = { id = SP99_CHI_econ6 icon = GFX_goal_generic_construction x = 4 y = 3 cost = 5
+ prerequisite = { focus = SP99_CHI_econ4 }
+ ai_will_do = { factor = 30 } completion_reward = { add_research_slot = 1 add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } }
+}
+focus = { id = SP99_CHI_econ7 icon = GFX_goal_generic_construction x = 2 y = 4 cost = 7
+ prerequisite = { focus = SP99_CHI_econ5 }
+ prerequisite = { focus = SP99_CHI_econ6 }
+ ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = arms_factory level = 3 } add_offsite_building = { type = industrial_complex level = 2 } }
+}
+focus = { id = SP99_CHI_econ8 icon = GFX_goal_generic_construction x = 2 y = 5 cost = 7
+ prerequisite = { focus = SP99_CHI_econ7 }
+ ai_will_do = { factor = 30 } completion_reward = { add_ideas = SP99_CHI_industry add_offsite_building = { type = industrial_complex level = 2 } }
+}
+focus = { id = SP99_CHI_army1 icon = GFX_goal_generic_army_doctrines x = 12 y = 0 cost = 5
+ ai_will_do = { factor = 25 } completion_reward = { army_experience = 25 add_command_power = 20 }
+}
+focus = { id = SP99_CHI_army2 icon = GFX_goal_generic_army_doctrines x = 10 y = 1 cost = 5
+ prerequisite = { focus = SP99_CHI_army1 }
+ ai_will_do = { factor = 25 } completion_reward = { add_manpower = 75000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2500 producer = CHI } }
+}
+focus = { id = SP99_CHI_army3 icon = GFX_goal_generic_army_doctrines x = 14 y = 1 cost = 5
+ prerequisite = { focus = SP99_CHI_army1 }
+ ai_will_do = { factor = 25 } completion_reward = { add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 350 producer = CHI } army_experience = 20 }
+}
+focus = { id = SP99_CHI_army4 icon = GFX_goal_generic_army_doctrines x = 12 y = 2 cost = 5
+ prerequisite = { focus = SP99_CHI_army2 }
+ prerequisite = { focus = SP99_CHI_army3 }
+ ai_will_do = { factor = 25 } completion_reward = { add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 500 producer = CHI } add_offsite_building = { type = arms_factory level = 2 } }
+}
+focus = { id = SP99_CHI_army5 icon = GFX_goal_generic_army_doctrines x = 10 y = 3 cost = 5
+ prerequisite = { focus = SP99_CHI_army4 }
+ ai_will_do = { factor = 25 } completion_reward = { add_equipment_to_stockpile = { type = train_equipment amount = 50 producer = CHI } add_equipment_to_stockpile = { type = support_equipment_1 amount = 400 producer = CHI } }
+}
+focus = { id = SP99_CHI_army6 icon = GFX_goal_generic_army_doctrines x = 14 y = 3 cost = 5
+ prerequisite = { focus = SP99_CHI_army4 }
+ ai_will_do = { factor = 25 } completion_reward = { army_experience = 50 add_war_support = 0.05 }
+}
+focus = { id = SP99_CHI_army7 icon = GFX_goal_generic_army_doctrines x = 12 y = 4 cost = 7
+ prerequisite = { focus = SP99_CHI_army5 }
+ prerequisite = { focus = SP99_CHI_army6 }
+ ai_will_do = { factor = 25 } completion_reward = { add_ideas = SP99_CHI_army add_manpower = 75000 }
+}
+focus = { id = SP99_CHI_navy1 icon = GFX_goal_generic_navy_doctrines_tactics x = 22 y = 0 cost = 5
+ ai_will_do = { factor = 12 } completion_reward = { navy_experience = 30 add_offsite_building = { type = dockyard level = 2 } }
+}
+focus = { id = SP99_CHI_navy2 icon = GFX_goal_generic_navy_doctrines_tactics x = 20 y = 1 cost = 5
+ prerequisite = { focus = SP99_CHI_navy1 }
+ ai_will_do = { factor = 12 } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 100 producer = CHI } navy_experience = 20 }
+}
+focus = { id = SP99_CHI_navy3 icon = GFX_goal_generic_navy_doctrines_tactics x = 24 y = 1 cost = 5
+ prerequisite = { focus = SP99_CHI_navy1 }
+ ai_will_do = { factor = 12 } completion_reward = { add_offsite_building = { type = dockyard level = 2 } }
+}
+focus = { id = SP99_CHI_navy4 icon = GFX_goal_generic_navy_doctrines_tactics x = 22 y = 2 cost = 5
+ prerequisite = { focus = SP99_CHI_navy2 }
+ prerequisite = { focus = SP99_CHI_navy3 }
+ ai_will_do = { factor = 12 } completion_reward = { navy_experience = 35 add_equipment_to_stockpile = { type = convoy amount = 50 producer = CHI } }
+}
+focus = { id = SP99_CHI_navy5 icon = GFX_goal_generic_navy_doctrines_tactics x = 20 y = 3 cost = 5
+ prerequisite = { focus = SP99_CHI_navy4 }
+ ai_will_do = { factor = 12 } completion_reward = { navy_experience = 50 air_experience = 20 }
+}
+focus = { id = SP99_CHI_navy6 icon = GFX_goal_generic_navy_doctrines_tactics x = 24 y = 3 cost = 5
+ prerequisite = { focus = SP99_CHI_navy4 }
+ ai_will_do = { factor = 12 } completion_reward = { add_offsite_building = { type = dockyard level = 3 } navy_experience = 25 }
+}
+focus = { id = SP99_CHI_navy7 icon = GFX_goal_generic_navy_doctrines_tactics x = 22 y = 4 cost = 7
+ prerequisite = { focus = SP99_CHI_navy5 }
+ prerequisite = { focus = SP99_CHI_navy6 }
+ ai_will_do = { factor = 12 } completion_reward = { add_ideas = SP99_CHI_fleet }
+}
+focus = { id = SP99_CHI_air1 icon = GFX_goal_generic_air_doctrine x = 32 y = 0 cost = 5
+ ai_will_do = { factor = 10 } completion_reward = { air_experience = 30 }
+}
+focus = { id = SP99_CHI_air2 icon = GFX_goal_generic_air_doctrine x = 30 y = 1 cost = 5
+ prerequisite = { focus = SP99_CHI_air1 }
+ ai_will_do = { factor = 10 } completion_reward = { air_experience = 30 add_war_support = 0.03 }
+}
+focus = { id = SP99_CHI_air3 icon = GFX_goal_generic_air_doctrine x = 34 y = 1 cost = 5
+ prerequisite = { focus = SP99_CHI_air1 }
+ ai_will_do = { factor = 10 } completion_reward = { air_experience = 45 add_offsite_building = { type = arms_factory level = 2 } }
+}
+focus = { id = SP99_CHI_air4 icon = GFX_goal_generic_air_doctrine x = 32 y = 2 cost = 5
+ prerequisite = { focus = SP99_CHI_air2 }
+ prerequisite = { focus = SP99_CHI_air3 }
+ ai_will_do = { factor = 10 } completion_reward = { add_ideas = SP99_CHI_air add_offsite_building = { type = arms_factory level = 2 } }
+}
+focus = { id = SP99_CHI_politics icon = GFX_goal_generic_political_pressure x = 43 y = 0 cost = 5
+ ai_will_do = { factor = 50 } completion_reward = { add_political_power = 75 }
+}
+focus = { id = SP99_CHI_pol1_1 icon = GFX_goal_generic_political_pressure x = 39 y = 1 cost = 7
+ prerequisite = { focus = SP99_CHI_politics }
+ mutually_exclusive = { focus = SP99_CHI_pol2_1 }
+ ai_will_do = { factor = 25 modifier = { factor = 8 is_historical_focus_on = yes } } completion_reward = { add_stability = 0.05 add_ideas = SP99_CHI_national }
+}
+focus = { id = SP99_CHI_pol1_2 icon = GFX_goal_generic_political_pressure x = 39 y = 2 cost = 5
+ prerequisite = { focus = SP99_CHI_pol1_1 }
+ ai_will_do = { factor = 25 } completion_reward = { if = { limit = { country_exists = SHX SHX = { is_subject = no has_war = no } NOT = { has_war_with = SHX } } SHX = { country_event = { id = sp99.8 } } } if = { limit = { country_exists = XSM XSM = { is_subject = no has_war = no } NOT = { has_war_with = XSM } } XSM = { country_event = { id = sp99.8 } } } if = { limit = { country_exists = YUN YUN = { is_subject = no has_war = no } NOT = { has_war_with = YUN } } YUN = { country_event = { id = sp99.8 } } } if = { limit = { country_exists = GXC GXC = { is_subject = no has_war = no } NOT = { has_war_with = GXC } } GXC = { country_event = { id = sp99.8 } } } if = { limit = { country_exists = SIK SIK = { is_subject = no has_war = no } NOT = { has_war_with = SIK } } SIK = { country_event = { id = sp99.8 } } } }
+}
+focus = { id = SP99_CHI_pol1_3 icon = GFX_goal_generic_political_pressure x = 39 y = 3 cost = 5
+ prerequisite = { focus = SP99_CHI_pol1_2 }
+ ai_will_do = { factor = 25 } completion_reward = { add_manpower = 80000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 6000 producer = CHI } }
+}
+focus = { id = SP99_CHI_pol1_4 icon = GFX_goal_generic_political_pressure x = 39 y = 4 cost = 5
+ prerequisite = { focus = SP99_CHI_pol1_3 }
+ 
+ ai_will_do = { factor = 25 } completion_reward = { if = { limit = { country_exists = PRC NOT = { has_war_with = PRC } NOT = { is_in_faction_with = PRC } } create_wargoal = { type = annex_everything target = PRC } } }
+}
+focus = { id = SP99_CHI_pol1_5 icon = GFX_goal_generic_political_pressure x = 39 y = 5 cost = 5
+ prerequisite = { focus = SP99_CHI_pol1_4 }
+ ai_will_do = { factor = 25 } completion_reward = { add_war_support = 0.12 add_offsite_building = { type = arms_factory level = 3 } }
+}
+focus = { id = SP99_CHI_pol1_6 icon = GFX_goal_generic_political_pressure x = 39 y = 6 cost = 5
+ prerequisite = { focus = SP99_CHI_pol1_5 }
+ ai_will_do = { factor = 25 } completion_reward = { add_ideas = SP99_CHI_army add_manpower = 100000 }
+}
+focus = { id = SP99_CHI_pol2_1 icon = GFX_goal_generic_political_pressure x = 47 y = 1 cost = 7
+ prerequisite = { focus = SP99_CHI_politics }
+ mutually_exclusive = { focus = SP99_CHI_pol1_1 }
+ ai_will_do = { factor = 25 modifier = { factor = 0 is_historical_focus_on = yes } } completion_reward = { set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 neutrality = 10 fascism = 10 communism = 10 }  add_stability = 0.08 }
+}
+focus = { id = SP99_CHI_pol2_2 icon = GFX_goal_generic_political_pressure x = 47 y = 2 cost = 5
+ prerequisite = { focus = SP99_CHI_pol2_1 }
+ ai_will_do = { factor = 25 } completion_reward = { if = { limit = { is_in_faction = no } set_rule = { can_create_factions = yes } create_faction = SP99_CHI_front } if = { limit = { country_exists = PRC PRC = { is_in_faction = no } NOT = { has_war_with = PRC } } faction_leader = { add_to_faction = PRC } } }
+}
+focus = { id = SP99_CHI_pol2_3 icon = GFX_goal_generic_political_pressure x = 47 y = 3 cost = 5
+ prerequisite = { focus = SP99_CHI_pol2_2 }
+ ai_will_do = { factor = 25 } completion_reward = { add_ideas = SP99_CHI_federal add_stability = 0.06 }
+}
+focus = { id = SP99_CHI_pol2_4 icon = GFX_goal_generic_political_pressure x = 47 y = 4 cost = 5
+ prerequisite = { focus = SP99_CHI_pol2_3 }
+ available = { country_exists = USA has_war = no } cancel_if_invalid = yes
+ ai_will_do = { factor = 25 } completion_reward = { USA = { country_event = { id = sp99.7 } } }
+}
+focus = { id = SP99_CHI_pol2_5 icon = GFX_goal_generic_political_pressure x = 47 y = 5 cost = 5
+ prerequisite = { focus = SP99_CHI_pol2_4 }
+ ai_will_do = { factor = 25 } completion_reward = { add_manpower = 80000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 5000 producer = CHI } }
+}
+focus = { id = SP99_CHI_pol2_6 icon = GFX_goal_generic_political_pressure x = 47 y = 6 cost = 5
+ prerequisite = { focus = SP99_CHI_pol2_5 }
+ ai_will_do = { factor = 25 } completion_reward = { add_research_slot = 1 add_stability = 0.10 }
+}
+}

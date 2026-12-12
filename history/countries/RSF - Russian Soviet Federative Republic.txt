@@ -8,6 +8,8 @@ if = { limit = { has_dlc = "No Step Back" } set_technology = { gwtank_chassis = 
 
 recruit_character = SP94_RSF_blyukher
 recruit_character = SP94_RSF_uborevich
+recruit_character = SP96_RSF_stalin
+recruit_character = SP96_RSF_trotsky
 recruit_character = SP71_RSF_bukharin
 recruit_character = SP74_RSF_rykov
 recruit_character = SP74_RSF_tomsky
@@ -25,3 +27,10 @@ promote_character = SP71_RSF_bukharin
 set_popularities = { communism = 80 neutrality = 15 democratic = 5 fascism = 0 }
 set_party_name = { ideology = communism name = SP74_RSF_party long_name = SP74_RSF_party_long }
 oob = "SP74_RSF_templates"
+recruit_character = SP97_RSF_dybenko
+recruit_character = SP97_RSF_budyonny
+recruit_character = SP97_RSF_voroshilov
+recruit_character = SP97_RSF_timoshenko
+recruit_character = SP97_RSF_meretskov
+recruit_character = SP97_RSF_malinovsky
+recruit_character = SP97_RSF_vatutin

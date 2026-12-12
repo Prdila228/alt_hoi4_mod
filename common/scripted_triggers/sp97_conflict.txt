@@ -1,0 +1,7 @@
+SP97_main_war = {
+ has_global_flag = SP94_revolution_started
+ OR = {
+  AND = { original_tag = RSF OR = { has_war_with = WHT has_war_with = DON has_war_with = KUB has_war_with = DAG has_war_with = CRI } }
+  AND = { original_tag = WHT has_war_with = RSF }
+ }
+}

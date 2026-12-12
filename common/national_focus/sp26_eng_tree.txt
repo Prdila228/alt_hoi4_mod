@@ -1,443 +1,166 @@
-focus_tree = {
- id = sp26_eng_tree
- country = { factor = 0 modifier = { add = 1000000 tag = ENG } } default = no
- reset_on_civilwar = no
-
-focus = {
-		id = SP26_ENG_expand_industry icon = GFX_SP36_goal_bdaddb4818fda8
-		x = 3
-		y = 0
-		cost = 5
-		ai_will_do = { factor = 20 }
-		completion_reward = {
-			add_ideas = GM_industrial_policy
-		}
-	}
-
-focus = {
-		id = SP26_ENG_research_funding icon = GFX_SP36_goal_1c36d64b5be46e
-		x = 1
-		y = 1
-		cost = 5
-		prerequisite = { focus = SP26_ENG_expand_industry }
-		ai_will_do = { factor = 20 }
-		completion_reward = {
-			add_research_slot = 1
-		}
-	}
-
-focus = {
-		id = SP26_ENG_infrastructure_drive icon = GFX_SP36_goal_f4296a417ac699
-		x = 5
-		y = 1
-		cost = 5
-		prerequisite = { focus = SP26_ENG_expand_industry }
-		ai_will_do = { factor = 20 }
-		completion_reward = {
-			add_ideas = GM_infrastructure_drive
-		}
-	}
-
-focus = {
-		id = SP26_ENG_economic_mobilization icon = GFX_SP36_goal_fb7e6c2b33c147
-		x = 3
-		y = 2
-		cost = 10
-		prerequisite = { focus = SP26_ENG_research_funding }
-		prerequisite = { focus = SP26_ENG_infrastructure_drive }
-		ai_will_do = { factor = 20 }
-		completion_reward = {
-			add_ideas = GM_economic_mobilization
-		}
-	}
-
-focus = {
-		id = SP26_ENG_army_reform icon = GFX_SP36_goal_adb2a51a9fa5b9
-		x = 11
-		y = 0
-		cost = 5
-		ai_will_do = { factor = 8 }
-		completion_reward = {
-			army_experience = 25
-			add_ideas = GM_army_reform
-		}
-	}
-
-focus = {
-		id = SP26_ENG_conscription_drive icon = GFX_SP36_goal_adb2a51a9fa5b9
-		x = 9
-		y = 1
-		cost = 5
-		prerequisite = { focus = SP26_ENG_army_reform }
-		ai_will_do = { factor = 8 }
-		completion_reward = {
-			add_ideas = GM_conscription_drive
-		}
-	}
-
-focus = {
-		id = SP26_ENG_naval_program icon = GFX_SP36_goal_b84fb3d87b9c62
-		x = 13
-		y = 1
-		cost = 5
-		prerequisite = { focus = SP26_ENG_army_reform }
-		ai_will_do = { factor = 2 }
-		completion_reward = {
-			navy_experience = 50
-		}
-	}
-
-focus = {
-		id = SP26_ENG_air_program icon = GFX_goal_generic_air_doctrine
-		x = 11
-		y = 2
-		cost = 10
-		prerequisite = { focus = SP26_ENG_conscription_drive }
-		prerequisite = { focus = SP26_ENG_naval_program }
-		ai_will_do = { factor = 8 }
-		completion_reward = {
-			air_experience = 50
-			add_war_support = 0.03
-		}
-	}
-
-focus = {
-		id = SP26_ENG_national_unity icon = GFX_SP36_goal_d734649d722692
-		x = 19
-		y = 0
-		cost = 5
-		ai_will_do = { factor = 60 }
-		completion_reward = {
-			add_stability = 0.05
-			add_war_support = 0.05
-		}
-	}
-
-focus = {
-		id = SP26_ENG_propaganda_campaign icon = GFX_focus_research
-		x = 17
-		y = 1
-		cost = 5
-		prerequisite = { focus = SP26_ENG_national_unity }
-		ai_will_do = { factor = 60 }
-		completion_reward = {
-			add_ideas = GM_propaganda_campaign
-		}
-	}
-
-focus = {
-		id = SP26_ENG_diplomatic_outreach icon = GFX_SP36_goal_d7f64600014a50
-		x = 21
-		y = 1
-		cost = 5
-		prerequisite = { focus = SP26_ENG_national_unity }
-		ai_will_do = { factor = 60 }
-		completion_reward = {
-			add_political_power = 100
-		}
-	}
-
-focus = {
-		id = SP26_ENG_stable_government icon = GFX_goal_generic_political_pressure
-		x = 19
-		y = 2
-		cost = 10
-		prerequisite = { focus = SP26_ENG_propaganda_campaign }
-		prerequisite = { focus = SP26_ENG_diplomatic_outreach }
-		ai_will_do = { factor = 60 }
-		completion_reward = {
-			add_stability = 0.05
-			add_ideas = GM_stable_government
-		}
-	}
-
-focus = {
- id = SP26_ENG_public_works icon = GFX_goal_generic_construction
- x = 1
- y = 3
- cost = 5
- prerequisite = { focus = SP26_ENG_economic_mobilization } 
- ai_will_do = { factor = 10 }
- completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } add_stability = 0.02 }
+focus_tree = { id = sp26_eng_tree country = { factor = 0 modifier = { add = 1000000 original_tag = ENG } } default = no reset_on_civilwar = no
+focus = { id = SP99_ENG_econ1 icon = GFX_goal_generic_construction x = 2 y = 0 cost = 5
+ ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = industrial_complex level = 3 } }
 }
-
-focus = {
- id = SP26_ENG_machine_tools icon = GFX_goal_generic_construction
- x = 5
- y = 3
- cost = 5
- prerequisite = { focus = SP26_ENG_economic_mobilization } 
- ai_will_do = { factor = 10 }
- completion_reward = { add_offsite_building = { type = arms_factory level = 1 } }
+focus = { id = SP99_ENG_econ2 icon = GFX_goal_generic_construction x = 0 y = 1 cost = 5
+ prerequisite = { focus = SP99_ENG_econ1 }
+ ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = industrial_complex level = 3 } add_stability = 0.03 }
 }
-
-focus = {
- id = SP26_ENG_engineering icon = GFX_goal_generic_scientific_exchange
- x = 3
- y = 4
- cost = 7
- prerequisite = { focus = SP26_ENG_public_works } prerequisite = { focus = SP26_ENG_machine_tools } 
- ai_will_do = { factor = 10 }
- completion_reward = { add_research_slot = 1 }
+focus = { id = SP99_ENG_econ3 icon = GFX_goal_generic_construction x = 4 y = 1 cost = 5
+ prerequisite = { focus = SP99_ENG_econ1 }
+ ai_will_do = { factor = 30 } completion_reward = { capital_scope = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } add_equipment_to_stockpile = { type = train_equipment amount = 35 producer = ENG } }
 }
-
-focus = {
- id = SP26_ENG_staff_college icon = GFX_SP36_goal_adb2a51a9fa5b9
- x = 9
- y = 3
- cost = 5
- prerequisite = { focus = SP26_ENG_air_program } 
- ai_will_do = { factor = 5 }
- completion_reward = { army_experience = 30 }
+focus = { id = SP99_ENG_econ4 icon = GFX_goal_generic_construction x = 2 y = 2 cost = 5
+ prerequisite = { focus = SP99_ENG_econ2 }
+ prerequisite = { focus = SP99_ENG_econ3 }
+ ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = arms_factory level = 3 } }
 }
-
-focus = {
- id = SP26_ENG_supply_depots icon = GFX_SP36_goal_adb2a51a9fa5b9
- x = 13
- y = 3
- cost = 5
- prerequisite = { focus = SP26_ENG_air_program } 
- ai_will_do = { factor = 5 }
- completion_reward = { add_offsite_building = { type = arms_factory level = 1 } add_manpower = 10000 }
+focus = { id = SP99_ENG_econ5 icon = GFX_goal_generic_construction x = 0 y = 3 cost = 5
+ prerequisite = { focus = SP99_ENG_econ4 }
+ ai_will_do = { factor = 30 } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 45 producer = ENG } add_offsite_building = { type = industrial_complex level = 2 } }
 }
-
-focus = {
- id = SP26_ENG_joint_planning icon = GFX_SP36_goal_cd0bdbc92d4647
- x = 11
- y = 4
- cost = 7
- prerequisite = { focus = SP26_ENG_staff_college } prerequisite = { focus = SP26_ENG_supply_depots } 
- ai_will_do = { factor = 5 }
- completion_reward = { army_experience = 20 navy_experience = 15 air_experience = 15 }
+focus = { id = SP99_ENG_econ6 icon = GFX_goal_generic_construction x = 4 y = 3 cost = 5
+ prerequisite = { focus = SP99_ENG_econ4 }
+ ai_will_do = { factor = 30 } completion_reward = { add_research_slot = 1 add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } }
 }
-
-focus = {
- id = SP26_ENG_civil_service icon = GFX_goal_generic_political_pressure
- x = 17
- y = 3
- cost = 5
- prerequisite = { focus = SP26_ENG_stable_government } 
- ai_will_do = { factor = 30 }
- completion_reward = { add_political_power = 50 add_stability = 0.04 }
+focus = { id = SP99_ENG_econ7 icon = GFX_goal_generic_construction x = 2 y = 4 cost = 7
+ prerequisite = { focus = SP99_ENG_econ5 }
+ prerequisite = { focus = SP99_ENG_econ6 }
+ ai_will_do = { factor = 30 } completion_reward = { add_offsite_building = { type = arms_factory level = 4 } add_offsite_building = { type = industrial_complex level = 3 } }
 }
-
-focus = {
- id = SP26_ENG_civil_defence icon = GFX_SP36_goal_3cc959901f4811
- x = 21
- y = 3
- cost = 5
- prerequisite = { focus = SP26_ENG_stable_government } 
- ai_will_do = { factor = 5 }
- completion_reward = { add_war_support = 0.05 add_stability = 0.02 }
+focus = { id = SP99_ENG_econ8 icon = GFX_goal_generic_construction x = 2 y = 5 cost = 7
+ prerequisite = { focus = SP99_ENG_econ7 }
+ ai_will_do = { factor = 30 } completion_reward = { add_ideas = SP99_ENG_industry add_offsite_building = { type = industrial_complex level = 3 } }
 }
-
-focus = {
- id = SP26_ENG_national_resilience icon = GFX_goal_generic_improve_relations
- x = 19
- y = 4
- cost = 7
- prerequisite = { focus = SP26_ENG_civil_service } prerequisite = { focus = SP26_ENG_civil_defence } 
- ai_will_do = { factor = 30 }
- completion_reward = { add_stability = 0.04 add_political_power = 50 }
+focus = { id = SP99_ENG_army1 icon = GFX_goal_generic_army_doctrines x = 12 y = 0 cost = 5
+ ai_will_do = { factor = 25 } completion_reward = { army_experience = 25 add_command_power = 20 }
 }
-
-focus = {
- id = SP26_ENG_opening icon = GFX_goal_generic_political_pressure
- x = 36
- y = 0
- cost = 5
+focus = { id = SP99_ENG_army2 icon = GFX_goal_generic_army_doctrines x = 10 y = 1 cost = 5
+ prerequisite = { focus = SP99_ENG_army1 }
+ ai_will_do = { factor = 25 } completion_reward = { add_manpower = 30000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2500 producer = ENG } }
+}
+focus = { id = SP99_ENG_army3 icon = GFX_goal_generic_army_doctrines x = 14 y = 1 cost = 5
+ prerequisite = { focus = SP99_ENG_army1 }
+ ai_will_do = { factor = 25 } completion_reward = { add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 350 producer = ENG } army_experience = 20 }
+}
+focus = { id = SP99_ENG_army4 icon = GFX_goal_generic_army_doctrines x = 12 y = 2 cost = 5
+ prerequisite = { focus = SP99_ENG_army2 }
+ prerequisite = { focus = SP99_ENG_army3 }
+ ai_will_do = { factor = 25 } completion_reward = { add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 500 producer = ENG } add_offsite_building = { type = arms_factory level = 2 } }
+}
+focus = { id = SP99_ENG_army5 icon = GFX_goal_generic_army_doctrines x = 10 y = 3 cost = 5
+ prerequisite = { focus = SP99_ENG_army4 }
+ ai_will_do = { factor = 25 } completion_reward = { add_equipment_to_stockpile = { type = train_equipment amount = 50 producer = ENG } add_equipment_to_stockpile = { type = support_equipment_1 amount = 400 producer = ENG } }
+}
+focus = { id = SP99_ENG_army6 icon = GFX_goal_generic_army_doctrines x = 14 y = 3 cost = 5
+ prerequisite = { focus = SP99_ENG_army4 }
+ ai_will_do = { factor = 25 } completion_reward = { army_experience = 50 add_war_support = 0.05 }
+}
+focus = { id = SP99_ENG_army7 icon = GFX_goal_generic_army_doctrines x = 12 y = 4 cost = 7
+ prerequisite = { focus = SP99_ENG_army5 }
+ prerequisite = { focus = SP99_ENG_army6 }
+ ai_will_do = { factor = 25 } completion_reward = { add_ideas = SP99_ENG_army add_manpower = 30000 }
+}
+focus = { id = SP99_ENG_navy1 icon = GFX_goal_generic_navy_doctrines_tactics x = 22 y = 0 cost = 5
+ ai_will_do = { factor = 12 } completion_reward = { navy_experience = 30 add_offsite_building = { type = dockyard level = 2 } }
+}
+focus = { id = SP99_ENG_navy2 icon = GFX_goal_generic_navy_doctrines_tactics x = 20 y = 1 cost = 5
+ prerequisite = { focus = SP99_ENG_navy1 }
+ ai_will_do = { factor = 12 } completion_reward = { add_equipment_to_stockpile = { type = convoy amount = 100 producer = ENG } navy_experience = 20 }
+}
+focus = { id = SP99_ENG_navy3 icon = GFX_goal_generic_navy_doctrines_tactics x = 24 y = 1 cost = 5
+ prerequisite = { focus = SP99_ENG_navy1 }
+ ai_will_do = { factor = 12 } completion_reward = { add_offsite_building = { type = dockyard level = 3 } }
+}
+focus = { id = SP99_ENG_navy4 icon = GFX_goal_generic_navy_doctrines_tactics x = 22 y = 2 cost = 5
+ prerequisite = { focus = SP99_ENG_navy2 }
+ prerequisite = { focus = SP99_ENG_navy3 }
+ ai_will_do = { factor = 12 } completion_reward = { navy_experience = 35 add_equipment_to_stockpile = { type = convoy amount = 50 producer = ENG } }
+}
+focus = { id = SP99_ENG_navy5 icon = GFX_goal_generic_navy_doctrines_tactics x = 20 y = 3 cost = 5
+ prerequisite = { focus = SP99_ENG_navy4 }
+ ai_will_do = { factor = 12 } completion_reward = { navy_experience = 50 air_experience = 20 }
+}
+focus = { id = SP99_ENG_navy6 icon = GFX_goal_generic_navy_doctrines_tactics x = 24 y = 3 cost = 5
+ prerequisite = { focus = SP99_ENG_navy4 }
+ ai_will_do = { factor = 12 } completion_reward = { add_offsite_building = { type = dockyard level = 4 } navy_experience = 25 }
+}
+focus = { id = SP99_ENG_navy7 icon = GFX_goal_generic_navy_doctrines_tactics x = 22 y = 4 cost = 7
+ prerequisite = { focus = SP99_ENG_navy5 }
+ prerequisite = { focus = SP99_ENG_navy6 }
+ ai_will_do = { factor = 12 } completion_reward = { add_ideas = SP99_ENG_fleet }
+}
+focus = { id = SP99_ENG_air1 icon = GFX_goal_generic_air_doctrine x = 32 y = 0 cost = 5
+ ai_will_do = { factor = 10 } completion_reward = { air_experience = 30 }
+}
+focus = { id = SP99_ENG_air2 icon = GFX_goal_generic_air_doctrine x = 30 y = 1 cost = 5
+ prerequisite = { focus = SP99_ENG_air1 }
+ ai_will_do = { factor = 10 } completion_reward = { air_experience = 30 add_war_support = 0.03 }
+}
+focus = { id = SP99_ENG_air3 icon = GFX_goal_generic_air_doctrine x = 34 y = 1 cost = 5
+ prerequisite = { focus = SP99_ENG_air1 }
+ ai_will_do = { factor = 10 } completion_reward = { air_experience = 45 add_offsite_building = { type = arms_factory level = 2 } }
+}
+focus = { id = SP99_ENG_air4 icon = GFX_goal_generic_air_doctrine x = 32 y = 2 cost = 5
+ prerequisite = { focus = SP99_ENG_air2 }
+ prerequisite = { focus = SP99_ENG_air3 }
+ ai_will_do = { factor = 10 } completion_reward = { add_ideas = SP99_ENG_air add_offsite_building = { type = arms_factory level = 3 } }
+}
+focus = { id = SP99_ENG_politics icon = GFX_goal_generic_political_pressure x = 43 y = 0 cost = 5
+ ai_will_do = { factor = 50 } completion_reward = { remove_ideas = SP26_ENG_crisis add_political_power = 75 }
+}
+focus = { id = SP99_ENG_pol1_1 icon = GFX_goal_generic_political_pressure x = 39 y = 1 cost = 7
+ prerequisite = { focus = SP99_ENG_politics }
+ mutually_exclusive = { focus = SP99_ENG_pol2_1 }
+ ai_will_do = { factor = 25 modifier = { factor = 8 is_historical_focus_on = yes } } completion_reward = { add_stability = 0.05 if = { limit = { is_in_faction = no } set_rule = { can_create_factions = yes } create_faction = SP99_ENG_alliance } }
+}
+focus = { id = SP99_ENG_pol1_2 icon = GFX_goal_generic_political_pressure x = 39 y = 2 cost = 5
+ prerequisite = { focus = SP99_ENG_pol1_1 }
+ ai_will_do = { factor = 25 } completion_reward = { add_political_power = 100 add_ideas = SP99_ENG_commonwealth }
+}
+focus = { id = SP99_ENG_pol1_3 icon = GFX_goal_generic_political_pressure x = 39 y = 3 cost = 5
+ prerequisite = { focus = SP99_ENG_pol1_2 }
+ ai_will_do = { factor = 25 } completion_reward = { if = { limit = { country_exists = HOL NOT = { has_war_with = HOL } } give_guarantee = HOL } if = { limit = { country_exists = BEL NOT = { has_war_with = BEL } } give_guarantee = BEL } }
+}
+focus = { id = SP99_ENG_pol1_4 icon = GFX_goal_generic_political_pressure x = 39 y = 4 cost = 5
+ prerequisite = { focus = SP99_ENG_pol1_3 }
+ ai_will_do = { factor = 25 } completion_reward = { add_manpower = 35000 add_equipment_to_stockpile = { type = convoy amount = 80 producer = ENG } }
+}
+focus = { id = SP99_ENG_pol1_5 icon = GFX_goal_generic_political_pressure x = 39 y = 5 cost = 5
+ prerequisite = { focus = SP99_ENG_pol1_4 }
  
- ai_will_do = { factor = 90 }
- completion_reward = { country_event = { id = sp26_story.1079 } }
+ ai_will_do = { factor = 25 } completion_reward = { add_war_support = 0.10 if = { limit = { country_exists = GER GER = { has_government = fascism } NOT = { has_war_with = GER } NOT = { is_in_faction_with = GER } } create_wargoal = { type = annex_everything target = GER } } }
 }
-
-focus = {
- id = SP26_ENG_balance_1 icon = GFX_SP36_goal_55136b9c6aeffa
- x = 30
- y = 1
- cost = 5
- prerequisite = { focus = SP26_ENG_opening } mutually_exclusive = { focus = SP26_ENG_labour_1 focus = SP26_ENG_emergency_1 } available = { custom_trigger_tooltip = { tooltip = SP26_ENG_balance_mandate_tt has_country_flag = SP26_ENG_balance_mandate } } 
- ai_will_do = { factor = 36 }
- completion_reward = { add_political_power = 45 add_stability = 0.02  }
+focus = { id = SP99_ENG_pol1_6 icon = GFX_goal_generic_political_pressure x = 39 y = 6 cost = 5
+ prerequisite = { focus = SP99_ENG_pol1_5 }
+ ai_will_do = { factor = 25 } completion_reward = { add_ideas = SP99_ENG_army add_command_power = 30 }
 }
-
-focus = {
- id = SP26_ENG_balance_2 icon = GFX_SP36_goal_d7f64600014a50
- x = 30
- y = 2
- cost = 7
- prerequisite = { focus = SP26_ENG_balance_1 } 
- ai_will_do = { factor = 36 }
- completion_reward = {  country_event = { id = sp26_story.1080 }  }
+focus = { id = SP99_ENG_pol2_1 icon = GFX_goal_generic_political_pressure x = 47 y = 1 cost = 7
+ prerequisite = { focus = SP99_ENG_politics }
+ available = { country_exists = FRA NOT = { has_war_with = FRA } } cancel_if_invalid = yes
+ mutually_exclusive = { focus = SP99_ENG_pol1_1 }
+ ai_will_do = { factor = 25 modifier = { factor = 0 is_historical_focus_on = yes } } completion_reward = { add_stability = 0.03 }
 }
-
-focus = {
- id = SP26_ENG_balance_3 icon = GFX_goal_generic_improve_relations
- x = 30
- y = 3
- cost = 10
- prerequisite = { focus = SP26_ENG_balance_2 } available = { OR = { has_country_flag = SP26_ENG_balance_negotiated has_country_flag = SP26_ENG_balance_centralized } has_stability > 0.15 } 
- ai_will_do = { factor = 36 }
- completion_reward = { add_stability = 0.04 set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 60 communism = 12 neutrality = 23 fascism = 5 } promote_character = SP26_ENG_balance_leader set_party_name = { ideology = democratic long_name = SP26_ENG_balance_party name = SP26_ENG_balance_party }  }
+focus = { id = SP99_ENG_pol2_2 icon = GFX_goal_generic_political_pressure x = 47 y = 2 cost = 5
+ prerequisite = { focus = SP99_ENG_pol2_1 }
+ available = { has_war = no FRA = { has_war = no } } cancel_if_invalid = yes
+ ai_will_do = { factor = 25 } completion_reward = { FRA = { country_event = { id = sp99.4 } } }
 }
-
-focus = {
- id = SP26_ENG_balance_4 icon = GFX_SP36_goal_d7f64600014a50
- x = 30
- y = 4
- cost = 7
- prerequisite = { focus = SP26_ENG_balance_3 } 
- ai_will_do = { factor = 36 }
- completion_reward = {  if = { limit = { country_exists = WGR NOT = { has_country_flag = SP26_ENG_WGR_sent } } set_country_flag = SP26_ENG_WGR_sent WGR = { country_event = { id = sp26_story.1024 days = 1 } } } else = { add_political_power = 20 } }
+focus = { id = SP99_ENG_pol2_3 icon = GFX_goal_generic_political_pressure x = 47 y = 3 cost = 5
+ prerequisite = { focus = SP99_ENG_pol2_2 }
+ available = { is_in_faction_with = FRA } cancel_if_invalid = yes
+ ai_will_do = { factor = 25 } completion_reward = { army_experience = 25 add_war_support = 0.08 }
 }
-
-focus = {
- id = SP26_ENG_balance_5 icon = GFX_goal_generic_political_pressure
- x = 30
- y = 5
- cost = 7
- prerequisite = { focus = SP26_ENG_balance_4 } available = { has_stability > 0.20 } 
- ai_will_do = { factor = 36 }
- completion_reward = { add_ideas = SP26_ENG_balance_legacy navy_experience = 30 country_event = { id = sp26_story.1081 days = 7 } remove_ideas = SP26_ENG_crisis   SP61_news_eng_balance = yes }
+focus = { id = SP99_ENG_pol2_4 icon = GFX_goal_generic_political_pressure x = 47 y = 4 cost = 5
+ prerequisite = { focus = SP99_ENG_pol2_3 }
+ ai_will_do = { factor = 25 } completion_reward = { add_offsite_building = { type = arms_factory level = 3 } add_political_power = 50 }
 }
-
-focus = {
- id = SP26_ENG_labour_1 icon = GFX_goal_support_communism
- x = 36
- y = 1
- cost = 5
- prerequisite = { focus = SP26_ENG_opening } mutually_exclusive = { focus = SP26_ENG_balance_1 focus = SP26_ENG_emergency_1 } available = { custom_trigger_tooltip = { tooltip = SP26_ENG_labour_mandate_tt has_country_flag = SP26_ENG_labour_mandate } } 
- ai_will_do = { factor = 36 }
- completion_reward = { add_stability = 0.03 add_political_power = 25  }
+focus = { id = SP99_ENG_pol2_5 icon = GFX_goal_generic_political_pressure x = 47 y = 5 cost = 5
+ prerequisite = { focus = SP99_ENG_pol2_4 }
+ ai_will_do = { factor = 25 } completion_reward = { if = { limit = { country_exists = BEL NOT = { has_war_with = BEL } } give_guarantee = BEL } if = { limit = { country_exists = HOL NOT = { has_war_with = HOL } } give_guarantee = HOL } }
 }
-
-focus = {
- id = SP26_ENG_labour_2 icon = GFX_SP36_goal_fb7e6c2b33c147
- x = 36
- y = 2
- cost = 7
- prerequisite = { focus = SP26_ENG_labour_1 } 
- ai_will_do = { factor = 36 }
- completion_reward = {  country_event = { id = sp26_story.1082 }  }
-}
-
-focus = {
- id = SP26_ENG_labour_3 icon = GFX_goal_support_communism
- x = 36
- y = 3
- cost = 10
- prerequisite = { focus = SP26_ENG_labour_2 } available = { OR = { has_country_flag = SP26_ENG_labour_negotiated has_country_flag = SP26_ENG_labour_centralized } has_stability > 0.15 } 
- ai_will_do = { factor = 36 }
- completion_reward = { add_stability = 0.04 set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 60 communism = 12 neutrality = 23 fascism = 5 } promote_character = SP26_ENG_labour_leader set_party_name = { ideology = democratic long_name = SP26_ENG_labour_party name = SP26_ENG_labour_party }  }
-}
-
-focus = {
- id = SP26_ENG_labour_4 icon = GFX_goal_support_communism
- x = 36
- y = 4
- cost = 7
- prerequisite = { focus = SP26_ENG_labour_3 } 
- ai_will_do = { factor = 36 }
- completion_reward = { add_ideas = GM_infrastructure_drive  }
-}
-
-focus = {
- id = SP26_ENG_labour_5 icon = GFX_goal_support_communism
- x = 36
- y = 5
- cost = 7
- prerequisite = { focus = SP26_ENG_labour_4 } available = { has_stability > 0.20 } 
- ai_will_do = { factor = 36 }
- completion_reward = { add_ideas = SP26_ENG_labour_legacy add_offsite_building = { type = industrial_complex level = 2 } country_event = { id = sp26_story.1083 days = 7 } remove_ideas = SP26_ENG_crisis   SP61_news_eng_labour = yes }
-}
-
-focus = {
- id = SP26_ENG_emergency_1 icon = GFX_goal_generic_neutrality_focus
- x = 42
- y = 1
- cost = 5
- prerequisite = { focus = SP26_ENG_opening } mutually_exclusive = { focus = SP26_ENG_balance_1 focus = SP26_ENG_labour_1 } available = { custom_trigger_tooltip = { tooltip = SP26_ENG_emergency_mandate_tt has_country_flag = SP26_ENG_emergency_mandate } } 
- ai_will_do = { factor = 36 }
- completion_reward = { add_popularity = { ideology = fascism popularity = 0.07 } add_stability = -0.05  }
-}
-
-focus = {
- id = SP26_ENG_emergency_2 icon = GFX_SP36_goal_9dfade2a5a0911
- x = 42
- y = 2
- cost = 7
- prerequisite = { focus = SP26_ENG_emergency_1 } 
- ai_will_do = { factor = 36 }
- completion_reward = {  country_event = { id = sp26_story.1084 }  }
-}
-
-focus = {
- id = SP26_ENG_emergency_3 icon = GFX_SP36_goal_4cb27574dc0d72
- x = 42
- y = 3
- cost = 10
- prerequisite = { focus = SP26_ENG_emergency_2 } available = { OR = { has_country_flag = SP26_ENG_emergency_negotiated has_country_flag = SP26_ENG_emergency_centralized } has_stability > 0.15 } 
- ai_will_do = { factor = 36 }
- completion_reward = { add_stability = -0.08 add_war_support = 0.05 set_politics = { ruling_party = fascism elections_allowed = no } set_popularities = { democratic = 18 communism = 10 neutrality = 17 fascism = 55 } promote_character = SP26_ENG_emergency_leader set_party_name = { ideology = fascism long_name = SP26_ENG_emergency_party name = SP26_ENG_emergency_party }  }
-}
-
-focus = {
- id = SP26_ENG_emergency_4 icon = GFX_goal_generic_neutrality_focus
- x = 42
- y = 4
- cost = 7
- prerequisite = { focus = SP26_ENG_emergency_3 } 
- ai_will_do = { factor = 36 }
- completion_reward = { add_offsite_building = { type = arms_factory level = 2 }  }
-}
-
-focus = {
- id = SP26_ENG_emergency_5 icon = GFX_goal_generic_neutrality_focus
- x = 42
- y = 5
- cost = 7
- prerequisite = { focus = SP26_ENG_emergency_4 } available = { has_stability > 0.20 } 
- ai_will_do = { factor = 36 }
- completion_reward = { add_ideas = SP26_ENG_emergency_legacy add_war_support = 0.04 country_event = { id = sp26_story.1085 days = 7 } remove_ideas = SP26_ENG_crisis   SP61_news_eng_emergency = yes }
-}
-
-focus = {
- id = SP26_ENG_economy_1 icon = GFX_goal_generic_production
- x = 50
- y = 0
- cost = 5
- 
- ai_will_do = { factor = 10 }
- completion_reward = { add_offsite_building = { type = dockyard level = 2 } navy_experience = 20 }
-}
-
-focus = {
- id = SP26_ENG_economy_2 icon = GFX_goal_generic_production
- x = 50
- y = 1
- cost = 5
- prerequisite = { focus = SP26_ENG_economy_1 } 
- ai_will_do = { factor = 10 }
- completion_reward = { add_offsite_building = { type = industrial_complex level = 2 } }
-}
-
-focus = {
- id = SP26_ENG_economy_3 icon = GFX_SP36_goal_cd0bdbc92d4647
- x = 50
- y = 2
- cost = 5
- prerequisite = { focus = SP26_ENG_economy_2 } 
- ai_will_do = { factor = 10 }
- completion_reward = { air_experience = 35 add_offsite_building = { type = arms_factory level = 1 } }
-}
-
-focus = {
- id = SP26_ENG_economy_4 icon = GFX_SP36_goal_d7f64600014a50
- x = 50
- y = 3
- cost = 7
- prerequisite = { focus = SP26_ENG_economy_3 } 
- ai_will_do = { factor = 10 }
- completion_reward = { if = { limit = { country_exists = FRA NOT = { has_country_flag = SP26_ENG_FRA_sent } } set_country_flag = SP26_ENG_FRA_sent FRA = { country_event = { id = sp26_story.1027 days = 1 } } } else = { add_political_power = 20 } }
+focus = { id = SP99_ENG_pol2_6 icon = GFX_goal_generic_political_pressure x = 47 y = 6 cost = 5
+ prerequisite = { focus = SP99_ENG_pol2_5 }
+ ai_will_do = { factor = 25 } completion_reward = { add_ideas = SP99_ENG_commonwealth add_stability = 0.08 }
 }
 }

@@ -1,0 +1,41 @@
+on_actions = {
+ on_capitulation_immediate = { effect = {
+  if = { limit = { has_global_flag = SP94_wupr_created has_global_flag = SP98_wupr_war NOT = { has_global_flag = SP98_wupr_resolved } original_tag = GGG country_exists = POL POL = { has_war_with = GGG } OR = { FROM = { original_tag = POL } POL = { controls_state = 91 } } }
+   set_global_flag = SP98_wupr_resolved
+   POL = { annex_country = { target = GGG transfer_troops = no } }
+  }
+  else_if = { limit = { has_global_flag = SP94_wupr_created has_global_flag = SP98_wupr_war original_tag = POL has_war_with = GGG country_exists = GGG }
+   GGG = { SP98_wupr_white_peace = yes }
+  }
+  else_if = { limit = { has_global_flag = SP94_revolution_started OR = { original_tag = MLR original_tag = USR } FROM = { original_tag = UKR has_war_with = ROOT } }
+   FROM = { annex_country = { target = ROOT transfer_troops = no } }
+  }
+  else_if = { limit = { has_global_flag = SP94_revolution_started OR = { original_tag = UKR original_tag = USR } FROM = { original_tag = MLR has_war_with = ROOT } }
+   FROM = { annex_country = { target = ROOT transfer_troops = no } }
+  }
+  else_if = { limit = { has_global_flag = SP94_revolution_started OR = { original_tag = UKR original_tag = MLR } FROM = { original_tag = USR has_war_with = ROOT } }
+   FROM = { annex_country = { target = ROOT transfer_troops = no } }
+  }
+  else_if = { limit = { has_global_flag = SP94_revolution_started OR = { original_tag = TMS original_tag = ZKS original_tag = UZB original_tag = KYR } FROM = { original_tag = TSR has_war_with = ROOT } }
+   FROM = { annex_country = { target = ROOT transfer_troops = no } }
+  }
+  else_if = { limit = { has_global_flag = SP94_revolution_started OR = { original_tag = TSR original_tag = ZKS original_tag = UZB original_tag = KYR } FROM = { original_tag = TMS has_war_with = ROOT } }
+   FROM = { annex_country = { target = ROOT transfer_troops = no } }
+  }
+  else_if = { limit = { has_global_flag = SP94_revolution_started OR = { original_tag = TSR original_tag = TMS original_tag = UZB original_tag = KYR } FROM = { original_tag = ZKS has_war_with = ROOT } }
+   FROM = { annex_country = { target = ROOT transfer_troops = no } }
+  }
+  else_if = { limit = { has_global_flag = SP94_revolution_started OR = { original_tag = WHT original_tag = DON original_tag = KUB original_tag = CRI original_tag = DAG } FROM = { original_tag = RSF has_war_with = ROOT } }
+   FROM = { annex_country = { target = ROOT transfer_troops = no } }
+  }
+  else_if = { limit = { has_global_flag = SP94_revolution_started OR = { original_tag = RSF } FROM = { original_tag = WHT has_war_with = ROOT } }
+   FROM = { annex_country = { target = ROOT transfer_troops = no } }
+  }
+  else_if = { limit = { has_global_flag = SP94_revolution_started original_tag = RSF country_exists = WHT
+   FROM = { OR = { original_tag = DON original_tag = KUB original_tag = CRI original_tag = DAG } is_in_faction_with = WHT has_war_with = ROOT }
+   WHT = { has_war_with = ROOT } }
+   WHT = { annex_country = { target = ROOT transfer_troops = no } }
+  }
+ } }
+
+}

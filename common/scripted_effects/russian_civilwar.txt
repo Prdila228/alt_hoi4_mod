@@ -292,8 +292,8 @@ russian_civilwar = {
 	}
 	
 	#Выдача варлордам косметик тега
-	DON = { set_cosmetic_tag = SOV_warlord_white }
-	KUB = { set_cosmetic_tag = SOV_warlord_white }
+	DON = { set_cosmetic_tag = SP96_DON_white }
+	KUB = { set_cosmetic_tag = SP96_KUB_white }
 	DAG = { set_cosmetic_tag = DAG_warlord_white }
 	CRI = { set_cosmetic_tag = CRI_warlord_white }
 	
@@ -1464,9 +1464,9 @@ russian_civilwar = {
 			}
 		}
 	}
-	# Сняжение напряги
-	add_named_threat = {
-		threat = -100
-		name = SOV_civilwar
-	}
+	# Снижение напряжённости после обработки объявления войн движком
+	RSF = { country_event = { id = sp97.1 days = 1 } }
+	ZKS = { country_event = { id = sp97.1 days = 1 } }
+	TMS = { country_event = { id = sp97.1 days = 1 } }
+	set_global_flag = { flag = SP97_regional_wait days = 15 }
 }

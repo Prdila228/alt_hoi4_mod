@@ -85,7 +85,7 @@ country_event = {
     }
     option = {
         name = FRA_power_democracy_option
-        set_politics = { ruling_party = democratic elections_allowed = yes }
+        set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 fascism = 10 neutrality = 10 communism = 10 }
         promote_character = SP26_FRA_start_leader
         set_country_flag = FRA_path_republican
         complete_national_focus = FRA_common_future
@@ -103,7 +103,7 @@ country_event = {
     is_triggered_only = yes
     option = {
         name = FRA_power_communists_succeed_option
-        set_politics = { ruling_party = communism elections_allowed = yes }
+        set_politics = { ruling_party = communism elections_allowed = yes } set_popularities = { democratic = 10 fascism = 10 neutrality = 10 communism = 70 }
         promote_character = SP26_FRA_communist_leader
         set_country_flag = FRA_path_popular_front
     }
@@ -120,13 +120,13 @@ country_event = {
     is_triggered_only = yes
     option = {
         name = FRA_power_fascists_take_power_option
-        set_politics = { ruling_party = fascism elections_allowed = no }
+        set_politics = { ruling_party = fascism elections_allowed = no } set_popularities = { democratic = 10 fascism = 70 neutrality = 10 communism = 10 }
         promote_character = SP26_FRA_nationists_leader
         set_country_flag = FRA_path_nationalist
     }
     option = {
         name = FRA_power_neutrals_take_power_option
-        set_politics = { ruling_party = neutrality elections_allowed = no }
+        set_politics = { ruling_party = neutrality elections_allowed = no } set_popularities = { democratic = 10 fascism = 10 neutrality = 70 communism = 10 }
         promote_character = SP26_FRA_royalist_leader
         set_country_flag = FRA_path_royalist
     }

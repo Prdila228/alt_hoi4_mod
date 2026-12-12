@@ -83,5 +83,7 @@ set_popularities = {
 	fascism = 20
 }
 
-recruit_character = DON_vladimir_sidorin
-promote_character = SP94_DON_sidorin
+
+set_politics = { ruling_party = neutrality elections_allowed = no }
+set_popularities = { neutrality = 70 democratic = 15 communism = 10 fascism = 5 }
+promote_character = { character = SP94_DON_krasnov ideology = despotism }

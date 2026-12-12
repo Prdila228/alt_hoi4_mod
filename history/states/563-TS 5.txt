@@ -12,7 +12,7 @@ state = {
 	history = {
 		owner = SOV
 victory_points = {
-			4705 22 
+			4705 10 
 		}
 		buildings = {
 			infrastructure = 2

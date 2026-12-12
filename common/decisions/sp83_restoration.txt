@@ -963,4 +963,77 @@ SP83_restoration = {
   }
   ai_will_do = { factor = 60 }
  }
+
+ SP97_WHT_integrate_DON = {
+   icon = generic_political_discourse allowed = { original_tag = WHT }
+   visible = { SP83_has_won_russia = yes country_exists = DON DON = { OR = { is_subject_of = WHT is_in_faction_with = WHT }  } }
+   available = { SP83_has_won_russia = yes has_war = no country_exists = DON DON = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } }
+   cost = 50 days_remove = 30 fire_only_once = yes
+   cancel_trigger = { NOT = { SP83_has_won_russia = yes has_war = no country_exists = DON DON = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } } }
+   remove_effect = { if = { limit = { SP83_has_won_russia = yes has_war = no country_exists = DON DON = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } } DON = { every_owned_state = { add_core_of = WHT } } annex_country = { target = DON transfer_troops = yes } } }
+   ai_will_do = { factor = 100 }
+ }
+ SP97_WHT_integrate_KUB = {
+   icon = generic_political_discourse allowed = { original_tag = WHT }
+   visible = { SP83_has_won_russia = yes country_exists = KUB KUB = { OR = { is_subject_of = WHT is_in_faction_with = WHT }  } }
+   available = { SP83_has_won_russia = yes has_war = no country_exists = KUB KUB = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } }
+   cost = 50 days_remove = 30 fire_only_once = yes
+   cancel_trigger = { NOT = { SP83_has_won_russia = yes has_war = no country_exists = KUB KUB = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } } }
+   remove_effect = { if = { limit = { SP83_has_won_russia = yes has_war = no country_exists = KUB KUB = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } } KUB = { every_owned_state = { add_core_of = WHT } } annex_country = { target = KUB transfer_troops = yes } } }
+   ai_will_do = { factor = 100 }
+ }
+ SP97_WHT_integrate_CRI = {
+   icon = generic_political_discourse allowed = { original_tag = WHT }
+   visible = { SP83_has_won_russia = yes country_exists = CRI CRI = { OR = { is_subject_of = WHT is_in_faction_with = WHT }  NOT = { has_country_flag = SP97_crimea_independent } } }
+   available = { SP83_has_won_russia = yes has_war = no country_exists = CRI CRI = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  NOT = { has_country_flag = SP97_crimea_independent } } }
+   cost = 50 days_remove = 30 fire_only_once = yes
+   cancel_trigger = { NOT = { SP83_has_won_russia = yes has_war = no country_exists = CRI CRI = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  NOT = { has_country_flag = SP97_crimea_independent } } } }
+   remove_effect = { if = { limit = { SP83_has_won_russia = yes has_war = no country_exists = CRI CRI = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  NOT = { has_country_flag = SP97_crimea_independent } } } CRI = { every_owned_state = { add_core_of = WHT } } annex_country = { target = CRI transfer_troops = yes } } }
+   ai_will_do = { factor = 100 }
+ }
+ SP97_WHT_integrate_DAG = {
+   icon = generic_political_discourse allowed = { original_tag = WHT }
+   visible = { SP83_has_won_russia = yes country_exists = DAG DAG = { OR = { is_subject_of = WHT is_in_faction_with = WHT }  } }
+   available = { SP83_has_won_russia = yes has_war = no country_exists = DAG DAG = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } }
+   cost = 50 days_remove = 30 fire_only_once = yes
+   cancel_trigger = { NOT = { SP83_has_won_russia = yes has_war = no country_exists = DAG DAG = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } } }
+   remove_effect = { if = { limit = { SP83_has_won_russia = yes has_war = no country_exists = DAG DAG = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } } DAG = { every_owned_state = { add_core_of = WHT } } annex_country = { target = DAG transfer_troops = yes } } }
+   ai_will_do = { factor = 100 }
+ }
+ SP97_WHT_integrate_MLR = {
+   icon = generic_political_discourse allowed = { original_tag = WHT }
+   visible = { SP83_has_won_russia = yes country_exists = MLR MLR = { OR = { is_subject_of = WHT is_in_faction_with = WHT }  } }
+   available = { SP83_has_won_russia = yes has_war = no country_exists = MLR MLR = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } }
+   cost = 50 days_remove = 30 fire_only_once = yes
+   cancel_trigger = { NOT = { SP83_has_won_russia = yes has_war = no country_exists = MLR MLR = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } } }
+   remove_effect = { if = { limit = { SP83_has_won_russia = yes has_war = no country_exists = MLR MLR = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } } MLR = { every_owned_state = { add_core_of = WHT } } annex_country = { target = MLR transfer_troops = yes } } }
+   ai_will_do = { factor = 100 }
+ }
+ SP97_WHT_integrate_ZKS = {
+   icon = generic_political_discourse allowed = { original_tag = WHT }
+   visible = { SP83_has_won_russia = yes country_exists = ZKS ZKS = { OR = { is_subject_of = WHT is_in_faction_with = WHT }  } }
+   available = { SP83_has_won_russia = yes has_war = no country_exists = ZKS ZKS = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } }
+   cost = 50 days_remove = 30 fire_only_once = yes
+   cancel_trigger = { NOT = { SP83_has_won_russia = yes has_war = no country_exists = ZKS ZKS = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } } }
+   remove_effect = { if = { limit = { SP83_has_won_russia = yes has_war = no country_exists = ZKS ZKS = { OR = { is_subject_of = WHT is_in_faction_with = WHT } has_war = no  } } ZKS = { every_owned_state = { add_core_of = WHT } } annex_country = { target = ZKS transfer_troops = yes } } }
+   ai_will_do = { factor = 100 }
+ }
+ SP97_RSF_integrate_USR = {
+   icon = generic_political_discourse allowed = { original_tag = RSF }
+   visible = { SP83_has_won_russia = yes country_exists = USR USR = { is_subject_of = RSF  } }
+   available = { SP83_has_won_russia = yes has_war = no country_exists = USR USR = { is_subject_of = RSF has_war = no  } }
+   cost = 50 days_remove = 30 fire_only_once = yes
+   cancel_trigger = { NOT = { SP83_has_won_russia = yes has_war = no country_exists = USR USR = { is_subject_of = RSF has_war = no  } } }
+   remove_effect = { if = { limit = { SP83_has_won_russia = yes has_war = no country_exists = USR USR = { is_subject_of = RSF has_war = no  } } USR = { every_owned_state = { add_core_of = RSF } } annex_country = { target = USR transfer_troops = yes } } }
+   ai_will_do = { factor = 100 }
+ }
+ SP97_RSF_integrate_TSR = {
+   icon = generic_political_discourse allowed = { original_tag = RSF }
+   visible = { SP83_has_won_russia = yes country_exists = TSR TSR = { is_subject_of = RSF  } }
+   available = { SP83_has_won_russia = yes has_war = no country_exists = TSR TSR = { is_subject_of = RSF has_war = no  } }
+   cost = 50 days_remove = 30 fire_only_once = yes
+   cancel_trigger = { NOT = { SP83_has_won_russia = yes has_war = no country_exists = TSR TSR = { is_subject_of = RSF has_war = no  } } }
+   remove_effect = { if = { limit = { SP83_has_won_russia = yes has_war = no country_exists = TSR TSR = { is_subject_of = RSF has_war = no  } } TSR = { every_owned_state = { add_core_of = RSF } } annex_country = { target = TSR transfer_troops = yes } } }
+   ai_will_do = { factor = 100 }
+ }
 }

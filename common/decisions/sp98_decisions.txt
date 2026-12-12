@@ -1,0 +1,162 @@
+SP98_wupr_peace_category = {
+ SP98_wupr_survive = { icon = generic_political_discourse allowed = { original_tag = GGG } activation = { always = no } available = { always = no }
+ days_mission_timeout = 300 selectable_mission = no fire_only_once = yes
+ cancel_trigger = { OR = { NOT = { country_exists = POL } NOT = { has_war_with = POL } has_capitulated = yes } }
+ timeout_effect = { if = { limit = { NOT = { has_capitulated = yes } } SP98_wupr_white_peace = yes } } }
+}
+SP98_white_deadline_category = {
+ SP98_white_deadline = { icon = generic_political_discourse allowed = { original_tag = WHT } activation = { always = no } available = { always = no }
+ days_mission_timeout = 730 selectable_mission = no fire_only_once = yes
+ cancel_trigger = { NOT = { has_war_with = RSF } }
+ timeout_effect = { SP98_white_split_effect = yes } }
+}
+SP98_red_deadline_category = {
+ SP98_red_deadline = { icon = generic_political_discourse allowed = { original_tag = RSF } activation = { always = no } available = { always = no }
+ days_mission_timeout = 365 selectable_mission = no fire_only_once = yes
+ cancel_trigger = { NOT = { SP97_main_war = yes } }
+ timeout_effect = { if = { limit = { SP97_main_war = yes } add_ideas = SP98_red_aggression } } }
+}
+SP98_polish_administration = {
+ SP98_poland_fascism = { icon = generic_political_discourse allowed = { OR = { original_tag = GER original_tag = PRE original_tag = WGR } } visible = { SP98_polish_settlement_ready = yes has_government = fascism } available = { SP98_polish_settlement_ready = yes has_government = fascism }
+ cost = 25 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { release_puppet = POL if = { limit = { country_exists = POL } set_country_flag = SP98_poland_created set_autonomy = { target = POL autonomy_state = autonomy_integrated_puppet } POL = { set_cosmetic_tag = SP98_POL_GOVERNORATE set_politics = { ruling_party = fascism elections_allowed = no } set_popularities = { fascism = 75 neutrality = 10 democratic = 10 communism = 5 } } } } }
+ SP98_poland_neutrality = { icon = generic_political_discourse allowed = { OR = { original_tag = GER original_tag = PRE original_tag = WGR } } visible = { SP98_polish_settlement_ready = yes has_government = neutrality } available = { SP98_polish_settlement_ready = yes has_government = neutrality }
+ cost = 25 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { release_puppet = POL if = { limit = { country_exists = POL } set_country_flag = SP98_poland_created set_autonomy = { target = POL autonomy_state = autonomy_puppet } POL = { set_cosmetic_tag = SP98_POL_PUPPET set_politics = { ruling_party = neutrality elections_allowed = no } set_popularities = { neutrality = 75 fascism = 10 democratic = 10 communism = 5 } } } } }
+}
+SP98_DON_mob = {
+ SP98_DON_mobilise_1 = { icon = generic_political_discourse allowed = { original_tag = DON }
+ visible = { SP98_mobilisation_war = yes  } available = { SP98_mobilisation_war = yes  has_manpower > 5999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_manpower > 5999 }
+ division_template = { name = "SP98 Don Cossack Division" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } cavalry = { x = 1 y = 0 } cavalry = { x = 1 y = 1 } cavalry = { x = 1 y = 2 } } } add_manpower = -6000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Don Cossack Division\" division_template = \"SP98 Don Cossack Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = DON count = 1 } } set_country_flag = SP98_DON_mobilise_done_1
+ } } }
+ SP98_DON_mobilise_2 = { icon = generic_political_discourse allowed = { original_tag = DON }
+ visible = { SP98_mobilisation_war = yes has_country_flag = SP98_DON_mobilise_done_1 } available = { SP98_mobilisation_war = yes has_country_flag = SP98_DON_mobilise_done_1 has_manpower > 5999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_manpower > 5999 }
+  add_manpower = -6000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Don Cossack Division\" division_template = \"SP98 Don Cossack Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = DON count = 1 } } set_country_flag = SP98_DON_mobilise_done_2
+ } } }
+ SP98_DON_mobilise_3 = { icon = generic_political_discourse allowed = { original_tag = DON }
+ visible = { SP98_mobilisation_war = yes has_country_flag = SP98_DON_mobilise_done_2 } available = { SP98_mobilisation_war = yes has_country_flag = SP98_DON_mobilise_done_2 has_manpower > 5999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_manpower > 5999 }
+  add_manpower = -6000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Don Cossack Division\" division_template = \"SP98 Don Cossack Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = DON count = 1 } } set_country_flag = SP98_DON_mobilise_done_3
+ } } }
+ SP98_DON_mobilise_4 = { icon = generic_political_discourse allowed = { original_tag = DON }
+ visible = { SP98_mobilisation_war = yes has_country_flag = SP98_DON_mobilise_done_3 } available = { SP98_mobilisation_war = yes has_country_flag = SP98_DON_mobilise_done_3 has_manpower > 5999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_manpower > 5999 }
+  add_manpower = -6000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Don Cossack Division\" division_template = \"SP98 Don Cossack Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = DON count = 1 } } set_country_flag = SP98_DON_mobilise_done_4
+ } } }
+ SP98_DON_mobilise_5 = { icon = generic_political_discourse allowed = { original_tag = DON }
+ visible = { SP98_mobilisation_war = yes has_country_flag = SP98_DON_mobilise_done_4 } available = { SP98_mobilisation_war = yes has_country_flag = SP98_DON_mobilise_done_4 has_manpower > 5999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_manpower > 5999 }
+  add_manpower = -6000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Don Cossack Division\" division_template = \"SP98 Don Cossack Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = DON count = 1 } } set_country_flag = SP98_DON_mobilise_done_5
+ } } }
+}
+SP98_KUB_mob = {
+ SP98_KUB_mobilise_1 = { icon = generic_political_discourse allowed = { original_tag = KUB }
+ visible = { SP98_mobilisation_war = yes  } available = { SP98_mobilisation_war = yes  has_manpower > 5999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_manpower > 5999 }
+ division_template = { name = "SP98 Kuban Cossack Division" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } cavalry = { x = 1 y = 0 } cavalry = { x = 1 y = 1 } cavalry = { x = 1 y = 2 } } } add_manpower = -6000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Kuban Cossack Division\" division_template = \"SP98 Kuban Cossack Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = KUB count = 1 } } set_country_flag = SP98_KUB_mobilise_done_1
+ } } }
+ SP98_KUB_mobilise_2 = { icon = generic_political_discourse allowed = { original_tag = KUB }
+ visible = { SP98_mobilisation_war = yes has_country_flag = SP98_KUB_mobilise_done_1 } available = { SP98_mobilisation_war = yes has_country_flag = SP98_KUB_mobilise_done_1 has_manpower > 5999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_manpower > 5999 }
+  add_manpower = -6000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Kuban Cossack Division\" division_template = \"SP98 Kuban Cossack Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = KUB count = 1 } } set_country_flag = SP98_KUB_mobilise_done_2
+ } } }
+ SP98_KUB_mobilise_3 = { icon = generic_political_discourse allowed = { original_tag = KUB }
+ visible = { SP98_mobilisation_war = yes has_country_flag = SP98_KUB_mobilise_done_2 } available = { SP98_mobilisation_war = yes has_country_flag = SP98_KUB_mobilise_done_2 has_manpower > 5999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_manpower > 5999 }
+  add_manpower = -6000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Kuban Cossack Division\" division_template = \"SP98 Kuban Cossack Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = KUB count = 1 } } set_country_flag = SP98_KUB_mobilise_done_3
+ } } }
+ SP98_KUB_mobilise_4 = { icon = generic_political_discourse allowed = { original_tag = KUB }
+ visible = { SP98_mobilisation_war = yes has_country_flag = SP98_KUB_mobilise_done_3 } available = { SP98_mobilisation_war = yes has_country_flag = SP98_KUB_mobilise_done_3 has_manpower > 5999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_manpower > 5999 }
+  add_manpower = -6000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Kuban Cossack Division\" division_template = \"SP98 Kuban Cossack Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = KUB count = 1 } } set_country_flag = SP98_KUB_mobilise_done_4
+ } } }
+ SP98_KUB_mobilise_5 = { icon = generic_political_discourse allowed = { original_tag = KUB }
+ visible = { SP98_mobilisation_war = yes has_country_flag = SP98_KUB_mobilise_done_4 } available = { SP98_mobilisation_war = yes has_country_flag = SP98_KUB_mobilise_done_4 has_manpower > 5999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_manpower > 5999 }
+  add_manpower = -6000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Kuban Cossack Division\" division_template = \"SP98 Kuban Cossack Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = KUB count = 1 } } set_country_flag = SP98_KUB_mobilise_done_5
+ } } }
+}
+SP98_WHT_mob = {
+ SP98_WHT_mobilise_1 = { icon = generic_political_discourse allowed = { original_tag = WHT }
+ visible = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split }  } available = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split }  has_manpower > 11999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } has_manpower > 11999 }
+ division_template = { name = "SP98 Officer Division" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } } } add_manpower = -12000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Officer Division\" division_template = \"SP98 Officer Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = WHT count = 2 } } set_country_flag = SP98_WHT_mobilise_done_1
+ } } }
+ SP98_WHT_mobilise_2 = { icon = generic_political_discourse allowed = { original_tag = WHT }
+ visible = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } has_country_flag = SP98_WHT_mobilise_done_1 } available = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } has_country_flag = SP98_WHT_mobilise_done_1 has_manpower > 11999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } has_manpower > 11999 }
+  add_manpower = -12000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Officer Division\" division_template = \"SP98 Officer Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = WHT count = 2 } } set_country_flag = SP98_WHT_mobilise_done_2
+ } } }
+ SP98_WHT_mobilise_3 = { icon = generic_political_discourse allowed = { original_tag = WHT }
+ visible = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } has_country_flag = SP98_WHT_mobilise_done_2 } available = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } has_country_flag = SP98_WHT_mobilise_done_2 has_manpower > 11999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } has_manpower > 11999 }
+  add_manpower = -12000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Officer Division\" division_template = \"SP98 Officer Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = WHT count = 2 } } set_country_flag = SP98_WHT_mobilise_done_3
+ } } }
+ SP98_WHT_mobilise_4 = { icon = generic_political_discourse allowed = { original_tag = WHT }
+ visible = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } has_country_flag = SP98_WHT_mobilise_done_3 } available = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } has_country_flag = SP98_WHT_mobilise_done_3 has_manpower > 11999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } has_manpower > 11999 }
+  add_manpower = -12000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Officer Division\" division_template = \"SP98 Officer Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = WHT count = 2 } } set_country_flag = SP98_WHT_mobilise_done_4
+ } } }
+ SP98_WHT_mobilise_5 = { icon = generic_political_discourse allowed = { original_tag = WHT }
+ visible = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } has_country_flag = SP98_WHT_mobilise_done_4 } available = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } has_country_flag = SP98_WHT_mobilise_done_4 has_manpower > 11999 }
+ cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } has_manpower > 11999 }
+  add_manpower = -12000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Officer Division\" division_template = \"SP98 Officer Division\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = WHT count = 2 } } set_country_flag = SP98_WHT_mobilise_done_5
+ } } }
+}
+SP98_RSF_mob = {
+ SP98_RSF_mobilise_1 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP98_mobilisation_war = yes SP97_main_war = yes  } available = { SP98_mobilisation_war = yes SP97_main_war = yes  has_manpower > 7999 }
+ cost = 10 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes SP97_main_war = yes has_manpower > 7999 }
+ division_template = { name = "SP98 Red Militia" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 1 y = 0 } } } add_manpower = -8000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Red Militia\" division_template = \"SP98 Red Militia\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = RSF count = 2 } } set_country_flag = SP98_RSF_mobilise_done_1
+ } } }
+ SP98_RSF_mobilise_2 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP98_mobilisation_war = yes SP97_main_war = yes has_country_flag = SP98_RSF_mobilise_done_1 } available = { SP98_mobilisation_war = yes SP97_main_war = yes has_country_flag = SP98_RSF_mobilise_done_1 has_manpower > 7999 }
+ cost = 10 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes SP97_main_war = yes has_manpower > 7999 }
+  add_manpower = -8000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Red Militia\" division_template = \"SP98 Red Militia\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = RSF count = 2 } } set_country_flag = SP98_RSF_mobilise_done_2
+ } } }
+ SP98_RSF_mobilise_3 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP98_mobilisation_war = yes SP97_main_war = yes has_country_flag = SP98_RSF_mobilise_done_2 } available = { SP98_mobilisation_war = yes SP97_main_war = yes has_country_flag = SP98_RSF_mobilise_done_2 has_manpower > 7999 }
+ cost = 10 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes SP97_main_war = yes has_manpower > 7999 }
+  add_manpower = -8000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Red Militia\" division_template = \"SP98 Red Militia\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = RSF count = 2 } } set_country_flag = SP98_RSF_mobilise_done_3
+ } } }
+ SP98_RSF_mobilise_4 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP98_mobilisation_war = yes SP97_main_war = yes has_country_flag = SP98_RSF_mobilise_done_3 } available = { SP98_mobilisation_war = yes SP97_main_war = yes has_country_flag = SP98_RSF_mobilise_done_3 has_manpower > 7999 }
+ cost = 10 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes SP97_main_war = yes has_manpower > 7999 }
+  add_manpower = -8000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Red Militia\" division_template = \"SP98 Red Militia\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = RSF count = 2 } } set_country_flag = SP98_RSF_mobilise_done_4
+ } } }
+ SP98_RSF_mobilise_5 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP98_mobilisation_war = yes SP97_main_war = yes has_country_flag = SP98_RSF_mobilise_done_4 } available = { SP98_mobilisation_war = yes SP97_main_war = yes has_country_flag = SP98_RSF_mobilise_done_4 has_manpower > 7999 }
+ cost = 10 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP98_mobilisation_war = yes SP97_main_war = yes has_manpower > 7999 }
+  add_manpower = -8000 random_owned_controlled_state = { create_unit = { division = "name = \"SP98 Red Militia\" division_template = \"SP98 Red Militia\" start_manpower_factor = 0.85 start_equipment_factor = 0.75 start_experience_factor = 0.1" owner = RSF count = 2 } } set_country_flag = SP98_RSF_mobilise_done_5
+ } } }
+ SP98_RSF_depot_1 = { icon = generic_political_discourse allowed = { original_tag = RSF } visible = { SP97_main_war = yes } available = { SP97_main_war = yes } cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 producer = RSF } add_equipment_to_stockpile = { type = support_equipment_1 amount = 100 producer = RSF } add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 80 producer = RSF } } }
+ SP98_RSF_depot_2 = { icon = generic_political_discourse allowed = { original_tag = RSF } visible = { SP97_main_war = yes } available = { SP97_main_war = yes } cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 producer = RSF } add_equipment_to_stockpile = { type = support_equipment_1 amount = 100 producer = RSF } add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 80 producer = RSF } } }
+ SP98_RSF_depot_3 = { icon = generic_political_discourse allowed = { original_tag = RSF } visible = { SP97_main_war = yes } available = { SP97_main_war = yes } cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 producer = RSF } add_equipment_to_stockpile = { type = support_equipment_1 amount = 100 producer = RSF } add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 80 producer = RSF } } }
+ SP98_RSF_depot_4 = { icon = generic_political_discourse allowed = { original_tag = RSF } visible = { SP97_main_war = yes } available = { SP97_main_war = yes } cost = 15 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 producer = RSF } add_equipment_to_stockpile = { type = support_equipment_1 amount = 100 producer = RSF } add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 80 producer = RSF } } }
+}

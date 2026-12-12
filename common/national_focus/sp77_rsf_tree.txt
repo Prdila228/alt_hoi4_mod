@@ -3,7 +3,7 @@ focus_tree = {
  country = { factor = 0 modifier = { add = 1000001 original_tag = RSF } }
  default = no reset_on_civilwar = no continuous_focus_position = { x = 0 y = 1800 }
  focus = { id = SP77_RSF_foundation icon = GFX_SP95_goal_bcbbcb88f994 x = 12 y = 0 cost = 1 
-  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  available = { OR = { SP95_RSF_wartime = yes SP95_RSF_postwar = yes } } cancel_if_invalid = yes 
   ai_will_do = { factor = 100 } completion_reward = { add_political_power = 75 add_stability = 0.05 }
  }
  focus = { id = SP95_RSF_front_command icon = GFX_SP95_goal_8f335ab0d2ca x = 4 y = 1 cost = 1 prerequisite = { focus = SP77_RSF_foundation }
@@ -139,11 +139,11 @@ focus_tree = {
   ai_will_do = { factor = 40 } completion_reward = { add_political_power = 100 add_stability = 0.05 }
  }
  focus = { id = SP45_SOV_red_offensive icon = GFX_SP95_goal_1011b8c0360c x = 18 y = 9 cost = 3 prerequisite = { focus = SP95_RSF_federal }
-  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes mutually_exclusive = { focus = SP45_SOV_international }
+  available = { SP95_RSF_postwar = yes OR = { has_country_flag = SP96_RSF_path_sta has_country_flag = SP96_RSF_path_tro } } cancel_if_invalid = yes mutually_exclusive = { focus = SP45_SOV_international }
   ai_will_do = { factor = 40 } completion_reward = { set_country_flag = SP95_RSF_restore add_political_power = 75 }
  }
  focus = { id = SP45_SOV_international icon = GFX_SP95_goal_63405fbc1454 x = 22 y = 9 cost = 3 prerequisite = { focus = SP95_RSF_federal }
-  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes mutually_exclusive = { focus = SP45_SOV_red_offensive }
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes mutually_exclusive = { focus = SP45_SOV_red_offensive }
   ai_will_do = { factor = 20 } completion_reward = { set_country_flag = SP95_RSF_recognise add_stability = 0.08 }
  }
  focus = { id = SP95_RSF_ukraine icon = GFX_SP95_goal_1011b8c0360c x = 18 y = 10 cost = 3 prerequisite = { focus = SP45_SOV_red_offensive }
@@ -158,4 +158,278 @@ focus_tree = {
   available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
   ai_will_do = { factor = 40 } completion_reward = { add_stability = 0.08 add_political_power = 75 }
  }
+ focus = { id = SP96_RSF_reserve_corps icon = GFX_SP95_goal_8f335ab0d2ca x = 26 y = 1 cost = 1 prerequisite = { focus = SP77_RSF_foundation } 
+  available = { SP95_RSF_wartime = yes  } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_manpower = 65000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 4500 producer = RSF } }
+ }
+ focus = { id = SP96_RSF_defence icon = GFX_SP95_goal_8f335ab0d2ca x = 28 y = 2 cost = 2 prerequisite = { focus = SP96_RSF_reserve_corps } 
+  available = { SP95_RSF_wartime = yes  } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_timed_idea = { idea = SP96_red_defence days = 180 } add_equipment_to_stockpile = { type = support_equipment_1 amount = 350 producer = RSF } }
+ }
+ focus = { id = SP96_RSF_counteroffensive icon = GFX_SP95_goal_f6ef091cff3c x = 26 y = 2 cost = 2 prerequisite = { focus = SP96_RSF_reserve_corps } 
+  available = { SP95_RSF_wartime = yes  } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_timed_idea = { idea = SP96_red_push days = 180 } add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 450 producer = RSF } }
+ }
+ focus = { id = SP96_RSF_rail_front icon = GFX_SP95_goal_3afcffff4f0c x = 30 y = 2 cost = 2 prerequisite = { focus = SP96_RSF_reserve_corps } 
+  available = { SP95_RSF_wartime = yes  } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 80 producer = RSF } add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 500 producer = RSF } if = { limit = { owns_state = 219 controls_state = 219 } 219 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } }
+ }
+ focus = { id = SP96_RSF_volga_counter icon = GFX_SP95_goal_f6ef091cff3c x = 26 y = 3 cost = 2 prerequisite = { focus = SP96_RSF_counteroffensive } 
+  available = { SP95_RSF_wartime = yes  } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_manpower = 45000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3500 producer = RSF } add_timed_idea = { idea = SP96_red_push days = 180 } }
+ }
+ focus = { id = SP96_RSF_emergency icon = GFX_SP95_goal_8f335ab0d2ca x = 28 y = 3 cost = 1 prerequisite = { focus = SP96_RSF_defence } 
+  available = { SP95_RSF_wartime = yes NOT = { controls_state = 398 } } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_manpower = 35000 add_timed_idea = { idea = SP96_red_defence days = 180 } }
+ }
+ focus = { id = SP96_RSF_victory_drive icon = GFX_SP95_goal_f6ef091cff3c x = 26 y = 4 cost = 2 prerequisite = { focus = SP96_RSF_volga_counter } 
+  available = { SP95_RSF_wartime = yes  } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_timed_idea = { idea = SP96_red_push days = 240 } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 4500 producer = RSF } }
+ }
+ focus = { id = SP96_RSF_railway_east icon = GFX_SP95_goal_3afcffff4f0c x = 30 y = 3 cost = 2 prerequisite = { focus = SP96_RSF_rail_front } 
+  available = { SP95_RSF_wartime = yes  } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 100 producer = RSF } if = { limit = { owns_state = 398 controls_state = 398 } 398 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } }
+ }
+ focus = { id = SP96_RSF_congress_choice icon = GFX_SP95_goal_63405fbc1454 x = 44 y = 8 cost = 3 prerequisite = { focus = SP84_RSF_victory } 
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes ai_will_do = { factor = 100 } completion_reward = { add_political_power = 75 add_stability = 0.03 }
+ }
+ focus = { id = SP96_RSF_buk icon = GFX_SP95_goal_63405fbc1454 x = 36 y = 9 cost = 3 prerequisite = { focus = SP96_RSF_congress_choice } mutually_exclusive = { focus = SP96_RSF_sta focus = SP96_RSF_tro }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes ai_will_do = { factor = 70 } completion_reward = { promote_character = SP71_RSF_bukharin set_country_flag = SP96_RSF_path_buk add_political_power = 50 }
+ }
+ focus = { id = SP96_RSF_buk_dom1 icon = GFX_SP95_goal_c99d977c3f8f x = 34 y = 10 cost = 3 prerequisite = { focus = SP96_RSF_buk } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_buk_dom1 }
+ }
+ focus = { id = SP96_RSF_buk_dom2 icon = GFX_SP95_goal_c99d977c3f8f x = 34 y = 11 cost = 3 prerequisite = { focus = SP96_RSF_buk_dom1 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_buk_dom2 }
+ }
+ focus = { id = SP96_RSF_buk_dom3 icon = GFX_SP95_goal_c99d977c3f8f x = 34 y = 12 cost = 3 prerequisite = { focus = SP96_RSF_buk_dom2 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_buk_dom3 }
+ }
+ focus = { id = SP96_RSF_buk_dom4 icon = GFX_SP95_goal_63405fbc1454 x = 34 y = 13 cost = 3 prerequisite = { focus = SP96_RSF_buk_dom3 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_buk_dom4 }
+ }
+ focus = { id = SP96_RSF_buk_dom5 icon = GFX_SP95_goal_c99d977c3f8f x = 34 y = 14 cost = 3 prerequisite = { focus = SP96_RSF_buk_dom4 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { owns_state = 219 controls_state = 219 } 219 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } }
+ }
+ focus = { id = SP96_RSF_buk_dom6 icon = GFX_SP95_goal_c99d977c3f8f x = 34 y = 15 cost = 4 prerequisite = { focus = SP96_RSF_buk_dom5 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { owns_state = 251 controls_state = 251 } 251 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } }
+ }
+ focus = { id = SP96_RSF_buk_dom7 icon = GFX_SP95_goal_c99d977c3f8f x = 34 y = 16 cost = 4 prerequisite = { focus = SP96_RSF_buk_dom6 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_buk_dom7 }
+ }
+ focus = { id = SP96_RSF_buk_dom8 icon = GFX_SP95_goal_63405fbc1454 x = 34 y = 17 cost = 4 prerequisite = { focus = SP96_RSF_buk_dom7 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_research_slot = 1 }
+ }
+ focus = { id = SP96_RSF_buk_dom9 icon = GFX_SP95_goal_8f335ab0d2ca x = 34 y = 18 cost = 4 prerequisite = { focus = SP96_RSF_buk_dom8 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_buk_dom9 }
+ }
+ focus = { id = SP96_RSF_buk_dom10 icon = GFX_SP95_goal_63405fbc1454 x = 34 y = 19 cost = 4 prerequisite = { focus = SP96_RSF_buk_dom9 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_buk_dom10 }
+ }
+ focus = { id = SP96_RSF_buk_for1 icon = GFX_SP95_goal_1011b8c0360c x = 38 y = 10 cost = 3 prerequisite = { focus = SP96_RSF_buk } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_political_power = 75 }
+ }
+ focus = { id = SP96_RSF_buk_for2 icon = GFX_SP95_goal_1011b8c0360c x = 38 y = 11 cost = 3 prerequisite = { focus = SP96_RSF_buk_for1 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = UKR NOT = { has_war_with = UKR } UKR = { is_subject = no has_war = no } } UKR = { country_event = { id = sp96_diplomacy.1 } } } }
+ }
+ focus = { id = SP96_RSF_buk_for3 icon = GFX_SP95_goal_1011b8c0360c x = 38 y = 12 cost = 3 prerequisite = { focus = SP96_RSF_buk_for2 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = BLR NOT = { has_war_with = BLR } BLR = { is_subject = no has_war = no } } BLR = { country_event = { id = sp96_diplomacy.1 } } } }
+ }
+ focus = { id = SP96_RSF_buk_for4 icon = GFX_SP95_goal_1011b8c0360c x = 38 y = 13 cost = 3 prerequisite = { focus = SP96_RSF_buk_for3 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = EST NOT = { has_war_with = EST } EST = { is_subject = no has_war = no } } EST = { country_event = { id = sp96_diplomacy.1 } } } if = { limit = { country_exists = LAT NOT = { has_war_with = LAT } LAT = { is_subject = no has_war = no } } LAT = { country_event = { id = sp96_diplomacy.1 } } } if = { limit = { country_exists = LIT NOT = { has_war_with = LIT } LIT = { is_subject = no has_war = no } } LIT = { country_event = { id = sp96_diplomacy.1 } } } }
+ }
+ focus = { id = SP96_RSF_buk_for5 icon = GFX_SP95_goal_1011b8c0360c x = 38 y = 14 cost = 4 prerequisite = { focus = SP96_RSF_buk_for4 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = KAZ NOT = { has_war_with = KAZ } KAZ = { is_subject = no has_war = no } } KAZ = { country_event = { id = sp96_diplomacy.1 } } } }
+ }
+ focus = { id = SP96_RSF_buk_for6 icon = GFX_SP95_goal_1011b8c0360c x = 38 y = 15 cost = 4 prerequisite = { focus = SP96_RSF_buk_for5 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = TMS NOT = { has_war_with = TMS } TMS = { is_subject = no has_war = no } } TMS = { country_event = { id = sp96_diplomacy.1 } } } if = { limit = { country_exists = TSR NOT = { has_war_with = TSR } TSR = { is_subject = no has_war = no } } TSR = { country_event = { id = sp96_diplomacy.1 } } } if = { limit = { country_exists = ZKS NOT = { has_war_with = ZKS } ZKS = { is_subject = no has_war = no } } ZKS = { country_event = { id = sp96_diplomacy.1 } } } if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } UZB = { is_subject = no has_war = no } } UZB = { country_event = { id = sp96_diplomacy.1 } } } if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } KYR = { is_subject = no has_war = no } } KYR = { country_event = { id = sp96_diplomacy.1 } } } }
+ }
+ focus = { id = SP96_RSF_buk_for7 icon = GFX_SP95_goal_1011b8c0360c x = 38 y = 16 cost = 4 prerequisite = { focus = SP96_RSF_buk_for6 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = ARM NOT = { has_war_with = ARM } ARM = { is_subject = no has_war = no } } ARM = { country_event = { id = sp96_diplomacy.1 } } } if = { limit = { country_exists = GEO NOT = { has_war_with = GEO } GEO = { is_subject = no has_war = no } } GEO = { country_event = { id = sp96_diplomacy.1 } } } if = { limit = { country_exists = AZR NOT = { has_war_with = AZR } AZR = { is_subject = no has_war = no } } AZR = { country_event = { id = sp96_diplomacy.1 } } } if = { limit = { country_exists = DAG NOT = { has_war_with = DAG } DAG = { is_subject = no has_war = no } } DAG = { country_event = { id = sp96_diplomacy.1 } } } }
+ }
+ focus = { id = SP96_RSF_buk_for8 icon = GFX_SP95_goal_1011b8c0360c x = 38 y = 17 cost = 4 prerequisite = { focus = SP96_RSF_buk_for7 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = FIN NOT = { has_war_with = FIN } FIN = { is_subject = no has_war = no } } FIN = { country_event = { id = sp96_diplomacy.1 } } } }
+ }
+ focus = { id = SP96_RSF_buk_for9 icon = GFX_SP95_goal_1011b8c0360c x = 38 y = 18 cost = 4 prerequisite = { focus = SP96_RSF_buk_for8 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 6000 producer = RSF } add_war_support = 0.05 }
+ }
+ focus = { id = SP96_RSF_buk_for10 icon = GFX_SP95_goal_1011b8c0360c x = 38 y = 19 cost = 4 prerequisite = { focus = SP96_RSF_buk_for9 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_buk } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { every_subject_country = { limit = { has_government = communism } add_stability = 0.05 } add_stability = 0.05 }
+ }
+ focus = { id = SP96_RSF_sta icon = GFX_SP95_goal_63405fbc1454 x = 44 y = 9 cost = 3 prerequisite = { focus = SP96_RSF_congress_choice } mutually_exclusive = { focus = SP96_RSF_buk focus = SP96_RSF_tro }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes ai_will_do = { factor = 40 } completion_reward = { promote_character = SP96_RSF_stalin set_country_flag = SP96_RSF_path_sta add_political_power = 50 }
+ }
+ focus = { id = SP96_RSF_sta_dom1 icon = GFX_SP95_goal_63405fbc1454 x = 42 y = 10 cost = 3 prerequisite = { focus = SP96_RSF_sta } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_sta_dom1 }
+ }
+ focus = { id = SP96_RSF_sta_dom2 icon = GFX_SP95_goal_c99d977c3f8f x = 42 y = 11 cost = 3 prerequisite = { focus = SP96_RSF_sta_dom1 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_sta_dom2 }
+ }
+ focus = { id = SP96_RSF_sta_dom3 icon = GFX_SP95_goal_c99d977c3f8f x = 42 y = 12 cost = 3 prerequisite = { focus = SP96_RSF_sta_dom2 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { owns_state = 219 controls_state = 219 } 219 = { add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } } } }
+ }
+ focus = { id = SP96_RSF_sta_dom4 icon = GFX_SP95_goal_c99d977c3f8f x = 42 y = 13 cost = 3 prerequisite = { focus = SP96_RSF_sta_dom3 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_sta_dom4 }
+ }
+ focus = { id = SP96_RSF_sta_dom5 icon = GFX_SP95_goal_c99d977c3f8f x = 42 y = 14 cost = 3 prerequisite = { focus = SP96_RSF_sta_dom4 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { owns_state = 398 controls_state = 398 } 398 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } if = { limit = { owns_state = 403 controls_state = 403 } 403 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } }
+ }
+ focus = { id = SP96_RSF_sta_dom6 icon = GFX_SP95_goal_c99d977c3f8f x = 42 y = 15 cost = 4 prerequisite = { focus = SP96_RSF_sta_dom5 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { owns_state = 570 controls_state = 570 } 570 = { add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } } } }
+ }
+ focus = { id = SP96_RSF_sta_dom7 icon = GFX_SP95_goal_63405fbc1454 x = 42 y = 16 cost = 4 prerequisite = { focus = SP96_RSF_sta_dom6 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_sta_dom7 }
+ }
+ focus = { id = SP96_RSF_sta_dom8 icon = GFX_SP95_goal_8f335ab0d2ca x = 42 y = 17 cost = 4 prerequisite = { focus = SP96_RSF_sta_dom7 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_sta_dom8 }
+ }
+ focus = { id = SP96_RSF_sta_dom9 icon = GFX_SP95_goal_c99d977c3f8f x = 42 y = 18 cost = 4 prerequisite = { focus = SP96_RSF_sta_dom8 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_sta_dom9 }
+ }
+ focus = { id = SP96_RSF_sta_dom10 icon = GFX_SP95_goal_63405fbc1454 x = 42 y = 19 cost = 4 prerequisite = { focus = SP96_RSF_sta_dom9 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_sta_dom10 }
+ }
+ focus = { id = SP96_RSF_sta_for1 icon = GFX_SP95_goal_1011b8c0360c x = 46 y = 10 cost = 3 prerequisite = { focus = SP96_RSF_sta } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_war_support = 0.10 }
+ }
+ focus = { id = SP96_RSF_sta_for2 icon = GFX_SP95_goal_1011b8c0360c x = 46 y = 11 cost = 3 prerequisite = { focus = SP96_RSF_sta_for1 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = UKR NOT = { has_war_with = UKR } NOT = { is_in_faction_with = UKR } UKR = { is_subject = no } } declare_war_on = { target = UKR type = annex_everything } } }
+ }
+ focus = { id = SP96_RSF_sta_for3 icon = GFX_SP95_goal_1011b8c0360c x = 46 y = 12 cost = 3 prerequisite = { focus = SP96_RSF_sta_for2 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = BLR NOT = { has_war_with = BLR } NOT = { is_in_faction_with = BLR } BLR = { is_subject = no } } declare_war_on = { target = BLR type = annex_everything } } }
+ }
+ focus = { id = SP96_RSF_sta_for4 icon = GFX_SP95_goal_1011b8c0360c x = 46 y = 13 cost = 3 prerequisite = { focus = SP96_RSF_sta_for3 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = EST NOT = { has_war_with = EST } NOT = { is_in_faction_with = EST } EST = { is_subject = no } } declare_war_on = { target = EST type = annex_everything } } if = { limit = { country_exists = LAT NOT = { has_war_with = LAT } NOT = { is_in_faction_with = LAT } LAT = { is_subject = no } } declare_war_on = { target = LAT type = annex_everything } } if = { limit = { country_exists = LIT NOT = { has_war_with = LIT } NOT = { is_in_faction_with = LIT } LIT = { is_subject = no } } declare_war_on = { target = LIT type = annex_everything } } }
+ }
+ focus = { id = SP96_RSF_sta_for5 icon = GFX_SP95_goal_1011b8c0360c x = 46 y = 14 cost = 4 prerequisite = { focus = SP96_RSF_sta_for4 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = KAZ NOT = { has_war_with = KAZ } NOT = { is_in_faction_with = KAZ } KAZ = { is_subject = no } } declare_war_on = { target = KAZ type = annex_everything } } }
+ }
+ focus = { id = SP96_RSF_sta_for6 icon = GFX_SP95_goal_1011b8c0360c x = 46 y = 15 cost = 4 prerequisite = { focus = SP96_RSF_sta_for5 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = TMS NOT = { has_war_with = TMS } NOT = { is_in_faction_with = TMS } TMS = { is_subject = no } } declare_war_on = { target = TMS type = annex_everything } } if = { limit = { country_exists = TSR NOT = { has_war_with = TSR } NOT = { is_in_faction_with = TSR } TSR = { is_subject = no } } declare_war_on = { target = TSR type = annex_everything } } if = { limit = { country_exists = ZKS NOT = { has_war_with = ZKS } NOT = { is_in_faction_with = ZKS } ZKS = { is_subject = no } } declare_war_on = { target = ZKS type = annex_everything } } if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } NOT = { is_in_faction_with = UZB } UZB = { is_subject = no } } declare_war_on = { target = UZB type = annex_everything } } if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } NOT = { is_in_faction_with = KYR } KYR = { is_subject = no } } declare_war_on = { target = KYR type = annex_everything } } }
+ }
+ focus = { id = SP96_RSF_sta_for7 icon = GFX_SP95_goal_1011b8c0360c x = 46 y = 16 cost = 4 prerequisite = { focus = SP96_RSF_sta_for6 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = ARM NOT = { has_war_with = ARM } NOT = { is_in_faction_with = ARM } ARM = { is_subject = no } } declare_war_on = { target = ARM type = annex_everything } } if = { limit = { country_exists = GEO NOT = { has_war_with = GEO } NOT = { is_in_faction_with = GEO } GEO = { is_subject = no } } declare_war_on = { target = GEO type = annex_everything } } if = { limit = { country_exists = AZR NOT = { has_war_with = AZR } NOT = { is_in_faction_with = AZR } AZR = { is_subject = no } } declare_war_on = { target = AZR type = annex_everything } } if = { limit = { country_exists = DAG NOT = { has_war_with = DAG } NOT = { is_in_faction_with = DAG } DAG = { is_subject = no } } declare_war_on = { target = DAG type = annex_everything } } }
+ }
+ focus = { id = SP96_RSF_sta_for8 icon = GFX_SP95_goal_1011b8c0360c x = 46 y = 17 cost = 4 prerequisite = { focus = SP96_RSF_sta_for7 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = FIN NOT = { has_war_with = FIN } NOT = { is_in_faction_with = FIN } FIN = { is_subject = no } } declare_war_on = { target = FIN type = annex_everything } } }
+ }
+ focus = { id = SP96_RSF_sta_for9 icon = GFX_SP95_goal_1011b8c0360c x = 46 y = 18 cost = 4 prerequisite = { focus = SP96_RSF_sta_for8 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = POL NOT = { has_war_with = POL } NOT = { is_in_faction_with = POL } POL = { is_subject = no } } declare_war_on = { target = POL type = annex_everything } } }
+ }
+ focus = { id = SP96_RSF_sta_for10 icon = GFX_SP95_goal_1011b8c0360c x = 46 y = 19 cost = 4 prerequisite = { focus = SP96_RSF_sta_for9 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_sta } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP95_RSF_professional add_war_support = 0.05 }
+ }
+ focus = { id = SP96_RSF_tro icon = GFX_SP95_goal_63405fbc1454 x = 52 y = 9 cost = 3 prerequisite = { focus = SP96_RSF_congress_choice } mutually_exclusive = { focus = SP96_RSF_buk focus = SP96_RSF_sta }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes ai_will_do = { factor = 40 } completion_reward = { promote_character = SP96_RSF_trotsky set_country_flag = SP96_RSF_path_tro add_political_power = 50 }
+ }
+ focus = { id = SP96_RSF_tro_dom1 icon = GFX_SP95_goal_63405fbc1454 x = 50 y = 10 cost = 3 prerequisite = { focus = SP96_RSF_tro } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_tro_dom1 }
+ }
+ focus = { id = SP96_RSF_tro_dom2 icon = GFX_SP95_goal_63405fbc1454 x = 50 y = 11 cost = 3 prerequisite = { focus = SP96_RSF_tro_dom1 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_tro_dom2 }
+ }
+ focus = { id = SP96_RSF_tro_dom3 icon = GFX_SP95_goal_8f335ab0d2ca x = 50 y = 12 cost = 3 prerequisite = { focus = SP96_RSF_tro_dom2 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_tro_dom3 }
+ }
+ focus = { id = SP96_RSF_tro_dom4 icon = GFX_SP95_goal_c99d977c3f8f x = 50 y = 13 cost = 3 prerequisite = { focus = SP96_RSF_tro_dom3 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_tro_dom4 }
+ }
+ focus = { id = SP96_RSF_tro_dom5 icon = GFX_SP95_goal_c99d977c3f8f x = 50 y = 14 cost = 3 prerequisite = { focus = SP96_RSF_tro_dom4 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_tro_dom5 }
+ }
+ focus = { id = SP96_RSF_tro_dom6 icon = GFX_SP95_goal_c99d977c3f8f x = 50 y = 15 cost = 4 prerequisite = { focus = SP96_RSF_tro_dom5 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { owns_state = 219 controls_state = 219 } 219 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } if = { limit = { owns_state = 223 controls_state = 223 } 223 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } }
+ }
+ focus = { id = SP96_RSF_tro_dom7 icon = GFX_SP95_goal_63405fbc1454 x = 50 y = 16 cost = 4 prerequisite = { focus = SP96_RSF_tro_dom6 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_research_slot = 1 }
+ }
+ focus = { id = SP96_RSF_tro_dom8 icon = GFX_SP95_goal_8f335ab0d2ca x = 50 y = 17 cost = 4 prerequisite = { focus = SP96_RSF_tro_dom7 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_manpower = 60000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 5000 producer = RSF } }
+ }
+ focus = { id = SP96_RSF_tro_dom9 icon = GFX_SP95_goal_8f335ab0d2ca x = 50 y = 18 cost = 4 prerequisite = { focus = SP96_RSF_tro_dom8 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_tro_dom9 }
+ }
+ focus = { id = SP96_RSF_tro_dom10 icon = GFX_SP95_goal_63405fbc1454 x = 50 y = 19 cost = 4 prerequisite = { focus = SP96_RSF_tro_dom9 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_ideas = SP96_tro_dom10 }
+ }
+ focus = { id = SP96_RSF_tro_for1 icon = GFX_SP95_goal_1011b8c0360c x = 54 y = 10 cost = 3 prerequisite = { focus = SP96_RSF_tro } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_political_power = 75 }
+ }
+ focus = { id = SP96_RSF_tro_for2 icon = GFX_SP95_goal_1011b8c0360c x = 54 y = 11 cost = 3 prerequisite = { focus = SP96_RSF_tro_for1 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = UKR NOT = { has_war_with = UKR } UKR = { is_subject = no has_war = no NOT = { has_government = communism } } } UKR = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } }
+ }
+ focus = { id = SP96_RSF_tro_for3 icon = GFX_SP95_goal_1011b8c0360c x = 54 y = 12 cost = 3 prerequisite = { focus = SP96_RSF_tro_for2 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = BLR NOT = { has_war_with = BLR } BLR = { is_subject = no has_war = no NOT = { has_government = communism } } } BLR = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } }
+ }
+ focus = { id = SP96_RSF_tro_for4 icon = GFX_SP95_goal_1011b8c0360c x = 54 y = 13 cost = 3 prerequisite = { focus = SP96_RSF_tro_for3 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = EST NOT = { has_war_with = EST } EST = { is_subject = no has_war = no NOT = { has_government = communism } } } EST = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } if = { limit = { country_exists = LAT NOT = { has_war_with = LAT } LAT = { is_subject = no has_war = no NOT = { has_government = communism } } } LAT = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } if = { limit = { country_exists = LIT NOT = { has_war_with = LIT } LIT = { is_subject = no has_war = no NOT = { has_government = communism } } } LIT = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } }
+ }
+ focus = { id = SP96_RSF_tro_for5 icon = GFX_SP95_goal_1011b8c0360c x = 54 y = 14 cost = 4 prerequisite = { focus = SP96_RSF_tro_for4 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = KAZ NOT = { has_war_with = KAZ } KAZ = { is_subject = no has_war = no NOT = { has_government = communism } } } KAZ = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } }
+ }
+ focus = { id = SP96_RSF_tro_for6 icon = GFX_SP95_goal_1011b8c0360c x = 54 y = 15 cost = 4 prerequisite = { focus = SP96_RSF_tro_for5 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = TMS NOT = { has_war_with = TMS } TMS = { is_subject = no has_war = no NOT = { has_government = communism } } } TMS = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } if = { limit = { country_exists = TSR NOT = { has_war_with = TSR } TSR = { is_subject = no has_war = no NOT = { has_government = communism } } } TSR = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } if = { limit = { country_exists = ZKS NOT = { has_war_with = ZKS } ZKS = { is_subject = no has_war = no NOT = { has_government = communism } } } ZKS = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } UZB = { is_subject = no has_war = no NOT = { has_government = communism } } } UZB = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } KYR = { is_subject = no has_war = no NOT = { has_government = communism } } } KYR = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } }
+ }
+ focus = { id = SP96_RSF_tro_for7 icon = GFX_SP95_goal_1011b8c0360c x = 54 y = 16 cost = 4 prerequisite = { focus = SP96_RSF_tro_for6 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = ARM NOT = { has_war_with = ARM } ARM = { is_subject = no has_war = no NOT = { has_government = communism } } } ARM = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } if = { limit = { country_exists = GEO NOT = { has_war_with = GEO } GEO = { is_subject = no has_war = no NOT = { has_government = communism } } } GEO = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } if = { limit = { country_exists = AZR NOT = { has_war_with = AZR } AZR = { is_subject = no has_war = no NOT = { has_government = communism } } } AZR = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } if = { limit = { country_exists = DAG NOT = { has_war_with = DAG } DAG = { is_subject = no has_war = no NOT = { has_government = communism } } } DAG = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } }
+ }
+ focus = { id = SP96_RSF_tro_for8 icon = GFX_SP95_goal_1011b8c0360c x = 54 y = 17 cost = 4 prerequisite = { focus = SP96_RSF_tro_for7 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = FIN NOT = { has_war_with = FIN } FIN = { is_subject = no has_war = no NOT = { has_government = communism } } } FIN = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } }
+ }
+ focus = { id = SP96_RSF_tro_for9 icon = GFX_SP95_goal_1011b8c0360c x = 54 y = 18 cost = 4 prerequisite = { focus = SP96_RSF_tro_for8 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { if = { limit = { country_exists = POL NOT = { has_war_with = POL } POL = { is_subject = no has_war = no NOT = { has_government = communism } } } POL = { add_popularity = { ideology = communism popularity = 0.20 } country_event = { id = sp96_diplomacy.2 } } } }
+ }
+ focus = { id = SP96_RSF_tro_for10 icon = GFX_SP95_goal_1011b8c0360c x = 54 y = 19 cost = 4 prerequisite = { focus = SP96_RSF_tro_for9 } 
+  available = { SP95_RSF_postwar = yes has_country_flag = SP96_RSF_path_tro } cancel_if_invalid = yes ai_will_do = { factor = 60 } completion_reward = { add_manpower = 50000 add_war_support = 0.08 }
+ }
+
+
+focus = { id = SP99_RSF_industry0 icon = GFX_goal_generic_construction x = 66 y = 1 cost = 4
+ prerequisite = { focus = SP84_RSF_victory }
+ available = { SP83_has_won_russia = yes } cancel_if_invalid = yes
+ ai_will_do = { factor = 70 } completion_reward = { add_timed_idea = { idea = SP99_RSF_industrial_plan days = 1825 } add_offsite_building = { type = industrial_complex level = 3 } }
+}
+focus = { id = SP99_RSF_industry1 icon = GFX_goal_generic_construction x = 62 y = 2 cost = 4
+ prerequisite = { focus = SP99_RSF_industry0 }
+ available = { SP83_has_won_russia = yes } cancel_if_invalid = yes
+ ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 219 controls_state = 219 } 219 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 251 controls_state = 251 } 251 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 252 controls_state = 252 } 252 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } }
+}
+focus = { id = SP99_RSF_industry2 icon = GFX_goal_generic_construction x = 66 y = 2 cost = 4
+ prerequisite = { focus = SP99_RSF_industry0 }
+ available = { SP83_has_won_russia = yes } cancel_if_invalid = yes
+ ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 398 controls_state = 398 } 398 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } if = { limit = { owns_state = 573 controls_state = 573 } 573 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } if = { limit = { owns_state = 653 controls_state = 653 } 653 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } }
+}
+focus = { id = SP99_RSF_industry3 icon = GFX_goal_generic_construction x = 70 y = 2 cost = 4
+ prerequisite = { focus = SP99_RSF_industry0 }
+ available = { SP83_has_won_russia = yes } cancel_if_invalid = yes
+ ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 570 controls_state = 570 } 570 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 571 controls_state = 571 } 571 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 568 controls_state = 568 } 568 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 563 controls_state = 563 } 563 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 409 controls_state = 409 } 409 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } add_equipment_to_stockpile = { type = train_equipment amount = 150 producer = RSF } }
+}
+focus = { id = SP99_RSF_industry4 icon = GFX_goal_generic_construction x = 62 y = 3 cost = 4
+ prerequisite = { focus = SP99_RSF_industry1 }
+ available = { SP83_has_won_russia = yes } cancel_if_invalid = yes
+ ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 570 controls_state = 570 } 570 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 571 controls_state = 571 } 571 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 568 controls_state = 568 } 568 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } }
+}
+focus = { id = SP99_RSF_industry5 icon = GFX_goal_generic_construction x = 66 y = 3 cost = 4
+ prerequisite = { focus = SP99_RSF_industry2 }
+ available = { SP83_has_won_russia = yes } cancel_if_invalid = yes
+ ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 248 controls_state = 248 } 248 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } if = { limit = { owns_state = 256 controls_state = 256 } 256 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } if = { limit = { owns_state = 257 controls_state = 257 } 257 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 1500 producer = RSF } }
+}
+focus = { id = SP99_RSF_industry6 icon = GFX_goal_generic_construction x = 70 y = 3 cost = 4
+ prerequisite = { focus = SP99_RSF_industry3 }
+ available = { SP83_has_won_russia = yes } cancel_if_invalid = yes
+ ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 219 controls_state = 219 } 219 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 248 controls_state = 248 } 248 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 398 controls_state = 398 } 398 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 570 controls_state = 570 } 570 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 571 controls_state = 571 } 571 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 1000 producer = RSF } }
+}
+focus = { id = SP99_RSF_industry7 icon = GFX_goal_generic_construction x = 64 y = 4 cost = 4
+ prerequisite = { focus = SP99_RSF_industry4 }
+ prerequisite = { focus = SP99_RSF_industry5 }
+ prerequisite = { focus = SP99_RSF_industry6 }
+ available = { SP83_has_won_russia = yes } cancel_if_invalid = yes
+ ai_will_do = { factor = 70 } completion_reward = { add_research_slot = 1 add_tech_bonus = { bonus = 0.5 uses = 2 category = industry } }
+}
+focus = { id = SP99_RSF_industry8 icon = GFX_goal_generic_construction x = 68 y = 4 cost = 4
+ prerequisite = { focus = SP99_RSF_industry4 }
+ prerequisite = { focus = SP99_RSF_industry5 }
+ prerequisite = { focus = SP99_RSF_industry6 }
+ available = { SP83_has_won_russia = yes } cancel_if_invalid = yes
+ ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 408 controls_state = 408 } 408 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 409 controls_state = 409 } 409 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 563 controls_state = 563 } 563 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } }
+}
+focus = { id = SP99_RSF_industry9 icon = GFX_goal_generic_construction x = 66 y = 5 cost = 5
+ prerequisite = { focus = SP99_RSF_industry7 }
+ prerequisite = { focus = SP99_RSF_industry8 }
+ available = { SP83_has_won_russia = yes } cancel_if_invalid = yes
+ ai_will_do = { factor = 70 } completion_reward = { remove_ideas = SP99_RSF_industrial_plan add_ideas = SP99_RSF_industrial_legacy add_offsite_building = { type = arms_factory level = 4 } add_offsite_building = { type = industrial_complex level = 4 } }
+}
+
 }

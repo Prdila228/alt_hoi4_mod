@@ -1,0 +1,40 @@
+ideas = { country = {
+ SP96_red_push = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.16 army_speed_factor = 0.10 supply_consumption_factor = -0.12 army_morale_factor = 0.10 } }
+ SP96_white_push = { picture = SP95_f9e6061b485e allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.18 army_speed_factor = 0.12 planning_speed = 0.15 } }
+ SP96_council_army = { picture = SP95_f9e6061b485e allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.10 army_defence_factor = 0.12 army_org_factor = 0.08 supply_consumption_factor = -0.12 } }
+ SP96_denikin_command = { picture = SP95_f9e6061b485e allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.12 planning_speed = 0.15 army_org_factor = 0.05 } }
+ SP96_red_defence = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.15 army_org_factor = 0.07 supply_consumption_factor = -0.08 } }
+ SP96_white_supply = { picture = SP95_f9e6061b485e allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = -0.15 army_morale_factor = 0.10 } }
+ SP96_buk_dom1 = { picture = SP95_f104b02df770 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.12 industrial_capacity_factory = 0.10 } }
+ SP96_buk_dom2 = { picture = SP95_f104b02df770 allowed = { always = yes } removal_cost = -1 modifier = { consumer_goods_factor = -0.05 } }
+ SP96_buk_dom3 = { picture = SP95_f104b02df770 allowed = { always = yes } removal_cost = -1 modifier = { production_factory_efficiency_gain_factor = 0.10 } }
+ SP96_buk_dom4 = { picture = SP95_512cb64b5abb allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.06 } }
+ SP96_buk_dom7 = { picture = SP95_f104b02df770 allowed = { always = yes } removal_cost = -1 modifier = { production_factory_max_efficiency_factor = 0.08 } }
+ SP96_buk_dom9 = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.08 army_morale_factor = 0.08 } }
+ SP96_buk_dom10 = { picture = SP95_512cb64b5abb allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.08 production_speed_buildings_factor = 0.08 } }
+ SP96_sta_dom1 = { picture = SP95_512cb64b5abb allowed = { always = yes } removal_cost = -1 modifier = { political_power_factor = 0.12 stability_factor = 0.04 } }
+ SP96_sta_dom2 = { picture = SP95_f104b02df770 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.15 } }
+ SP96_sta_dom4 = { picture = SP95_f104b02df770 allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.12 stability_factor = -0.04 } }
+ SP96_sta_dom7 = { picture = SP95_512cb64b5abb allowed = { always = yes } removal_cost = -1 modifier = { political_power_factor = 0.10 war_support_factor = 0.05 } }
+ SP96_sta_dom8 = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.08 army_speed_factor = 0.05 } }
+ SP96_sta_dom9 = { picture = SP95_f104b02df770 allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.15 production_factory_efficiency_gain_factor = 0.10 } }
+ SP96_sta_dom10 = { picture = SP95_512cb64b5abb allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.08 stability_factor = 0.06 } }
+ SP96_tro_dom1 = { picture = SP95_512cb64b5abb allowed = { always = yes } removal_cost = -1 modifier = { political_power_factor = 0.10 war_support_factor = 0.08 } }
+ SP96_tro_dom2 = { picture = SP95_512cb64b5abb allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.07 } }
+ SP96_tro_dom3 = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_morale_factor = 0.10 } }
+ SP96_tro_dom4 = { picture = SP95_f104b02df770 allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.12 } }
+ SP96_tro_dom5 = { picture = SP95_f104b02df770 allowed = { always = yes } removal_cost = -1 modifier = { production_factory_efficiency_gain_factor = 0.12 } }
+ SP96_tro_dom9 = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_speed_factor = 0.12 army_attack_factor = 0.08 } }
+ SP96_tro_dom10 = { picture = SP95_512cb64b5abb allowed = { always = yes } removal_cost = -1 modifier = { war_support_factor = 0.08 army_org_factor = 0.08 } }
+ SP96_WHT_den_dom1 = { picture = SP95_512cb64b5abb allowed = { always = yes } removal_cost = -1 modifier = { political_power_factor = 0.10 stability_factor = 0.05 } }
+ SP96_WHT_den_dom2 = { picture = SP95_f104b02df770 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.10 } }
+ SP96_WHT_den_dom4 = { picture = SP95_f9e6061b485e allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.10 army_attack_factor = 0.08 } }
+ SP96_WHT_den_dom6 = { picture = SP95_512cb64b5abb allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.08 } }
+ SP96_WHT_gov_dom1 = { picture = SP95_512cb64b5abb allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.08 } }
+ SP96_WHT_gov_dom2 = { picture = SP95_512cb64b5abb allowed = { always = yes } removal_cost = -1 modifier = { political_power_factor = 0.12 } }
+ SP96_WHT_gov_dom5 = { picture = SP95_f9e6061b485e allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.08 army_morale_factor = 0.08 } }
+ SP96_TSR_offensive = { picture = SP95_21b909d1ba4d allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.18 army_org_factor = 0.10 supply_consumption_factor = -0.10 } }
+ SP96_TMS_offensive = { picture = SP95_21b909d1ba4d allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.15 army_speed_factor = 0.15 supply_consumption_factor = -0.12 } }
+ SP96_ZKS_offensive = { picture = SP95_21b909d1ba4d allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.18 army_morale_factor = 0.12 supply_consumption_factor = -0.15 } }
+ SP96_ZUNR_defence = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.20 army_org_factor = 0.08 supply_consumption_factor = -0.10 } }
+} }

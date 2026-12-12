@@ -17,7 +17,7 @@ buildings = {
 		}
 		add_core_of = SOV
 		victory_points = {
-			7789 12
+			7789 6
 		}
 	}
 

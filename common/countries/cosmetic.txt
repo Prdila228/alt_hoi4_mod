@@ -2004,3 +2004,11 @@ SP94_TSR_warlord = { color = rgb { 177 29 39 } color_ui = rgb { 177 29 39 } }
 SP94_ZKS_warlord = { color = rgb { 67 125 55 } color_ui = rgb { 67 125 55 } }
 
 
+
+SP96_DON_white = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
+SP96_KUB_white = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
+
+SP98_WHT_REPUBLIC = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
+SP98_WHT_STATE = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
+SP98_POL_GOVERNORATE = { color = rgb { 105 105 105 } color_ui = rgb { 85 85 85 } }
+SP98_POL_PUPPET = { color = rgb { 195 98 105 } color_ui = rgb { 175 78 85 } }

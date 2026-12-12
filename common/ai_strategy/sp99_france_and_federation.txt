@@ -1,0 +1,158 @@
+SP99_FRA_home_defence = {
+ allowed = { original_tag = FRA }
+ enable = { country_exists = GER NOT = { is_in_faction_with = GER } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = area_priority id = europe value = 250 }
+ ai_strategy = { type = area_priority id = africa value = -150 }
+ ai_strategy = { type = force_concentration_front_factor area = europe ratio = 0.1 value = 120 }
+ ai_strategy = { type = force_concentration_front_factor area = africa ratio = 0.1 value = -80 }
+ ai_strategy = { type = front_unit_request tag = GER value = 150 }
+ ai_strategy = { type = invasion_unit_request area = africa value = -100 }
+}
+SP99_WHT_refused_DON = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = DON DON = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = DON } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = DON value = 250 }
+ ai_strategy = { type = declare_war id = DON value = 250 }
+}
+SP99_WHT_refused_KUB = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = KUB KUB = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = KUB } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = KUB value = 250 }
+ ai_strategy = { type = declare_war id = KUB value = 250 }
+}
+SP99_WHT_refused_UKR = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = UKR UKR = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = UKR } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = UKR value = 250 }
+ ai_strategy = { type = declare_war id = UKR value = 250 }
+}
+SP99_WHT_refused_BLR = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = BLR BLR = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = BLR } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = BLR value = 250 }
+ ai_strategy = { type = declare_war id = BLR value = 250 }
+}
+SP99_WHT_refused_EST = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = EST EST = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = EST } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = EST value = 250 }
+ ai_strategy = { type = declare_war id = EST value = 250 }
+}
+SP99_WHT_refused_LAT = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = LAT LAT = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = LAT } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = LAT value = 250 }
+ ai_strategy = { type = declare_war id = LAT value = 250 }
+}
+SP99_WHT_refused_LIT = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = LIT LIT = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = LIT } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = LIT value = 250 }
+ ai_strategy = { type = declare_war id = LIT value = 250 }
+}
+SP99_WHT_refused_KAZ = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = KAZ KAZ = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = KAZ } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = KAZ value = 250 }
+ ai_strategy = { type = declare_war id = KAZ value = 250 }
+}
+SP99_WHT_refused_TMS = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = TMS TMS = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = TMS } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = TMS value = 250 }
+ ai_strategy = { type = declare_war id = TMS value = 250 }
+}
+SP99_WHT_refused_TSR = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = TSR TSR = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = TSR } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = TSR value = 250 }
+ ai_strategy = { type = declare_war id = TSR value = 250 }
+}
+SP99_WHT_refused_ZKS = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = ZKS ZKS = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = ZKS } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = ZKS value = 250 }
+ ai_strategy = { type = declare_war id = ZKS value = 250 }
+}
+SP99_WHT_refused_UZB = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = UZB UZB = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = UZB } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = UZB value = 250 }
+ ai_strategy = { type = declare_war id = UZB value = 250 }
+}
+SP99_WHT_refused_KYR = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = KYR KYR = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = KYR } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = KYR value = 250 }
+ ai_strategy = { type = declare_war id = KYR value = 250 }
+}
+SP99_WHT_refused_ARM = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = ARM ARM = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = ARM } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = ARM value = 250 }
+ ai_strategy = { type = declare_war id = ARM value = 250 }
+}
+SP99_WHT_refused_AZR = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = AZR AZR = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = AZR } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = AZR value = 250 }
+ ai_strategy = { type = declare_war id = AZR value = 250 }
+}
+SP99_WHT_refused_GEO = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = GEO GEO = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = GEO } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = GEO value = 250 }
+ ai_strategy = { type = declare_war id = GEO value = 250 }
+}
+SP99_WHT_refused_DAG = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = DAG DAG = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = DAG } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = DAG value = 250 }
+ ai_strategy = { type = declare_war id = DAG value = 250 }
+}
+SP99_WHT_refused_CRI = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = CRI CRI = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = CRI } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = CRI value = 250 }
+ ai_strategy = { type = declare_war id = CRI value = 250 }
+}
+SP99_WHT_refused_MLR = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = MLR MLR = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = MLR } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = MLR value = 250 }
+ ai_strategy = { type = declare_war id = MLR value = 250 }
+}
+SP99_WHT_refused_MOL = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = MOL MOL = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = MOL } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = MOL value = 250 }
+ ai_strategy = { type = declare_war id = MOL value = 250 }
+}
+SP99_WHT_refused_FIN = {
+ allowed = { original_tag = WHT }
+ enable = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed country_exists = FIN FIN = { has_country_flag = SP99_federation_refused } NOT = { is_in_faction_with = FIN } }
+ abort_when_not_enabled = yes
+ ai_strategy = { type = conquer id = FIN value = 250 }
+ ai_strategy = { type = declare_war id = FIN value = 250 }
+}

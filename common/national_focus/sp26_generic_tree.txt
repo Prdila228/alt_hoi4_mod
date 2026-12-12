@@ -2,7 +2,7 @@ focus_tree = {
  id = sp26_generic_tree
  country = {
  factor = 100000
- modifier = { factor = 0 OR = { original_tag = AUS original_tag = GER original_tag = WGR original_tag = SOV original_tag = ENG original_tag = FRA original_tag = ITA original_tag = JAP original_tag = POL original_tag = TUR original_tag = USA original_tag = ROM original_tag = UKR original_tag = GGG original_tag = RSF original_tag = WHT original_tag = FER } }
+ modifier = { factor = 0 OR = { original_tag = AUS original_tag = GER original_tag = WGR original_tag = SOV original_tag = ENG original_tag = FRA original_tag = ITA original_tag = JAP original_tag = POL original_tag = TUR original_tag = USA original_tag = ROM original_tag = UKR original_tag = GGG original_tag = RSF original_tag = WHT original_tag = FER original_tag = USR original_tag = CHI } }
  }
  default = no
  reset_on_civilwar = no
@@ -261,7 +261,8 @@ focus = {
  y = 6
  cost = 7
  prerequisite = { focus = SP26_GEN_political_debate } mutually_exclusive = { focus = SP26_GEN_choose_neutrality focus = SP26_GEN_choose_communism focus = SP26_GEN_choose_fascism } 
- ai_will_do = { factor = 30 }
+ available = { OR = { is_ai = no is_historical_focus_on = no has_government = democratic } }
+ ai_will_do = { factor = 30 modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = democratic } } modifier = { factor = 10 is_historical_focus_on = yes has_government = democratic } }
  completion_reward = { add_popularity = { ideology = democratic popularity = 0.12 } add_political_power = 35 }
 }
 
@@ -281,7 +282,8 @@ focus = {
  y = 6
  cost = 7
  prerequisite = { focus = SP26_GEN_political_debate } mutually_exclusive = { focus = SP26_GEN_choose_democratic focus = SP26_GEN_choose_communism focus = SP26_GEN_choose_fascism } 
- ai_will_do = { factor = 30 }
+ available = { OR = { is_ai = no is_historical_focus_on = no has_government = neutrality } }
+ ai_will_do = { factor = 30 modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = neutrality } } modifier = { factor = 10 is_historical_focus_on = yes has_government = neutrality } }
  completion_reward = { add_popularity = { ideology = neutrality popularity = 0.12 } add_political_power = 35 }
 }
 
@@ -301,7 +303,8 @@ focus = {
  y = 6
  cost = 7
  prerequisite = { focus = SP26_GEN_political_debate } mutually_exclusive = { focus = SP26_GEN_choose_democratic focus = SP26_GEN_choose_neutrality focus = SP26_GEN_choose_fascism } 
- ai_will_do = { factor = 30 }
+ available = { OR = { is_ai = no is_historical_focus_on = no has_government = communism }  NOT = { SP98_white_generic_lock = yes } } cancel_if_invalid = yes
+ ai_will_do = { factor = 30 modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = communism } } modifier = { factor = 10 is_historical_focus_on = yes has_government = communism } }
  completion_reward = { add_popularity = { ideology = communism popularity = 0.12 } add_political_power = 35 }
 }
 
@@ -310,7 +313,7 @@ focus = {
  x = 23
  y = 7
  cost = 10
- prerequisite = { focus = SP26_GEN_choose_communism } available = { has_stability > 0.20 } 
+ prerequisite = { focus = SP26_GEN_choose_communism } available = { NOT = { SP98_white_generic_lock = yes }  has_stability > 0.20 } 
  ai_will_do = { factor = 30 }
  completion_reward = { set_politics = { ruling_party = communism elections_allowed = no } set_popularities = { democratic = 20 communism = 55 neutrality = 17 fascism = 8 } add_ideas = SP26_GEN_communism_idea }
 }
@@ -321,7 +324,8 @@ focus = {
  y = 6
  cost = 7
  prerequisite = { focus = SP26_GEN_political_debate } mutually_exclusive = { focus = SP26_GEN_choose_democratic focus = SP26_GEN_choose_neutrality focus = SP26_GEN_choose_communism } 
- ai_will_do = { factor = 30 }
+ available = { OR = { is_ai = no is_historical_focus_on = no has_government = fascism } }
+ ai_will_do = { factor = 30 modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = fascism } } modifier = { factor = 10 is_historical_focus_on = yes has_government = fascism } }
  completion_reward = { add_popularity = { ideology = fascism popularity = 0.12 } add_political_power = 35 }
 }
 

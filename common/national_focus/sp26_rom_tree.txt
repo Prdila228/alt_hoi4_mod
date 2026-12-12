@@ -589,7 +589,7 @@ available = {
         has_government = democratic
     }
 
-    completion_reward = {
+    completion_reward = { add_popularity = { ideology = democratic popularity = 0.15 } 
         add_political_power = 50
         country_event = { id = rom_dem.1 }
     }
@@ -706,7 +706,7 @@ id = ROM_democratic_government
         has_government = democratic
     }
 
-    completion_reward = {
+    completion_reward = { set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 neutrality = 15 fascism = 10 communism = 5 } 
         remove_ideas = ROM_nd_fragmented_parliament
         add_stability = 0.10
         add_popularity = { ideology = democratic popularity = 0.08 }
@@ -998,7 +998,7 @@ id = ROM_legionary_movement
         y = 0
         cost = 5
 
-        completion_reward = {
+        completion_reward = { add_popularity = { ideology = fascism popularity = 0.15 } 
             add_political_power = 50
             add_stability = -0.03
             add_ideas = ROM_guardist_agitation
@@ -1113,7 +1113,7 @@ id = ROM_legionary_government
 			set_politics = {
 				ruling_party = fascism
 				elections_allowed = no
-			}
+			} set_popularities = { democratic = 10 fascism = 70 neutrality = 10 communism = 10 }
 			country_event = { id = rom_iron_guard.3 }
 		 SP61_news_rom_fas = yes }
 	}

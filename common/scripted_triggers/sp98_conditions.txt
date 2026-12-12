@@ -1,0 +1,28 @@
+SP98_white_generic_lock = {
+ OR = {
+  original_tag = DON original_tag = KUB original_tag = DAG original_tag = MLR original_tag = ZKS original_tag = WHT
+  AND = { original_tag = CRI NOT = { has_country_flag = SP97_crimea_independent } }
+  AND = { country_exists = WHT is_in_faction_with = WHT }
+  AND = { country_exists = WHT is_subject_of = WHT }
+ }
+}
+SP98_polish_settlement_ready = {
+ OR = { original_tag = GER original_tag = PRE original_tag = WGR }
+ owns_state = 10 controls_state = 10
+ NOT = { country_exists = POL }
+ NOT = { has_country_flag = SP98_poland_created }
+}
+SP98_turkestan_duel = {
+ has_global_flag = SP94_revolution_started
+ NOT = { country_exists = TMS }
+ OR = {
+  AND = { original_tag = TSR country_exists = ZKS has_war_with = ZKS }
+  AND = { original_tag = ZKS country_exists = TSR has_war_with = TSR }
+ }
+}
+SP98_mobilisation_war = {
+ has_global_flag = SP94_revolution_started
+ has_country_flag = SP94_initialized
+ has_war = yes
+ any_owned_state = { is_controlled_by = ROOT }
+}

@@ -1,0 +1,26 @@
+focus_tree = { id = sp98_USR_tree country = { factor = 0 modifier = { add = 1000005 original_tag = USR } } default = no reset_on_civilwar = no continuous_focus_position = { x = 0 y = 1100 }
+ focus = { id = SP98_USR_liaison icon = GFX_SP95_goal_8f335ab0d2ca x = 6 y = 0 cost = 1
+ 
+ available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized country_exists = RSF OR = { has_war_with = UKR has_war_with = MLR } NOT = { has_war_with = RSF } } cancel_if_invalid = yes ai_will_do = { factor = 100 }
+ completion_reward = { army_experience = 10 add_equipment_to_stockpile = { type = train_equipment_1 amount = 10 producer = USR } } }
+ focus = { id = SP98_USR_rifles icon = GFX_SP95_goal_c99d977c3f8f x = 2 y = 1 cost = 1
+ prerequisite = { focus = SP98_USR_liaison }
+ available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized country_exists = RSF OR = { has_war_with = UKR has_war_with = MLR } NOT = { has_war_with = RSF } } cancel_if_invalid = yes ai_will_do = { factor = 100 }
+ completion_reward = { RSF = { country_event = { id = sp98.2 } } } }
+ focus = { id = SP98_USR_equipment icon = GFX_SP95_goal_3afcffff4f0c x = 2 y = 2 cost = 1
+ prerequisite = { focus = SP98_USR_rifles }
+ available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized country_exists = RSF OR = { has_war_with = UKR has_war_with = MLR } NOT = { has_war_with = RSF } } cancel_if_invalid = yes ai_will_do = { factor = 100 }
+ completion_reward = { RSF = { country_event = { id = sp98.3 } } } }
+ focus = { id = SP98_USR_volunteers icon = GFX_SP95_goal_63405fbc1454 x = 10 y = 1 cost = 1
+ prerequisite = { focus = SP98_USR_liaison }
+ available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized country_exists = RSF OR = { has_war_with = UKR has_war_with = MLR } NOT = { has_war_with = RSF } } cancel_if_invalid = yes ai_will_do = { factor = 100 }
+ completion_reward = { RSF = { country_event = { id = sp98.4 } } } }
+ focus = { id = SP98_USR_reinforce icon = GFX_SP95_goal_f6ef091cff3c x = 10 y = 2 cost = 1
+ prerequisite = { focus = SP98_USR_volunteers }
+ available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized country_exists = RSF OR = { has_war_with = UKR has_war_with = MLR } NOT = { has_war_with = RSF } } cancel_if_invalid = yes ai_will_do = { factor = 100 }
+ completion_reward = { RSF = { country_event = { id = sp98.5 } } } }
+ focus = { id = SP98_USR_command icon = GFX_SP95_goal_1011b8c0360c x = 6 y = 3 cost = 2
+ prerequisite = { focus = SP98_USR_equipment } prerequisite = { focus = SP98_USR_reinforce }
+ available = { has_global_flag = SP94_revolution_started has_country_flag = SP94_initialized country_exists = RSF OR = { has_war_with = UKR has_war_with = MLR } NOT = { has_war_with = RSF } } cancel_if_invalid = yes ai_will_do = { factor = 100 }
+ completion_reward = { add_timed_idea = { idea = SP98_usr_aid days = 180 } army_experience = 15 } }
+}

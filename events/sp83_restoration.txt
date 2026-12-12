@@ -1125,7 +1125,7 @@ country_event = {
   name = sp83.101.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_ARM } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_ARM } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1160,7 +1160,7 @@ country_event = {
   name = sp83.102.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_AZR } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_AZR } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1195,7 +1195,7 @@ country_event = {
   name = sp83.103.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_BLR } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_BLR } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1230,7 +1230,7 @@ country_event = {
   name = sp83.104.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_BSK } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_BSK } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1265,7 +1265,7 @@ country_event = {
   name = sp83.105.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_CHU } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_CHU } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1300,7 +1300,7 @@ country_event = {
   name = sp83.106.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_CIN } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_CIN } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1335,7 +1335,7 @@ country_event = {
   name = sp83.107.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_CRI } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_CRI } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1370,7 +1370,7 @@ country_event = {
   name = sp83.108.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_DAG } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_DAG } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1405,7 +1405,7 @@ country_event = {
   name = sp83.109.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_EST } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_EST } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1440,7 +1440,7 @@ country_event = {
   name = sp83.110.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_FIN } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_FIN } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1475,7 +1475,7 @@ country_event = {
   name = sp83.111.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_GEO } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_GEO } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1510,7 +1510,7 @@ country_event = {
   name = sp83.112.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_GGG } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_GGG } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1545,7 +1545,7 @@ country_event = {
   name = sp83.113.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_KAL } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_KAL } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1580,7 +1580,7 @@ country_event = {
   name = sp83.114.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_KAR } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_KAR } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1615,7 +1615,7 @@ country_event = {
   name = sp83.115.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_KAZ } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_KAZ } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1650,7 +1650,7 @@ country_event = {
   name = sp83.116.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_KBK } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_KBK } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1685,7 +1685,7 @@ country_event = {
   name = sp83.117.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_KOM } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_KOM } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1720,7 +1720,7 @@ country_event = {
   name = sp83.118.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_KYR } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_KYR } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1755,7 +1755,7 @@ country_event = {
   name = sp83.119.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_LAT } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_LAT } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1790,7 +1790,7 @@ country_event = {
   name = sp83.120.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_LIT } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_LIT } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1825,7 +1825,7 @@ country_event = {
   name = sp83.121.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_MEL } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_MEL } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1860,7 +1860,7 @@ country_event = {
   name = sp83.122.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_MOL } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_MOL } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1895,7 +1895,7 @@ country_event = {
   name = sp83.123.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_NEN } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_NEN } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1930,7 +1930,7 @@ country_event = {
   name = sp83.124.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_NOA } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_NOA } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -1965,7 +1965,7 @@ country_event = {
   name = sp83.125.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_TAJ } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_TAJ } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -2000,7 +2000,7 @@ country_event = {
   name = sp83.126.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_TAT } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_TAT } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -2035,7 +2035,7 @@ country_event = {
   name = sp83.127.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_TMS } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_TMS } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -2070,7 +2070,7 @@ country_event = {
   name = sp83.128.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_UDM } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_UDM } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -2105,7 +2105,7 @@ country_event = {
   name = sp83.129.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_UKR } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_UKR } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -2140,7 +2140,7 @@ country_event = {
   name = sp83.130.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_UZB } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_UZB } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }
 
 country_event = {
@@ -2175,5 +2175,5 @@ country_event = {
   name = sp83.131.b
   ai_chance = { factor = 0 }
   if = { limit = { country_exists = WHT WHT = { has_country_flag = SP83_WHT_pending_VGE } } WHT = { clr_country_flag = SP83_ultimatum_pending clr_country_flag = SP83_WHT_pending_VGE } WHT = { country_event = { id = sp83.903 } } }
- }
+  if = { limit = { country_exists = WHT is_subject = no WHT = { SP83_has_won_russia = yes has_country_flag = SP94_perm_failed } } set_country_flag = SP99_federation_refused WHT = { if = { limit = { is_faction_leader = yes ROOT = { is_in_faction_with = WHT } } remove_from_faction = ROOT } if = { limit = { NOT = { is_in_faction_with = ROOT } NOT = { has_war_with = ROOT } } create_wargoal = { type = annex_everything target = ROOT } } } } }
 }

@@ -135,7 +135,7 @@ focus_tree = {
  cost = 5
  ai_will_do = { factor = 120 }
  prerequisite = { focus = SP29_WGR_offer focus = SP29_WGR_confront }
- available = { has_completed_focus = SP29_WGR_pangerman NOT = { has_completed_focus = SP29_WGR_neutral } has_global_flag = SP29_rhine_saved owns_state = 64 NOT = { country_exists = GER } }
+ available = { has_completed_focus = SP29_WGR_pangerman NOT = { has_completed_focus = SP29_WGR_neutral } has_global_flag = SP29_rhine_saved controls_state = 64 NOT = { country_exists = GER } }
  cancel_if_invalid = yes
  completion_reward = { set_cosmetic_tag = SP29_RHINE_UNION add_stability = 0.08 if = { limit = { owns_state = 5 } add_state_core = 5 } if = { limit = { owns_state = 58 } add_state_core = 58 } if = { limit = { owns_state = 61 } add_state_core = 61 } if = { limit = { owns_state = 62 } add_state_core = 62 } if = { limit = { owns_state = 63 } add_state_core = 63 } if = { limit = { owns_state = 64 } add_state_core = 64 } if = { limit = { owns_state = 65 } add_state_core = 65 } if = { limit = { owns_state = 66 } add_state_core = 66 } if = { limit = { owns_state = 67 } add_state_core = 67 } if = { limit = { owns_state = 68 } add_state_core = 68 } if = { limit = { owns_state = 85 } add_state_core = 85 } if = { limit = { owns_state = 86 } add_state_core = 86 } if = { limit = { owns_state = 188 } add_state_core = 188 } if = { limit = { owns_state = 762 } add_state_core = 762 } if = { limit = { owns_state = 763 } add_state_core = 763 } if = { limit = { owns_state = 807 } add_state_core = 807 } if = { limit = { owns_state = 909 } add_state_core = 909 }  SP61_news_rhine_union = yes }
  }
@@ -243,7 +243,7 @@ focus_tree = {
  cost = 5
  ai_will_do = { factor = 30 }
  prerequisite = { focus = SP29_WGR_rail }
- available = { has_global_flag = SP29_rhine_saved owns_state = 59 owns_state = 60 }
+ available = { has_global_flag = SP29_rhine_saved controls_state = 59 controls_state = 60 }
  cancel_if_invalid = yes
  completion_reward = {
   59 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
@@ -743,7 +743,7 @@ focus_tree = {
  icon = GFX_goal_generic_major_war
  x = 12 y = 12 cost = 5
  prerequisite = { focus = SP29_WGR_neutral }
- available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral NOT = { country_exists = GER } has_war = no OR = { owns_state = 64 has_country_flag = SP60_neutral_settlement } }
+ available = { has_global_flag = SP29_rhine_saved has_completed_focus = SP29_WGR_neutral NOT = { country_exists = GER } has_war = no OR = { controls_state = 64 has_country_flag = SP60_neutral_settlement } }
  cancel_if_invalid = yes
  ai_will_do = { factor = 60 }
  
@@ -826,7 +826,7 @@ focus = { id = SP60_WGR_integration icon = GFX_SP55_goal_651d3e9b2975c4 x = 12 y
   icon = GFX_SP55_goal_a0b862bd55d95a
   x = 12 y = 13 cost = 4
   prerequisite = { focus = SP57_WGR_defensive_victory }
-  available = { has_completed_focus = SP29_WGR_neutral NOT = { country_exists = GER } has_war = no OR = { owns_state = 64 has_country_flag = SP60_neutral_settlement } }
+  available = { has_completed_focus = SP29_WGR_neutral NOT = { country_exists = GER } has_war = no OR = { controls_state = 64 has_country_flag = SP60_neutral_settlement } }
   cancel_if_invalid = yes
   ai_will_do = { factor = 100 }
   completion_reward = { set_country_flag = SP61_neutral_release_authorized country_event = { id = sp60.1 } }
