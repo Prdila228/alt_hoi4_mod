@@ -1,4 +1,4 @@
-﻿capital = 234
+capital = 234
 
 set_research_slots = 2
 
@@ -67,6 +67,10 @@ if = {
 	}
 }
 
+recruit_character = SP94_KUB_ivanys
+recruit_character = SP94_KUB_shkuro
+recruit_character = SP94_KUB_naumenko
+
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1936.1.1"
@@ -82,3 +86,4 @@ set_popularities = {
 }
 
 recruit_character = KUB_ivanis_vasily_nikolaevich
+promote_character = SP94_KUB_ivanys

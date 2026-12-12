@@ -14,6 +14,36 @@ ROM_BALKAN_FEDERATION = {
  color_ui = rgb { 20 55 130 }
 }
 
+SOV_warlord_white = { 
+	color = rgb { 67 125 55 } 
+	color_ui = rgb { 47 105 35 } 
+}
+
+SOV_warlord_red = { 
+	color = rgb { 177 29 39 } 
+	color_ui = rgb { 177 29 39 } 
+}
+
+DAG_warlord_white = { 
+	color = rgb { 67 125 55 } 
+	color_ui = rgb { 47 105 35 }  
+}
+
+CRI_warlord_white = { 
+	color = rgb { 67 125 55 } 
+	color_ui = rgb { 47 105 35 } 
+}
+
+GGG_wupr = { 
+	color = rgb { 199 34 70 } 
+	color_ui = rgb { 179 14 50 } 
+}
+
+TMS_Turkestan = { 
+	color = rgb { 67 69 163 } 
+	color_ui = rgb { 47 49 143 } 
+}
+
 RAJ_FREE = {
 	color = rgb { 80  165  10 }
 	color_ui = rgb { 80  165  10 }
@@ -1964,3 +1994,13 @@ GM_ROMANOV = { color = rgb { 67 125 55 } color_ui = rgb { 47 105 35 } }
 
 
 SP84_DEMOCRATIC_RUSSIA = { color = rgb { 55 112 155 } color_ui = rgb { 45 102 145 } }
+
+SP94_MLR_warlord = { color = rgb { 67 125 55 } color_ui = rgb { 67 125 55 } }
+
+SP94_USR_warlord = { color = rgb { 177 29 39 } color_ui = rgb { 177 29 39 } }
+
+SP94_TSR_warlord = { color = rgb { 177 29 39 } color_ui = rgb { 177 29 39 } }
+
+SP94_ZKS_warlord = { color = rgb { 67 125 55 } color_ui = rgb { 67 125 55 } }
+
+

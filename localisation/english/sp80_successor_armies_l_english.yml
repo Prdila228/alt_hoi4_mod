@@ -1,8 +1,0 @@
-﻿l_english:
- sp80.1.t:0 "Choose the Future of Russia"
- sp80.1.d:0 "As the revolution approaches, two competing governments are preparing to take control of the country. Which government will we lead once the old Russian State is dissolved?"
- sp80.1.a:0 "The RSFSR under Bukharin"
- sp80.1.b:0 "The Siberian Salvation Government under Denikin"
- SP80_form_national_army:0 "Formation of the National Army"
- SP80_form_national_army_desc:0 "With the collapse of the old Russian State, we must organise an army of our own. This focus completes automatically after our government is established."
- SP80_army_reward_tt:0 "Creates national infantry and reserve templates and deploys the initial army."

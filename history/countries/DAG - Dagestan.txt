@@ -1,4 +1,4 @@
-﻿capital = 232 #Machakala
+capital = 232 #Machakala
 
 #oob = "DAG_1936"
 
@@ -83,6 +83,10 @@ if = {
 		basic_torpedo = 1
 	}
 }
+
+recruit_character = SP94_DAG_tchermoeff
+recruit_character = SP94_DAG_klych
+recruit_character = SP94_DAG_tarkovsky
 set_politics = {
 	ruling_party = democratic
 	last_election = "1936.1.1"

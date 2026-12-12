@@ -1,0 +1,18 @@
+# Polish Miedzymorze_faction
+faction_template_white_faction = {
+	name = white_faction
+	manifest = faction_manifest_suppress_regional_communism
+	icon = GFX_faction_logo_generic_10
+
+	goals = {
+		# Short term
+
+		# Medium term
+		
+		# Long term
+	}
+
+	default_rules = {
+		change_leader_rule_manpower
+	}
+}

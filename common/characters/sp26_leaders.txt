@@ -1,4 +1,53 @@
 characters = {
+	SP26_FRA_nationists_leader = {
+		name = SP26_FRA_nationists_leader
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_FRA_nationists_leader"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1965.1.1"
+		}
+	}
+
+	SP26_FRA_start_leader = {
+		name = SP26_FRA_start_leader
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_FRA_start_leader"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1"
+		}
+	}
+	SP26_FRA_communist_leader = {
+		name = SP26_FRA_communist_leader
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_FRA_communist_leader"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "1965.1.1"
+		}
+	}
+	SP26_FRA_royalist_leader = {
+		name = SP26_FRA_royalist_leader
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_FRA_royalist_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+		}
+	}
 SP26_JAP_diet_leader = { name = SP26_JAP_diet_leader portraits = { civilian = { large = "GFX_portrait_JAP_kijuro_shidehara" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
 SP26_JAP_army_leader = { name = SP26_JAP_army_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_JAP_army_leader" } }  country_leader = { ideology = fascism_ideology expire = "1965.1.1" } }
 SP26_JAP_workers_leader = { name = SP26_JAP_workers_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_JAP_workers_leader" } }  country_leader = { ideology = marxism expire = "1965.1.1" } }

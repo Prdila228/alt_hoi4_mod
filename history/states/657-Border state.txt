@@ -12,13 +12,12 @@ state={
 
 	history = {
 		owner = SOV
-		add_core_of = WHT
-		buildings = {
+buildings = {
 			infrastructure = 2
 			air_base = 2
 		}
-		add_core_of = SOV
-		add_core_of = FER
+add_core_of = FER
+add_core_of = SOV
 	}
 
 	provinces = {

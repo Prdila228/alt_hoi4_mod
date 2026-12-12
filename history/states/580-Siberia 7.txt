@@ -11,13 +11,12 @@ state = {
 			1659 1
 		}
 		owner = SOV
-		add_core_of = WHT
-		buildings = {
+		add_core_of = SOV
+buildings = {
 			infrastructure = 1
 
 		}
-		add_core_of = SOV
-		add_core_of = OVO
+add_core_of = OVO
 	}
 
 	provinces = {

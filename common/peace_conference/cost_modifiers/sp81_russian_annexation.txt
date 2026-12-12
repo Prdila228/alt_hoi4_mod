@@ -2,7 +2,7 @@ peace_action_modifiers = {
  SP81_russian_reunification_discount = {
   peace_action_type = take_states
   enable = {
-   has_global_flag = SP81_war_started
+   has_global_flag = SP94_revolution_started
    OR = {
     AND = { ROOT = { tag = RSF } ROOT.FROM.FROM = { tag = WHT } ROOT.FROM = { tag = RSF } }
     AND = { ROOT = { tag = WHT } ROOT.FROM.FROM = { tag = RSF } ROOT.FROM = { tag = WHT } }

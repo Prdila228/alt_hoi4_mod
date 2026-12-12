@@ -7,7 +7,7 @@ state = {
 
 	history = {
 		owner = SOV
-		add_core_of = RSF
+		add_core_of = KUB
 		buildings = {
 			infrastructure = 2
 

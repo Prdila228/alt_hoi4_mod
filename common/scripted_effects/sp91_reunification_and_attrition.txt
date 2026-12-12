@@ -45,24 +45,3 @@ SP91_GER_send_next_offer = {
   }
  }
 }
-SP91_RSF_clear_attrition = {
- if = { limit = { has_idea = SP91_RSF_attrition_1 } remove_ideas = SP91_RSF_attrition_1 }
- if = { limit = { has_idea = SP91_RSF_attrition_2 } remove_ideas = SP91_RSF_attrition_2 }
- if = { limit = { has_idea = SP91_RSF_attrition_3 } remove_ideas = SP91_RSF_attrition_3 }
- if = { limit = { has_idea = SP91_RSF_attrition_4 } remove_ideas = SP91_RSF_attrition_4 }
- if = { limit = { has_idea = SP91_RSF_attrition_5 } remove_ideas = SP91_RSF_attrition_5 }
- if = { limit = { has_idea = SP91_RSF_attrition_6 } remove_ideas = SP91_RSF_attrition_6 }
- if = { limit = { has_idea = SP91_RSF_attrition_7 } remove_ideas = SP91_RSF_attrition_7 }
- if = { limit = { has_idea = SP91_RSF_attrition_8 } remove_ideas = SP91_RSF_attrition_8 }
-}
-SP91_RSF_update_attrition = {
- if = {
-  limit = { SP88_active_russian_war = yes has_capitulated = no }
-  if = { limit = { NOT = { has_country_flag = SP91_RSF_attrition_started } }
-   set_country_flag = SP91_RSF_attrition_started
-   activate_mission = SP91_RSF_attrition_timer_1
-   log = "SP91: RSF 50-day attrition countdown started"
-  }
- }
- else = { SP91_RSF_clear_attrition = yes }
-}

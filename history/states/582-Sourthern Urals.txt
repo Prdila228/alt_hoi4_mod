@@ -9,9 +9,7 @@ state = {
 	history = {
 
 		owner = SOV
-		add_core_of = WHT
-
-		buildings = {
+buildings = {
 			infrastructure = 3 #was: 5
 		}
 

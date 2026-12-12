@@ -24,8 +24,7 @@ state = {
 		}
 		add_core_of = SOV
 		add_core_of = NEN
-		add_core_of = RSF
-	}
+}
 
 	provinces = {
 		105 198 3147 6040 6192 9205 10207 11047 11119 12530

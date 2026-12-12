@@ -15,10 +15,6 @@ ideas = { country = {
  SP65_GEO_spirit = { picture = SP36_idea_3877287aeb4a80 allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.04 army_defence_factor = 0.08 } }
  SP65_AZR_spirit = { picture = SP36_idea_81d274720c46b2 allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.05 army_defence_factor = 0.06 } }
  SP65_FIN_spirit = { picture = SP36_idea_7f0a0e1b40cf4a allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.10 dig_in_speed_factor = 0.15 } }
- SP65_red_mobilisation = { picture = SP36_idea_b6e5156cdb7484 allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.06 mobilization_speed = 0.15 army_morale_factor = 0.05 } }
- SP65_white_frontier = { picture = SP36_idea_777bf35b66d9f7 allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.10 supply_consumption_factor = -0.10 industrial_capacity_factory = 0.08 } }
- SP65_white_movement = { picture = SP36_idea_3877287aeb4a80 allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.07 recruitable_population_factor = 0.10 } }
- SP65_red_disruption = { picture = SP36_idea_39d39d17f677c8 allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = -0.12 industrial_capacity_factory = -0.10 } }
  SP65_admin = { picture = SP36_idea_1c8c37ec21f0eb allowed = { always = yes } removal_cost = -1 modifier = { consumer_goods_factor = -0.05 production_speed_buildings_factor = 0.05 } }
  SP65_rail = { picture = SP36_idea_4ccd6002b36a79 allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = -0.07 } }
  SP65_land = { picture = SP36_idea_efd8479506e234 allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.05 consumer_goods_factor = -0.04 } }

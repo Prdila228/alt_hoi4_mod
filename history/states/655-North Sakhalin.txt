@@ -13,8 +13,7 @@ state = {
 	history = {
 
 		owner = SOV
-		add_core_of = WHT
-		add_core_of = SOV
+add_core_of = SOV
 		add_core_of = FER
 		add_core_of = ANU
 		add_claim_by = JAP

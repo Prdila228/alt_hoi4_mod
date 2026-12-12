@@ -1,0 +1,6 @@
+MLR = { male = { names = { Aleksandr Ivan Nikolay Petr Sergey } } female = { names = { Anna Maria Elena } } surnames = { Ivanov Petrov Smirnov Sokolov Morozov } }
+USR = { male = { names = { Mykola Ivan Petro Hryhoriy Oleksandr } } female = { names = { Olena Mariya Hanna } } surnames = { Koval Bondarenko Shevchenko Tkachenko Melnyk } }
+ZKS = { male = { names = { Vladimir Ivan Nikolay Sergey Petr } } female = { names = { Anna Maria Elena } } surnames = { Ivanov Petrov Sokolov Orlov Tolstov } }
+TSR = { male = { names = { Abdullo Karim Rustam Akmal Umar } } female = { names = { Saida Zukhra Malika } } surnames = { Karimov Rakhimov Saidov Usmanov Akhmedov } }
+DON = { male = { names = { Petr Ivan Nikolay Aleksey Mikhail } } female = { names = { Anna Elena Maria } } surnames = { Krasnov Denisov Popov Sidorin Ivanov } }
+DAG = { male = { names = { Abdul Rashid Magomed Ali Musa } } female = { names = { Amina Fatima Zaira } } surnames = { Tchermoeff Saidov Aliev Magomedov Abdullaev } }

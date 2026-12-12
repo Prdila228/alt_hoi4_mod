@@ -8,8 +8,8 @@ state={
 
 	history={
 		owner = SOV
-		add_core_of = RSF
-		victory_points = {
+		add_core_of = SOV
+victory_points = {
 			306 15
 		}
 		buildings = {
@@ -17,8 +17,7 @@ state={
 			industrial_complex = 1
 			air_base = 5
 		}
-		add_core_of = SOV
-		1939.1.1 = {
+1939.1.1 = {
 			buildings = {
 				industrial_complex = 2
 			}

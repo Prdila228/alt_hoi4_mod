@@ -18,8 +18,7 @@ state = {
 		}
 		add_core_of = SOV
 		add_core_of = KOM
-		add_core_of = RSF
-	}
+}
 
 	provinces = {
 		 154 6016 6177 6538 9099 9121 9230 10723 11182 

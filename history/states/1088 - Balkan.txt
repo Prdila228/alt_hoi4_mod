@@ -1,0 +1,27 @@
+state={
+	id=1088
+	name="STATE_1088"
+	resources={
+	}
+
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = TMS
+		victory_points = {
+			10359 1
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces={
+		10510 4599 7635 12359 10359 1593 7563 7477 10406 4563
+	}
+	manpower=271810
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+
+	local_supplies=0.0 
+}

@@ -84,6 +84,10 @@ if = {
 		basic_torpedo = 1
 	}
 }
+
+recruit_character = SP94_CRI_seyda
+recruit_character = SP94_CRI_bredov
+recruit_character = SP94_CRI_abramov
 set_politics = {
 	ruling_party = democratic
 	last_election = "1936.1.1"

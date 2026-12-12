@@ -113,6 +113,10 @@ create_country_leader = {
 	}
 }
 
+recruit_character = SP94_KAZ_bukeikhanov
+recruit_character = SP94_KAZ_masanchi
+recruit_character = SP94_KAZ_momishuly
+
 recruit_character = KAZ_awt
 recruit_character = KAZ_acd2
 recruit_character = KAZ_nt
@@ -142,3 +146,4 @@ recruit_character = KAZ_acgs
 # Historical character available for this country, including manual release.
 recruit_character = SP65_KAZ_leader
 set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+promote_character = SP94_KAZ_bukeikhanov

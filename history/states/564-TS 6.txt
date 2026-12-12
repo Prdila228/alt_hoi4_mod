@@ -13,8 +13,7 @@ state={
 
 	history={
 		owner = SOV
-		add_core_of = WHT
-		victory_points = {
+victory_points = {
 			7835 10 
 		}
 		victory_points = {

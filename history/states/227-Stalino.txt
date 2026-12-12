@@ -12,6 +12,9 @@ state={
 
 	history={
 		owner = SOV
+		victory_points = {
+			13414 10
+		}
 		buildings = {
 			infrastructure = 3 #was: 5
 		}
@@ -20,7 +23,7 @@ state={
 	}
 
 	provinces={
-		502 3449 3466 3479 3491 6420 6776 
+		502 3449 3466 3479 3491 6420 6776 13414
 	}
 
 	local_supplies=10.0 

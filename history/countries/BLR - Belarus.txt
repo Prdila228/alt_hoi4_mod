@@ -98,6 +98,10 @@ set_popularities = {
 	fascism = 5
 }
 
+recruit_character = SP94_BLR_astrouski
+recruit_character = SP94_BLR_bulak
+recruit_character = SP94_BLR_yezavitau
+
 recruit_character = BLR_adam_stankievic
 recruit_character = BLR_panteleimon_ponomarenko
 recruit_character = BLR_radislau_astrouski

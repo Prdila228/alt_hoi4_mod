@@ -91,6 +91,11 @@ set_popularities = {
 	communism = 50
 }
 
+recruit_character = SP94_UKR_skoropadsky
+recruit_character = SP94_UKR_livytsky
+recruit_character = SP94_UKR_tyutyunnyk
+recruit_character = SP94_UKR_salsky
+
 recruit_character = UKR_mykhailo_omelianovych_pavlenko
 recruit_character = UKR_stepan_bandera
 recruit_character = UKR_nikita_krushchyov

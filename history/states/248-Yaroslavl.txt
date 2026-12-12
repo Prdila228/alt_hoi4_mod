@@ -8,8 +8,7 @@ state={
 
 	history={
 		owner = SOV
-		add_core_of = RSF
-		victory_points = {
+victory_points = {
 			121 5 
 		}
 		buildings = {

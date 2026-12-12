@@ -9,8 +9,7 @@ state={
 	history = {
 
 		owner = SOV
-		add_core_of = WHT
-		add_core_of = SOV
+add_core_of = SOV
 		add_core_of = FER
 
 		buildings = {

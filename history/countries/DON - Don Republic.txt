@@ -1,4 +1,4 @@
-﻿capital = 218
+capital = 218
 
 set_research_slots = 2
 
@@ -65,6 +65,10 @@ if = {
 	}
 }
 
+recruit_character = SP94_DON_sidorin
+recruit_character = SP94_DON_krasnov
+recruit_character = SP94_DON_denisov
+
 set_politics = {
 	ruling_party = neutrality
 	last_election = "1936.1.1"
@@ -80,3 +84,4 @@ set_popularities = {
 }
 
 recruit_character = DON_vladimir_sidorin
+promote_character = SP94_DON_sidorin

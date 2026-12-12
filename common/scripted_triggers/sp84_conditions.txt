@@ -5,7 +5,7 @@ SP84_germany_united = {
 }
 SP84_prussia_poland_allowed = { OR = { NOT = { OR = { original_tag = GER original_tag = PRE } } SP84_germany_united = yes } }
 SP84_russian_conflict = {
- has_global_flag = SP81_partition_retired
+ has_global_flag = SP94_revolution_started
  NOT = { SP83_has_won_russia = yes }
  OR = {
   AND = { original_tag = RSF OR = { country_exists = WHT country_exists = FER } }

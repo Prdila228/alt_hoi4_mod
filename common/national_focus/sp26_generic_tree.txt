@@ -1,6 +1,4 @@
 focus_tree = {
- shared_focus = SP80_form_national_army
-
  id = sp26_generic_tree
  country = {
  factor = 100000

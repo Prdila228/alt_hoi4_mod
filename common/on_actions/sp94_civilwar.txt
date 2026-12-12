@@ -1,0 +1,80 @@
+on_actions = {
+ on_daily_RSF = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+  if = { limit = { has_country_flag = SP94_initialized NOT = { has_war_with = WHT } NOT = { country_exists = SOV } } remove_ideas = { SP94_RSF_army SP94_RSF_industry } }
+ } }
+ on_daily_WHT = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+  if = { limit = { has_global_flag = SP94_revolution_started country_exists = RSF has_war_with = RSF NOT = { has_country_flag = SP94_perm_timer } } set_country_flag = SP94_perm_timer activate_mission = SP84_hold_perm }
+  if = { limit = { has_country_flag = SP94_perm_timer NOT = { has_war_with = RSF } } remove_ideas = SP94_WHT_army }
+ } }
+ on_daily_UKR = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started is_subject = no } SP94_init_successor = yes }
+ } }
+ on_daily_USR = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_MLR = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_BLR = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_DON = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_KUB = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_CRI = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_DAG = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_KAZ = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_KYR = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_UZB = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_ZKS = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_TMS = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_TSR = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_GGG = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started has_global_flag = SP94_wupr_created is_subject = no } SP94_init_successor = yes }
+ } }
+ on_daily_EST = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_LAT = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_LIT = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_MOL = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_ARM = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_GEO = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_AZR = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
+ } }
+ on_daily_FIN = { effect = {
+  if = { limit = { has_global_flag = SP94_revolution_started is_subject = no } SP94_init_successor = yes }
+ } }
+}

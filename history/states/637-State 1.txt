@@ -5,8 +5,7 @@ state = {
 
 	history = {
 		owner = SOV
-		add_core_of = WHT
-		buildings = {
+buildings = {
 			infrastructure = 1
 			12207 = {
 				naval_base = 1

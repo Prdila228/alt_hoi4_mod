@@ -11,8 +11,7 @@ state = {
 			4859 1
 		}
 		owner = SOV
-		add_core_of = WHT
-		buildings = {
+buildings = {
 			infrastructure = 1
 		}
 		add_core_of = SOV
