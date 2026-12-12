@@ -1,0 +1,25 @@
+Sixtus Peace v0.95 - Supplied Artwork and Localisation
+Based on v0.94.
+- 54 character definitions receive matched supplied portrait artwork; 38 matching SP55 assets replaced.
+- 123 focus icons and 27 national spirit icons replaced with supplied art.
+- 180 flag texture writes in the three standard sizes, including SOV_warlord_white.
+- 36 English and 30 Russian missing localisation keys added; one French focus placeholder replaced in both.
+- Added the missing DON country definition (Don Republic.txt).
+- Russian civil war scripted effect and 1088 state histories are byte-identical to v0.94.
+- No new illustrations generated. Source portraits without a confident match remain unchanged.
+- Static validation only; HOI4 engine test required.
+Unmatched new roster portraits:
+SP94_UKR_livytsky: Andriy Livytskyi
+SP94_UKR_salsky: Volodymyr Salskyi
+SP94_USR_petrovsky: Hryhoriy Petrovsky
+SP94_WHT_council: Provisional Council
+SP94_DON_sidorin: Vladimir Sidorin
+SP94_DON_denisov: Svyatoslav Denisov
+SP94_CRI_bredov: Nikolai Bredov
+SP94_DAG_klych: Sultan Klych-Girey
+SP94_KAZ_masanchi: Magazy Masanchi
+SP94_KYR_sydykov: Abdykerim Sydykov
+SP94_ZKS_anenkov: Alexander Arkhangelsky
+SP94_TSR_rakhimbaev: Abdullo Rakhimbayev
+SP94_TSR_fedko: Ivan Fedko
+SP94_GGG_tarnavsky: Myron Tarnavskyi

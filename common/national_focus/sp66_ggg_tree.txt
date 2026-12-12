@@ -1,39 +1,39 @@
 focus_tree = {
  id = sp66_ggg_tree country = { factor = 0 modifier = { add = 1000002 original_tag = GGG } } default = no reset_on_civilwar = no continuous_focus_position = { x = 0 y = 1250 }
-focus = { id = SP66_GGG_opening icon = GFX_SP36_goal_4cb27574dc0d72 x = 8 y = 0 cost = 7   ai_will_do = { factor = 70 } completion_reward = { add_stability = 0.03 add_command_power = 10 } }
-focus = { id = SP66_GGG_garrison icon = GFX_SP36_goal_adb2a51a9fa5b9 x = 2 y = 1 cost = 7 prerequisite = { focus = SP66_GGG_opening }  ai_will_do = { factor = 70 } completion_reward = { add_manpower = 12000 add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = GGG } } }
-focus = { id = SP66_GGG_border icon = GFX_SP36_goal_e406d44a4925f5 x = 2 y = 2 cost = 7 prerequisite = { focus = SP66_GGG_garrison }  ai_will_do = { factor = 70 } completion_reward = { add_ideas = SP66_GGG_guard army_experience = 20 } }
-focus = { id = SP66_GGG_forts icon = GFX_SP36_goal_f4296a417ac699 x = 2 y = 3 cost = 7 prerequisite = { focus = SP66_GGG_border }  ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 91 }
+focus = { id = SP66_GGG_opening icon = GFX_SP95_goal_a8007574efa9 x = 8 y = 0 cost = 7   ai_will_do = { factor = 70 } completion_reward = { add_stability = 0.03 add_command_power = 10 } }
+focus = { id = SP66_GGG_garrison icon = GFX_SP95_goal_be09bc04cbe1 x = 2 y = 1 cost = 7 prerequisite = { focus = SP66_GGG_opening }  ai_will_do = { factor = 70 } completion_reward = { add_manpower = 12000 add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = GGG } } }
+focus = { id = SP66_GGG_border icon = GFX_SP95_goal_a8007574efa9 x = 2 y = 2 cost = 7 prerequisite = { focus = SP66_GGG_garrison }  ai_will_do = { factor = 70 } completion_reward = { add_ideas = SP66_GGG_guard army_experience = 20 } }
+focus = { id = SP66_GGG_forts icon = GFX_SP95_goal_a8007574efa9 x = 2 y = 3 cost = 7 prerequisite = { focus = SP66_GGG_border }  ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 91 }
 91 = { add_building_construction = { type = bunker level = 1 instant_build = yes } }
 } if = { limit = { owns_state = 80 }
 80 = { add_building_construction = { type = bunker level = 1 instant_build = yes } }
 } } }
-focus = { id = SP66_GGG_reserve icon = GFX_SP36_goal_adb2a51a9fa5b9 x = 2 y = 4 cost = 7 prerequisite = { focus = SP66_GGG_forts }  ai_will_do = { factor = 70 } completion_reward = { add_manpower = 15000 add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = GGG } } }
-focus = { id = SP66_GGG_officers icon = GFX_SP36_goal_e406d44a4925f5 x = 2 y = 5 cost = 10 prerequisite = { focus = SP66_GGG_reserve }  ai_will_do = { factor = 70 } completion_reward = { army_experience = 30 add_command_power = 20 add_tech_bonus = { name = SP66_GGG_support bonus = 0.5 uses = 1 technology = tech_support } } }
-focus = { id = SP66_GGG_economy icon = GFX_SP36_goal_5f4a9a4a9e0429 x = 6 y = 1 cost = 7 prerequisite = { focus = SP66_GGG_opening }  ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 91 }
+focus = { id = SP66_GGG_reserve icon = GFX_SP95_goal_5d8c4c5c0d49 x = 2 y = 4 cost = 7 prerequisite = { focus = SP66_GGG_forts }  ai_will_do = { factor = 70 } completion_reward = { add_manpower = 15000 add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = GGG } } }
+focus = { id = SP66_GGG_officers icon = GFX_SP95_goal_4f36cef7be0a x = 2 y = 5 cost = 10 prerequisite = { focus = SP66_GGG_reserve }  ai_will_do = { factor = 70 } completion_reward = { army_experience = 30 add_command_power = 20 add_tech_bonus = { name = SP66_GGG_support bonus = 0.5 uses = 1 technology = tech_support } } }
+focus = { id = SP66_GGG_economy icon = GFX_SP95_goal_095238b3cee0 x = 6 y = 1 cost = 7 prerequisite = { focus = SP66_GGG_opening }  ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 91 }
 91 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
 } } }
-focus = { id = SP66_GGG_rail icon = GFX_SP36_goal_54754bd2a59e5f x = 6 y = 2 cost = 7 prerequisite = { focus = SP66_GGG_economy }  ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 91 }
+focus = { id = SP66_GGG_rail icon = GFX_SP95_goal_3afcffff4f0c x = 6 y = 2 cost = 7 prerequisite = { focus = SP66_GGG_economy }  ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 91 }
 91 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
 } if = { limit = { owns_state = 89 }
 89 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
 } } }
-focus = { id = SP66_GGG_workshops icon = GFX_SP36_goal_5f4a9a4a9e0429 x = 6 y = 3 cost = 7 prerequisite = { focus = SP66_GGG_rail }  ai_will_do = { factor = 70 } completion_reward = { add_ideas = SP66_GGG_workshops if = { limit = { owns_state = 91 }
+focus = { id = SP66_GGG_workshops icon = GFX_SP95_goal_095238b3cee0 x = 6 y = 3 cost = 7 prerequisite = { focus = SP66_GGG_rail }  ai_will_do = { factor = 70 } completion_reward = { add_ideas = SP66_GGG_workshops if = { limit = { owns_state = 91 }
 91 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
 } } }
-focus = { id = SP66_GGG_agriculture icon = GFX_SP36_goal_033ce3f1e1b4c7 x = 6 y = 4 cost = 7 prerequisite = { focus = SP66_GGG_workshops }  ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 80 }
+focus = { id = SP66_GGG_agriculture icon = GFX_SP95_goal_7a6f9a1e2dc3 x = 6 y = 4 cost = 7 prerequisite = { focus = SP66_GGG_workshops }  ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 80 }
 80 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
 } if = { limit = { owns_state = 91 }
 91 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
 } } }
-focus = { id = SP66_GGG_industry icon = GFX_SP36_goal_033ce3f1e1b4c7 x = 6 y = 5 cost = 10 prerequisite = { focus = SP66_GGG_agriculture }  ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 89 }
+focus = { id = SP66_GGG_industry icon = GFX_SP95_goal_095238b3cee0 x = 6 y = 5 cost = 10 prerequisite = { focus = SP66_GGG_agriculture }  ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 89 }
 89 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
 } add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = GGG } } }
-focus = { id = SP66_GGG_councils icon = GFX_SP36_goal_e91b8e73356713 x = 10 y = 1 cost = 7 prerequisite = { focus = SP66_GGG_opening }  ai_will_do = { factor = 70 } completion_reward = { add_ideas = SP66_GGG_councils } }
-focus = { id = SP66_GGG_loyalty icon = GFX_SP36_goal_987788b411c93b x = 10 y = 2 cost = 7 prerequisite = { focus = SP66_GGG_councils } available = { is_subject = yes } cancel_if_invalid = yes ai_will_do = { factor = 70 } completion_reward = { add_stability = 0.05 add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = GGG } } }
-focus = { id = SP66_GGG_schools icon = GFX_SP36_goal_9f121fa9760b64 x = 10 y = 3 cost = 7 prerequisite = { focus = SP66_GGG_councils }  ai_will_do = { factor = 70 } completion_reward = { add_research_slot = 1 } }
-focus = { id = SP66_GGG_civil icon = GFX_SP36_goal_987788b411c93b x = 10 y = 4 cost = 7 prerequisite = { focus = SP66_GGG_schools }  ai_will_do = { factor = 70 } completion_reward = { remove_ideas = SP66_GGG_government add_ideas = SP65_admin } }
-focus = { id = SP66_GGG_reconstruction icon = GFX_SP36_goal_55136b9c6aeffa x = 10 y = 5 cost = 10 prerequisite = { focus = SP66_GGG_civil } available = { has_war = no } cancel_if_invalid = yes ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 91 }
+focus = { id = SP66_GGG_councils icon = GFX_SP95_goal_5ed732f0380c x = 10 y = 1 cost = 7 prerequisite = { focus = SP66_GGG_opening }  ai_will_do = { factor = 70 } completion_reward = { add_ideas = SP66_GGG_councils } }
+focus = { id = SP66_GGG_loyalty icon = GFX_SP95_goal_a07911a3b5f3 x = 10 y = 2 cost = 7 prerequisite = { focus = SP66_GGG_councils } available = { is_subject = yes } cancel_if_invalid = yes ai_will_do = { factor = 70 } completion_reward = { add_stability = 0.05 add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = GGG } } }
+focus = { id = SP66_GGG_schools icon = GFX_SP95_goal_b291279d669d x = 10 y = 3 cost = 7 prerequisite = { focus = SP66_GGG_councils }  ai_will_do = { factor = 70 } completion_reward = { add_research_slot = 1 } }
+focus = { id = SP66_GGG_civil icon = GFX_SP95_goal_780d3c62248b x = 10 y = 4 cost = 7 prerequisite = { focus = SP66_GGG_schools }  ai_will_do = { factor = 70 } completion_reward = { remove_ideas = SP66_GGG_government add_ideas = SP65_admin } }
+focus = { id = SP66_GGG_reconstruction icon = GFX_SP95_goal_095238b3cee0 x = 10 y = 5 cost = 10 prerequisite = { focus = SP66_GGG_civil } available = { has_war = no } cancel_if_invalid = yes ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 91 }
 91 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
 } if = { limit = { owns_state = 89 }
 89 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }

@@ -1,6 +1,6 @@
 ideas = {
     country = {
-        FRA_rhine_defence_line = {
+        FRA_rhine_defence_line = { picture = SP95_e2bc0b13f19c
             allowed = { always = no }
             allowed_civil_war = { always = yes }
             removal_cost = -1
@@ -9,7 +9,7 @@ ideas = {
                 land_reinforce_rate = 0.10
             }
         }
-        FRA_rhine_war_readiness = {
+        FRA_rhine_war_readiness = { picture = SP95_b5204f172bae
             allowed = { always = no }
             allowed_civil_war = { always = yes }
             removal_cost = -1

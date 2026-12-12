@@ -1,7 +1,7 @@
 characters = {
  SP71_RSF_bukharin = {
   name = SP26_SOV_revolution_leader
-  portraits = { civilian = { large = "GFX_SP55_portrait_SP26_SOV_revolution_leader" } }
+  portraits = { civilian = { large = "GFX_SP95_portrait_de4913db7cac" } }
   country_leader = { ideology = marxism expire = "1965.1.1" }
  }
 }

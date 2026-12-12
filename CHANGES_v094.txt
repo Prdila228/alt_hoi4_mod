@@ -1,0 +1,25 @@
+SIXTUS PEACE v0.94 — France and the new Russian Civil War
+
+Base: supplied alt_hoi4_mod(1)(1).zip (map, scenario and civil-war effect),
+with the supplied France archive merged in. The new civil-war layout takes
+precedence over the previous v0.93 partition and its army setup.
+
+- France: 145 focuses; imported events, history, ideas, portraits and texticons;
+  repaired surplus braces and separated imported event namespaces from vanilla.
+- New October calls russian_civilwar = yes directly. The supplied effect's state
+  transfer/release ordering and all 295 initial formations are preserved.
+  Targeted syntax, subject, player selection and template corrections only.
+- No old 50-day countdown, Far Eastern secession, government-collapse effects,
+  or progressive combat/exhaustion stages. Existing postwar restoration retained.
+- New civil-war leaders and commanders: 45 character definitions, pre-registered
+  in country histories. Existing Bukharin and Denikin retained; Alash Orda name.
+- 27 new national spirits. RSF starts with military penalties and industrial
+  advantages; WHT starts with military bonuses.
+- Perm (398): 120-day mission. Failure removes Denikin's army bonus, promotes
+  the Provisional Council, emancipates White subjects without breaking their
+  alliance, and removes the Don/Kuban cosmetic tags.
+- Poland: direct attack decision unlocks 30 days after WUPR is proclaimed.
+- Both languages: new event, decision, state, country, cosmetic and character loc.
+- The separate new Russian portrait archive was not supplied. Existing art is
+  reused; newly added characters without a matched asset use generic portraits.
+- No in-game testing performed. Start a new campaign with only v0.94 enabled.

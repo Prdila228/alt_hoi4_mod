@@ -404,7 +404,7 @@
  FRA_ECO_NEW_DIRECTION:0 "A New Economic Course"
  FRA_ECO_NEW_DIRECTION_desc:0 "France must choose a new path of economic development. Old methods no longer meet the demands of the times, and we must determine the future of our economy."
  FRA_ECO_END_CENTRALISM:0 "Settle the Debt Question"
- FRA_ECO_END_CENTRALISM_desc:0 "."
+ FRA_ECO_END_CENTRALISM_desc:0 "Regional administrations will gain greater responsibility for economic development, allowing local authorities to respond to the needs of their communities."
  FRA_ECO_LOCAL_INITIATIVE:0 "Local Initiative"
  FRA_ECO_LOCAL_INITIATIVE_desc:0 "Economic development must begin at the local level. Supporting local businesses and initiatives will allow every region to realize its full potential."
  FRA_ECO_REGIONAL_COUNCILS:0 "Regional Councils"

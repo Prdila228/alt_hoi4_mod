@@ -1,5 +1,5 @@
 characters = {
- SP65_WHT_leader = { name = SP65_WHT_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_SOV_directorate_leader" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP65_WHT_leader = { name = SP65_WHT_leader portraits = { civilian = { large = "GFX_SP95_portrait_f87293f4a650" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
  SP65_UKR_leader = { name = SP65_UKR_leader portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
  SP65_BLR_leader = { name = SP65_BLR_leader portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
  SP65_EST_leader = { name = SP65_EST_leader portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
