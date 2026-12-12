@@ -1,7 +1,7 @@
 on_actions = {
  on_daily_RSF = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }
-  if = { limit = { has_country_flag = SP94_initialized NOT = { has_war_with = WHT } NOT = { country_exists = SOV } } remove_ideas = { SP94_RSF_army SP94_RSF_industry } }
+  if = { limit = { has_country_flag = SP94_initialized SP95_RSF_postwar = yes } remove_ideas = { SP94_RSF_army SP94_RSF_industry SP95_RSF_army_reorganising SP95_RSF_rail_service } }
  } }
  on_daily_WHT = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }

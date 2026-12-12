@@ -1,4 +1,5 @@
-﻿capital = 78
+capital = 78
+recruit_character = SP95_MOL_inculet
 
 #oob = ""
 

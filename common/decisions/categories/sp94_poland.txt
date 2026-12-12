@@ -1,1 +1,1 @@
-SP94_POL_wupr_category = { icon = generic_political_discourse allowed = { original_tag = POL } visible = { has_global_flag = SP94_wupr_created country_exists = GGG NOT = { has_global_flag = SP94_wupr_wait } } }
+SP94_POL_wupr_category = { icon = generic_political_discourse allowed = { original_tag = POL } visible = { has_completed_focus = SP45_POL_eastern_staff  has_global_flag = SP94_wupr_created country_exists = GGG NOT = { has_global_flag = SP94_wupr_wait } } }

@@ -1,10 +1,6 @@
 ﻿l_english:
- SP45_SOV_red_offensive:0 "The Red Frontier"
- SP45_SOV_red_offensive_desc:0 "Prepare the Red Army for expansion beyond the borders of the revolution. Unlock military campaigns against neighbouring states."
  SP45_SOV_red_reserves:0 "Reserves for the Revolution"
  SP45_SOV_red_reserves_desc:0 "Prepare reserves and equipment for the next campaign."
- SP45_SOV_international:0 "The International Bureau"
- SP45_SOV_international_desc:0 "Support foreign communist parties and negotiate peaceful revolutionary transitions."
  SP45_SOV_solidarity:0 "A League of Socialist States"
  SP45_SOV_solidarity_desc:0 "Invite willing socialist neighbours to cooperate with the revolution."
  SP45_POL_eastern_staff:0 "The Eastern Frontier Staff"

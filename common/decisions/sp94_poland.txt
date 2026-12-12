@@ -1,8 +1,8 @@
 SP94_POL_wupr_category = {
  SP94_POL_attack_wupr = {
   icon = generic_political_discourse allowed = { original_tag = POL }
-  visible = { has_global_flag = SP94_wupr_created country_exists = GGG NOT = { has_global_flag = SP94_wupr_wait } }
-  available = { country_exists = GGG GGG = { owns_state = 89 is_subject = no } NOT = { has_war_with = GGG } NOT = { is_in_faction_with = GGG } }
+  visible = { has_completed_focus = SP45_POL_eastern_staff  has_global_flag = SP94_wupr_created country_exists = GGG NOT = { has_global_flag = SP94_wupr_wait } }
+  available = { has_completed_focus = SP45_POL_eastern_staff  country_exists = GGG GGG = { owns_state = 89 is_subject = no } NOT = { has_war_with = GGG } NOT = { is_in_faction_with = GGG } }
   cost = 0 fire_only_once = yes ai_will_do = { factor = 1000 }
   complete_effect = { declare_war_on = { target = GGG type = annex_everything } }
  }

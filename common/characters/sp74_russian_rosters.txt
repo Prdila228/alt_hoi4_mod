@@ -22,7 +22,7 @@ characters = {
  }
  SP74_RSF_tupolev = {
   name = SP74_RSF_tupolev
-  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_3" small = "GFX_SP82_advisor_RSF_tupolev" } }
+  portraits = { civilian = { large = "GFX_SP95_portrait_5a1438d0ac28" small = "GFX_SP82_advisor_RSF_tupolev" } }
   advisor = { slot = political_advisor idea_token = SP74_RSF_tupolev_advisor allowed = { original_tag = RSF } traits = { war_industrialist } cost = 150 }
  }
  SP74_RSF_tukhachevsky = {
@@ -62,7 +62,7 @@ characters = {
  }
  SP74_WHT_struve = {
   name = SP74_WHT_struve
-  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_struve" } }
+  portraits = { civilian = { large = "GFX_SP95_portrait_5a1438d0ac28" small = "GFX_SP82_advisor_WHT_struve" } }
   advisor = { slot = political_advisor idea_token = SP74_WHT_struve_advisor allowed = { original_tag = WHT } traits = { captain_of_industry } cost = 150 }
  }
  SP74_WHT_maklakov = {
@@ -72,7 +72,7 @@ characters = {
  }
  SP74_WHT_prokopovich = {
   name = SP74_WHT_prokopovich
-  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_3" small = "GFX_SP82_advisor_WHT_prokopovich" } }
+  portraits = { civilian = { large = "GFX_SP95_portrait_5a1438d0ac28" small = "GFX_SP82_advisor_WHT_prokopovich" } }
   advisor = { slot = political_advisor idea_token = SP74_WHT_prokopovich_advisor allowed = { original_tag = WHT } traits = { captain_of_industry } cost = 150 }
  }
  SP74_WHT_sikorsky = {
@@ -116,7 +116,7 @@ characters = {
  }
  SP74_WHT_sakharov = {
   name = SP74_WHT_sakharov
-  portraits = { civilian = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_sakharov" } army = { large = "GFX_portrait_generic_land_europe_1" small = "GFX_SP82_advisor_WHT_sakharov" } }
+  portraits = { civilian = { large = "GFX_SP95_portrait_5a1438d0ac28" small = "GFX_SP82_advisor_WHT_sakharov" } army = { large = "GFX_SP95_portrait_5a1438d0ac28" small = "GFX_SP82_advisor_WHT_sakharov" } }
   corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 2 logistics_skill = 3 }
  }
 }

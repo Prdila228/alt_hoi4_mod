@@ -1,138 +1,161 @@
 focus_tree = {
- id = sp64_sov_communist_tree country = { factor = 0 modifier = { add = 1000001 original_tag = RSF } } default = no reset_on_civilwar = no continuous_focus_position = { x = 0 y = 2300 }
-focus = {
-  id = SP77_RSF_foundation
-  icon = GFX_SP95_goal_bcbbcb88f994
-  x = 8 y = 0 cost = 1
-  available = { SP84_russian_conflict = yes  has_government = communism }
-  ai_will_do = { factor = 48 }
-  completion_reward = { add_stability = 0.12 add_political_power = 100 }
+ id = sp64_sov_communist_tree
+ country = { factor = 0 modifier = { add = 1000001 original_tag = RSF } }
+ default = no reset_on_civilwar = no continuous_focus_position = { x = 0 y = 1800 }
+ focus = { id = SP77_RSF_foundation icon = GFX_SP95_goal_bcbbcb88f994 x = 12 y = 0 cost = 1 
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 100 } completion_reward = { add_political_power = 75 add_stability = 0.05 }
  }
-focus = {
-  id = SP77_RSF_mobilisation
-  icon = GFX_SP95_goal_5d8c4c5c0d49
-  x = 12 y = 0 cost = 1
-  
-  available = { SP84_russian_conflict = yes  has_government = communism } cancel_if_invalid = yes
-  
-  ai_will_do = { factor = 7 }
-  completion_reward = { add_war_support = 0.08 army_experience = 20 add_manpower = 35000 }
+ focus = { id = SP95_RSF_front_command icon = GFX_SP95_goal_8f335ab0d2ca x = 4 y = 1 cost = 1 prerequisite = { focus = SP77_RSF_foundation }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { army_experience = 25 add_command_power = 25 }
  }
-focus = {
-  id = SP77_RSF_arsenals
-  icon = GFX_SP95_goal_c99d977c3f8f
-  x = 12 y = 1 cost = 2
-  prerequisite = { focus = SP77_RSF_mobilisation }
-  available = { SP84_russian_conflict = yes  has_government = communism } cancel_if_invalid = yes
-  
-  ai_will_do = { factor = 14 }
-  completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment amount = 3500 producer = RSF } add_equipment_to_stockpile = { type = support_equipment amount = 250 producer = RSF } }
+ focus = { id = SP95_RSF_officers icon = GFX_SP95_goal_8f335ab0d2ca x = 4 y = 2 cost = 2 prerequisite = { focus = SP95_RSF_front_command }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 100 } completion_reward = { add_ideas = SP95_RSF_army_reorganising remove_ideas = SP94_RSF_army army_experience = 20 }
  }
-focus = {
-  id = SP77_RSF_command
-  icon = GFX_SP95_goal_8f335ab0d2ca
-  x = 12 y = 2 cost = 3
-  prerequisite = { focus = SP77_RSF_arsenals }
-  available = { SP84_russian_conflict = yes  has_government = communism } cancel_if_invalid = yes
-  
-  ai_will_do = { factor = 7 }
-  completion_reward = { army_experience = 30 add_command_power = 35 add_ideas = SP25_russian_professional }
+ focus = { id = SP95_RSF_infantry icon = GFX_SP95_goal_c99d977c3f8f x = 2 y = 3 cost = 2 prerequisite = { focus = SP95_RSF_officers }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3000 producer = RSF } army_experience = 20 }
  }
-focus = {
-        id = GM_russian_soviets icon = GFX_SP36_goal_4cb27574dc0d72 x = 30 y = 1 cost = 5   ai_will_do = { factor = 30 } prerequisite = { focus = SP84_RSF_victory } completion_reward = { remove_ideas = GM_unstable_republic add_ideas = GM_industrial_policy }
-    
- available = { SP83_has_won_russia = yes  has_government = communism has_completed_focus = SP84_RSF_victory }
-}
-focus = {
-        id = SP25_rus_workers icon = GFX_SP36_goal_e699a11501874e x = 30 y = 2 cost = 5  prerequisite = { focus = GM_russian_soviets }  ai_will_do = { factor = 30 } available = { SP83_has_won_russia = yes } cancel_if_invalid = yes completion_reward = { add_political_power = 100 }
-    }
-focus = {
-        id = SP25_rus_industrial_plan icon = GFX_SP36_goal_033ce3f1e1b4c7 x = 30 y = 3 cost = 5  prerequisite = { focus = SP25_rus_workers }  ai_will_do = { factor = 10 } available = { SP83_has_won_russia = yes } cancel_if_invalid = yes completion_reward = { add_ideas = SP25_russian_reconstruction }
-    }
-focus = {
-        id = SP25_rus_red_army icon = GFX_SP36_goal_adb2a51a9fa5b9 x = 30 y = 4 cost = 5  prerequisite = { focus = SP25_rus_industrial_plan }  ai_will_do = { factor = 5 } available = { SP83_has_won_russia = yes } cancel_if_invalid = yes completion_reward = { add_ideas = SP25_russian_professional army_experience = 25 }
-    }
-focus = {
-        id = SP25_rus_revolution_secure icon = GFX_SP36_goal_e699a11501874e x = 30 y = 5 cost = 5  prerequisite = { focus = SP25_rus_red_army }  ai_will_do = { factor = 30 } available = { SP83_has_won_russia = yes } cancel_if_invalid = yes completion_reward = { add_stability = 0.03 add_war_support = 0.05 }
-    }
-focus = {
-        id = SP26_SOV_revolution_1 icon = GFX_SP36_goal_6c2296e4bfc9fe
- x = 30
- y = 6
- cost = 7
- prerequisite = { focus = SP25_rus_revolution_secure } 
- ai_will_do = { factor = 30 }
- available = { SP83_has_won_russia = yes } cancel_if_invalid = yes completion_reward = { add_popularity = { ideology = communism popularity = 0.05 } country_event = { id = sp26_story.1141 }  }
-    }
-focus = {
-        id = SP26_SOV_revolution_2 icon = GFX_SP36_goal_e699a11501874e
- x = 30
- y = 7
- cost = 10
- prerequisite = { focus = SP26_SOV_revolution_1 }  
- ai_will_do = { factor = 30 }
- available = { SP83_has_won_russia = yes } cancel_if_invalid = yes completion_reward = { add_offsite_building = { type = industrial_complex level = 2 } promote_character = SP71_RSF_bukharin set_popularities = { democratic = 20 communism = 55 neutrality = 17 fascism = 8 }  }
-    }
-focus = {
-        id = SP26_SOV_revolution_3 icon = GFX_SP36_goal_e699a11501874e
- x = 30
- y = 8
- cost = 7
- prerequisite = { focus = SP26_SOV_revolution_2 }  
- ai_will_do = { factor = 30 }
- available = { SP83_has_won_russia = yes } cancel_if_invalid = yes completion_reward = { add_ideas = SP26_SOV_revolution_legacy add_stability = 0.04 country_event = { id = sp26_story.1142 days = 7 }  }
-    }
-focus = {
-  id = SP40_SOV_reunite_republics
-  icon = GFX_SP36_goal_4cb27574dc0d72
-  x = 28 y = 10 cost = 5
-  prerequisite = { focus = SP26_SOV_revolution_3 }
-  available = { SP83_has_won_russia = yes  has_government = communism has_completed_focus = SP84_RSF_victory } cancel_if_invalid = yes
-  mutually_exclusive = { focus = SP40_SOV_recognise_republics }
-  ai_will_do = { factor = 30 }
-  completion_reward = { add_political_power = 75 add_stability = 0.03 }
+ focus = { id = SP95_RSF_artillery icon = GFX_SP36_goal_3bdb33b01d47aa x = 6 y = 3 cost = 2 prerequisite = { focus = SP95_RSF_officers }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { set_technology = { gw_artillery = 1 } add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 300 producer = RSF } }
  }
-focus = {
-  id = SP40_SOV_recognise_republics
-  icon = GFX_SP36_goal_4cb27574dc0d72
-  x = 32 y = 10 cost = 5
-  prerequisite = { focus = SP26_SOV_revolution_3 }
-  available = { SP83_has_won_russia = yes  has_government = communism has_completed_focus = SP84_RSF_victory } cancel_if_invalid = yes
-  mutually_exclusive = { focus = SP40_SOV_reunite_republics }
-  ai_will_do = { factor = 30 }
-  completion_reward = { add_stability = 0.08 add_political_power = 75 }
+ focus = { id = SP95_RSF_unified_command icon = GFX_SP95_goal_8f335ab0d2ca x = 4 y = 4 cost = 3 prerequisite = { focus = SP95_RSF_infantry } prerequisite = { focus = SP95_RSF_artillery }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 90 } completion_reward = { remove_ideas = { SP94_RSF_army SP95_RSF_army_reorganising } add_ideas = SP95_RSF_professional army_experience = 30 }
  }
-focus = { id = SP45_SOV_red_offensive icon = GFX_SP36_goal_987788b411c93b x = 28 y = 11 cost = 5
- prerequisite = { focus = SP40_SOV_reunite_republics } available = { SP83_has_won_russia = yes  has_government = communism has_completed_focus = SP84_RSF_victory } cancel_if_invalid = yes
- ai_will_do = { factor = 30 } completion_reward = { army_experience = 30 add_war_support = 0.05 }
+ focus = { id = SP95_RSF_ural_front icon = GFX_SP95_goal_8f335ab0d2ca x = 2 y = 5 cost = 2 prerequisite = { focus = SP95_RSF_unified_command }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { if = { limit = { owns_state = 398 controls_state = 398 } 398 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 producer = RSF } }
  }
-focus = { id = SP45_SOV_red_reserves icon = GFX_SP36_goal_e91b8e73356713 x = 28 y = 12 cost = 5
- prerequisite = { focus = SP45_SOV_red_offensive } available = { SP83_has_won_russia = yes  has_government = communism has_completed_focus = SP84_RSF_victory } cancel_if_invalid = yes
- ai_will_do = { factor = 5 } completion_reward = { add_manpower = 75000 add_equipment_to_stockpile = { type = infantry_equipment amount = 4000 producer = RSF } }
+ focus = { id = SP95_RSF_counteroffensive icon = GFX_SP95_goal_d3887e0849c1 x = 6 y = 5 cost = 2 prerequisite = { focus = SP95_RSF_unified_command }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_command_power = 35 army_experience = 20 }
  }
-focus = { id = SP45_SOV_international icon = GFX_SP36_goal_987788b411c93b x = 32 y = 11 cost = 5
- prerequisite = { focus = SP40_SOV_recognise_republics } available = { SP83_has_won_russia = yes  has_government = communism has_completed_focus = SP84_RSF_victory } cancel_if_invalid = yes
- ai_will_do = { factor = 30 } completion_reward = { add_political_power = 100 }
+ focus = { id = SP95_RSF_factory_councils icon = GFX_SP95_goal_c99d977c3f8f x = 12 y = 1 cost = 1 prerequisite = { focus = SP77_RSF_foundation }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { if = { limit = { owns_state = 219 controls_state = 219 } 219 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } add_political_power = 35 }
  }
-focus = { id = SP45_SOV_solidarity icon = GFX_SP36_goal_987788b411c93b x = 32 y = 12 cost = 5
- prerequisite = { focus = SP45_SOV_international } available = { SP83_has_won_russia = yes  has_government = communism has_completed_focus = SP84_RSF_victory } cancel_if_invalid = yes
- ai_will_do = { factor = 30 } completion_reward = { add_stability = 0.05 add_political_power = 50 }
+ focus = { id = SP95_RSF_arsenal icon = GFX_SP95_goal_c99d977c3f8f x = 10 y = 2 cost = 2 prerequisite = { focus = SP95_RSF_factory_councils }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { if = { limit = { owns_state = 219 controls_state = 219 } 219 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2200 producer = RSF } }
  }
-
- focus = { id = SP65_RED_councils icon = GFX_SP95_goal_63405fbc1454 x = 16 y = 0 cost = 1 available = { SP84_russian_conflict = yes  has_government = communism } ai_will_do = { factor = 80 } completion_reward = { add_ideas = SP65_rear set_country_flag = SP65_red_supply custom_effect_tooltip = SP65_unlock_red_tt } }
- focus = { id = SP65_RED_depots icon = GFX_SP95_goal_f62b1a9c0161 x = 16 y = 1 cost = 2 prerequisite = { focus = SP65_RED_councils } available = { SP84_russian_conflict = yes  has_government = communism } ai_will_do = { factor = 70 } completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment amount = 4500 producer = RSF } add_equipment_to_stockpile = { type = support_equipment amount = 250 producer = RSF } } }
- focus = { id = SP65_RED_rail icon = GFX_SP95_goal_ad0fd36c319a x = 16 y = 2 cost = 2 prerequisite = { focus = SP65_RED_depots } available = { SP84_russian_conflict = yes  has_government = communism } ai_will_do = { factor = 70 } completion_reward = { add_equipment_to_stockpile = { type = train_equipment amount = 100 producer = RSF } add_manpower = 15000 } }
- focus = { id = SP65_RED_industry icon = GFX_SP95_goal_c99d977c3f8f x = 16 y = 3 cost = 2 prerequisite = { focus = SP65_RED_rail } available = { SP84_russian_conflict = yes  has_government = communism } ai_will_do = { factor = 70 } completion_reward = { if = { limit = { owns_state = 219 } 219 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } if = { limit = { owns_state = 223 } 223 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } } }
- focus = { id = SP65_RED_command icon = GFX_SP95_goal_8f335ab0d2ca x = 16 y = 4 cost = 3 prerequisite = { focus = SP65_RED_industry } available = { SP84_russian_conflict = yes  has_government = communism } ai_will_do = { factor = 70 } completion_reward = { remove_ideas = SP94_RSF_army add_ideas = SP65_officers army_experience = 35 } }
- focus = { id = SP65_RED_militia icon = GFX_SP95_goal_d3887e0849c1 x = 20 y = 0 cost = 1 available = { SP84_russian_conflict = yes  has_government = communism } ai_will_do = { factor = 80 } completion_reward = { set_country_flag = SP65_red_recruit custom_effect_tooltip = SP65_unlock_red_tt add_manpower = 35000 } }
- focus = { id = SP65_RED_volga icon = GFX_SP36_goal_e406d44a4925f5 x = 20 y = 1 cost = 2 prerequisite = { focus = SP65_RED_militia } available = { SP84_russian_conflict = yes  has_government = communism } ai_will_do = { factor = 60 } completion_reward = { if = { limit = { owns_state = 249 } 249 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = RSF } } }
- focus = { id = SP65_RED_armour icon = GFX_SP36_goal_3bdb33b01d47aa x = 20 y = 2 cost = 3 prerequisite = { focus = SP65_RED_volga } available = { SP84_russian_conflict = yes  has_government = communism } ai_will_do = { factor = 60 } completion_reward = { add_equipment_to_stockpile = { type = motorized_equipment amount = 500 producer = RSF } add_tech_bonus = { name = SP65_red_armor bonus = 0.5 uses = 1 technology = motorised_infantry } } }
- focus = { id = SP65_RED_rebuild icon = GFX_SP95_goal_f62b1a9c0161 x = 42 y = 3 cost = 7 prerequisite = { focus = SP84_RSF_victory } available = { SP83_has_won_russia = yes  has_government = communism } ai_will_do = { factor = 50 } completion_reward = { if = { limit = { owns_state = 219 } 219 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 249 } 249 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } } }
- focus = { id = SP65_RED_universities icon = GFX_SP36_goal_9f121fa9760b64 x = 42 y = 4 cost = 10 prerequisite = { focus = SP65_RED_rebuild } available = { SP83_has_won_russia = yes  has_government = communism } ai_will_do = { factor = 50 } completion_reward = { add_research_slot = 1 } }
- focus = { id = SP65_RED_federal icon = GFX_SP95_goal_1011b8c0360c x = 38 y = 6 cost = 10 prerequisite = { focus = SP84_RSF_victory } available = { SP83_has_won_russia = yes  has_government = communism } ai_will_do = { factor = 50 } completion_reward = { add_ideas = SP65_admin } }
- focus = { id = SP65_RED_land icon = GFX_SP95_goal_b22df4d8e770 x = 38 y = 7 cost = 10 prerequisite = { focus = SP65_RED_federal } available = { SP83_has_won_russia = yes  has_government = communism } ai_will_do = { factor = 50 } completion_reward = { add_ideas = SP65_land if = { limit = { owns_state = 251 } 251 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } } }
- focus = { id = SP65_RED_reconstruction icon = GFX_SP95_goal_c99d977c3f8f x = 38 y = 8 cost = 10 prerequisite = { focus = SP65_RED_land } available = { SP83_has_won_russia = yes  has_government = communism } ai_will_do = { factor = 50 } completion_reward = { if = { limit = { owns_state = 219 } 219 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 249 } 249 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } } }
- focus = { id = SP65_RED_frontiers icon = GFX_SP36_goal_9023ebce0ffdb2 x = 38 y = 9 cost = 10 prerequisite = { focus = SP65_RED_reconstruction } available = { SP83_has_won_russia = yes  has_government = communism } ai_will_do = { factor = 50 } completion_reward = { set_country_flag = SP65_red_border custom_effect_tooltip = SP65_unlock_red_tt } }
- focus = { id = SP84_RSF_victory icon = GFX_SP95_goal_561969370e1d x = 30 y = 0 cost = 5 available = { SP83_has_won_russia = yes } cancel_if_invalid = yes ai_will_do = { factor = 40 } completion_reward = { add_stability = 0.10 add_political_power = 100 } }
- focus = { id = SP84_RSF_integration icon = GFX_SP95_goal_1011b8c0360c x = 34 y = 1 cost = 5 prerequisite = { focus = SP84_RSF_victory } available = { SP83_has_won_russia = yes } cancel_if_invalid = yes ai_will_do = { factor = 40 } completion_reward = { every_owned_state = { limit = { OR = { is_core_of = WHT is_core_of = SOV } } add_core_of = RSF } } }
+ focus = { id = SP95_RSF_volga_industry icon = GFX_SP95_goal_c99d977c3f8f x = 14 y = 2 cost = 2 prerequisite = { focus = SP95_RSF_factory_councils }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { if = { limit = { owns_state = 251 controls_state = 251 } 251 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } if = { limit = { owns_state = 256 controls_state = 256 } 256 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } }
+ }
+ focus = { id = SP95_RSF_railway icon = GFX_SP95_goal_ad0fd36c319a x = 10 y = 3 cost = 2 prerequisite = { focus = SP95_RSF_arsenal }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { set_country_flag = SP65_red_supply add_ideas = SP95_RSF_rail_service add_equipment_to_stockpile = { type = train_equipment_1 amount = 80 producer = RSF } }
+ }
+ focus = { id = SP95_RSF_trucks icon = GFX_SP36_goal_3bdb33b01d47aa x = 14 y = 3 cost = 2 prerequisite = { focus = SP95_RSF_volga_industry }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { set_technology = { tech_trucks = 1 } add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 400 producer = RSF } }
+ }
+ focus = { id = SP95_RSF_supply_depots icon = GFX_SP95_goal_f62b1a9c0161 x = 12 y = 4 cost = 2 prerequisite = { focus = SP95_RSF_railway } prerequisite = { focus = SP95_RSF_trucks }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_equipment_to_stockpile = { type = support_equipment_1 amount = 400 producer = RSF } if = { limit = { owns_state = 219 controls_state = 219 } 219 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 398 controls_state = 398 } 398 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } }
+ }
+ focus = { id = SP95_RSF_war_economy icon = GFX_SP95_goal_c99d977c3f8f x = 12 y = 5 cost = 3 prerequisite = { focus = SP95_RSF_supply_depots }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { if = { limit = { owns_state = 219 controls_state = 219 } 219 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } if = { limit = { owns_state = 223 controls_state = 223 } 223 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } add_political_power = 50 }
+ }
+ focus = { id = SP95_RSF_soviets icon = GFX_SP95_goal_63405fbc1454 x = 20 y = 1 cost = 1 prerequisite = { focus = SP77_RSF_foundation }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_stability = 0.06 add_manpower = 20000 }
+ }
+ focus = { id = SP95_RSF_militia icon = GFX_SP95_goal_d3887e0849c1 x = 18 y = 2 cost = 1 prerequisite = { focus = SP95_RSF_soviets }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { set_country_flag = SP65_red_recruit add_manpower = 45000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2000 producer = RSF } }
+ }
+ focus = { id = SP95_RSF_peasants icon = GFX_SP95_goal_63405fbc1454 x = 22 y = 2 cost = 2 prerequisite = { focus = SP95_RSF_soviets }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_stability = 0.05 add_manpower = 25000 }
+ }
+ focus = { id = SP95_RSF_replacements icon = GFX_SP95_goal_d3887e0849c1 x = 18 y = 3 cost = 2 prerequisite = { focus = SP95_RSF_militia }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_manpower = 30000 army_experience = 15 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 producer = RSF } }
+ }
+ focus = { id = SP95_RSF_rear icon = GFX_SP95_goal_ad0fd36c319a x = 22 y = 3 cost = 2 prerequisite = { focus = SP95_RSF_peasants }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_stability = 0.05 add_equipment_to_stockpile = { type = train_equipment_1 amount = 30 producer = RSF } }
+ }
+ focus = { id = SP95_RSF_congress icon = GFX_SP95_goal_63405fbc1454 x = 20 y = 4 cost = 2 prerequisite = { focus = SP95_RSF_replacements } prerequisite = { focus = SP95_RSF_rear }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_political_power = 100 add_war_support = 0.10 }
+ }
+ focus = { id = SP95_RSF_unity icon = GFX_SP95_goal_d3887e0849c1 x = 20 y = 5 cost = 2 prerequisite = { focus = SP95_RSF_congress }
+  available = { SP95_RSF_wartime = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_manpower = 35000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2500 producer = RSF } add_war_support = 0.05 }
+ }
+ focus = { id = SP84_RSF_victory icon = GFX_SP95_goal_561969370e1d x = 12 y = 7 cost = 3 
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 100 } completion_reward = { remove_ideas = { SP94_RSF_army SP95_RSF_army_reorganising SP95_RSF_rail_service SP94_RSF_industry } add_stability = 0.10 add_political_power = 75 }
+ }
+ focus = { id = SP84_RSF_integration icon = GFX_SP95_goal_1011b8c0360c x = 4 y = 8 cost = 3 prerequisite = { focus = SP84_RSF_victory }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { every_owned_state = { limit = { OR = { is_core_of = WHT is_core_of = SOV } is_controlled_by = RSF } add_core_of = RSF } }
+ }
+ focus = { id = SP95_RSF_urals icon = GFX_SP95_goal_c99d977c3f8f x = 2 y = 9 cost = 3 prerequisite = { focus = SP84_RSF_integration }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { if = { limit = { owns_state = 398 controls_state = 398 } 398 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } if = { limit = { owns_state = 403 controls_state = 403 } 403 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } }
+ }
+ focus = { id = SP95_RSF_siberia icon = GFX_SP95_goal_c99d977c3f8f x = 6 y = 9 cost = 3 prerequisite = { focus = SP84_RSF_integration }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { if = { limit = { owns_state = 570 controls_state = 570 } 570 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 571 controls_state = 571 } 571 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } }
+ }
+ focus = { id = SP95_RSF_east icon = GFX_SP95_goal_1011b8c0360c x = 4 y = 10 cost = 3 prerequisite = { focus = SP95_RSF_urals } prerequisite = { focus = SP95_RSF_siberia }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { if = { limit = { owns_state = 408 controls_state = 408 } 408 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 408 controls_state = 408 } 408 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } }
+ }
+ focus = { id = SP95_RSF_state_register icon = GFX_SP95_goal_1011b8c0360c x = 4 y = 11 cost = 3 prerequisite = { focus = SP95_RSF_east }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { every_owned_state = { limit = { OR = { is_core_of = WHT is_core_of = RSF } is_controlled_by = RSF } add_core_of = RSF } set_country_flag = SP65_red_border }
+ }
+ focus = { id = SP95_RSF_reconstruction icon = GFX_SP95_goal_c99d977c3f8f x = 12 y = 8 cost = 3 prerequisite = { focus = SP84_RSF_victory }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { if = { limit = { owns_state = 219 controls_state = 219 } 219 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 223 controls_state = 223 } 223 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } }
+ }
+ focus = { id = SP95_RSF_plan icon = GFX_SP95_goal_c99d977c3f8f x = 10 y = 9 cost = 5 prerequisite = { focus = SP95_RSF_reconstruction }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_ideas = SP95_RSF_five_year_plan if = { limit = { owns_state = 219 controls_state = 219 } 219 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } }
+ }
+ focus = { id = SP95_RSF_research icon = GFX_SP95_goal_f62b1a9c0161 x = 14 y = 9 cost = 5 prerequisite = { focus = SP95_RSF_reconstruction }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_research_slot = 1 }
+ }
+ focus = { id = SP95_RSF_transport icon = GFX_SP95_goal_ad0fd36c319a x = 12 y = 10 cost = 4 prerequisite = { focus = SP95_RSF_plan } prerequisite = { focus = SP95_RSF_research }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { if = { limit = { owns_state = 219 controls_state = 219 } 219 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } if = { limit = { owns_state = 570 controls_state = 570 } 570 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } add_equipment_to_stockpile = { type = train_equipment_1 amount = 100 producer = RSF } }
+ }
+ focus = { id = SP95_RSF_peacetime_army icon = GFX_SP95_goal_8f335ab0d2ca x = 12 y = 11 cost = 4 prerequisite = { focus = SP95_RSF_transport }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { remove_ideas = SP95_RSF_army_reorganising add_ideas = SP95_RSF_professional army_experience = 30 }
+ }
+ focus = { id = SP95_RSF_federal icon = GFX_SP95_goal_63405fbc1454 x = 20 y = 8 cost = 3 prerequisite = { focus = SP84_RSF_victory }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_political_power = 100 add_stability = 0.05 }
+ }
+ focus = { id = SP45_SOV_red_offensive icon = GFX_SP95_goal_1011b8c0360c x = 18 y = 9 cost = 3 prerequisite = { focus = SP95_RSF_federal }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes mutually_exclusive = { focus = SP45_SOV_international }
+  ai_will_do = { factor = 40 } completion_reward = { set_country_flag = SP95_RSF_restore add_political_power = 75 }
+ }
+ focus = { id = SP45_SOV_international icon = GFX_SP95_goal_63405fbc1454 x = 22 y = 9 cost = 3 prerequisite = { focus = SP95_RSF_federal }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes mutually_exclusive = { focus = SP45_SOV_red_offensive }
+  ai_will_do = { factor = 20 } completion_reward = { set_country_flag = SP95_RSF_recognise add_stability = 0.08 }
+ }
+ focus = { id = SP95_RSF_ukraine icon = GFX_SP95_goal_1011b8c0360c x = 18 y = 10 cost = 3 prerequisite = { focus = SP45_SOV_red_offensive }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_political_power = 75 }
+ }
+ focus = { id = SP95_RSF_neighbours icon = GFX_SP95_goal_63405fbc1454 x = 22 y = 10 cost = 3 prerequisite = { focus = SP45_SOV_international }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_political_power = 75 add_stability = 0.03 }
+ }
+ focus = { id = SP95_RSF_new_order icon = GFX_SP95_goal_bcbbcb88f994 x = 20 y = 11 cost = 5 prerequisite = { focus = SP95_RSF_ukraine focus = SP95_RSF_neighbours }
+  available = { SP95_RSF_postwar = yes } cancel_if_invalid = yes 
+  ai_will_do = { factor = 40 } completion_reward = { add_stability = 0.08 add_political_power = 75 }
+ }
 }

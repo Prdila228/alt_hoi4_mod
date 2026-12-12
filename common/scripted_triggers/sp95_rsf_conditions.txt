@@ -1,0 +1,13 @@
+SP95_RSF_wartime = {
+ original_tag = RSF
+ has_global_flag = SP94_revolution_started
+ has_government = communism
+ OR = { has_war_with = WHT has_war_with = DON has_war_with = KUB has_war_with = CRI has_war_with = DAG has_war_with = MLR has_war_with = ZKS }
+}
+SP95_RSF_postwar = {
+ original_tag = RSF
+ has_global_flag = SP94_revolution_started
+ has_government = communism
+ SP83_has_won_russia = yes
+ NOT = { SP95_RSF_wartime = yes }
+}

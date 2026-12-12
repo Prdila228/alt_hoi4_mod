@@ -73,59 +73,6 @@ portrait,leaders 2/TRM/Portrait_TRM_Viktorin_Molchanov.png,gfx/leaders/SP95/port
 advisor,leaders 2/TRM/Portrait_TRM_Viktorin_Molchanov.png,gfx/leaders/SP95/advisor_ff8d457ded05.dds
 portrait,leaders 2/MON/Portrait_MON_Vladimir_Kislitsin.png,gfx/leaders/SP95/portrait_6c110795227e.dds
 advisor,leaders 2/MON/Portrait_MON_Vladimir_Kislitsin.png,gfx/leaders/SP95/advisor_6c110795227e.dds
-flag,flags/SOV_alternative.tga,RSF
-flag,flags/SOV_alternative.tga,RSF_communism
-flag,flags/RUS.tga,WHT
-flag,flags/RUS.tga,WHT_neutrality
-flag,flags/UKR.tga,UKR
-flag,flags/UKR.tga,UKR_neutrality
-flag,flags/UKR_bolshevist.tga,USR
-flag,flags/UKR_bolshevist.tga,USR_communism
-flag,flags/UKR_RUS_empire.tga,MLR
-flag,flags/UKR_RUS_empire.tga,MLR_neutrality
-flag,flags/WHR.tga,BLR
-flag,flags/WHR.tga,BLR_neutrality
-flag,flags/DKB.tga,DON
-flag,flags/DKB.tga,DON_neutrality
-flag,flags/KUB.tga,KUB
-flag,flags/KUB.tga,KUB_neutrality
-flag,flags/CRM.tga,CRI
-flag,flags/CRM.tga,CRI_democratic
-flag,flags/MTR.tga,DAG
-flag,flags/MTR.tga,DAG_democratic
-flag,flags/ALO.tga,KAZ
-flag,flags/ALO.tga,KAZ_neutrality
-flag,flags/UZB.tga,UZB
-flag,flags/UZB.tga,UZB_democratic
-flag,flags/TRK_RUS.tga,ZKS
-flag,flags/TRK_RUS.tga,ZKS_neutrality
-flag,flags/TRK.tga,TMS
-flag,flags/TRK.tga,TMS_democratic
-flag,flags/TRK_SOV.tga,TSR
-flag,flags/TRK_SOV.tga,TSR_communism
-flag,flags/MTR.tga,DAG_warlord_white
-flag,flags/CRM.tga,CRI_warlord_white
-flag,flags/TRK.tga,TMS_Turkestan
-flag,flags/TRK_SOV.tga,SP94_TSR_warlord
-flag,flags/TRK_SOV.tga,SP94_TSR_warlord_neutrality
-flag,flags/TRK_SOV.tga,SP94_TSR_warlord_democratic
-flag,flags/TRK_SOV.tga,SP94_TSR_warlord_communism
-flag,flags/TRK_SOV.tga,SP94_TSR_warlord_fascism
-flag,flags/TRK_RUS.tga,SP94_ZKS_warlord
-flag,flags/TRK_RUS.tga,SP94_ZKS_warlord_neutrality
-flag,flags/TRK_RUS.tga,SP94_ZKS_warlord_democratic
-flag,flags/TRK_RUS.tga,SP94_ZKS_warlord_communism
-flag,flags/TRK_RUS.tga,SP94_ZKS_warlord_fascism
-flag,flags/UKR_RUS_empire.tga,SP94_MLR_warlord
-flag,flags/UKR_RUS_empire.tga,SP94_MLR_warlord_neutrality
-flag,flags/UKR_RUS_empire.tga,SP94_MLR_warlord_democratic
-flag,flags/UKR_RUS_empire.tga,SP94_MLR_warlord_communism
-flag,flags/UKR_RUS_empire.tga,SP94_MLR_warlord_fascism
-flag,flags/UKR_bolshevist.tga,SP94_USR_warlord
-flag,flags/UKR_bolshevist.tga,SP94_USR_warlord_neutrality
-flag,flags/UKR_bolshevist.tga,SP94_USR_warlord_democratic
-flag,flags/UKR_bolshevist.tga,SP94_USR_warlord_communism
-flag,flags/UKR_bolshevist.tga,SP94_USR_warlord_fascism
 idea,ideas/RUS/RUS_divided_army.png,gfx/interface/SP95/idea_ef747f3c3dc8.dds
 idea,ideas/UKR/UKR_Dedicated_Workers.png,gfx/interface/SP95/idea_f104b02df770.dds
 idea,ideas/ideas/RUS_rovs_denikin.png,gfx/interface/SP95/idea_f9e6061b485e.dds
@@ -151,11 +98,6 @@ idea,ideas/ideas/LIT_Army_Fixed.png,gfx/interface/SP95/idea_84d892fe18a6.dds
 idea,ideas/ideas/ARM_War_of_Liberation.png,gfx/interface/SP95/idea_0420e35087e3.dds
 idea,ideas/GEO/GEO_georgian_defence.png,gfx/interface/SP95/idea_4c4374bf5bbf.dds
 idea,ideas/ideas/FIN_mannerheim_plan_spirit.png,gfx/interface/SP95/idea_98a55e307f8d.dds
-flag,flags/RUS.tga,SOV_warlord_white
-flag,flags/RUS.tga,SOV_warlord_white_neutrality
-flag,flags/RUS.tga,SOV_warlord_white_democratic
-flag,flags/RUS.tga,SOV_warlord_white_fascism
-flag,flags/RUS.tga,SOV_warlord_white_communism
 goal,goals/RUS_Transitional_Council.png,gfx/interface/SP95/goal_927b6e3ad1df.dds
 goal,goals/RUS_Enlist_Army_Support.png,gfx/interface/SP95/goal_a33ee1e3cbe7.dds
 goal,goals/RUS_Integrate_Army_State_System.png,gfx/interface/SP95/goal_97fb7c73af35.dds
@@ -204,5 +146,40 @@ goal,goals/RUS_Subordinate_Army.png,gfx/interface/SP95/goal_3ad6fd0a261a.dds
 goal,goals/RUS_Privatize_Railroad.png,gfx/interface/SP95/goal_e8bc15e43b0c.dds
 idea,ideas/FRA/FRA_divided_defenders.png,gfx/interface/SP95/idea_e2bc0b13f19c.dds
 idea,ideas/FRA/FRA_new_army.png,gfx/interface/SP95/idea_b5204f172bae.dds
-flag,flags/MTR.tga,DAG_neutrality
-flag,flags/CRM.tga,CRI_neutrality
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_new_49.png,gfx/leaders/SP95/portrait_3f8f7a78686e.dds
+matched,leaders 2/UKR/Portrait_UKR_Yuri_Tiutiunnyk.png,gfx/leaders/SP95/portrait_2ccf25af322c.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_land_new_6.png,gfx/leaders/SP95/portrait_3056273ac7dc.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_new_48.png,gfx/leaders/SP95/portrait_2b0c2f24f7ba.dds
+collective placeholder,leaders 2/KUB/Portrait_KUB_council.png,gfx/leaders/SP95/portrait_bf70b9355f32.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_land_new_7.png,gfx/leaders/SP95/portrait_2fcbdf7698b6.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_land_new_5.png,gfx/leaders/SP95/portrait_96fd13da4aa1.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_land_new_4.png,gfx/leaders/SP95/portrait_55458df54d98.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_land_new_1.png,gfx/leaders/SP95/portrait_98e17c036edf.dds
+generic placeholder,leaders 2/Generic/Portrait_Central_Asia_Generic_land_new_3.png,gfx/leaders/SP95/portrait_bc6a21e2aa72.dds
+matched,leaders 2/KYR/Portrait_KYR_Abdykerim_Sadykov.png,gfx/leaders/SP95/portrait_c59024b4d809.dds
+generic placeholder,leaders 2/Generic/Portrait_Central_Asia_Generic_land_new_2.png,gfx/leaders/SP95/portrait_f030c1b0c723.dds
+generic placeholder,leaders 2/Generic/Portrait_Central_Asia_Generic_new_7.png,gfx/leaders/SP95/portrait_1094c28c8dc6.dds
+generic placeholder,leaders 2/Generic/Portrait_Central_Asia_Generic_land_new_1.png,gfx/leaders/SP95/portrait_44ed161e2044.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_land_new_3.png,gfx/leaders/SP95/portrait_5a1438d0ac28.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_new_13.png,gfx/leaders/SP95/portrait_47c0044847b7.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_new_5.png,gfx/leaders/SP95/portrait_0e31a8a74522.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_new_4.png,gfx/leaders/SP95/portrait_cfd4f8af516c.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_new_12.png,gfx/leaders/SP95/portrait_23b6c0c160d5.dds
+matched,leaders 2/LIT/Portrait_LIT_Antanas_Smetona_KR.png,gfx/leaders/SP95/portrait_205006a67388.dds
+matched,leaders 2/ALO/Portrait_ALO_Alikhan_Bukeikhanov.png,gfx/leaders/SP95/portrait_f4c11206c547.dds
+matched,leaders 2/TRK/Portrait_TRK_Mustafa_Shokay.png,gfx/leaders/SP95/portrait_fc0531d038c1.dds
+generic placeholder,leaders 2/Generic/Portrait_Central_Asia_Generic_new_6.png,gfx/leaders/SP95/portrait_02022600fa2b.dds
+generic placeholder,leaders 2/Generic/Portrait_Central_Asia_Generic_new_4.png,gfx/leaders/SP95/portrait_8aa2a7203c15.dds
+generic placeholder,leaders 2/Generic/Portrait_Central_Asia_Generic_new_5.png,gfx/leaders/SP95/portrait_02ec786b4e42.dds
+matched,leaders 2/DKB/Portrait_DKB_Petr_Krasnov.png,gfx/leaders/SP95/portrait_aac8924f88c7.dds
+matched,leaders 2/CRM/Portrait_CRM_Solomon_Krym.png,gfx/leaders/SP95/portrait_8bc47fe9e525.dds
+matched,leaders 2/GEO/Portrait_GEO_Noe_Zhordania_KX.png,gfx/leaders/SP95/portrait_6e4826c45b5f.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_new_10.png,gfx/leaders/SP95/portrait_6d44b1e568bd.dds
+matched,leaders 2/FIN/Portrait_FIN_Pehr_Evind_Svinhufvud_KX.png,gfx/leaders/SP95/portrait_833f755105f9.dds
+matched,leaders 2/UKR/Portrait_UKR_Mykhailo_Omelianovych_Pavlenko_KX.png,gfx/leaders/SP95/portrait_508073f51696.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_land_new_1.png,gfx/leaders/SP95/portrait_98e17c036edf.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_land_new_3.png,gfx/leaders/SP95/portrait_5a1438d0ac28.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_land_new_3.png,gfx/leaders/SP95/portrait_5a1438d0ac28.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_land_new_3.png,gfx/leaders/SP95/portrait_5a1438d0ac28.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_land_new_3.png,gfx/leaders/SP95/portrait_5a1438d0ac28.dds
+generic placeholder,leaders 2/Generic/Portrait_Europe_Generic_land_new_3.png,gfx/leaders/SP95/portrait_5a1438d0ac28.dds
