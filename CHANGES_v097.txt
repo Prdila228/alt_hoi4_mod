@@ -1,0 +1,12 @@
+Sixtus Peace v0.97 — Regional Settlements
+- Delayed country-scoped tension reduction after initial Russian/Turkestan and subsequent Ukrainian declarations.
+- Ukraine: 34 new focuses, subject / independent / Directorate / Hetmanate branches, two new selectable Directory leaders.
+- Malorossiya: nine focuses, Don cavalry/Azov bargain, Kuban rifles and Crimean manpower offer events.
+- Don leader recruitment fixed; seven additional RSF generals.
+- WHT name changed to Government of National Salvation; Kerensky identified as the provisional-government leader.
+- Regional capitulation and alignment; eight postwar integration decisions for white allies and red subjects.
+- Crimean Directorate can leave the White faction and make separate peace.
+- Progressive offensive spirits every 45 days, capped at four stages and removed after main hostilities.
+- Ideology support on French and Romanian government transitions.
+- No changes to starting map, civil-war state transfers or existing flags.
+Static validation only, not launched in HOI4. Some officers use existing generic artwork.
