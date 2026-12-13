@@ -5,5 +5,5 @@ country_event = { id = sp53.1 title = sp53.1.t desc = sp53.1.d is_triggered_only
 }
 country_event = { id = sp53.2 title = sp53.2.t desc = sp53.2.d is_triggered_only = yes
  option = { name = sp53.2.a ai_chance = { factor = 80 modifier = { factor = 3 strength_ratio = { tag = ITA ratio < 0.5 } } } ITA = { annex_country = { target = AFA transfer_troops = yes } } }
- option = { name = sp53.2.b ai_chance = { factor = 20 } ITA = { create_wargoal = { type = annex_everything target = AFA } } }
+ option = { name = sp53.2.b ai_chance = { factor = 20 } ITA = { create_wargoal = { type = annex_everything target = AFA  expiry = 3650} } }
 }

@@ -1,279 +1,389 @@
 SP40_TUR_imperial_reintegration = {
- SP40_TUR_war_IRQ = { icon = generic_political_discourse cost = 100 fire_only_once = no days_re_enable = 180
-  visible = { has_completed_focus = SP40_TUR_mesopotamia country_exists = IRQ }
-  available = { has_completed_focus = SP40_TUR_mesopotamia country_exists = IRQ NOT = { has_war_with = IRQ } NOT = { has_truce_with = IRQ } NOT = { is_in_faction_with = IRQ } OR = { 291 = { is_owned_by = IRQ } 675 = { is_owned_by = IRQ } 676 = { is_owned_by = IRQ } 1010 = { is_owned_by = IRQ } 1011 = { is_owned_by = IRQ } } }
-  complete_effect = { declare_war_on = { target = IRQ type = annex_everything } }
-  ai_will_do = { factor = 1 modifier = { factor = 0 OR = { has_war = yes check_variable = { num_divisions < IRQ.num_divisions } check_variable = { num_divisions = IRQ.num_divisions } } } }
+ # --- ИНТЕГРАЦИЯ ОСМАНСКИХ ПРОВИНЦИЙ (ТОЛЬКО НЕЙТРАЛИТЕТ) ---
+ SP40_TUR_integrate_183 = {
+  icon = generic_political_discourse
+  cost = 40
+  days_remove = 45
+  visible = { has_government = neutrality has_completed_focus = TUR_claims_levant_and_islands owns_state = 183 NOT = { 183 = { is_core_of = TUR } } }
+  available = { has_government = neutrality owns_state = 183 controls_state = 183 has_stability > 0.30 }
+  remove_effect = { add_state_core = 183 add_stability = 0.01 }
+  ai_will_do = { factor = 5 }
  }
- SP40_TUR_integrate_49 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 49 NOT = { 49 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 49 NOT = { 49 = { is_core_of = TUR } } controls_state = 49 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 49 NOT = { 49 = { is_core_of = TUR } } controls_state = 49 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 49 NOT = { 49 = { is_core_of = TUR } } controls_state = 49 } add_state_core = 49 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
+ SP40_TUR_integrate_164 = {
+  icon = generic_political_discourse
+  cost = 40
+  days_remove = 45
+  visible = { has_government = neutrality has_completed_focus = TUR_claims_levant_and_islands owns_state = 164 NOT = { 164 = { is_core_of = TUR } } }
+  available = { has_government = neutrality owns_state = 164 controls_state = 164 has_stability > 0.30 }
+  remove_effect = { add_state_core = 164 add_stability = 0.01 }
+  ai_will_do = { factor = 5 }
  }
- SP40_TUR_integrate_183 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_cyprus owns_state = 183 NOT = { 183 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_cyprus owns_state = 183 NOT = { 183 = { is_core_of = TUR } } controls_state = 183 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_cyprus owns_state = 183 NOT = { 183 = { is_core_of = TUR } } controls_state = 183 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_cyprus owns_state = 183 NOT = { 183 = { is_core_of = TUR } } controls_state = 183 } add_state_core = 183 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
+ SP40_TUR_integrate_184 = {
+  icon = generic_political_discourse
+  cost = 40
+  days_remove = 45
+  visible = { has_government = neutrality has_completed_focus = TUR_claims_levant_and_islands owns_state = 184 NOT = { 184 = { is_core_of = TUR } } }
+  available = { has_government = neutrality owns_state = 184 controls_state = 184 has_stability > 0.30 }
+  remove_effect = { add_state_core = 184 add_stability = 0.01 }
+  ai_will_do = { factor = 5 }
  }
- SP40_TUR_integrate_184 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 184 NOT = { 184 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 184 NOT = { 184 = { is_core_of = TUR } } controls_state = 184 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 184 NOT = { 184 = { is_core_of = TUR } } controls_state = 184 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 184 NOT = { 184 = { is_core_of = TUR } } controls_state = 184 } add_state_core = 184 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
+ SP40_TUR_integrate_187 = {
+  icon = generic_political_discourse
+  cost = 40
+  days_remove = 45
+  visible = { has_government = neutrality has_completed_focus = TUR_claims_levant_and_islands owns_state = 187 NOT = { 187 = { is_core_of = TUR } } }
+  available = { has_government = neutrality owns_state = 187 controls_state = 187 has_stability > 0.30 }
+  remove_effect = { add_state_core = 187 add_stability = 0.01 }
+  ai_will_do = { factor = 5 }
  }
- SP40_TUR_integrate_187 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 187 NOT = { 187 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 187 NOT = { 187 = { is_core_of = TUR } } controls_state = 187 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 187 NOT = { 187 = { is_core_of = TUR } } controls_state = 187 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 187 NOT = { 187 = { is_core_of = TUR } } controls_state = 187 } add_state_core = 187 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
+ SP40_TUR_integrate_levant_all = {
+  icon = generic_political_discourse
+  cost = 60
+  days_remove = 60
+  visible = {
+   has_government = neutrality
+   has_completed_focus = TUR_claims_levant_and_islands
+   any_owned_state = {
+    OR = { state = 553 state = 554 state = 677 state = 680 state = 1083 state = 454 state = 455 }
+    NOT = { is_core_of = TUR }
+   }
+  }
+  available = { has_government = neutrality has_stability > 0.35 }
+  remove_effect = {
+   every_owned_state = {
+    limit = {
+     OR = { state = 553 state = 554 state = 677 state = 680 state = 1083 state = 454 state = 455 }
+     controls_state = PREV
+    }
+    add_core_of = TUR
+   }
+   add_stability = 0.02
+  }
+  ai_will_do = { factor = 8 }
  }
- SP40_TUR_integrate_291 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 291 NOT = { 291 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 291 NOT = { 291 = { is_core_of = TUR } } controls_state = 291 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 291 NOT = { 291 = { is_core_of = TUR } } controls_state = 291 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 291 NOT = { 291 = { is_core_of = TUR } } controls_state = 291 } add_state_core = 291 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
+ SP40_TUR_integrate_mesopotamia_arabia_all = {
+  icon = generic_political_discourse
+  cost = 60
+  days_remove = 60
+  visible = {
+   has_government = neutrality
+   has_completed_focus = TUR_claims_mesopotamia_and_arabia
+   any_owned_state = {
+    OR = { state = 291 state = 675 state = 676 state = 1010 state = 1011 state = 656 state = 679 state = 855 state = 856 state = 293 }
+    NOT = { is_core_of = TUR }
+   }
+  }
+  available = { has_government = neutrality has_stability > 0.35 }
+  remove_effect = {
+   every_owned_state = {
+    limit = {
+     OR = { state = 291 state = 675 state = 676 state = 1010 state = 1011 state = 656 state = 679 state = 855 state = 856 state = 293 }
+     controls_state = PREV
+    }
+    add_core_of = TUR
+   }
+   add_stability = 0.02
+  }
+  ai_will_do = { factor = 8 }
  }
- SP40_TUR_integrate_293 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_yemen owns_state = 293 NOT = { 293 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_yemen owns_state = 293 NOT = { 293 = { is_core_of = TUR } } controls_state = 293 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_yemen owns_state = 293 NOT = { 293 = { is_core_of = TUR } } controls_state = 293 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_yemen owns_state = 293 NOT = { 293 = { is_core_of = TUR } } controls_state = 293 } add_state_core = 293 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
+ SP40_TUR_integrate_egypt_libya_all = {
+  icon = generic_political_discourse
+  cost = 60
+  days_remove = 60
+  visible = {
+   has_government = neutrality
+   has_completed_focus = TUR_claims_egypt_and_libya
+   any_owned_state = {
+    OR = { state = 453 state = 446 state = 447 state = 448 state = 450 state = 451 }
+    NOT = { is_core_of = TUR }
+   }
+  }
+  available = { has_government = neutrality has_stability > 0.35 }
+  remove_effect = {
+   every_owned_state = {
+    limit = {
+     OR = { state = 453 state = 446 state = 447 state = 448 state = 450 state = 451 }
+     controls_state = PREV
+    }
+    add_core_of = TUR
+   }
+   add_stability = 0.02
+  }
+  ai_will_do = { factor = 8 }
  }
- SP40_TUR_integrate_339 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 339 NOT = { 339 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 339 NOT = { 339 = { is_core_of = TUR } } controls_state = 339 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 339 NOT = { 339 = { is_core_of = TUR } } controls_state = 339 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 339 NOT = { 339 = { is_core_of = TUR } } controls_state = 339 } add_state_core = 339 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
+ SP40_TUR_integrate_balkans_all = {
+  icon = generic_political_discourse
+  cost = 50
+  days_remove = 45
+  visible = {
+   has_government = neutrality
+   has_completed_focus = TUR_claims_balkan_rumelia
+   any_owned_state = {
+    OR = { state = 731 state = 47 state = 212 }
+    NOT = { is_core_of = TUR }
+   }
+  }
+  available = { has_government = neutrality has_stability > 0.35 }
+  remove_effect = {
+   every_owned_state = {
+    limit = {
+     OR = { state = 731 state = 47 state = 212 }
+     controls_state = PREV
+    }
+    add_core_of = TUR
+   }
+   add_stability = 0.02
+  }
+  ai_will_do = { factor = 8 }
  }
- SP40_TUR_integrate_340 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 340 NOT = { 340 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 340 NOT = { 340 = { is_core_of = TUR } } controls_state = 340 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 340 NOT = { 340 = { is_core_of = TUR } } controls_state = 340 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 340 NOT = { 340 = { is_core_of = TUR } } controls_state = 340 } add_state_core = 340 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_341 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 341 NOT = { 341 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 341 NOT = { 341 = { is_core_of = TUR } } controls_state = 341 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 341 NOT = { 341 = { is_core_of = TUR } } controls_state = 341 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 341 NOT = { 341 = { is_core_of = TUR } } controls_state = 341 } add_state_core = 341 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_343 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 343 NOT = { 343 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 343 NOT = { 343 = { is_core_of = TUR } } controls_state = 343 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 343 NOT = { 343 = { is_core_of = TUR } } controls_state = 343 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 343 NOT = { 343 = { is_core_of = TUR } } controls_state = 343 } add_state_core = 343 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_344 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 344 NOT = { 344 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 344 NOT = { 344 = { is_core_of = TUR } } controls_state = 344 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 344 NOT = { 344 = { is_core_of = TUR } } controls_state = 344 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 344 NOT = { 344 = { is_core_of = TUR } } controls_state = 344 } add_state_core = 344 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_345 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 345 NOT = { 345 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 345 NOT = { 345 = { is_core_of = TUR } } controls_state = 345 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 345 NOT = { 345 = { is_core_of = TUR } } controls_state = 345 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 345 NOT = { 345 = { is_core_of = TUR } } controls_state = 345 } add_state_core = 345 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_346 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 346 NOT = { 346 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 346 NOT = { 346 = { is_core_of = TUR } } controls_state = 346 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 346 NOT = { 346 = { is_core_of = TUR } } controls_state = 346 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 346 NOT = { 346 = { is_core_of = TUR } } controls_state = 346 } add_state_core = 346 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_347 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 347 NOT = { 347 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 347 NOT = { 347 = { is_core_of = TUR } } controls_state = 347 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 347 NOT = { 347 = { is_core_of = TUR } } controls_state = 347 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 347 NOT = { 347 = { is_core_of = TUR } } controls_state = 347 } add_state_core = 347 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_348 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 348 NOT = { 348 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 348 NOT = { 348 = { is_core_of = TUR } } controls_state = 348 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 348 NOT = { 348 = { is_core_of = TUR } } controls_state = 348 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 348 NOT = { 348 = { is_core_of = TUR } } controls_state = 348 } add_state_core = 348 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_349 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 349 NOT = { 349 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 349 NOT = { 349 = { is_core_of = TUR } } controls_state = 349 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 349 NOT = { 349 = { is_core_of = TUR } } controls_state = 349 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 349 NOT = { 349 = { is_core_of = TUR } } controls_state = 349 } add_state_core = 349 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_350 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 350 NOT = { 350 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 350 NOT = { 350 = { is_core_of = TUR } } controls_state = 350 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 350 NOT = { 350 = { is_core_of = TUR } } controls_state = 350 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 350 NOT = { 350 = { is_core_of = TUR } } controls_state = 350 } add_state_core = 350 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_352 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 352 NOT = { 352 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 352 NOT = { 352 = { is_core_of = TUR } } controls_state = 352 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 352 NOT = { 352 = { is_core_of = TUR } } controls_state = 352 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 352 NOT = { 352 = { is_core_of = TUR } } controls_state = 352 } add_state_core = 352 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_353 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 353 NOT = { 353 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 353 NOT = { 353 = { is_core_of = TUR } } controls_state = 353 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 353 NOT = { 353 = { is_core_of = TUR } } controls_state = 353 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 353 NOT = { 353 = { is_core_of = TUR } } controls_state = 353 } add_state_core = 353 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_354 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 354 NOT = { 354 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 354 NOT = { 354 = { is_core_of = TUR } } controls_state = 354 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 354 NOT = { 354 = { is_core_of = TUR } } controls_state = 354 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 354 NOT = { 354 = { is_core_of = TUR } } controls_state = 354 } add_state_core = 354 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_355 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 355 NOT = { 355 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 355 NOT = { 355 = { is_core_of = TUR } } controls_state = 355 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 355 NOT = { 355 = { is_core_of = TUR } } controls_state = 355 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 355 NOT = { 355 = { is_core_of = TUR } } controls_state = 355 } add_state_core = 355 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_356 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 356 NOT = { 356 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 356 NOT = { 356 = { is_core_of = TUR } } controls_state = 356 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 356 NOT = { 356 = { is_core_of = TUR } } controls_state = 356 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 356 NOT = { 356 = { is_core_of = TUR } } controls_state = 356 } add_state_core = 356 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_454 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_southern_levant owns_state = 454 NOT = { 454 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_southern_levant owns_state = 454 NOT = { 454 = { is_core_of = TUR } } controls_state = 454 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_southern_levant owns_state = 454 NOT = { 454 = { is_core_of = TUR } } controls_state = 454 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_southern_levant owns_state = 454 NOT = { 454 = { is_core_of = TUR } } controls_state = 454 } add_state_core = 454 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_455 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_southern_levant owns_state = 455 NOT = { 455 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_southern_levant owns_state = 455 NOT = { 455 = { is_core_of = TUR } } controls_state = 455 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_southern_levant owns_state = 455 NOT = { 455 = { is_core_of = TUR } } controls_state = 455 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_southern_levant owns_state = 455 NOT = { 455 = { is_core_of = TUR } } controls_state = 455 } add_state_core = 455 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_553 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_beirut owns_state = 553 NOT = { 553 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_beirut owns_state = 553 NOT = { 553 = { is_core_of = TUR } } controls_state = 553 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_beirut owns_state = 553 NOT = { 553 = { is_core_of = TUR } } controls_state = 553 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_beirut owns_state = 553 NOT = { 553 = { is_core_of = TUR } } controls_state = 553 } add_state_core = 553 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_554 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_damascus owns_state = 554 NOT = { 554 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_damascus owns_state = 554 NOT = { 554 = { is_core_of = TUR } } controls_state = 554 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_damascus owns_state = 554 NOT = { 554 = { is_core_of = TUR } } controls_state = 554 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_damascus owns_state = 554 NOT = { 554 = { is_core_of = TUR } } controls_state = 554 } add_state_core = 554 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_656 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_gulf owns_state = 656 NOT = { 656 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_gulf owns_state = 656 NOT = { 656 = { is_core_of = TUR } } controls_state = 656 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_gulf owns_state = 656 NOT = { 656 = { is_core_of = TUR } } controls_state = 656 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_gulf owns_state = 656 NOT = { 656 = { is_core_of = TUR } } controls_state = 656 } add_state_core = 656 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_675 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 675 NOT = { 675 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 675 NOT = { 675 = { is_core_of = TUR } } controls_state = 675 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 675 NOT = { 675 = { is_core_of = TUR } } controls_state = 675 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 675 NOT = { 675 = { is_core_of = TUR } } controls_state = 675 } add_state_core = 675 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_676 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 676 NOT = { 676 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 676 NOT = { 676 = { is_core_of = TUR } } controls_state = 676 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 676 NOT = { 676 = { is_core_of = TUR } } controls_state = 676 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 676 NOT = { 676 = { is_core_of = TUR } } controls_state = 676 } add_state_core = 676 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_677 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_damascus owns_state = 677 NOT = { 677 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_damascus owns_state = 677 NOT = { 677 = { is_core_of = TUR } } controls_state = 677 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_damascus owns_state = 677 NOT = { 677 = { is_core_of = TUR } } controls_state = 677 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_damascus owns_state = 677 NOT = { 677 = { is_core_of = TUR } } controls_state = 677 } add_state_core = 677 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_679 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_hejaz owns_state = 679 NOT = { 679 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_hejaz owns_state = 679 NOT = { 679 = { is_core_of = TUR } } controls_state = 679 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_hejaz owns_state = 679 NOT = { 679 = { is_core_of = TUR } } controls_state = 679 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_hejaz owns_state = 679 NOT = { 679 = { is_core_of = TUR } } controls_state = 679 } add_state_core = 679 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_680 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_damascus owns_state = 680 NOT = { 680 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_damascus owns_state = 680 NOT = { 680 = { is_core_of = TUR } } controls_state = 680 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_damascus owns_state = 680 NOT = { 680 = { is_core_of = TUR } } controls_state = 680 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_damascus owns_state = 680 NOT = { 680 = { is_core_of = TUR } } controls_state = 680 } add_state_core = 680 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_797 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 797 NOT = { 797 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 797 NOT = { 797 = { is_core_of = TUR } } controls_state = 797 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 797 NOT = { 797 = { is_core_of = TUR } } controls_state = 797 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 797 NOT = { 797 = { is_core_of = TUR } } controls_state = 797 } add_state_core = 797 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_798 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 798 NOT = { 798 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 798 NOT = { 798 = { is_core_of = TUR } } controls_state = 798 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 798 NOT = { 798 = { is_core_of = TUR } } controls_state = 798 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 798 NOT = { 798 = { is_core_of = TUR } } controls_state = 798 } add_state_core = 798 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_799 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 799 NOT = { 799 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 799 NOT = { 799 = { is_core_of = TUR } } controls_state = 799 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 799 NOT = { 799 = { is_core_of = TUR } } controls_state = 799 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 799 NOT = { 799 = { is_core_of = TUR } } controls_state = 799 } add_state_core = 799 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_800 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 800 NOT = { 800 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 800 NOT = { 800 = { is_core_of = TUR } } controls_state = 800 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 800 NOT = { 800 = { is_core_of = TUR } } controls_state = 800 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 800 NOT = { 800 = { is_core_of = TUR } } controls_state = 800 } add_state_core = 800 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_855 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_hejaz owns_state = 855 NOT = { 855 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_hejaz owns_state = 855 NOT = { 855 = { is_core_of = TUR } } controls_state = 855 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_hejaz owns_state = 855 NOT = { 855 = { is_core_of = TUR } } controls_state = 855 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_hejaz owns_state = 855 NOT = { 855 = { is_core_of = TUR } } controls_state = 855 } add_state_core = 855 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_856 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_hejaz owns_state = 856 NOT = { 856 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_hejaz owns_state = 856 NOT = { 856 = { is_core_of = TUR } } controls_state = 856 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_hejaz owns_state = 856 NOT = { 856 = { is_core_of = TUR } } controls_state = 856 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_hejaz owns_state = 856 NOT = { 856 = { is_core_of = TUR } } controls_state = 856 } add_state_core = 856 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_1010 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 1010 NOT = { 1010 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 1010 NOT = { 1010 = { is_core_of = TUR } } controls_state = 1010 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 1010 NOT = { 1010 = { is_core_of = TUR } } controls_state = 1010 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 1010 NOT = { 1010 = { is_core_of = TUR } } controls_state = 1010 } add_state_core = 1010 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_1011 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 1011 NOT = { 1011 = { is_core_of = TUR } } } available = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 1011 NOT = { 1011 = { is_core_of = TUR } } controls_state = 1011 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 1011 NOT = { 1011 = { is_core_of = TUR } } controls_state = 1011 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP40_TUR_mesopotamia owns_state = 1011 NOT = { 1011 = { is_core_of = TUR } } controls_state = 1011 } add_state_core = 1011 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_1082 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 1082 NOT = { 1082 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 1082 NOT = { 1082 = { is_core_of = TUR } } controls_state = 1082 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 1082 NOT = { 1082 = { is_core_of = TUR } } controls_state = 1082 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 1082 NOT = { 1082 = { is_core_of = TUR } } controls_state = 1082 } add_state_core = 1082 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_1083 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 1083 NOT = { 1083 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 1083 NOT = { 1083 = { is_core_of = TUR } } controls_state = 1083 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 1083 NOT = { 1083 = { is_core_of = TUR } } controls_state = 1083 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 1083 NOT = { 1083 = { is_core_of = TUR } } controls_state = 1083 } add_state_core = 1083 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
- }
- SP40_TUR_integrate_1084 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 1084 NOT = { 1084 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 1084 NOT = { 1084 = { is_core_of = TUR } } controls_state = 1084 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 1084 NOT = { 1084 = { is_core_of = TUR } } controls_state = 1084 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 1084 NOT = { 1084 = { is_core_of = TUR } } controls_state = 1084 } add_state_core = 1084 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
+}
+
+# =========================================================
+# КОММУНИСТИЧЕСКАЯ ВЕТКА: ВОССТАНИЯ И СОЮЗНЫЕ МАРИОНЕТКИ
+# =========================================================
+TUR_com_middle_eastern_revolution = {
+ # 1. Разжигание восстаний (если страна ещё не в Союзе)
+ TUR_com_spark_syr = {
+  icon = generic_ignite_civil_war
+  cost = 35
+  fire_only_once = yes
+  visible = { has_government = communism has_completed_focus = TUR_com_middle_eastern_comintern NOT = { is_in_faction_with = SYR } }
+  available = { has_government = communism is_subject = no }
+  complete_effect = { TUR_trigger_syr_revolution = yes }
+  ai_will_do = { factor = 20 }
  }
 
- SP40_TUR_integrate_342 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 342 NOT = { 342 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 342 NOT = { 342 = { is_core_of = TUR } } controls_state = 342 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 342 NOT = { 342 = { is_core_of = TUR } } controls_state = 342 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 342 NOT = { 342 = { is_core_of = TUR } } controls_state = 342 } add_state_core = 342 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
+ TUR_com_spark_leb = {
+  icon = generic_ignite_civil_war
+  cost = 30
+  fire_only_once = yes
+  visible = { has_government = communism has_completed_focus = TUR_com_middle_eastern_comintern NOT = { is_in_faction_with = LEB } }
+  available = { has_government = communism is_subject = no }
+  complete_effect = { TUR_trigger_leb_revolution = yes }
+  ai_will_do = { factor = 20 }
  }
- SP40_TUR_integrate_164 = { icon = generic_political_discourse cost = 50 days_remove = 60
-  visible = { has_completed_focus = SP38_TUR_claims owns_state = 164 NOT = { 164 = { is_core_of = TUR } } } available = { has_completed_focus = SP38_TUR_claims owns_state = 164 NOT = { 164 = { is_core_of = TUR } } controls_state = 164 has_stability > 0.30 }
-  cancel_trigger = { NOT = { AND = { has_completed_focus = SP38_TUR_claims owns_state = 164 NOT = { 164 = { is_core_of = TUR } } controls_state = 164 } } }
-  remove_effect = { if = { limit = { has_completed_focus = SP38_TUR_claims owns_state = 164 NOT = { 164 = { is_core_of = TUR } } controls_state = 164 } add_state_core = 164 add_stability = 0.01 } }
-  ai_will_do = { factor = 2 }
+
+ TUR_com_spark_irq = {
+  icon = generic_ignite_civil_war
+  cost = 35
+  fire_only_once = yes
+  visible = { has_government = communism has_completed_focus = TUR_com_middle_eastern_comintern NOT = { is_in_faction_with = IRQ } }
+  available = { has_government = communism is_subject = no }
+  complete_effect = { TUR_trigger_irq_revolution = yes }
+  ai_will_do = { factor = 20 }
  }
+
+ TUR_com_spark_jor = {
+  icon = generic_ignite_civil_war
+  cost = 30
+  fire_only_once = yes
+  visible = { has_government = communism has_completed_focus = TUR_com_middle_eastern_comintern NOT = { is_in_faction_with = JOR } }
+  available = { has_government = communism is_subject = no }
+  complete_effect = { TUR_trigger_jor_revolution = yes }
+  ai_will_do = { factor = 20 }
+ }
+
+ TUR_com_spark_pal = {
+  icon = generic_ignite_civil_war
+  cost = 30
+  fire_only_once = yes
+  visible = { has_government = communism has_completed_focus = TUR_com_middle_eastern_comintern NOT = { is_in_faction_with = PAL } }
+  available = { has_government = communism is_subject = no }
+  complete_effect = { TUR_trigger_pal_revolution = yes }
+  ai_will_do = { factor = 20 }
+ }
+
+ TUR_com_spark_kuw = {
+  icon = generic_ignite_civil_war
+  cost = 25
+  fire_only_once = yes
+  visible = { has_government = communism has_completed_focus = TUR_com_middle_eastern_comintern NOT = { is_in_faction_with = KUW } }
+  available = { has_government = communism is_subject = no }
+  complete_effect = { TUR_trigger_kuw_revolution = yes }
+  ai_will_do = { factor = 20 }
+ }
+
+ # 2. Поэтапная марионетизация союзников (Этап 1 -> Этап 2)
+ TUR_com_stage1_syr = {
+  icon = generic_political_discourse
+  cost = 35
+  days_remove = 30
+  fire_only_once = yes
+  visible = { has_government = communism SYR = { exists = yes is_in_faction_with = TUR is_subject = no } NOT = { has_country_flag = TUR_com_s1_SYR } }
+  available = { SYR = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  remove_effect = { set_country_flag = TUR_com_s1_SYR add_offsite_building = { type = industrial_complex level = 1 } }
+  ai_will_do = { factor = 25 }
+ }
+ TUR_com_puppet_syr = {
+  icon = generic_political_discourse
+  cost = 50
+  days_remove = 45
+  fire_only_once = yes
+  visible = { has_government = communism has_country_flag = TUR_com_s1_SYR SYR = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  available = { SYR = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  remove_effect = { puppet = SYR SYR = { set_politics = { ruling_party = communism elections_allowed = no } } }
+  ai_will_do = { factor = 30 }
+ }
+
+ TUR_com_stage1_leb = {
+  icon = generic_political_discourse
+  cost = 30
+  days_remove = 30
+  fire_only_once = yes
+  visible = { has_government = communism LEB = { exists = yes is_in_faction_with = TUR is_subject = no } NOT = { has_country_flag = TUR_com_s1_LEB } }
+  available = { LEB = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  remove_effect = { set_country_flag = TUR_com_s1_LEB add_political_power = 25 }
+  ai_will_do = { factor = 25 }
+ }
+ TUR_com_puppet_leb = {
+  icon = generic_political_discourse
+  cost = 40
+  days_remove = 45
+  fire_only_once = yes
+  visible = { has_government = communism has_country_flag = TUR_com_s1_LEB LEB = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  available = { LEB = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  remove_effect = { puppet = LEB LEB = { set_politics = { ruling_party = communism elections_allowed = no } } }
+  ai_will_do = { factor = 30 }
+ }
+
+ TUR_com_stage1_irq = {
+  icon = generic_political_discourse
+  cost = 35
+  days_remove = 30
+  fire_only_once = yes
+  visible = { has_government = communism IRQ = { exists = yes is_in_faction_with = TUR is_subject = no } NOT = { has_country_flag = TUR_com_s1_IRQ } }
+  available = { IRQ = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  remove_effect = { set_country_flag = TUR_com_s1_IRQ add_offsite_building = { type = arms_factory level = 1 } }
+  ai_will_do = { factor = 25 }
+ }
+ TUR_com_puppet_irq = {
+  icon = generic_political_discourse
+  cost = 50
+  days_remove = 45
+  fire_only_once = yes
+  visible = { has_government = communism has_country_flag = TUR_com_s1_IRQ IRQ = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  available = { IRQ = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  remove_effect = { puppet = IRQ IRQ = { set_politics = { ruling_party = communism elections_allowed = no } } }
+  ai_will_do = { factor = 30 }
+ }
+
+ TUR_com_stage1_jor = {
+  icon = generic_political_discourse
+  cost = 30
+  days_remove = 30
+  fire_only_once = yes
+  visible = { has_government = communism JOR = { exists = yes is_in_faction_with = TUR is_subject = no } NOT = { has_country_flag = TUR_com_s1_JOR } }
+  available = { JOR = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  remove_effect = { set_country_flag = TUR_com_s1_JOR add_political_power = 25 }
+  ai_will_do = { factor = 25 }
+ }
+ TUR_com_puppet_jor = {
+  icon = generic_political_discourse
+  cost = 40
+  days_remove = 45
+  fire_only_once = yes
+  visible = { has_government = communism has_country_flag = TUR_com_s1_JOR JOR = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  available = { JOR = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  remove_effect = { puppet = JOR JOR = { set_politics = { ruling_party = communism elections_allowed = no } } }
+  ai_will_do = { factor = 30 }
+ }
+
+ TUR_com_stage1_pal = {
+  icon = generic_political_discourse
+  cost = 30
+  days_remove = 30
+  fire_only_once = yes
+  visible = { has_government = communism PAL = { exists = yes is_in_faction_with = TUR is_subject = no } NOT = { has_country_flag = TUR_com_s1_PAL } }
+  available = { PAL = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  remove_effect = { set_country_flag = TUR_com_s1_PAL add_political_power = 25 }
+  ai_will_do = { factor = 25 }
+ }
+ TUR_com_puppet_pal = {
+  icon = generic_political_discourse
+  cost = 40
+  days_remove = 45
+  fire_only_once = yes
+  visible = { has_government = communism has_country_flag = TUR_com_s1_PAL PAL = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  available = { PAL = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  remove_effect = { puppet = PAL PAL = { set_politics = { ruling_party = communism elections_allowed = no } } }
+  ai_will_do = { factor = 30 }
+ }
+
+ TUR_com_stage1_kuw = {
+  icon = generic_political_discourse
+  cost = 25
+  days_remove = 30
+  fire_only_once = yes
+  visible = { has_government = communism KUW = { exists = yes is_in_faction_with = TUR is_subject = no } NOT = { has_country_flag = TUR_com_s1_KUW } }
+  available = { KUW = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  remove_effect = { set_country_flag = TUR_com_s1_KUW add_political_power = 25 }
+  ai_will_do = { factor = 25 }
+ }
+ TUR_com_puppet_kuw = {
+  icon = generic_political_discourse
+  cost = 35
+  days_remove = 45
+  fire_only_once = yes
+  visible = { has_government = communism has_country_flag = TUR_com_s1_KUW KUW = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  available = { KUW = { exists = yes is_in_faction_with = TUR is_subject = no } }
+  remove_effect = { puppet = KUW KUW = { set_politics = { ruling_party = communism elections_allowed = no } } }
+  ai_will_do = { factor = 30 }
+ }
+
+ # 3. Аннексия марионеток в состав Турции
+ TUR_com_annex_syr = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_government = communism SYR = { exists = yes is_subject_of = TUR } }
+  available = { has_government = communism SYR = { exists = yes is_subject_of = TUR } }
+  complete_effect = { annex_country = { target = SYR transfer_troops = yes } }
+  ai_will_do = { factor = 30 }
+ }
+ TUR_com_annex_leb = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_government = communism LEB = { exists = yes is_subject_of = TUR } }
+  available = { has_government = communism LEB = { exists = yes is_subject_of = TUR } }
+  complete_effect = { annex_country = { target = LEB transfer_troops = yes } }
+  ai_will_do = { factor = 30 }
+ }
+ TUR_com_annex_irq = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_government = communism IRQ = { exists = yes is_subject_of = TUR } }
+  available = { has_government = communism IRQ = { exists = yes is_subject_of = TUR } }
+  complete_effect = { annex_country = { target = IRQ transfer_troops = yes } }
+  ai_will_do = { factor = 30 }
+ }
+ TUR_com_annex_jor = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_government = communism JOR = { exists = yes is_subject_of = TUR } }
+  available = { has_government = communism JOR = { exists = yes is_subject_of = TUR } }
+  complete_effect = { annex_country = { target = JOR transfer_troops = yes } }
+  ai_will_do = { factor = 30 }
+ }
+ TUR_com_annex_pal = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_government = communism PAL = { exists = yes is_subject_of = TUR } }
+  available = { has_government = communism PAL = { exists = yes is_subject_of = TUR } }
+  complete_effect = { annex_country = { target = PAL transfer_troops = yes } }
+  ai_will_do = { factor = 30 }
+ }
+ TUR_com_annex_kuw = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = yes
+  visible = { has_government = communism KUW = { exists = yes is_subject_of = TUR } }
+  available = { has_government = communism KUW = { exists = yes is_subject_of = TUR } }
+  complete_effect = { annex_country = { target = KUW transfer_troops = yes } }
+  ai_will_do = { factor = 30 }
+ }
+
 }

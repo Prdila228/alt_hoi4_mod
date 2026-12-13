@@ -28,7 +28,7 @@ country_event = { id = sp39.10119 title = sp39.10119.t desc = sp39.10119.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_39 39 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_39 NOT = { has_war_with = AUS } controls_state = 39 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 39 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  39 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 39 } } } clr_country_flag = SP43_AUS_rejector_39 } }
+  39 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 39 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_39 } }
   clr_country_flag = SP43_AUS_refused_39
   log = "SP44: AUS demand 39 resolved with war goal"
  }
@@ -68,7 +68,7 @@ country_event = { id = sp39.10230 title = sp39.10230.t desc = sp39.10230.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_76 76 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_76 NOT = { has_war_with = AUS } controls_state = 76 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 76 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  76 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 76 } } } clr_country_flag = SP43_AUS_rejector_76 } }
+  76 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 76 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_76 } }
   clr_country_flag = SP43_AUS_refused_76
   log = "SP44: AUS demand 76 resolved with war goal"
  }
@@ -108,7 +108,7 @@ country_event = { id = sp39.10242 title = sp39.10242.t desc = sp39.10242.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_80 80 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_80 NOT = { has_war_with = AUS } controls_state = 80 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 80 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  80 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 80 } } } clr_country_flag = SP43_AUS_rejector_80 } }
+  80 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 80 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_80 } }
   clr_country_flag = SP43_AUS_refused_80
   log = "SP44: AUS demand 80 resolved with war goal"
  }
@@ -148,7 +148,7 @@ country_event = { id = sp39.10248 title = sp39.10248.t desc = sp39.10248.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_82 82 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_82 NOT = { has_war_with = AUS } controls_state = 82 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 82 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  82 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 82 } } } clr_country_flag = SP43_AUS_rejector_82 } }
+  82 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 82 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_82 } }
   clr_country_flag = SP43_AUS_refused_82
   log = "SP44: AUS demand 82 resolved with war goal"
  }
@@ -188,7 +188,7 @@ country_event = { id = sp39.10251 title = sp39.10251.t desc = sp39.10251.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_83 83 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_83 NOT = { has_war_with = AUS } controls_state = 83 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 83 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  83 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 83 } } } clr_country_flag = SP43_AUS_rejector_83 } }
+  83 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 83 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_83 } }
   clr_country_flag = SP43_AUS_refused_83
   log = "SP44: AUS demand 83 resolved with war goal"
  }
@@ -228,7 +228,7 @@ country_event = { id = sp39.10254 title = sp39.10254.t desc = sp39.10254.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_84 84 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_84 NOT = { has_war_with = AUS } controls_state = 84 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 84 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  84 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 84 } } } clr_country_flag = SP43_AUS_rejector_84 } }
+  84 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 84 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_84 } }
   clr_country_flag = SP43_AUS_refused_84
   log = "SP44: AUS demand 84 resolved with war goal"
  }
@@ -268,7 +268,7 @@ country_event = { id = sp39.10266 title = sp39.10266.t desc = sp39.10266.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_88 88 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_88 NOT = { has_war_with = AUS } controls_state = 88 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 88 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  88 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 88 } } } clr_country_flag = SP43_AUS_rejector_88 } }
+  88 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 88 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_88 } }
   clr_country_flag = SP43_AUS_refused_88
   log = "SP44: AUS demand 88 resolved with war goal"
  }
@@ -308,7 +308,7 @@ country_event = { id = sp39.10269 title = sp39.10269.t desc = sp39.10269.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_89 89 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_89 NOT = { has_war_with = AUS } controls_state = 89 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 89 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  89 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 89 } } } clr_country_flag = SP43_AUS_rejector_89 } }
+  89 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 89 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_89 } }
   clr_country_flag = SP43_AUS_refused_89
   log = "SP44: AUS demand 89 resolved with war goal"
  }
@@ -348,7 +348,7 @@ country_event = { id = sp39.10275 title = sp39.10275.t desc = sp39.10275.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_91 91 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_91 NOT = { has_war_with = AUS } controls_state = 91 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 91 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  91 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 91 } } } clr_country_flag = SP43_AUS_rejector_91 } }
+  91 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 91 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_91 } }
   clr_country_flag = SP43_AUS_refused_91
   log = "SP44: AUS demand 91 resolved with war goal"
  }
@@ -388,7 +388,7 @@ country_event = { id = sp39.10308 title = sp39.10308.t desc = sp39.10308.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_102 102 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_102 NOT = { has_war_with = AUS } controls_state = 102 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 102 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  102 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 102 } } } clr_country_flag = SP43_AUS_rejector_102 } }
+  102 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 102 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_102 } }
   clr_country_flag = SP43_AUS_refused_102
   log = "SP44: AUS demand 102 resolved with war goal"
  }
@@ -428,7 +428,7 @@ country_event = { id = sp39.10311 title = sp39.10311.t desc = sp39.10311.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_103 103 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_103 NOT = { has_war_with = AUS } controls_state = 103 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 103 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  103 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 103 } } } clr_country_flag = SP43_AUS_rejector_103 } }
+  103 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 103 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_103 } }
   clr_country_flag = SP43_AUS_refused_103
   log = "SP44: AUS demand 103 resolved with war goal"
  }
@@ -468,7 +468,7 @@ country_event = { id = sp39.10314 title = sp39.10314.t desc = sp39.10314.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_104 104 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_104 NOT = { has_war_with = AUS } controls_state = 104 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 104 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  104 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 104 } } } clr_country_flag = SP43_AUS_rejector_104 } }
+  104 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 104 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_104 } }
   clr_country_flag = SP43_AUS_refused_104
   log = "SP44: AUS demand 104 resolved with war goal"
  }
@@ -508,7 +508,7 @@ country_event = { id = sp39.10329 title = sp39.10329.t desc = sp39.10329.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_109 109 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_109 NOT = { has_war_with = AUS } controls_state = 109 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 109 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  109 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 109 } } } clr_country_flag = SP43_AUS_rejector_109 } }
+  109 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 109 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_109 } }
   clr_country_flag = SP43_AUS_refused_109
   log = "SP44: AUS demand 109 resolved with war goal"
  }
@@ -548,7 +548,7 @@ country_event = { id = sp39.10491 title = sp39.10491.t desc = sp39.10491.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_163 163 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_163 NOT = { has_war_with = AUS } controls_state = 163 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 163 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  163 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 163 } } } clr_country_flag = SP43_AUS_rejector_163 } }
+  163 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 163 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_163 } }
   clr_country_flag = SP43_AUS_refused_163
   log = "SP44: AUS demand 163 resolved with war goal"
  }
@@ -588,7 +588,7 @@ country_event = { id = sp39.12210 title = sp39.12210.t desc = sp39.12210.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_736 736 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_736 NOT = { has_war_with = AUS } controls_state = 736 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 736 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  736 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 736 } } } clr_country_flag = SP43_AUS_rejector_736 } }
+  736 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 736 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_736 } }
   clr_country_flag = SP43_AUS_refused_736
   log = "SP44: AUS demand 736 resolved with war goal"
  }
@@ -628,7 +628,7 @@ country_event = { id = sp39.12294 title = sp39.12294.t desc = sp39.12294.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_764 764 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_764 NOT = { has_war_with = AUS } controls_state = 764 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 764 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  764 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 764 } } } clr_country_flag = SP43_AUS_rejector_764 } }
+  764 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 764 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_764 } }
   clr_country_flag = SP43_AUS_refused_764
   log = "SP44: AUS demand 764 resolved with war goal"
  }
@@ -668,7 +668,7 @@ country_event = { id = sp39.12558 title = sp39.12558.t desc = sp39.12558.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_852 852 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_852 NOT = { has_war_with = AUS } controls_state = 852 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 852 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  852 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 852 } } } clr_country_flag = SP43_AUS_rejector_852 } }
+  852 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 852 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_852 } }
   clr_country_flag = SP43_AUS_refused_852
   log = "SP44: AUS demand 852 resolved with war goal"
  }
@@ -708,7 +708,7 @@ country_event = { id = sp39.12561 title = sp39.12561.t desc = sp39.12561.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_853 853 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_853 NOT = { has_war_with = AUS } controls_state = 853 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 853 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  853 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 853 } } } clr_country_flag = SP43_AUS_rejector_853 } }
+  853 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 853 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_853 } }
   clr_country_flag = SP43_AUS_refused_853
   log = "SP44: AUS demand 853 resolved with war goal"
  }
@@ -748,7 +748,7 @@ country_event = { id = sp39.17393 title = sp39.17393.t desc = sp39.17393.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_797 797 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_797 NOT = { has_war_with = TUR } controls_state = 797 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 797 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  797 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 797 } } } clr_country_flag = SP43_TUR_rejector_797 } }
+  797 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 797 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_797 } }
   clr_country_flag = SP43_TUR_refused_797
   log = "SP44: TUR demand 797 resolved with war goal"
  }
@@ -788,7 +788,7 @@ country_event = { id = sp39.18248 title = sp39.18248.t desc = sp39.18248.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_1082 1082 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_1082 NOT = { has_war_with = TUR } controls_state = 1082 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 1082 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  1082 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 1082 } } } clr_country_flag = SP43_TUR_rejector_1082 } }
+  1082 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 1082 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_1082 } }
   clr_country_flag = SP43_TUR_refused_1082
   log = "SP44: TUR demand 1082 resolved with war goal"
  }
@@ -828,7 +828,7 @@ country_event = { id = sp39.16034 title = sp39.16034.t desc = sp39.16034.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_344 344 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_344 NOT = { has_war_with = TUR } controls_state = 344 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 344 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  344 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 344 } } } clr_country_flag = SP43_TUR_rejector_344 } }
+  344 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 344 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_344 } }
   clr_country_flag = SP43_TUR_refused_344
   log = "SP44: TUR demand 344 resolved with war goal"
  }
@@ -868,7 +868,7 @@ country_event = { id = sp39.16019 title = sp39.16019.t desc = sp39.16019.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_339 339 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_339 NOT = { has_war_with = TUR } controls_state = 339 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 339 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  339 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 339 } } } clr_country_flag = SP43_TUR_rejector_339 } }
+  339 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 339 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_339 } }
   clr_country_flag = SP43_TUR_refused_339
   log = "SP44: TUR demand 339 resolved with war goal"
  }
@@ -908,7 +908,7 @@ country_event = { id = sp39.16025 title = sp39.16025.t desc = sp39.16025.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_341 341 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_341 NOT = { has_war_with = TUR } controls_state = 341 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 341 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  341 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 341 } } } clr_country_flag = SP43_TUR_rejector_341 } }
+  341 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 341 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_341 } }
   clr_country_flag = SP43_TUR_refused_341
   log = "SP44: TUR demand 341 resolved with war goal"
  }
@@ -948,7 +948,7 @@ country_event = { id = sp39.15554 title = sp39.15554.t desc = sp39.15554.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_184 184 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_184 NOT = { has_war_with = TUR } controls_state = 184 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 184 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  184 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 184 } } } clr_country_flag = SP43_TUR_rejector_184 } }
+  184 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 184 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_184 } }
   clr_country_flag = SP43_TUR_refused_184
   log = "SP44: TUR demand 184 resolved with war goal"
  }
@@ -988,7 +988,7 @@ country_event = { id = sp39.15563 title = sp39.15563.t desc = sp39.15563.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_187 187 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_187 NOT = { has_war_with = TUR } controls_state = 187 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 187 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  187 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 187 } } } clr_country_flag = SP43_TUR_rejector_187 } }
+  187 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 187 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_187 } }
   clr_country_flag = SP43_TUR_refused_187
   log = "SP44: TUR demand 187 resolved with war goal"
  }
@@ -1028,7 +1028,7 @@ country_event = { id = sp39.16064 title = sp39.16064.t desc = sp39.16064.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_354 354 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_354 NOT = { has_war_with = TUR } controls_state = 354 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 354 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  354 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 354 } } } clr_country_flag = SP43_TUR_rejector_354 } }
+  354 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 354 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_354 } }
   clr_country_flag = SP43_TUR_refused_354
   log = "SP44: TUR demand 354 resolved with war goal"
  }
@@ -1068,7 +1068,7 @@ country_event = { id = sp39.17402 title = sp39.17402.t desc = sp39.17402.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_800 800 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_800 NOT = { has_war_with = TUR } controls_state = 800 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 800 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  800 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 800 } } } clr_country_flag = SP43_TUR_rejector_800 } }
+  800 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 800 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_800 } }
   clr_country_flag = SP43_TUR_refused_800
   log = "SP44: TUR demand 800 resolved with war goal"
  }
@@ -1108,7 +1108,7 @@ country_event = { id = sp39.16052 title = sp39.16052.t desc = sp39.16052.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_350 350 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_350 NOT = { has_war_with = TUR } controls_state = 350 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 350 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  350 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 350 } } } clr_country_flag = SP43_TUR_rejector_350 } }
+  350 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 350 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_350 } }
   clr_country_flag = SP43_TUR_refused_350
   log = "SP44: TUR demand 350 resolved with war goal"
  }
@@ -1148,7 +1148,7 @@ country_event = { id = sp39.16058 title = sp39.16058.t desc = sp39.16058.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_352 352 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_352 NOT = { has_war_with = TUR } controls_state = 352 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 352 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  352 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 352 } } } clr_country_flag = SP43_TUR_rejector_352 } }
+  352 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 352 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_352 } }
   clr_country_flag = SP43_TUR_refused_352
   log = "SP44: TUR demand 352 resolved with war goal"
  }
@@ -1188,7 +1188,7 @@ country_event = { id = sp39.16061 title = sp39.16061.t desc = sp39.16061.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_353 353 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_353 NOT = { has_war_with = TUR } controls_state = 353 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 353 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  353 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 353 } } } clr_country_flag = SP43_TUR_rejector_353 } }
+  353 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 353 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_353 } }
   clr_country_flag = SP43_TUR_refused_353
   log = "SP44: TUR demand 353 resolved with war goal"
  }
@@ -1228,7 +1228,7 @@ country_event = { id = sp39.18254 title = sp39.18254.t desc = sp39.18254.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_1084 1084 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_1084 NOT = { has_war_with = TUR } controls_state = 1084 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 1084 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  1084 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 1084 } } } clr_country_flag = SP43_TUR_rejector_1084 } }
+  1084 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 1084 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_1084 } }
   clr_country_flag = SP43_TUR_refused_1084
   log = "SP44: TUR demand 1084 resolved with war goal"
  }
@@ -1268,7 +1268,7 @@ country_event = { id = sp39.18251 title = sp39.18251.t desc = sp39.18251.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_1083 1083 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_1083 NOT = { has_war_with = TUR } controls_state = 1083 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 1083 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  1083 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 1083 } } } clr_country_flag = SP43_TUR_rejector_1083 } }
+  1083 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 1083 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_1083 } }
   clr_country_flag = SP43_TUR_refused_1083
   log = "SP44: TUR demand 1083 resolved with war goal"
  }
@@ -1365,7 +1365,7 @@ country_event = { id = sp39.10137 title = sp39.10137.t desc = sp39.10137.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_45 45 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_45 NOT = { has_war_with = AUS } controls_state = 45 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 45 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  45 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 45 } } } clr_country_flag = SP43_AUS_rejector_45 } }
+  45 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 45 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_45 } }
   clr_country_flag = SP43_AUS_refused_45
   log = "SP44: AUS demand 45 resolved with war goal"
  }
@@ -1405,7 +1405,7 @@ country_event = { id = sp39.12414 title = sp39.12414.t desc = sp39.12414.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_AUS_refused_804 804 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_804 NOT = { has_war_with = AUS } controls_state = 804 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 804 = { owner = { strength_ratio = { tag = AUS ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = AUS } } } } } } }
-  804 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 804 } } } clr_country_flag = SP43_AUS_rejector_804 } }
+  804 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 804 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_804 } }
   clr_country_flag = SP43_AUS_refused_804
   log = "SP44: AUS demand 804 resolved with war goal"
  }
@@ -1445,7 +1445,7 @@ country_event = { id = sp39.17399 title = sp39.17399.t desc = sp39.17399.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_799 799 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_799 NOT = { has_war_with = TUR } controls_state = 799 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 799 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  799 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 799 } } } clr_country_flag = SP43_TUR_rejector_799 } }
+  799 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 799 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_799 } }
   clr_country_flag = SP43_TUR_refused_799
   log = "SP44: TUR demand 799 resolved with war goal"
  }
@@ -1485,7 +1485,7 @@ country_event = { id = sp39.16664 title = sp39.16664.t desc = sp39.16664.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_554 554 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_554 NOT = { has_war_with = TUR } controls_state = 554 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 554 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  554 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 554 } } } clr_country_flag = SP43_TUR_rejector_554 } }
+  554 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 554 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_554 } }
   clr_country_flag = SP43_TUR_refused_554
   log = "SP44: TUR demand 554 resolved with war goal"
  }
@@ -1525,7 +1525,7 @@ country_event = { id = sp39.17033 title = sp39.17033.t desc = sp39.17033.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_677 677 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_677 NOT = { has_war_with = TUR } controls_state = 677 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 677 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  677 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 677 } } } clr_country_flag = SP43_TUR_rejector_677 } }
+  677 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 677 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_677 } }
   clr_country_flag = SP43_TUR_refused_677
   log = "SP44: TUR demand 677 resolved with war goal"
  }
@@ -1565,7 +1565,7 @@ country_event = { id = sp39.17042 title = sp39.17042.t desc = sp39.17042.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_680 680 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_680 NOT = { has_war_with = TUR } controls_state = 680 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 680 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  680 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 680 } } } clr_country_flag = SP43_TUR_rejector_680 } }
+  680 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 680 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_680 } }
   clr_country_flag = SP43_TUR_refused_680
   log = "SP44: TUR demand 680 resolved with war goal"
  }
@@ -1605,7 +1605,7 @@ country_event = { id = sp39.16661 title = sp39.16661.t desc = sp39.16661.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_553 553 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_553 NOT = { has_war_with = TUR } controls_state = 553 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 553 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  553 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 553 } } } clr_country_flag = SP43_TUR_rejector_553 } }
+  553 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 553 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_553 } }
   clr_country_flag = SP43_TUR_refused_553
   log = "SP44: TUR demand 553 resolved with war goal"
  }
@@ -1645,7 +1645,7 @@ country_event = { id = sp39.16364 title = sp39.16364.t desc = sp39.16364.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_454 454 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_454 NOT = { has_war_with = TUR } controls_state = 454 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 454 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  454 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 454 } } } clr_country_flag = SP43_TUR_rejector_454 } }
+  454 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 454 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_454 } }
   clr_country_flag = SP43_TUR_refused_454
   log = "SP44: TUR demand 454 resolved with war goal"
  }
@@ -1685,7 +1685,7 @@ country_event = { id = sp39.16367 title = sp39.16367.t desc = sp39.16367.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_455 455 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_455 NOT = { has_war_with = TUR } controls_state = 455 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 455 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  455 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 455 } } } clr_country_flag = SP43_TUR_rejector_455 } }
+  455 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 455 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_455 } }
   clr_country_flag = SP43_TUR_refused_455
   log = "SP44: TUR demand 455 resolved with war goal"
  }
@@ -1725,7 +1725,7 @@ country_event = { id = sp39.17039 title = sp39.17039.t desc = sp39.17039.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_679 679 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_679 NOT = { has_war_with = TUR } controls_state = 679 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 679 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  679 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 679 } } } clr_country_flag = SP43_TUR_rejector_679 } }
+  679 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 679 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_679 } }
   clr_country_flag = SP43_TUR_refused_679
   log = "SP44: TUR demand 679 resolved with war goal"
  }
@@ -1765,7 +1765,7 @@ country_event = { id = sp39.17567 title = sp39.17567.t desc = sp39.17567.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_855 855 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_855 NOT = { has_war_with = TUR } controls_state = 855 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 855 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  855 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 855 } } } clr_country_flag = SP43_TUR_rejector_855 } }
+  855 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 855 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_855 } }
   clr_country_flag = SP43_TUR_refused_855
   log = "SP44: TUR demand 855 resolved with war goal"
  }
@@ -1805,7 +1805,7 @@ country_event = { id = sp39.17570 title = sp39.17570.t desc = sp39.17570.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_856 856 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_856 NOT = { has_war_with = TUR } controls_state = 856 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 856 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  856 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 856 } } } clr_country_flag = SP43_TUR_rejector_856 } }
+  856 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 856 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_856 } }
   clr_country_flag = SP43_TUR_refused_856
   log = "SP44: TUR demand 856 resolved with war goal"
  }
@@ -1845,7 +1845,7 @@ country_event = { id = sp39.16970 title = sp39.16970.t desc = sp39.16970.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_656 656 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_656 NOT = { has_war_with = TUR } controls_state = 656 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 656 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  656 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 656 } } } clr_country_flag = SP43_TUR_rejector_656 } }
+  656 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 656 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_656 } }
   clr_country_flag = SP43_TUR_refused_656
   log = "SP44: TUR demand 656 resolved with war goal"
  }
@@ -1885,7 +1885,7 @@ country_event = { id = sp39.15881 title = sp39.15881.t desc = sp39.15881.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_293 293 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_293 NOT = { has_war_with = TUR } controls_state = 293 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 293 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  293 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 293 } } } clr_country_flag = SP43_TUR_rejector_293 } }
+  293 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 293 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_293 } }
   clr_country_flag = SP43_TUR_refused_293
   log = "SP44: TUR demand 293 resolved with war goal"
  }
@@ -1925,7 +1925,7 @@ country_event = { id = sp39.15551 title = sp39.15551.t desc = sp39.15551.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_183 183 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_183 NOT = { has_war_with = TUR } controls_state = 183 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 183 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  183 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 183 } } } clr_country_flag = SP43_TUR_rejector_183 } }
+  183 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 183 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_183 } }
   clr_country_flag = SP43_TUR_refused_183
   log = "SP44: TUR demand 183 resolved with war goal"
  }
@@ -1966,7 +1966,7 @@ country_event = { id = sp39.16028 title = sp39.16028.t desc = sp39.16028.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_342 342 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_342 NOT = { has_war_with = TUR } controls_state = 342 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 342 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  342 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 342 } } } clr_country_flag = SP43_TUR_rejector_342 } }
+  342 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 342 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_342 } }
   clr_country_flag = SP43_TUR_refused_342
   log = "SP44: TUR demand 342 resolved with war goal"
  }
@@ -2006,7 +2006,7 @@ country_event = { id = sp39.15494 title = sp39.15494.t desc = sp39.15494.d is_tr
  option = { name = SP39_escalate
   trigger = { has_country_flag = SP43_TUR_refused_164 164 = { NOT = { is_owned_by = TUR } owner = { has_country_flag = SP43_TUR_rejector_164 NOT = { has_war_with = TUR } controls_state = 164 } } }
   ai_chance = { factor = 100 modifier = { factor = 0 NOT = { AND = { has_war = no has_war_support > 0.35 164 = { owner = { strength_ratio = { tag = TUR ratio < 0.55 } is_in_faction = no is_subject = no is_major = no NOT = { tag = ITA } NOT = { tag = FRA } NOT = { tag = ENG } NOT = { has_truce_with = TUR } } } } } } }
-  164 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 164 } } } clr_country_flag = SP43_TUR_rejector_164 } }
+  164 = { owner = { TUR = { create_wargoal = { type = take_state_focus target = PREV generator = { 164 }  expiry = 3650} } clr_country_flag = SP43_TUR_rejector_164 } }
   clr_country_flag = SP43_TUR_refused_164
   log = "SP44: TUR demand 164 resolved with war goal"
  }

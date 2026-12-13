@@ -1,6 +1,6 @@
 characters = {
- SP38_BSM_administrator = { name = SP38_BSM_administrator country_leader = { ideology = despotism expire = "1965.1.1" } }
- SP38_FOZ_administrator = { name = SP38_FOZ_administrator country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP38_BSM_administrator = { name = SP38_BSM_administrator portraits = { civilian = { large = "GFX_SP40_portrait_BSM_administrator" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP38_FOZ_administrator = { name = SP38_FOZ_administrator portraits = { civilian = { large = "GFX_SP40_portrait_FOZ_administrator" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
  SP38_MON_administrator = { name = SP38_MON_administrator country_leader = { ideology = despotism expire = "1965.1.1" } }
  SP38_TAN_administrator = { name = SP38_TAN_administrator country_leader = { ideology = despotism expire = "1965.1.1" } }
  SP38_SIK_administrator = { name = SP38_SIK_administrator country_leader = { ideology = despotism expire = "1965.1.1" } }

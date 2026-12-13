@@ -1,0 +1,101 @@
+ideas = {
+ country = {
+  SP26_GEN_army_doctrine = {
+   picture = SP26_GEN_army_doctrine
+   removal_cost = -1
+   modifier = {
+    army_defence_factor = 0.05
+    army_org_factor = 0.03
+   }
+  }
+  SP26_GEN_modern_army = {
+   picture = SP26_GEN_modern_army
+   removal_cost = -1
+   modifier = {
+    army_org_factor = 0.05
+    training_time_army_factor = -0.05
+   }
+  }
+  SP26_GEN_war_economy = {
+   picture = SP26_GEN_war_economy
+   removal_cost = -1
+   modifier = {
+    industrial_capacity_factory = 0.08
+    production_factory_max_efficiency_factor = 0.05
+    consumer_goods_factor = 0.05
+   }
+  }
+  SP26_GEN_research = {
+   picture = SP26_GEN_research
+   removal_cost = -1
+   modifier = {
+    research_speed_factor = 0.08
+   }
+  }
+  SP26_GEN_democratic_order = {
+   picture = SP26_GEN_democratic_order
+   removal_cost = -1
+   modifier = {
+    stability_factor = 0.05
+    political_power_gain = 0.05
+   }
+  }
+  SP26_GEN_stable_order = {
+   picture = SP26_GEN_stable_order
+   removal_cost = -1
+   modifier = {
+    stability_factor = 0.08
+    political_power_gain = 0.03
+   }
+  }
+  SP26_GEN_socialist_order = {
+   picture = SP26_GEN_socialist_order
+   removal_cost = -1
+   modifier = {
+    industrial_capacity_factory = 0.08
+    stability_factor = 0.03
+   }
+  }
+  SP26_GEN_new_order = {
+   picture = SP26_GEN_new_order
+   removal_cost = -1
+   modifier = {
+    war_support_factor = 0.08
+    political_power_gain = 0.05
+   }
+  }
+  SP26_GEN_dem_diplomacy = {
+   picture = SP26_GEN_dem_diplomacy
+   removal_cost = -1
+   modifier = {
+    trade_opinion_factor = 0.25
+    political_power_gain = 0.03
+   }
+  }
+  SP26_GEN_neu_diplomacy = {
+   picture = SP26_GEN_neu_diplomacy
+   removal_cost = -1
+   modifier = {
+    trade_opinion_factor = 0.25
+    stability_factor = 0.03
+   }
+  }
+  SP26_GEN_com_diplomacy = {
+   picture = SP26_GEN_com_diplomacy
+   removal_cost = -1
+   modifier = {
+    trade_opinion_factor = 0.15
+    war_support_factor = 0.03
+   }
+  }
+  SP26_GEN_fas_diplomacy = {
+   picture = SP26_GEN_fas_diplomacy
+   removal_cost = -1
+   modifier = {
+    trade_opinion_factor = 0.15
+    war_support_factor = 0.03
+    political_power_gain = 0.03
+   }
+  }
+ }
+}

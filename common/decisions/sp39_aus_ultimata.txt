@@ -206,7 +206,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_39 }
   available = { has_country_flag = SP43_AUS_refused_39 39 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_39 NOT = { has_war_with = AUS } controls_state = 39 } } }
-  complete_effect = { 39 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 39 } } } clr_country_flag = SP43_AUS_rejector_39 } }
+  complete_effect = { 39 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 39 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_39 } }
   clr_country_flag = SP43_AUS_refused_39
   log = "SP43: AUS demand 39 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -229,7 +229,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_76 }
   available = { has_country_flag = SP43_AUS_refused_76 76 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_76 NOT = { has_war_with = AUS } controls_state = 76 } } }
-  complete_effect = { 76 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 76 } } } clr_country_flag = SP43_AUS_rejector_76 } }
+  complete_effect = { 76 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 76 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_76 } }
   clr_country_flag = SP43_AUS_refused_76
   log = "SP43: AUS demand 76 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -252,7 +252,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_80 }
   available = { has_country_flag = SP43_AUS_refused_80 80 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_80 NOT = { has_war_with = AUS } controls_state = 80 } } }
-  complete_effect = { 80 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 80 } } } clr_country_flag = SP43_AUS_rejector_80 } }
+  complete_effect = { 80 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 80 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_80 } }
   clr_country_flag = SP43_AUS_refused_80
   log = "SP43: AUS demand 80 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -275,7 +275,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_82 }
   available = { has_country_flag = SP43_AUS_refused_82 82 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_82 NOT = { has_war_with = AUS } controls_state = 82 } } }
-  complete_effect = { 82 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 82 } } } clr_country_flag = SP43_AUS_rejector_82 } }
+  complete_effect = { 82 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 82 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_82 } }
   clr_country_flag = SP43_AUS_refused_82
   log = "SP43: AUS demand 82 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -298,7 +298,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_83 }
   available = { has_country_flag = SP43_AUS_refused_83 83 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_83 NOT = { has_war_with = AUS } controls_state = 83 } } }
-  complete_effect = { 83 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 83 } } } clr_country_flag = SP43_AUS_rejector_83 } }
+  complete_effect = { 83 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 83 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_83 } }
   clr_country_flag = SP43_AUS_refused_83
   log = "SP43: AUS demand 83 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -321,7 +321,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_84 }
   available = { has_country_flag = SP43_AUS_refused_84 84 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_84 NOT = { has_war_with = AUS } controls_state = 84 } } }
-  complete_effect = { 84 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 84 } } } clr_country_flag = SP43_AUS_rejector_84 } }
+  complete_effect = { 84 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 84 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_84 } }
   clr_country_flag = SP43_AUS_refused_84
   log = "SP43: AUS demand 84 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -344,7 +344,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_88 }
   available = { has_country_flag = SP43_AUS_refused_88 88 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_88 NOT = { has_war_with = AUS } controls_state = 88 } } }
-  complete_effect = { 88 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 88 } } } clr_country_flag = SP43_AUS_rejector_88 } }
+  complete_effect = { 88 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 88 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_88 } }
   clr_country_flag = SP43_AUS_refused_88
   log = "SP43: AUS demand 88 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -367,7 +367,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_89 }
   available = { has_country_flag = SP43_AUS_refused_89 89 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_89 NOT = { has_war_with = AUS } controls_state = 89 } } }
-  complete_effect = { 89 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 89 } } } clr_country_flag = SP43_AUS_rejector_89 } }
+  complete_effect = { 89 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 89 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_89 } }
   clr_country_flag = SP43_AUS_refused_89
   log = "SP43: AUS demand 89 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -390,7 +390,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_91 }
   available = { has_country_flag = SP43_AUS_refused_91 91 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_91 NOT = { has_war_with = AUS } controls_state = 91 } } }
-  complete_effect = { 91 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 91 } } } clr_country_flag = SP43_AUS_rejector_91 } }
+  complete_effect = { 91 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 91 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_91 } }
   clr_country_flag = SP43_AUS_refused_91
   log = "SP43: AUS demand 91 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -413,7 +413,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_102 }
   available = { has_country_flag = SP43_AUS_refused_102 102 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_102 NOT = { has_war_with = AUS } controls_state = 102 } } }
-  complete_effect = { 102 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 102 } } } clr_country_flag = SP43_AUS_rejector_102 } }
+  complete_effect = { 102 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 102 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_102 } }
   clr_country_flag = SP43_AUS_refused_102
   log = "SP43: AUS demand 102 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -436,7 +436,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_103 }
   available = { has_country_flag = SP43_AUS_refused_103 103 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_103 NOT = { has_war_with = AUS } controls_state = 103 } } }
-  complete_effect = { 103 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 103 } } } clr_country_flag = SP43_AUS_rejector_103 } }
+  complete_effect = { 103 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 103 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_103 } }
   clr_country_flag = SP43_AUS_refused_103
   log = "SP43: AUS demand 103 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -459,7 +459,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_104 }
   available = { has_country_flag = SP43_AUS_refused_104 104 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_104 NOT = { has_war_with = AUS } controls_state = 104 } } }
-  complete_effect = { 104 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 104 } } } clr_country_flag = SP43_AUS_rejector_104 } }
+  complete_effect = { 104 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 104 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_104 } }
   clr_country_flag = SP43_AUS_refused_104
   log = "SP43: AUS demand 104 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -482,7 +482,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_109 }
   available = { has_country_flag = SP43_AUS_refused_109 109 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_109 NOT = { has_war_with = AUS } controls_state = 109 } } }
-  complete_effect = { 109 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 109 } } } clr_country_flag = SP43_AUS_rejector_109 } }
+  complete_effect = { 109 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 109 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_109 } }
   clr_country_flag = SP43_AUS_refused_109
   log = "SP43: AUS demand 109 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -505,7 +505,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_163 }
   available = { has_country_flag = SP43_AUS_refused_163 163 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_163 NOT = { has_war_with = AUS } controls_state = 163 } } }
-  complete_effect = { 163 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 163 } } } clr_country_flag = SP43_AUS_rejector_163 } }
+  complete_effect = { 163 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 163 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_163 } }
   clr_country_flag = SP43_AUS_refused_163
   log = "SP43: AUS demand 163 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -528,7 +528,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_736 }
   available = { has_country_flag = SP43_AUS_refused_736 736 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_736 NOT = { has_war_with = AUS } controls_state = 736 } } }
-  complete_effect = { 736 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 736 } } } clr_country_flag = SP43_AUS_rejector_736 } }
+  complete_effect = { 736 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 736 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_736 } }
   clr_country_flag = SP43_AUS_refused_736
   log = "SP43: AUS demand 736 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -551,7 +551,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_764 }
   available = { has_country_flag = SP43_AUS_refused_764 764 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_764 NOT = { has_war_with = AUS } controls_state = 764 } } }
-  complete_effect = { 764 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 764 } } } clr_country_flag = SP43_AUS_rejector_764 } }
+  complete_effect = { 764 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 764 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_764 } }
   clr_country_flag = SP43_AUS_refused_764
   log = "SP43: AUS demand 764 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -574,7 +574,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_852 }
   available = { has_country_flag = SP43_AUS_refused_852 852 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_852 NOT = { has_war_with = AUS } controls_state = 852 } } }
-  complete_effect = { 852 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 852 } } } clr_country_flag = SP43_AUS_rejector_852 } }
+  complete_effect = { 852 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 852 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_852 } }
   clr_country_flag = SP43_AUS_refused_852
   log = "SP43: AUS demand 852 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -597,7 +597,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_853 }
   available = { has_country_flag = SP43_AUS_refused_853 853 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_853 NOT = { has_war_with = AUS } controls_state = 853 } } }
-  complete_effect = { 853 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 853 } } } clr_country_flag = SP43_AUS_rejector_853 } }
+  complete_effect = { 853 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 853 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_853 } }
   clr_country_flag = SP43_AUS_refused_853
   log = "SP43: AUS demand 853 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -620,7 +620,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_45 }
   available = { has_country_flag = SP43_AUS_refused_45 45 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_45 NOT = { has_war_with = AUS } controls_state = 45 } } }
-  complete_effect = { 45 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 45 } } } clr_country_flag = SP43_AUS_rejector_45 } }
+  complete_effect = { 45 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 45 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_45 } }
   clr_country_flag = SP43_AUS_refused_45
   log = "SP43: AUS demand 45 resolved with war goal" }
   ai_will_do = { factor = 0 }
@@ -643,7 +643,7 @@ SP38_AUS_ultimata = {
   fire_only_once = no
   visible = { has_country_flag = SP43_AUS_refused_804 }
   available = { has_country_flag = SP43_AUS_refused_804 804 = { NOT = { is_owned_by = AUS } owner = { has_country_flag = SP43_AUS_rejector_804 NOT = { has_war_with = AUS } controls_state = 804 } } }
-  complete_effect = { 804 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 804 } } } clr_country_flag = SP43_AUS_rejector_804 } }
+  complete_effect = { 804 = { owner = { AUS = { create_wargoal = { type = take_state_focus target = PREV generator = { 804 }  expiry = 3650} } clr_country_flag = SP43_AUS_rejector_804 } }
   clr_country_flag = SP43_AUS_refused_804
   log = "SP43: AUS demand 804 resolved with war goal" }
   ai_will_do = { factor = 0 }

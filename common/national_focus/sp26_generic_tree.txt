@@ -7,365 +7,825 @@ focus_tree = {
  default = no
  reset_on_civilwar = no
 
-focus = {
-		id = GM_expand_industry icon = GFX_SP100_goal_05192fb26c065e
-		x = 3
-		y = 0
-		cost = 5
-		ai_will_do = { factor = 20 }
-		completion_reward = {
-			add_ideas = GM_industrial_policy
-		}
-	}
-
-focus = {
-		id = GM_research_funding icon = GFX_SP100_goal_58b7b319dec21a
-		x = 1
-		y = 1
-		cost = 5
-		prerequisite = { focus = GM_expand_industry }
-		ai_will_do = { factor = 20 }
-		completion_reward = {
-			add_research_slot = 1
-		}
-	}
-
-focus = {
-		id = GM_infrastructure_drive icon = GFX_SP100_goal_032991a27137f3
-		x = 5
-		y = 1
-		cost = 5
-		prerequisite = { focus = GM_expand_industry }
-		ai_will_do = { factor = 20 }
-		completion_reward = {
-			add_ideas = GM_infrastructure_drive
-		}
-	}
-
-focus = {
-		id = GM_economic_mobilization icon = GFX_SP100_goal_95ce3d392abbf0
-		x = 3
-		y = 2
-		cost = 10
-		prerequisite = { focus = GM_research_funding }
-		prerequisite = { focus = GM_infrastructure_drive }
-		ai_will_do = { factor = 20 }
-		completion_reward = {
-			add_ideas = GM_economic_mobilization
-		}
-	}
-
-focus = {
-		id = GM_army_reform icon = GFX_SP100_goal_bf10835ccd49a0
-		x = 11
-		y = 0
-		cost = 5
-		ai_will_do = { factor = 8 }
-		completion_reward = {
-			army_experience = 25
-			add_ideas = GM_army_reform
-		}
-	}
-
-focus = {
-		id = GM_conscription_drive icon = GFX_SP100_goal_13cbf81defcc88
-		x = 9
-		y = 1
-		cost = 5
-		prerequisite = { focus = GM_army_reform }
-		ai_will_do = { factor = 8 }
-		completion_reward = {
-			add_ideas = GM_conscription_drive
-		}
-	}
-
-focus = {
-		id = GM_naval_program icon = GFX_SP100_goal_12086a43553e08
-		x = 13
-		y = 1
-		cost = 5
-		prerequisite = { focus = GM_army_reform }
-		ai_will_do = { factor = 2 }
-		completion_reward = {
-			navy_experience = 50
-		}
-	}
-
-focus = {
-		id = GM_air_program icon = GFX_SP100_goal_389268005cd501
-		x = 11
-		y = 2
-		cost = 10
-		prerequisite = { focus = GM_conscription_drive }
-		prerequisite = { focus = GM_naval_program }
-		ai_will_do = { factor = 8 }
-		completion_reward = {
-			air_experience = 50
-			add_war_support = 0.03
-		}
-	}
-
-focus = {
-		id = GM_national_unity icon = GFX_SP100_goal_4787a9b0b83baf
-		x = 19
-		y = 0
-		cost = 5
-		ai_will_do = { factor = 60 }
-		completion_reward = {
-			add_stability = 0.05
-			add_war_support = 0.05
-		}
-	}
-
-focus = {
-		id = GM_propaganda_campaign icon = GFX_SP100_goal_0e256773b69dd0
-		x = 17
-		y = 1
-		cost = 5
-		prerequisite = { focus = GM_national_unity }
-		ai_will_do = { factor = 60 }
-		completion_reward = {
-			add_ideas = GM_propaganda_campaign
-		}
-	}
-
-focus = {
-		id = GM_diplomatic_outreach icon = GFX_SP100_goal_e24f3a1e88f254
-		x = 21
-		y = 1
-		cost = 5
-		prerequisite = { focus = GM_national_unity }
-		ai_will_do = { factor = 60 }
-		completion_reward = {
-			add_political_power = 100
-		}
-	}
-
-focus = {
-		id = GM_stable_government icon = GFX_SP100_goal_a6804207bae59e
-		x = 19
-		y = 2
-		cost = 10
-		prerequisite = { focus = GM_propaganda_campaign }
-		prerequisite = { focus = GM_diplomatic_outreach }
-		ai_will_do = { factor = 60 }
-		completion_reward = {
-			add_stability = 0.05
-			add_ideas = GM_stable_government
-		}
-	}
-
-focus = {
- id = SP26_GEN_public_works icon = GFX_SP100_goal_1a56f17fcc01aa
- x = 1
- y = 3
- cost = 5
- prerequisite = { focus = GM_economic_mobilization } 
- ai_will_do = { factor = 10 }
- completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } add_stability = 0.02 }
-}
-
-focus = {
- id = SP26_GEN_machine_tools icon = GFX_SP100_goal_9086f7a6960cc2
- x = 5
- y = 3
- cost = 5
- prerequisite = { focus = GM_economic_mobilization } 
- ai_will_do = { factor = 10 }
- completion_reward = { add_offsite_building = { type = arms_factory level = 1 } }
-}
-
-focus = {
- id = SP26_GEN_engineering icon = GFX_SP100_goal_c0dbd2e9bfdf5e
- x = 3
- y = 4
- cost = 7
- prerequisite = { focus = SP26_GEN_public_works } prerequisite = { focus = SP26_GEN_machine_tools } 
- ai_will_do = { factor = 10 }
- completion_reward = { add_research_slot = 1 }
-}
-
-focus = {
- id = SP26_GEN_staff_college icon = GFX_SP100_goal_b066c5a76f44fc
- x = 9
- y = 3
- cost = 5
- prerequisite = { focus = GM_air_program } 
- ai_will_do = { factor = 5 }
- completion_reward = { army_experience = 30 }
-}
-
-focus = {
- id = SP26_GEN_supply_depots icon = GFX_SP100_goal_e8bc15e43b0c73
- x = 13
- y = 3
- cost = 5
- prerequisite = { focus = GM_air_program } 
- ai_will_do = { factor = 5 }
- completion_reward = { add_offsite_building = { type = arms_factory level = 1 } add_manpower = 10000 }
-}
-
-focus = {
- id = SP26_GEN_joint_planning icon = GFX_SP100_goal_9ae98c434f0fbb
- x = 11
- y = 4
- cost = 7
- prerequisite = { focus = SP26_GEN_staff_college } prerequisite = { focus = SP26_GEN_supply_depots } 
- ai_will_do = { factor = 5 }
- completion_reward = { army_experience = 20 navy_experience = 15 air_experience = 15 }
-}
-
-focus = {
- id = SP26_GEN_civil_service icon = GFX_SP100_goal_a33036a840004f
- x = 17
- y = 3
- cost = 5
- prerequisite = { focus = GM_stable_government } 
- ai_will_do = { factor = 30 }
- completion_reward = { add_political_power = 50 add_stability = 0.04 }
-}
-
-focus = {
- id = SP26_GEN_civil_defence icon = GFX_SP100_goal_1dc13b413f1a50
- x = 21
- y = 3
- cost = 5
- prerequisite = { focus = GM_stable_government } 
- ai_will_do = { factor = 5 }
- completion_reward = { add_war_support = 0.05 add_stability = 0.02 }
-}
-
-focus = {
- id = SP26_GEN_national_resilience icon = GFX_SP100_goal_7e7f10beb1e5d7
- x = 19
- y = 4
- cost = 7
- prerequisite = { focus = SP26_GEN_civil_service } prerequisite = { focus = SP26_GEN_civil_defence } 
- ai_will_do = { factor = 30 }
- completion_reward = { add_stability = 0.04 add_political_power = 50 }
-}
-
-focus = {
- id = SP26_GEN_political_debate icon = GFX_SP100_goal_ac35d797ef69d0
- x = 19
- y = 5
- cost = 5
- prerequisite = { focus = SP26_GEN_national_resilience } 
- ai_will_do = { factor = 30 }
- completion_reward = { add_political_power = 35 }
-}
-
-focus = {
- id = SP26_GEN_choose_democratic icon = GFX_SP100_goal_63405fbc1454de
- x = 7
- y = 6
- cost = 7
- prerequisite = { focus = SP26_GEN_political_debate } mutually_exclusive = { focus = SP26_GEN_choose_neutrality focus = SP26_GEN_choose_communism focus = SP26_GEN_choose_fascism } 
- available = { OR = { is_ai = no is_historical_focus_on = no has_government = democratic } }
- ai_will_do = { factor = 30 modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = democratic } } modifier = { factor = 10 is_historical_focus_on = yes has_government = democratic } }
- completion_reward = { add_popularity = { ideology = democratic popularity = 0.12 } add_political_power = 35 }
-}
-
-focus = {
- id = SP26_GEN_settlement_democratic icon = GFX_SP100_goal_c63b872d53e227
- x = 7
- y = 7
- cost = 10
- prerequisite = { focus = SP26_GEN_choose_democratic } available = { has_stability > 0.20 } 
- ai_will_do = { factor = 30 }
- completion_reward = { set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 60 communism = 12 neutrality = 23 fascism = 5 } add_ideas = SP26_GEN_democratic_idea }
-}
-
-focus = {
- id = SP26_GEN_choose_neutrality icon = GFX_SP100_goal_abdda77bfeee70
- x = 15
- y = 6
- cost = 7
- prerequisite = { focus = SP26_GEN_political_debate } mutually_exclusive = { focus = SP26_GEN_choose_democratic focus = SP26_GEN_choose_communism focus = SP26_GEN_choose_fascism } 
- available = { OR = { is_ai = no is_historical_focus_on = no has_government = neutrality } }
- ai_will_do = { factor = 30 modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = neutrality } } modifier = { factor = 10 is_historical_focus_on = yes has_government = neutrality } }
- completion_reward = { add_popularity = { ideology = neutrality popularity = 0.12 } add_political_power = 35 }
-}
-
-focus = {
- id = SP26_GEN_settlement_neutrality icon = GFX_SP100_goal_3d8101afb87011
- x = 15
- y = 7
- cost = 10
- prerequisite = { focus = SP26_GEN_choose_neutrality } available = { has_stability > 0.20 } 
- ai_will_do = { factor = 30 }
- completion_reward = { set_politics = { ruling_party = neutrality elections_allowed = no } set_popularities = { democratic = 25 communism = 10 neutrality = 57 fascism = 8 } add_ideas = SP26_GEN_neutrality_idea }
-}
-
-focus = {
- id = SP26_GEN_choose_communism icon = GFX_SP100_goal_f66a0a25cf1de2
- x = 23
- y = 6
- cost = 7
- prerequisite = { focus = SP26_GEN_political_debate } mutually_exclusive = { focus = SP26_GEN_choose_democratic focus = SP26_GEN_choose_neutrality focus = SP26_GEN_choose_fascism } 
- available = { OR = { is_ai = no is_historical_focus_on = no has_government = communism }  NOT = { SP98_white_generic_lock = yes } } cancel_if_invalid = yes
- ai_will_do = { factor = 30 modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = communism } } modifier = { factor = 10 is_historical_focus_on = yes has_government = communism } }
- completion_reward = { add_popularity = { ideology = communism popularity = 0.12 } add_political_power = 35 }
-}
-
-focus = {
- id = SP26_GEN_settlement_communism icon = GFX_SP100_goal_8745b74f804c16
- x = 23
- y = 7
- cost = 10
- prerequisite = { focus = SP26_GEN_choose_communism } available = { NOT = { SP98_white_generic_lock = yes }  has_stability > 0.20 } 
- ai_will_do = { factor = 30 }
- completion_reward = { set_politics = { ruling_party = communism elections_allowed = no } set_popularities = { democratic = 20 communism = 55 neutrality = 17 fascism = 8 } add_ideas = SP26_GEN_communism_idea }
-}
-
-focus = {
- id = SP26_GEN_choose_fascism icon = GFX_SP100_goal_df306b7e8ceaba
- x = 29
- y = 6
- cost = 7
- prerequisite = { focus = SP26_GEN_political_debate } mutually_exclusive = { focus = SP26_GEN_choose_democratic focus = SP26_GEN_choose_neutrality focus = SP26_GEN_choose_communism } 
- available = { OR = { is_ai = no is_historical_focus_on = no has_government = fascism } }
- ai_will_do = { factor = 30 modifier = { factor = 0 is_historical_focus_on = yes NOT = { has_government = fascism } } modifier = { factor = 10 is_historical_focus_on = yes has_government = fascism } }
- completion_reward = { add_popularity = { ideology = fascism popularity = 0.12 } add_political_power = 35 }
-}
-
-focus = {
- id = SP26_GEN_settlement_fascism icon = GFX_SP100_goal_3ddc92d5e94c7c
- x = 29
- y = 7
- cost = 10
- prerequisite = { focus = SP26_GEN_choose_fascism } available = { has_stability > 0.20 } 
- ai_will_do = { factor = 30 }
- completion_reward = { set_politics = { ruling_party = fascism elections_allowed = no } set_popularities = { democratic = 18 communism = 10 neutrality = 17 fascism = 55 } add_ideas = SP26_GEN_fascism_idea }
-}
-
- focus = { id = SP101_GEN_eco0 icon = GFX_SP100_goal_02e60a1b4e34a5 x = 2 y = 5 cost = 4 prerequisite = { focus = SP26_GEN_engineering }  ai_will_do = { factor = 45 } completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } } }
- focus = { id = SP101_GEN_eco1 icon = GFX_SP100_goal_a294419ee50bcf x = 4 y = 5 cost = 4 prerequisite = { focus = SP26_GEN_engineering }  ai_will_do = { factor = 45 } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } } }
- focus = { id = SP101_GEN_eco2 icon = GFX_SP100_goal_6621dec1acf53f x = 2 y = 6 cost = 4 prerequisite = { focus = SP101_GEN_eco0 }  ai_will_do = { factor = 45 } completion_reward = { add_offsite_building = { type = arms_factory level = 1 } } }
- focus = { id = SP101_GEN_eco3 icon = GFX_SP100_goal_130f6fb5edd61a x = 4 y = 6 cost = 4 prerequisite = { focus = SP101_GEN_eco1 }  ai_will_do = { factor = 45 } completion_reward = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 30 } } }
- focus = { id = SP101_GEN_eco4 icon = GFX_SP100_goal_0ec18ee0194011 x = 2 y = 7 cost = 4 prerequisite = { focus = SP101_GEN_eco2 }  ai_will_do = { factor = 45 } completion_reward = { add_research_slot = 1 } }
- focus = { id = SP101_GEN_eco5 icon = GFX_SP100_goal_78d7b8d7f6553b x = 4 y = 7 cost = 4 prerequisite = { focus = SP101_GEN_eco3 }  ai_will_do = { factor = 45 } completion_reward = { add_ideas = SP101_GEN_industrial } }
- focus = { id = SP101_GEN_army0 icon = GFX_SP100_goal_fd3b0f33a0863b x = 10 y = 5 cost = 4 prerequisite = { focus = SP26_GEN_joint_planning }  ai_will_do = { factor = 45 } completion_reward = { army_experience = 20 } }
- focus = { id = SP101_GEN_army1 icon = GFX_SP100_goal_6f6d1fbfe70a3d x = 12 y = 5 cost = 4 prerequisite = { focus = SP26_GEN_joint_planning }  ai_will_do = { factor = 45 } completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2000 } } }
- focus = { id = SP101_GEN_army2 icon = GFX_SP100_goal_b4e2259e1c2f8f x = 10 y = 6 cost = 4 prerequisite = { focus = SP101_GEN_army0 }  ai_will_do = { factor = 45 } completion_reward = { add_equipment_to_stockpile = { type = support_equipment_1 amount = 200 } } }
- focus = { id = SP101_GEN_army3 icon = GFX_SP100_goal_8bb33c314d7532 x = 12 y = 6 cost = 4 prerequisite = { focus = SP101_GEN_army1 }  ai_will_do = { factor = 45 } completion_reward = { add_manpower = 15000 } }
- focus = { id = SP101_GEN_army4 icon = GFX_SP100_goal_47585eb27008a3 x = 10 y = 7 cost = 4 prerequisite = { focus = SP101_GEN_army2 }  ai_will_do = { factor = 45 } completion_reward = { add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 150 } } }
- focus = { id = SP101_GEN_army5 icon = GFX_SP100_goal_e8237ed7003b34 x = 12 y = 7 cost = 4 prerequisite = { focus = SP101_GEN_army3 }  ai_will_do = { factor = 45 } completion_reward = { add_ideas = SP101_GEN_army } }
- focus = { id = SP101_GEN_democratic0 icon = GFX_SP100_goal_0544fd546b7ae3 x = 6 y = 8 cost = 4 prerequisite = { focus = SP26_GEN_settlement_democratic } available = { has_government = democratic } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_ideas = SP101_GEN_democratic_idea } }
- focus = { id = SP101_GEN_democratic1 icon = GFX_SP100_goal_32d1f217fac501 x = 8 y = 8 cost = 4 prerequisite = { focus = SP26_GEN_settlement_democratic } available = { has_government = democratic } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } } }
- focus = { id = SP101_GEN_democratic2 icon = GFX_SP100_goal_5c2b8edd18edda x = 6 y = 9 cost = 4 prerequisite = { focus = SP101_GEN_democratic0 } available = { has_government = democratic } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_manpower = 12000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 } } }
- focus = { id = SP101_GEN_democratic3 icon = GFX_SP100_goal_a7b0f2a03f0586 x = 8 y = 9 cost = 4 prerequisite = { focus = SP101_GEN_democratic1 } available = { has_government = democratic } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } } }
- focus = { id = SP101_GEN_neutrality0 icon = GFX_SP100_goal_77b3972cae2492 x = 14 y = 8 cost = 4 prerequisite = { focus = SP26_GEN_settlement_neutrality } available = { has_government = neutrality } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_ideas = SP101_GEN_neutrality_idea } }
- focus = { id = SP101_GEN_neutrality1 icon = GFX_SP100_goal_0ee9d0452cb770 x = 16 y = 8 cost = 4 prerequisite = { focus = SP26_GEN_settlement_neutrality } available = { has_government = neutrality } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } } }
- focus = { id = SP101_GEN_neutrality2 icon = GFX_SP100_goal_032991a27137f3 x = 14 y = 9 cost = 4 prerequisite = { focus = SP101_GEN_neutrality0 } available = { has_government = neutrality } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_manpower = 12000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 } } }
- focus = { id = SP101_GEN_neutrality3 icon = GFX_SP100_goal_0bf01133d56030 x = 16 y = 9 cost = 4 prerequisite = { focus = SP101_GEN_neutrality1 } available = { has_government = neutrality } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } } }
- focus = { id = SP101_GEN_communism0 icon = GFX_SP100_goal_a66cf46c30bc03 x = 22 y = 8 cost = 4 prerequisite = { focus = SP26_GEN_settlement_communism } available = { has_government = communism } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_ideas = SP101_GEN_communism_idea } }
- focus = { id = SP101_GEN_communism1 icon = GFX_SP100_goal_c8cc38d91c20ae x = 24 y = 8 cost = 4 prerequisite = { focus = SP26_GEN_settlement_communism } available = { has_government = communism } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } } }
- focus = { id = SP101_GEN_communism2 icon = GFX_SP100_goal_fbaddbac7b3424 x = 22 y = 9 cost = 4 prerequisite = { focus = SP101_GEN_communism0 } available = { has_government = communism } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_manpower = 12000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 } } }
- focus = { id = SP101_GEN_communism3 icon = GFX_SP100_goal_7dc5405d8c8ee0 x = 24 y = 9 cost = 4 prerequisite = { focus = SP101_GEN_communism1 } available = { has_government = communism } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } } }
- focus = { id = SP101_GEN_fascism0 icon = GFX_SP100_goal_d14bab41152a69 x = 28 y = 8 cost = 4 prerequisite = { focus = SP26_GEN_settlement_fascism } available = { has_government = fascism } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_ideas = SP101_GEN_fascism_idea } }
- focus = { id = SP101_GEN_fascism1 icon = GFX_SP100_goal_5a7e42450a2924 x = 30 y = 8 cost = 4 prerequisite = { focus = SP26_GEN_settlement_fascism } available = { has_government = fascism } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } } }
- focus = { id = SP101_GEN_fascism2 icon = GFX_SP100_goal_3796a46b27c3b6 x = 28 y = 9 cost = 4 prerequisite = { focus = SP101_GEN_fascism0 } available = { has_government = fascism } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_manpower = 12000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 } } }
- focus = { id = SP101_GEN_fascism3 icon = GFX_SP100_goal_cd88dc28d79ab8 x = 30 y = 9 cost = 4 prerequisite = { focus = SP101_GEN_fascism1 } available = { has_government = fascism } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } } }
-
+ focus = {
+  id = SP26_GEN_political_debate
+  icon = GFX_SP40_goal_GEN_political_debate
+  x = 28
+  y = 0
+  cost = 5
+  ai_will_do = { factor = 15 }
+  completion_reward = {
+   add_political_power = 50
+  }
+ }
+ focus = {
+  id = SP26_GEN_army_doctrine
+  icon = GFX_SP40_goal_GEN_army_doctrine
+  x = 5
+  y = 0
+  cost = 5
+  ai_will_do = { factor = 15 }
+  completion_reward = {
+   add_ideas = SP26_GEN_army_doctrine
+   army_experience = 5
+  }
+ }
+ focus = {
+  id = SP26_GEN_infantry_school
+  icon = GFX_SP40_goal_GEN_infantry_school
+  x = 1
+  y = 1
+  cost = 5
+  prerequisite = { focus = SP26_GEN_army_doctrine }
+  ai_will_do = { factor = 15 }
+  completion_reward = {
+   add_political_power = 50
+   add_war_support = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_artillery_school
+  icon = GFX_SP40_goal_GEN_artillery_school
+  x = 4
+  y = 1
+  cost = 5
+  prerequisite = { focus = SP26_GEN_army_doctrine }
+  ai_will_do = { factor = 15 }
+  completion_reward = {
+   add_political_power = 50
+   add_war_support = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_motorised_corps
+  icon = GFX_SP40_goal_GEN_motorised_corps
+  x = 7
+  y = 1
+  cost = 5
+  prerequisite = { focus = SP26_GEN_army_doctrine }
+  ai_will_do = { factor = 15 }
+  completion_reward = {
+   add_political_power = 50
+   add_war_support = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_air_program
+  icon = GFX_SP40_goal_GEN_air_program
+  x = 10
+  y = 1
+  cost = 5
+  prerequisite = { focus = SP26_GEN_army_doctrine }
+  ai_will_do = { factor = 15 }
+  completion_reward = {
+   add_political_power = 50
+   add_war_support = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_staff_college
+  icon = GFX_SP40_goal_GEN_staff_college
+  x = 2
+  y = 2
+  cost = 5
+  prerequisite = { focus = SP26_GEN_infantry_school }
+  ai_will_do = { factor = 12 }
+  completion_reward = {
+   add_political_power = 50
+   add_stability = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_supply_depots
+  icon = GFX_SP40_goal_GEN_supply_depots
+  x = 5
+  y = 2
+  cost = 5
+  prerequisite = { focus = SP26_GEN_artillery_school }
+  ai_will_do = { factor = 12 }
+  completion_reward = {
+   add_political_power = 50
+  }
+ }
+ focus = {
+  id = SP26_GEN_joint_planning
+  icon = GFX_SP40_goal_GEN_joint_planning
+  x = 8
+  y = 2
+  cost = 5
+  prerequisite = { focus = SP26_GEN_motorised_corps }
+  prerequisite = { focus = SP26_GEN_air_program }
+  ai_will_do = { factor = 12 }
+  completion_reward = {
+   add_political_power = 75
+   add_war_support = 0.05
+  }
+ }
+ focus = {
+  id = SP26_GEN_modern_army
+  icon = GFX_SP40_goal_GEN_modern_army
+  x = 5
+  y = 3
+  cost = 5
+  prerequisite = { focus = SP26_GEN_staff_college }
+  prerequisite = { focus = SP26_GEN_supply_depots }
+  prerequisite = { focus = SP26_GEN_joint_planning }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_ideas = SP26_GEN_modern_army
+   add_manpower = 30000
+   add_war_support = 0.05
+   add_stability = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_economic_program
+  icon = GFX_SP40_goal_GEN_economic_program
+  x = 16
+  y = 0
+  cost = 5
+  ai_will_do = { factor = 15 }
+  completion_reward = {
+   add_political_power = 50
+  }
+ }
+ focus = {
+  id = SP26_GEN_industry_drive
+  icon = GFX_SP40_goal_GEN_industry_drive
+  x = 13
+  y = 1
+  cost = 5
+  prerequisite = { focus = SP26_GEN_economic_program }
+  ai_will_do = { factor = 15 }
+  completion_reward = {
+   add_political_power = 50
+  }
+ }
+ focus = {
+  id = SP26_GEN_agriculture_program
+  icon = GFX_SP40_goal_GEN_agriculture_program
+  x = 16
+  y = 1
+  cost = 5
+  prerequisite = { focus = SP26_GEN_economic_program }
+  ai_will_do = { factor = 15 }
+  completion_reward = {
+   add_political_power = 50
+   add_stability = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_infrastructure_program
+  icon = GFX_SP40_goal_GEN_infrastructure_program
+  x = 19
+  y = 1
+  cost = 5
+  prerequisite = { focus = SP26_GEN_economic_program }
+  ai_will_do = { factor = 15 }
+  completion_reward = {
+   add_political_power = 50
+  }
+ }
+ focus = {
+  id = SP26_GEN_heavy_industry
+  icon = GFX_SP40_goal_GEN_heavy_industry
+  x = 13
+  y = 2
+  cost = 5
+  prerequisite = { focus = SP26_GEN_industry_drive }
+  ai_will_do = { factor = 12 }
+  completion_reward = {
+   random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+  }
+ }
+ focus = {
+  id = SP26_GEN_mechanised_agriculture
+  icon = GFX_SP40_goal_GEN_mechanised_agriculture
+  x = 16
+  y = 2
+  cost = 5
+  prerequisite = { focus = SP26_GEN_agriculture_program }
+  ai_will_do = { factor = 12 }
+  completion_reward = {
+   add_stability = 0.05
+   add_political_power = 50
+  }
+ }
+ focus = {
+  id = SP26_GEN_research_program
+  icon = GFX_SP40_goal_GEN_research_program
+  x = 19
+  y = 2
+  cost = 5
+  prerequisite = { focus = SP26_GEN_infrastructure_program }
+  ai_will_do = { factor = 12 }
+  completion_reward = {
+   add_ideas = SP26_GEN_research
+   add_research_slot = 1
+  }
+ }
+ focus = {
+  id = SP26_GEN_factories_program
+  icon = GFX_SP40_goal_GEN_factories_program
+  x = 14
+  y = 3
+  cost = 5
+  prerequisite = { focus = SP26_GEN_heavy_industry }
+  prerequisite = { focus = SP26_GEN_mechanised_agriculture }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   random_owned_controlled_state = { limit = { is_core_of = ROOT } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+  }
+ }
+ focus = {
+  id = SP26_GEN_power_grid
+  icon = GFX_SP40_goal_GEN_power_grid
+  x = 17
+  y = 3
+  cost = 5
+  prerequisite = { focus = SP26_GEN_mechanised_agriculture }
+  prerequisite = { focus = SP26_GEN_research_program }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_political_power = 75
+   add_stability = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_economic_mobilization
+  icon = GFX_SP40_goal_GEN_economic_mobilization
+  x = 16
+  y = 4
+  cost = 5
+  prerequisite = { focus = SP26_GEN_factories_program }
+  prerequisite = { focus = SP26_GEN_power_grid }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_ideas = SP26_GEN_war_economy
+   add_political_power = 100
+   add_stability = 0.05
+   add_war_support = 0.05
+  }
+ }
+ focus = {
+  id = SP26_GEN_choose_democratic
+  icon = GFX_SP40_goal_GEN_choose_democratic
+  x = 22
+  y = 1
+  cost = 5
+  prerequisite = { focus = SP26_GEN_political_debate }
+  available = { has_government = democratic }
+  ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = democratic } } modifier = { factor = 0.2 limit = { NOT = { has_government = democratic } } } }
+  completion_reward = {
+   add_political_power = 75
+   add_stability = 0.05
+  }
+ }
+ focus = {
+  id = SP26_GEN_parliament_reform
+  icon = GFX_SP40_goal_GEN_parliament_reform
+  x = 22
+  y = 2
+  cost = 5
+  prerequisite = { focus = SP26_GEN_choose_democratic }
+  ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = democratic } } modifier = { factor = 0.2 limit = { NOT = { has_government = democratic } } } }
+  completion_reward = {
+   add_political_power = 50
+   add_stability = 0.05
+  }
+ }
+ focus = {
+  id = SP26_GEN_civil_rights
+  icon = GFX_SP40_goal_GEN_civil_rights
+  x = 22
+  y = 3
+  cost = 5
+  prerequisite = { focus = SP26_GEN_parliament_reform }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_stability = 0.05
+   country_event = { id = sp26_gen.dem_fork days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_dem_international_missions
+  icon = GFX_SP40_goal_GEN_dem_international_missions
+  x = 21
+  y = 4
+  cost = 5
+  prerequisite = { focus = SP26_GEN_civil_rights }
+  available = { NOT = { has_completed_focus = SP26_GEN_dem_sovereign_guard } }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_political_power = 75
+   add_stability = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_dem_sovereign_guard
+  icon = GFX_SP40_goal_GEN_dem_sovereign_guard
+  x = 23
+  y = 4
+  cost = 5
+  prerequisite = { focus = SP26_GEN_civil_rights }
+  available = { NOT = { has_completed_focus = SP26_GEN_dem_international_missions } }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_political_power = 50
+   add_war_support = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_dem_collective_security
+  icon = GFX_SP40_goal_GEN_dem_collective_security
+  x = 21
+  y = 5
+  cost = 5
+  prerequisite = { focus = SP26_GEN_dem_international_missions }
+  available = { NOT = { has_completed_focus = SP26_GEN_dem_citizen_militia } }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_political_power = 50
+   add_stability = 0.03
+   country_event = { id = sp26_gen.dem_path days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_dem_citizen_militia
+  icon = GFX_SP40_goal_GEN_dem_citizen_militia
+  x = 23
+  y = 5
+  cost = 5
+  prerequisite = { focus = SP26_GEN_dem_sovereign_guard }
+  available = { NOT = { has_completed_focus = SP26_GEN_dem_collective_security } }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_manpower = 20000
+   add_war_support = 0.03
+   country_event = { id = sp26_gen.dem_path days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_welfare_state
+  icon = GFX_SP40_goal_GEN_welfare_state
+  x = 22
+  y = 6
+  cost = 5
+  prerequisite = { focus = SP26_GEN_civil_rights }
+  available = { OR = { has_completed_focus = SP26_GEN_dem_collective_security has_completed_focus = SP26_GEN_dem_citizen_militia } }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_stability = 0.05
+   add_political_power = 50
+  }
+ }
+ focus = {
+  id = SP26_GEN_dem_concert
+  icon = GFX_SP40_goal_GEN_dem_concert
+  x = 22
+  y = 7
+  cost = 5
+  prerequisite = { focus = SP26_GEN_welfare_state }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_ideas = SP26_GEN_dem_diplomacy
+   add_political_power = 50
+   country_event = { id = sp26_gen.dem_finale days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_consolidated_democracy
+  icon = GFX_SP40_goal_GEN_consolidated_democracy
+  x = 22
+  y = 8
+  cost = 5
+  prerequisite = { focus = SP26_GEN_dem_concert }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_ideas = SP26_GEN_democratic_order
+   add_stability = 0.08
+   add_political_power = 75
+  }
+ }
+ focus = {
+  id = SP26_GEN_choose_neutrality
+  icon = GFX_SP40_goal_GEN_choose_neutrality
+  x = 26
+  y = 1
+  cost = 5
+  prerequisite = { focus = SP26_GEN_political_debate }
+  available = { has_government = neutrality }
+  ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = neutrality } } modifier = { factor = 0.2 limit = { NOT = { has_government = neutrality } } } }
+  completion_reward = {
+   add_political_power = 75
+   add_stability = 0.05
+  }
+ }
+ focus = {
+  id = SP26_GEN_executive_authority
+  icon = GFX_SP40_goal_GEN_executive_authority
+  x = 26
+  y = 2
+  cost = 5
+  prerequisite = { focus = SP26_GEN_choose_neutrality }
+  ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = neutrality } } modifier = { factor = 0.2 limit = { NOT = { has_government = neutrality } } } }
+  completion_reward = {
+   add_political_power = 50
+   add_stability = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_civil_service
+  icon = GFX_SP40_goal_GEN_civil_service
+  x = 26
+  y = 3
+  cost = 5
+  prerequisite = { focus = SP26_GEN_executive_authority }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_stability = 0.05
+   add_political_power = 50
+   country_event = { id = sp26_gen.neu_fork days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_neu_open_trade
+  icon = GFX_SP40_goal_GEN_neu_open_trade
+  x = 25
+  y = 4
+  cost = 5
+  prerequisite = { focus = SP26_GEN_civil_service }
+  available = { NOT = { has_completed_focus = SP26_GEN_neu_fortress } }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_political_power = 75
+   add_stability = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_neu_fortress
+  icon = GFX_SP40_goal_GEN_neu_fortress
+  x = 27
+  y = 4
+  cost = 5
+  prerequisite = { focus = SP26_GEN_civil_service }
+  available = { NOT = { has_completed_focus = SP26_GEN_neu_open_trade } }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_manpower = 20000
+   add_war_support = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_neu_mediation
+  icon = GFX_SP40_goal_GEN_neu_mediation
+  x = 25
+  y = 5
+  cost = 5
+  prerequisite = { focus = SP26_GEN_neu_open_trade }
+  available = { NOT = { has_completed_focus = SP26_GEN_neu_frontier } }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_political_power = 50
+   add_stability = 0.03
+   country_event = { id = sp26_gen.neu_path days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_neu_frontier
+  icon = GFX_SP40_goal_GEN_neu_frontier
+  x = 27
+  y = 5
+  cost = 5
+  prerequisite = { focus = SP26_GEN_neu_fortress }
+  available = { NOT = { has_completed_focus = SP26_GEN_neu_mediation } }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_manpower = 20000
+   add_war_support = 0.03
+   country_event = { id = sp26_gen.neu_path days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_territorial_defense
+  icon = GFX_SP40_goal_GEN_territorial_defense
+  x = 26
+  y = 6
+  cost = 5
+  prerequisite = { focus = SP26_GEN_civil_service }
+  available = { OR = { has_completed_focus = SP26_GEN_neu_mediation has_completed_focus = SP26_GEN_neu_frontier } }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_manpower = 20000
+   add_war_support = 0.05
+  }
+ }
+ focus = {
+  id = SP26_GEN_neu_guaranteed
+  icon = GFX_SP40_goal_GEN_neu_guaranteed
+  x = 26
+  y = 7
+  cost = 5
+  prerequisite = { focus = SP26_GEN_territorial_defense }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_ideas = SP26_GEN_neu_diplomacy
+   add_political_power = 50
+   country_event = { id = sp26_gen.neu_finale days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_stable_order
+  icon = GFX_SP40_goal_GEN_stable_order
+  x = 26
+  y = 8
+  cost = 5
+  prerequisite = { focus = SP26_GEN_neu_guaranteed }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_ideas = SP26_GEN_stable_order
+   add_stability = 0.08
+   add_political_power = 75
+  }
+ }
+ focus = {
+  id = SP26_GEN_choose_communism
+  icon = GFX_SP40_goal_GEN_choose_communism
+  x = 30
+  y = 1
+  cost = 5
+  prerequisite = { focus = SP26_GEN_political_debate }
+  available = { has_government = communism }
+  ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = communism } } modifier = { factor = 0.2 limit = { NOT = { has_government = communism } } } }
+  completion_reward = {
+   add_political_power = 75
+   add_stability = 0.05
+  }
+ }
+ focus = {
+  id = SP26_GEN_workers_power
+  icon = GFX_SP40_goal_GEN_workers_power
+  x = 30
+  y = 2
+  cost = 5
+  prerequisite = { focus = SP26_GEN_choose_communism }
+  ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = communism } } modifier = { factor = 0.2 limit = { NOT = { has_government = communism } } } }
+  completion_reward = {
+   add_political_power = 50
+   add_war_support = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_planned_economy
+  icon = GFX_SP40_goal_GEN_planned_economy
+  x = 30
+  y = 3
+  cost = 5
+  prerequisite = { focus = SP26_GEN_workers_power }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_political_power = 75
+   country_event = { id = sp26_gen.com_fork days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_com_export
+  icon = GFX_SP40_goal_GEN_com_export
+  x = 29
+  y = 4
+  cost = 5
+  prerequisite = { focus = SP26_GEN_planned_economy }
+  available = { NOT = { has_completed_focus = SP26_GEN_com_fortress_state } }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_political_power = 75
+   add_war_support = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_com_fortress_state
+  icon = GFX_SP40_goal_GEN_com_fortress_state
+  x = 31
+  y = 4
+  cost = 5
+  prerequisite = { focus = SP26_GEN_planned_economy }
+  available = { NOT = { has_completed_focus = SP26_GEN_com_export } }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_political_power = 50
+   add_stability = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_com_world_bureau
+  icon = GFX_SP40_goal_GEN_com_world_bureau
+  x = 29
+  y = 5
+  cost = 5
+  prerequisite = { focus = SP26_GEN_com_export }
+  available = { NOT = { has_completed_focus = SP26_GEN_com_purge_elites } }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_political_power = 50
+   add_war_support = 0.03
+   country_event = { id = sp26_gen.com_path days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_com_purge_elites
+  icon = GFX_SP40_goal_GEN_com_purge_elites
+  x = 31
+  y = 5
+  cost = 5
+  prerequisite = { focus = SP26_GEN_com_fortress_state }
+  available = { NOT = { has_completed_focus = SP26_GEN_com_world_bureau } }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_political_power = 50
+   add_war_support = 0.05
+   country_event = { id = sp26_gen.com_path days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_collectivization
+  icon = GFX_SP40_goal_GEN_collectivization
+  x = 30
+  y = 6
+  cost = 5
+  prerequisite = { focus = SP26_GEN_planned_economy }
+  available = { OR = { has_completed_focus = SP26_GEN_com_world_bureau has_completed_focus = SP26_GEN_com_purge_elites } }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_stability = -0.02
+   add_manpower = 20000
+  }
+ }
+ focus = {
+  id = SP26_GEN_com_commonwealth
+  icon = GFX_SP40_goal_GEN_com_commonwealth
+  x = 30
+  y = 7
+  cost = 5
+  prerequisite = { focus = SP26_GEN_collectivization }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_ideas = SP26_GEN_com_diplomacy
+   add_political_power = 50
+   country_event = { id = sp26_gen.com_finale days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_socialist_state
+  icon = GFX_SP40_goal_GEN_socialist_state
+  x = 30
+  y = 8
+  cost = 5
+  prerequisite = { focus = SP26_GEN_com_commonwealth }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_ideas = SP26_GEN_socialist_order
+   add_stability = 0.08
+   add_political_power = 75
+  }
+ }
+ focus = {
+  id = SP26_GEN_choose_fascism
+  icon = GFX_SP40_goal_GEN_choose_fascism
+  x = 34
+  y = 1
+  cost = 5
+  prerequisite = { focus = SP26_GEN_political_debate }
+  available = { has_government = fascism_ideology }
+  ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = fascism_ideology } } modifier = { factor = 0.2 limit = { NOT = { has_government = fascism_ideology } } } }
+  completion_reward = {
+   add_political_power = 75
+   add_war_support = 0.05
+  }
+ }
+ focus = {
+  id = SP26_GEN_national_revival
+  icon = GFX_SP40_goal_GEN_national_revival
+  x = 34
+  y = 2
+  cost = 5
+  prerequisite = { focus = SP26_GEN_choose_fascism }
+  ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = fascism_ideology } } modifier = { factor = 0.2 limit = { NOT = { has_government = fascism_ideology } } } }
+  completion_reward = {
+   add_political_power = 50
+   add_war_support = 0.05
+  }
+ }
+ focus = {
+  id = SP26_GEN_strong_state
+  icon = GFX_SP40_goal_GEN_strong_state
+  x = 34
+  y = 3
+  cost = 5
+  prerequisite = { focus = SP26_GEN_national_revival }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_stability = 0.03
+   add_war_support = 0.05
+   country_event = { id = sp26_gen.fas_fork days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_fas_client_states
+  icon = GFX_SP40_goal_GEN_fas_client_states
+  x = 33
+  y = 4
+  cost = 5
+  prerequisite = { focus = SP26_GEN_strong_state }
+  available = { NOT = { has_completed_focus = SP26_GEN_fas_autarky } }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_political_power = 75
+   add_war_support = 0.03
+  }
+ }
+ focus = {
+  id = SP26_GEN_fas_autarky
+  icon = GFX_SP40_goal_GEN_fas_autarky
+  x = 35
+  y = 4
+  cost = 5
+  prerequisite = { focus = SP26_GEN_strong_state }
+  available = { NOT = { has_completed_focus = SP26_GEN_fas_client_states } }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   add_political_power = 50
+   add_war_support = 0.05
+  }
+ }
+ focus = {
+  id = SP26_GEN_fas_spheres
+  icon = GFX_SP40_goal_GEN_fas_spheres
+  x = 33
+  y = 5
+  cost = 5
+  prerequisite = { focus = SP26_GEN_fas_client_states }
+  available = { NOT = { has_completed_focus = SP26_GEN_fas_war_staff } }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_political_power = 50
+   add_war_support = 0.03
+   country_event = { id = sp26_gen.fas_path days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_fas_war_staff
+  icon = GFX_SP40_goal_GEN_fas_war_staff
+  x = 35
+  y = 5
+  cost = 5
+  prerequisite = { focus = SP26_GEN_fas_autarky }
+  available = { NOT = { has_completed_focus = SP26_GEN_fas_spheres } }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_manpower = 20000
+   add_war_support = 0.05
+   country_event = { id = sp26_gen.fas_path days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_corporative_state
+  icon = GFX_SP40_goal_GEN_corporative_state
+  x = 34
+  y = 6
+  cost = 5
+  prerequisite = { focus = SP26_GEN_strong_state }
+  available = { OR = { has_completed_focus = SP26_GEN_fas_spheres has_completed_focus = SP26_GEN_fas_war_staff } }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_political_power = 75
+  }
+ }
+ focus = {
+  id = SP26_GEN_fas_imperial_bloc
+  icon = GFX_SP40_goal_GEN_fas_imperial_bloc
+  x = 34
+  y = 7
+  cost = 5
+  prerequisite = { focus = SP26_GEN_corporative_state }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_ideas = SP26_GEN_fas_diplomacy
+   add_political_power = 50
+   country_event = { id = sp26_gen.fas_finale days = 7 }
+  }
+ }
+ focus = {
+  id = SP26_GEN_new_order
+  icon = GFX_SP40_goal_GEN_new_order
+  x = 34
+  y = 8
+  cost = 5
+  prerequisite = { focus = SP26_GEN_fas_imperial_bloc }
+  ai_will_do = { factor = 8 }
+  completion_reward = {
+   add_ideas = SP26_GEN_new_order
+   add_stability = 0.08
+   add_war_support = 0.08
+  }
+ }
 }

@@ -603,3 +603,5 @@
  sp39.15493.d:0 "The authorities have agreed to transfer $STATE_164$. The state is once again part of our homeland."
  sp39.15494.t:0 "Our demand for $STATE_164$ is refused"
  sp39.15494.d:0 "The government refuses to relinquish $STATE_164$. If the rejecting government still owns and controls the state, we can prepare a war goal against it, or step back from confrontation."
+ SP38_TUR_ultimatum_1084:0 "Demand the return of Kars"
+ SP38_TUR_ultimatum_1084_desc:0 "Issue an ultimatum demanding the return of Kars."

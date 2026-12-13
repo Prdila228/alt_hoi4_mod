@@ -52,7 +52,7 @@ country_event = {
  title = sp29.7.t
  desc = sp29.7.d
  is_triggered_only = yes
- option = { name = sp29.7.a0 ai_chance = { factor = 0 } GER = { create_wargoal = { type = annex_everything target = WGR } } add_war_support = 0.05 }
+ option = { name = sp29.7.a0 ai_chance = { factor = 0 } GER = { create_wargoal = { type = annex_everything target = WGR  expiry = 3650} } add_war_support = 0.05 }
  option = { name = sp29.7.a1 ai_chance = { factor = 100 } if = { limit = { country_exists = GER country_exists = WGR } GER = { annex_country = { target = WGR transfer_troops = yes } } } }
 }
 country_event = {
@@ -115,7 +115,7 @@ country_event = {
  title = sp29.26.t
  desc = sp29.26.d
  is_triggered_only = yes
- option = { name = sp29.26.a0 ai_chance = { factor = 0 } WGR = { set_country_flag = SP29_rhine_offer_refused add_political_power = 25 create_wargoal = { type = annex_everything target = GER } country_event = { id = sp47.1 } } }
+ option = { name = sp29.26.a0 ai_chance = { factor = 0 } WGR = { set_country_flag = SP29_rhine_offer_refused add_political_power = 25 create_wargoal = { type = annex_everything target = GER  expiry = 3650} country_event = { id = sp47.1 } } }
  option = { name = sp29.26.a1 ai_chance = { factor = 100 } if = { limit = { country_exists = WGR country_exists = GER } WGR = { annex_country = { target = GER transfer_troops = yes } } } }
 }
 country_event = {

@@ -370,32 +370,32 @@ country_event = { id = sp100.61 title = sp100.61.t desc = sp100.61.d is_triggere
 
 country_event = { id = sp100.62 title = sp100.62.t desc = sp100.62.d is_triggered_only = yes
  option = { name = sp100.62.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = CHI } } if = { limit = { country_exists = CHI NOT = { has_war_with = CHI } } if = { limit = { is_subject = no has_war = no CHI = { has_war = no } } if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes } leave_faction = yes } every_owned_state = { add_core_of = CHI } CHI = { annex_country = { target = GXC transfer_troops = yes } } } } }
- option = { name = sp100.62.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = GXC } } }
+ option = { name = sp100.62.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = GXC  expiry = 3650} } }
 }
 
 country_event = { id = sp100.63 title = sp100.63.t desc = sp100.63.d is_triggered_only = yes
  option = { name = sp100.63.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = CHI } } if = { limit = { country_exists = CHI NOT = { has_war_with = CHI } } if = { limit = { is_subject = no has_war = no CHI = { has_war = no } } if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes } leave_faction = yes } every_owned_state = { add_core_of = CHI } CHI = { annex_country = { target = YUN transfer_troops = yes } } } } }
- option = { name = sp100.63.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = YUN } } }
+ option = { name = sp100.63.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = YUN  expiry = 3650} } }
 }
 
 country_event = { id = sp100.64 title = sp100.64.t desc = sp100.64.d is_triggered_only = yes
  option = { name = sp100.64.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = CHI } } if = { limit = { country_exists = CHI NOT = { has_war_with = CHI } } if = { limit = { is_subject = no has_war = no CHI = { has_war = no } } if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes } leave_faction = yes } every_owned_state = { add_core_of = CHI } CHI = { annex_country = { target = XSM transfer_troops = yes } } } } }
- option = { name = sp100.64.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = XSM } } }
+ option = { name = sp100.64.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = XSM  expiry = 3650} } }
 }
 
 country_event = { id = sp100.65 title = sp100.65.t desc = sp100.65.d is_triggered_only = yes
  option = { name = sp100.65.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = CHI } } if = { limit = { country_exists = CHI NOT = { has_war_with = CHI } } if = { limit = { is_subject = no has_war = no CHI = { has_war = no } } if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes } leave_faction = yes } every_owned_state = { add_core_of = CHI } CHI = { annex_country = { target = SHX transfer_troops = yes } } } } }
- option = { name = sp100.65.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = SHX } } }
+ option = { name = sp100.65.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = SHX  expiry = 3650} } }
 }
 
 country_event = { id = sp100.66 title = sp100.66.t desc = sp100.66.d is_triggered_only = yes
  option = { name = sp100.66.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = CHI } } if = { limit = { country_exists = CHI NOT = { has_war_with = CHI } } if = { limit = { is_subject = no has_war = no CHI = { has_war = no } } if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes } leave_faction = yes } every_owned_state = { add_core_of = CHI } CHI = { annex_country = { target = GXC transfer_troops = yes } } } } }
- option = { name = sp100.66.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = GXC } } }
+ option = { name = sp100.66.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = GXC  expiry = 3650} } }
 }
 
 country_event = { id = sp100.67 title = sp100.67.t desc = sp100.67.d is_triggered_only = yes
  option = { name = sp100.67.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = CHI } } if = { limit = { country_exists = CHI NOT = { has_war_with = CHI } } if = { limit = { is_subject = no has_war = no CHI = { has_war = no } } if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes } leave_faction = yes } every_owned_state = { add_core_of = CHI } CHI = { annex_country = { target = YUN transfer_troops = yes } } } } }
- option = { name = sp100.67.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = YUN } } }
+ option = { name = sp100.67.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = YUN  expiry = 3650} } }
 }
 
 country_event = { id = sp100.68 title = sp100.68.t desc = sp100.68.d is_triggered_only = yes
@@ -436,7 +436,7 @@ country_event = { id = sp100.73 title = sp100.73.t desc = sp100.73.d is_triggere
 
 country_event = { id = sp100.74 title = sp100.74.t desc = sp100.74.d is_triggered_only = yes
  option = { name = sp100.74.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = CHI } } if = { limit = { country_exists = CHI NOT = { has_war_with = CHI } } if = { limit = { is_subject = no has_war = no CHI = { has_war = no } } if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes } leave_faction = yes } every_owned_state = { add_core_of = CHI } CHI = { annex_country = { target = PRC transfer_troops = yes } } } } }
- option = { name = sp100.74.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = PRC } } }
+ option = { name = sp100.74.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = PRC  expiry = 3650} } }
 }
 
 country_event = { id = sp100.75 title = sp100.75.t desc = sp100.75.d is_triggered_only = yes

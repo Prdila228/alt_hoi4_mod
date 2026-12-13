@@ -142,7 +142,6 @@ IF = {
 	add_ideas = PER_rural_feudalism_ns
 	add_ideas = PER_islamic_traditions_ns
 	add_ideas = PER_azerbaijan_resistance_idea
-	add_ideas = PER_kurdistan_resistance_idea
 
 	recruit_character = PER_reza_shah_pahlavi
 	recruit_character = PER_mohammed_reza_pahlavi

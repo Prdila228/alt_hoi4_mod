@@ -87,20 +87,6 @@ if = {
 	}
 }
 
-IF = {
-	limit = {
-		has_dlc = "Gotterdammerung"
-	}
-	give_guarantee = BEL
-}
-
-IF = {
-	limit = {
-		has_dlc = "Graveyard of Empires"
-	}
-	give_guarantee = IRQ
-}
-
 IRQ = {
 	give_military_access = ENG
 	IF = {

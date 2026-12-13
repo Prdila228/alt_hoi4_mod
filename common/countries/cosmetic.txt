@@ -8,6 +8,9 @@ RAJ_UK = {
 	color_ui = rgb { 200  10  10 }
 }
 
+SP40_ANATOLIAN_REPUBLIC = { color = rgb { 48 118 188 } color_ui = rgb { 48 118 188 } }
+SP40_OTTOMAN_EMPIRE = { color = rgb { 196 30 42 } color_ui = rgb { 196 30 42 } }
+SP40_TURKIC_SSR = { color = rgb { 185 20 28 } color_ui = rgb { 185 20 28 } }
 
 ROM_BALKAN_FEDERATION = {
  color = rgb { 20 55 130 }

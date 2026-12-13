@@ -1,4 +1,4 @@
-﻿capital = 291 # Baghdad
+capital = 291 # Baghdad
 
 oob = "IRQ_1936"
 
@@ -211,10 +211,6 @@ IF = {
 		modifier = IRQ_anglo_iraqi_treaty_in_place_opm
 	}
 
-	# Kurdish Resistance
-	676 = {
-		add_dynamic_modifier = { modifier = KUR_resistance_modifier }
-	}
 
 	# Unhappy and Autonomous Shia Tribes 
 	1010 = {
