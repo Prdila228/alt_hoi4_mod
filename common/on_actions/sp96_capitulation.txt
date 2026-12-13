@@ -1,5 +1,6 @@
 on_actions = {
  on_capitulation_immediate = { effect = {
+  if = { limit = { original_tag = RSF country_exists = TSR } TSR = { SP100_turkestan_rsf_capitulation_cleanup = yes } }
   if = { limit = { has_global_flag = SP94_wupr_created has_global_flag = SP98_wupr_war NOT = { has_global_flag = SP98_wupr_resolved } original_tag = GGG country_exists = POL POL = { has_war_with = GGG } OR = { FROM = { original_tag = POL } POL = { controls_state = 91 } } }
    set_global_flag = SP98_wupr_resolved
    POL = { annex_country = { target = GGG transfer_troops = no } }

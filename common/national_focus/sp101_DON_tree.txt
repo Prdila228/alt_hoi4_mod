@@ -1,14 +1,915 @@
 focus_tree = { id = sp101_DON_tree country = { factor = 0 modifier = { add = 1000010 original_tag = DON } } default = no reset_on_civilwar = no
- focus = { id = SP101_DON_start icon = GFX_SP100_goal_19815feffb3104 x = 6 y = 0 cost = 2 available = { has_global_flag = SP94_revolution_started } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_stability = 0.04 } }
- focus = { id = SP101_DON_staff icon = GFX_SP100_goal_abbd28078089ff x = 2 y = 1 cost = 2 prerequisite = { focus = SP101_DON_start } available = { has_global_flag = SP94_revolution_started } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { army_experience = 20 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 producer = DON } } }
- focus = { id = SP101_DON_horses icon = GFX_SP100_goal_22826c44e3e60a x = 0 y = 2 cost = 2 prerequisite = { focus = SP101_DON_staff } available = { has_global_flag = SP94_revolution_started } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_manpower = 12000 add_ideas = SP101_DON_army } }
- focus = { id = SP101_DON_depots icon = GFX_SP100_goal_c4119fcd2e1cf8 x = 4 y = 2 cost = 2 prerequisite = { focus = SP101_DON_staff } available = { has_global_flag = SP94_revolution_started } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1800 producer = DON } add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 100 producer = DON } } }
- focus = { id = SP101_DON_rail icon = GFX_SP100_goal_f90bc9d30bcb2f x = 2 y = 3 cost = 2 prerequisite = { focus = SP101_DON_horses } prerequisite = { focus = SP101_DON_depots } available = { has_global_flag = SP94_revolution_started } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 25 producer = DON } add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 120 producer = DON } } }
- focus = { id = SP101_DON_economy icon = GFX_SP100_goal_11fea81e2570c6 x = 10 y = 1 cost = 2 prerequisite = { focus = SP101_DON_start } available = { has_global_flag = SP94_revolution_started } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } } }
- focus = { id = SP101_DON_farm icon = GFX_SP100_goal_6b332d44f454bf x = 8 y = 2 cost = 2 prerequisite = { focus = SP101_DON_economy } available = { has_global_flag = SP94_revolution_started } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_manpower = 8000 add_stability = 0.04 } }
- focus = { id = SP101_DON_works icon = GFX_SP100_goal_7a53212a73cf34 x = 12 y = 2 cost = 2 prerequisite = { focus = SP101_DON_economy } available = { has_global_flag = SP94_revolution_started } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_offsite_building = { type = arms_factory level = 1 } } }
- focus = { id = SP101_DON_recovery icon = GFX_SP100_goal_0cddb0b2798bba x = 10 y = 3 cost = 2 prerequisite = { focus = SP101_DON_farm } prerequisite = { focus = SP101_DON_works } available = { has_global_flag = SP94_revolution_started } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_ideas = SP101_DON_recovery } }
- focus = { id = SP101_DON_loyal icon = GFX_SP100_goal_e233988c53efb4 x = 18 y = 1 cost = 2 prerequisite = { focus = SP101_DON_start } available = { has_global_flag = SP94_revolution_started } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { if = { limit = { country_exists = WHT is_in_faction_with = WHT } WHT = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 producer = WHT } } } add_war_support = 0.06 } }
- focus = { id = SP101_DON_officers icon = GFX_SP100_goal_13cbf81defcc88 x = 18 y = 2 cost = 2 prerequisite = { focus = SP101_DON_loyal } available = { has_global_flag = SP94_revolution_started } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_ideas = SP101_DON_officers add_manpower = 10000 } }
- focus = { id = SP101_DON_front icon = GFX_SP100_goal_319c095cbc82c1 x = 18 y = 3 cost = 2 prerequisite = { focus = SP101_DON_officers } available = { has_global_flag = SP94_revolution_started } cancel_if_invalid = yes  ai_will_do = { factor = 45 } completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2200 producer = DON } army_experience = 20 } }
+ # 60 political focuses in four connected state-building branches.
+ # 8 army focuses and 8 industry focuses complete the military and economic branches.
+ focus = {
+  id = SP101_DON_p0_0
+  icon = GFX_SP100_goal_19815feffb3104
+  x = 16
+  y = 0
+  cost = 2
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_stability = 0.04 add_political_power = 25 }
+ }
+ focus = {
+  id = SP101_DON_p0_1
+  icon = GFX_SP100_goal_abbd28078089ff
+  x = 4
+  y = 2
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_0 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_stability = 0.02 }
+ }
+ focus = {
+  id = SP101_DON_p0_2
+  icon = GFX_SP100_goal_22826c44e3e60a
+  x = 4
+  y = 3
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_1 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_war_support = 0.03 }
+ }
+ focus = {
+  id = SP101_DON_p0_3
+  icon = GFX_SP100_goal_c4119fcd2e1cf8
+  x = 4
+  y = 4
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_2 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 4000 }
+ }
+ focus = {
+  id = SP101_DON_p0_4
+  icon = GFX_SP100_goal_f90bc9d30bcb2f
+  x = 4
+  y = 5
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_3 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_command_power = 10 }
+ }
+ focus = {
+  id = SP101_DON_p0_5
+  icon = GFX_SP100_goal_11fea81e2570c6
+  x = 4
+  y = 6
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_4 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 35 }
+ }
+ focus = {
+  id = SP101_DON_p0_6
+  icon = GFX_SP100_goal_6b332d44f454bf
+  x = 4
+  y = 7
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_5 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_stability = 0.02 add_war_support = 0.02 }
+ }
+ focus = {
+  id = SP101_DON_p0_7
+  icon = GFX_SP100_goal_7a53212a73cf34
+  x = 4
+  y = 8
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_6 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 6000 }
+ }
+ focus = {
+  id = SP101_DON_p0_8
+  icon = GFX_SP100_goal_0cddb0b2798bba
+  x = 4
+  y = 9
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_7 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 25 add_stability = 0.01 }
+ }
+ focus = {
+  id = SP101_DON_p0_9
+  icon = GFX_SP100_goal_e233988c53efb4
+  x = 4
+  y = 10
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_8 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_command_power = 15 }
+ }
+ focus = {
+  id = SP101_DON_p0_10
+  icon = GFX_SP100_goal_13cbf81defcc88
+  x = 4
+  y = 11
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_9 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_war_support = 0.04 }
+ }
+ focus = {
+  id = SP101_DON_p0_11
+  icon = GFX_SP100_goal_319c095cbc82c1
+  x = 4
+  y = 12
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_10 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_stability = 0.03 }
+ }
+ focus = {
+  id = SP101_DON_p0_12
+  icon = GFX_SP100_goal_19815feffb3104
+  x = 4
+  y = 13
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_11 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 40 }
+ }
+ focus = {
+  id = SP101_DON_p0_13
+  icon = GFX_SP100_goal_abbd28078089ff
+  x = 4
+  y = 14
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_12 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 5000 }
+ }
+ focus = {
+  id = SP101_DON_p0_14
+  icon = GFX_SP100_goal_22826c44e3e60a
+  x = 4
+  y = 15
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_13 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_research_slot = 1 add_stability = 0.04 add_ideas = SP101_DON_recovery }
+ }
+ focus = {
+  id = SP101_DON_p1_0
+  icon = GFX_SP100_goal_c4119fcd2e1cf8
+  x = 12
+  y = 1
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_0 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 4000 }
+ }
+ focus = {
+  id = SP101_DON_p1_1
+  icon = GFX_SP100_goal_f90bc9d30bcb2f
+  x = 12
+  y = 2
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_0 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_command_power = 10 }
+ }
+ focus = {
+  id = SP101_DON_p1_2
+  icon = GFX_SP100_goal_11fea81e2570c6
+  x = 12
+  y = 3
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_1 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 35 }
+ }
+ focus = {
+  id = SP101_DON_p1_3
+  icon = GFX_SP100_goal_6b332d44f454bf
+  x = 12
+  y = 4
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_2 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_stability = 0.02 add_war_support = 0.02 }
+ }
+ focus = {
+  id = SP101_DON_p1_4
+  icon = GFX_SP100_goal_7a53212a73cf34
+  x = 12
+  y = 5
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_3 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 6000 }
+ }
+ focus = {
+  id = SP101_DON_p1_5
+  icon = GFX_SP100_goal_0cddb0b2798bba
+  x = 12
+  y = 6
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_4 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 25 add_stability = 0.01 }
+ }
+ focus = {
+  id = SP101_DON_p1_6
+  icon = GFX_SP100_goal_e233988c53efb4
+  x = 12
+  y = 7
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_5 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_command_power = 15 }
+ }
+ focus = {
+  id = SP101_DON_p1_7
+  icon = GFX_SP100_goal_13cbf81defcc88
+  x = 12
+  y = 8
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_6 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_war_support = 0.04 }
+ }
+ focus = {
+  id = SP101_DON_p1_8
+  icon = GFX_SP100_goal_319c095cbc82c1
+  x = 12
+  y = 9
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_7 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_stability = 0.03 }
+ }
+ focus = {
+  id = SP101_DON_p1_9
+  icon = GFX_SP100_goal_19815feffb3104
+  x = 12
+  y = 10
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_8 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 40 }
+ }
+ focus = {
+  id = SP101_DON_p1_10
+  icon = GFX_SP100_goal_abbd28078089ff
+  x = 12
+  y = 11
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_9 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 5000 }
+ }
+ focus = {
+  id = SP101_DON_p1_11
+  icon = GFX_SP100_goal_22826c44e3e60a
+  x = 12
+  y = 12
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_10 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_war_support = 0.02 add_stability = 0.02 }
+ }
+ focus = {
+  id = SP101_DON_p1_12
+  icon = GFX_SP100_goal_c4119fcd2e1cf8
+  x = 12
+  y = 13
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_11 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 25 }
+ }
+ focus = {
+  id = SP101_DON_p1_13
+  icon = GFX_SP100_goal_f90bc9d30bcb2f
+  x = 12
+  y = 14
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_12 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_stability = 0.02 }
+ }
+ focus = {
+  id = SP101_DON_p1_14
+  icon = GFX_SP100_goal_11fea81e2570c6
+  x = 12
+  y = 15
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_13 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 10000 add_war_support = 0.05 }
+ }
+ focus = {
+  id = SP101_DON_p2_0
+  icon = GFX_SP100_goal_6b332d44f454bf
+  x = 20
+  y = 1
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_0 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_stability = 0.02 add_war_support = 0.02 }
+ }
+ focus = {
+  id = SP101_DON_p2_1
+  icon = GFX_SP100_goal_7a53212a73cf34
+  x = 20
+  y = 2
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_0 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 6000 }
+ }
+ focus = {
+  id = SP101_DON_p2_2
+  icon = GFX_SP100_goal_0cddb0b2798bba
+  x = 20
+  y = 3
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_1 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 25 add_stability = 0.01 }
+ }
+ focus = {
+  id = SP101_DON_p2_3
+  icon = GFX_SP100_goal_e233988c53efb4
+  x = 20
+  y = 4
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_2 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_command_power = 15 }
+ }
+ focus = {
+  id = SP101_DON_p2_4
+  icon = GFX_SP100_goal_13cbf81defcc88
+  x = 20
+  y = 5
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_3 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_war_support = 0.04 }
+ }
+ focus = {
+  id = SP101_DON_p2_5
+  icon = GFX_SP100_goal_319c095cbc82c1
+  x = 20
+  y = 6
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_4 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_stability = 0.03 }
+ }
+ focus = {
+  id = SP101_DON_p2_6
+  icon = GFX_SP100_goal_19815feffb3104
+  x = 20
+  y = 7
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_5 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 40 }
+ }
+ focus = {
+  id = SP101_DON_p2_7
+  icon = GFX_SP100_goal_abbd28078089ff
+  x = 20
+  y = 8
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_6 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 5000 }
+ }
+ focus = {
+  id = SP101_DON_p2_8
+  icon = GFX_SP100_goal_22826c44e3e60a
+  x = 20
+  y = 9
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_7 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_war_support = 0.02 add_stability = 0.02 }
+ }
+ focus = {
+  id = SP101_DON_p2_9
+  icon = GFX_SP100_goal_c4119fcd2e1cf8
+  x = 20
+  y = 10
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_8 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 25 }
+ }
+ focus = {
+  id = SP101_DON_p2_10
+  icon = GFX_SP100_goal_f90bc9d30bcb2f
+  x = 20
+  y = 11
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_9 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_stability = 0.02 }
+ }
+ focus = {
+  id = SP101_DON_p2_11
+  icon = GFX_SP100_goal_11fea81e2570c6
+  x = 20
+  y = 12
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_10 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_war_support = 0.03 }
+ }
+ focus = {
+  id = SP101_DON_p2_12
+  icon = GFX_SP100_goal_6b332d44f454bf
+  x = 20
+  y = 13
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_11 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 4000 }
+ }
+ focus = {
+  id = SP101_DON_p2_13
+  icon = GFX_SP100_goal_7a53212a73cf34
+  x = 20
+  y = 14
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_12 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_command_power = 10 }
+ }
+ focus = {
+  id = SP101_DON_p2_14
+  icon = GFX_SP100_goal_0cddb0b2798bba
+  x = 20
+  y = 15
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_13 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 75 add_stability = 0.05 }
+ }
+ focus = {
+  id = SP101_DON_p3_0
+  icon = GFX_SP100_goal_e233988c53efb4
+  x = 28
+  y = 1
+  cost = 2
+  prerequisite = { focus = SP101_DON_p0_0 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_command_power = 15 }
+ }
+ focus = {
+  id = SP101_DON_p3_1
+  icon = GFX_SP100_goal_13cbf81defcc88
+  x = 28
+  y = 2
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_0 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_war_support = 0.04 }
+ }
+ focus = {
+  id = SP101_DON_p3_2
+  icon = GFX_SP100_goal_319c095cbc82c1
+  x = 28
+  y = 3
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_1 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_stability = 0.03 }
+ }
+ focus = {
+  id = SP101_DON_p3_3
+  icon = GFX_SP100_goal_19815feffb3104
+  x = 28
+  y = 4
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_2 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 40 }
+ }
+ focus = {
+  id = SP101_DON_p3_4
+  icon = GFX_SP100_goal_abbd28078089ff
+  x = 28
+  y = 5
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_3 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 5000 }
+ }
+ focus = {
+  id = SP101_DON_p3_5
+  icon = GFX_SP100_goal_22826c44e3e60a
+  x = 28
+  y = 6
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_4 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_war_support = 0.02 add_stability = 0.02 }
+ }
+ focus = {
+  id = SP101_DON_p3_6
+  icon = GFX_SP100_goal_c4119fcd2e1cf8
+  x = 28
+  y = 7
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_5 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 25 }
+ }
+ focus = {
+  id = SP101_DON_p3_7
+  icon = GFX_SP100_goal_f90bc9d30bcb2f
+  x = 28
+  y = 8
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_6 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_stability = 0.02 }
+ }
+ focus = {
+  id = SP101_DON_p3_8
+  icon = GFX_SP100_goal_11fea81e2570c6
+  x = 28
+  y = 9
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_7 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_war_support = 0.03 }
+ }
+ focus = {
+  id = SP101_DON_p3_9
+  icon = GFX_SP100_goal_6b332d44f454bf
+  x = 28
+  y = 10
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_8 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 4000 }
+ }
+ focus = {
+  id = SP101_DON_p3_10
+  icon = GFX_SP100_goal_7a53212a73cf34
+  x = 28
+  y = 11
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_9 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_command_power = 10 }
+ }
+ focus = {
+  id = SP101_DON_p3_11
+  icon = GFX_SP100_goal_0cddb0b2798bba
+  x = 28
+  y = 12
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_10 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_political_power = 35 }
+ }
+ focus = {
+  id = SP101_DON_p3_12
+  icon = GFX_SP100_goal_e233988c53efb4
+  x = 28
+  y = 13
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_11 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_stability = 0.02 add_war_support = 0.02 }
+ }
+ focus = {
+  id = SP101_DON_p3_13
+  icon = GFX_SP100_goal_13cbf81defcc88
+  x = 28
+  y = 14
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_12 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 6000 }
+ }
+ focus = {
+  id = SP101_DON_p3_14
+  icon = GFX_SP100_goal_319c095cbc82c1
+  x = 28
+  y = 15
+  cost = 2
+  prerequisite = { focus = SP101_DON_p3_13 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_research_slot = 1 add_command_power = 25 }
+ }
+ focus = {
+  id = SP101_DON_army_0
+  icon = GFX_SP100_goal_22826c44e3e60a
+  x = 36
+  y = 5
+  cost = 2
+  prerequisite = { focus = SP101_DON_p1_4 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { army_experience = 15 }
+ }
+ focus = {
+  id = SP101_DON_army_1
+  icon = GFX_SP100_goal_c4119fcd2e1cf8
+  x = 36
+  y = 6
+  cost = 2
+  prerequisite = { focus = SP101_DON_army_0 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1200 producer = DON } }
+ }
+ focus = {
+  id = SP101_DON_army_2
+  icon = GFX_SP100_goal_f90bc9d30bcb2f
+  x = 36
+  y = 7
+  cost = 2
+  prerequisite = { focus = SP101_DON_army_1 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_manpower = 10000 add_ideas = SP101_DON_army }
+ }
+ focus = {
+  id = SP101_DON_army_3
+  icon = GFX_SP100_goal_11fea81e2570c6
+  x = 36
+  y = 8
+  cost = 2
+  prerequisite = { focus = SP101_DON_army_2 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 120 producer = DON } }
+ }
+ focus = {
+  id = SP101_DON_army_4
+  icon = GFX_SP100_goal_6b332d44f454bf
+  x = 36
+  y = 9
+  cost = 2
+  prerequisite = { focus = SP101_DON_army_3 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { army_experience = 25 add_command_power = 10 }
+ }
+ focus = {
+  id = SP101_DON_army_5
+  icon = GFX_SP100_goal_7a53212a73cf34
+  x = 36
+  y = 10
+  cost = 2
+  prerequisite = { focus = SP101_DON_army_4 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 100 producer = DON } }
+ }
+ focus = {
+  id = SP101_DON_army_6
+  icon = GFX_SP100_goal_0cddb0b2798bba
+  x = 36
+  y = 11
+  cost = 2
+  prerequisite = { focus = SP101_DON_army_5 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_ideas = SP101_DON_officers add_command_power = 20 }
+ }
+ focus = {
+  id = SP101_DON_army_7
+  icon = GFX_SP100_goal_e233988c53efb4
+  x = 36
+  y = 12
+  cost = 2
+  prerequisite = { focus = SP101_DON_army_6 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { army_experience = 30 add_war_support = 0.05 }
+ }
+ focus = {
+  id = SP101_DON_industry_0
+  icon = GFX_SP100_goal_7a53212a73cf34
+  x = 44
+  y = 5
+  cost = 2
+  prerequisite = { focus = SP101_DON_p2_4 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } }
+ }
+ focus = {
+  id = SP101_DON_industry_1
+  icon = GFX_SP100_goal_0cddb0b2798bba
+  x = 44
+  y = 6
+  cost = 2
+  prerequisite = { focus = SP101_DON_industry_0 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_offsite_building = { type = arms_factory level = 1 } }
+ }
+ focus = {
+  id = SP101_DON_industry_2
+  icon = GFX_SP100_goal_e233988c53efb4
+  x = 44
+  y = 7
+  cost = 2
+  prerequisite = { focus = SP101_DON_industry_1 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } }
+ }
+ focus = {
+  id = SP101_DON_industry_3
+  icon = GFX_SP100_goal_13cbf81defcc88
+  x = 44
+  y = 8
+  cost = 2
+  prerequisite = { focus = SP101_DON_industry_2 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_offsite_building = { type = arms_factory level = 1 } }
+ }
+ focus = {
+  id = SP101_DON_industry_4
+  icon = GFX_SP100_goal_319c095cbc82c1
+  x = 44
+  y = 9
+  cost = 2
+  prerequisite = { focus = SP101_DON_industry_3 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_research_slot = 1 }
+ }
+ focus = {
+  id = SP101_DON_industry_5
+  icon = GFX_SP100_goal_19815feffb3104
+  x = 44
+  y = 10
+  cost = 2
+  prerequisite = { focus = SP101_DON_industry_4 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 producer = DON } }
+ }
+ focus = {
+  id = SP101_DON_industry_6
+  icon = GFX_SP100_goal_abbd28078089ff
+  x = 44
+  y = 11
+  cost = 2
+  prerequisite = { focus = SP101_DON_industry_5 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_ideas = SP101_DON_recovery add_stability = 0.03 }
+ }
+ focus = {
+  id = SP101_DON_industry_7
+  icon = GFX_SP100_goal_22826c44e3e60a
+  x = 44
+  y = 12
+  cost = 2
+  prerequisite = { focus = SP101_DON_industry_6 }
+  available = { has_global_flag = SP94_revolution_started }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } add_offsite_building = { type = arms_factory level = 1 } }
+ }
 }

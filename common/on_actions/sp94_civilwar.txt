@@ -93,6 +93,11 @@ if = { limit = { has_global_flag = SP94_revolution_started has_country_flag = SP
  } }
  on_daily_GGG = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started has_global_flag = SP94_wupr_created is_subject = no } SP94_init_successor = yes }
+  if = { limit = { has_global_flag = SP94_wupr_created }
+   set_rule = { can_join_factions = no can_create_factions = no }
+   if = { limit = { is_in_faction = yes is_faction_leader = yes } dismantle_faction = yes }
+   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
+  }
  } }
  on_daily_EST = { effect = {
   if = { limit = { has_global_flag = SP94_revolution_started } SP94_init_successor = yes }

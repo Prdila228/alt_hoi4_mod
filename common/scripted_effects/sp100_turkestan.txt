@@ -16,8 +16,42 @@ else_if = { limit = { country_exists = TMS TMS = { SP100_turkestan_war = yes } c
 else_if = { limit = { country_exists = UZB UZB = { SP100_turkestan_war = yes } check_variable = { var = SP100_score_UZB value = SP100_score_TSR compare = greater_than_or_equals } check_variable = { var = SP100_score_UZB value = SP100_score_ZKS compare = greater_than_or_equals } check_variable = { var = SP100_score_UZB value = SP100_score_TMS compare = greater_than_or_equals } check_variable = { var = SP100_score_UZB value = SP100_score_KYR compare = greater_than_or_equals } } UZB = { if = { limit = { country_exists = TSR has_war_with = TSR } annex_country = { target = TSR transfer_troops = no } } if = { limit = { country_exists = ZKS has_war_with = ZKS } annex_country = { target = ZKS transfer_troops = no } } if = { limit = { country_exists = TMS has_war_with = TMS } annex_country = { target = TMS transfer_troops = no } } if = { limit = { country_exists = KYR has_war_with = KYR } annex_country = { target = KYR transfer_troops = no } } } }
 else_if = { limit = { country_exists = KYR KYR = { SP100_turkestan_war = yes } check_variable = { var = SP100_score_KYR value = SP100_score_TSR compare = greater_than_or_equals } check_variable = { var = SP100_score_KYR value = SP100_score_ZKS compare = greater_than_or_equals } check_variable = { var = SP100_score_KYR value = SP100_score_TMS compare = greater_than_or_equals } check_variable = { var = SP100_score_KYR value = SP100_score_UZB compare = greater_than_or_equals } } KYR = { if = { limit = { country_exists = TSR has_war_with = TSR } annex_country = { target = TSR transfer_troops = no } } if = { limit = { country_exists = ZKS has_war_with = ZKS } annex_country = { target = ZKS transfer_troops = no } } if = { limit = { country_exists = TMS has_war_with = TMS } annex_country = { target = TMS transfer_troops = no } } if = { limit = { country_exists = UZB has_war_with = UZB } annex_country = { target = UZB transfer_troops = no } } } }
 }
+SP100_turkestan_rsf_capitulation_cleanup = {
+ if = { limit = {
+  original_tag = TSR
+  has_global_flag = SP94_revolution_started
+  country_exists = RSF
+  RSF = { has_capitulated = yes }
+  owns_state = 584
+  controls_state = 584
+  owns_state = 585
+  controls_state = 585
+  owns_state = 586
+  controls_state = 586
+  owns_state = 732
+  controls_state = 732
+  owns_state = 742
+  controls_state = 742
+  owns_state = 830
+  controls_state = 830
+  owns_state = 831
+  controls_state = 831
+  owns_state = 832
+  controls_state = 832
+  owns_state = 1088
+  controls_state = 1088
+ }
+  set_global_flag = SP100_turkestan_resolved
+  if = { limit = { has_war_with = RSF } white_peace = { tag = RSF } }
+  remove_ideas = { SP98_turkestan_push_1 SP98_turkestan_push_2 SP100_turkestan_final_offensive }
+  clr_country_flag = SP98_turkestan_started
+  clr_country_flag = SP98_turkestan_wait
+ }
+}
+
 SP100_turkestan_tick = {
- if = { limit = { SP100_turkestan_war = yes }
+ SP100_turkestan_rsf_capitulation_cleanup = yes
+ if = { limit = { SP100_turkestan_war = yes NOT = { has_global_flag = SP100_turkestan_resolved } }
   if = { limit = { NOT = { has_global_flag = SP100_turkestan_start } } set_global_flag = SP100_turkestan_start }
   if = { limit = { has_global_flag = { flag = SP100_turkestan_start days > 364 } NOT = { has_global_flag = SP100_turkestan_resolution_lock } }
    set_global_flag = { flag = SP100_turkestan_resolution_lock days = 1 }

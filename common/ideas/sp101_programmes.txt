@@ -30,6 +30,9 @@ SP101_DON_officers = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } re
 SP101_KUB_army = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.08 army_org_factor = 0.05 } }
 SP101_KUB_recovery = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.10 } }
 SP101_KUB_officers = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.08 army_speed_factor = 0.05 } }
+SP101_DAG_army = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.08 army_org_factor = 0.05 } }
+SP101_DAG_recovery = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.10 } }
+SP101_DAG_officers = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.08 army_speed_factor = 0.05 } }
 SP101_CRI_army = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.08 army_org_factor = 0.05 } }
 SP101_CRI_recovery = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.10 } }
 SP101_CRI_whiteidea = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_defence_factor = 0.12 } }
