@@ -158,7 +158,7 @@ focus_tree = {
  mutually_exclusive = { focus = SP29_GER_delegates }
  available = { has_global_flag = SP29_rhine_collapsed OR = { has_country_flag = SP29_nationalists_win has_country_flag = SP29_junta_confirmed } }
  cancel_if_invalid = yes
- completion_reward = { if = { limit = { country_exists = BAY } create_wargoal = { type = annex_everything target = BAY  expiry = 3650} } if = { limit = { country_exists = WUR } create_wargoal = { type = annex_everything target = WUR  expiry = 3650} } if = { limit = { country_exists = HES } create_wargoal = { type = annex_everything target = HES  expiry = 3650} } if = { limit = { country_exists = HAN } create_wargoal = { type = annex_everything target = HAN  expiry = 3650} } if = { limit = { country_exists = THU } create_wargoal = { type = annex_everything target = THU  expiry = 3650} } }
+ completion_reward = { if = { limit = { country_exists = BAY } create_wargoal = { type = SP103_rhine_reunification target = BAY  expiry = 3650} } if = { limit = { country_exists = WUR } create_wargoal = { type = SP103_rhine_reunification target = WUR  expiry = 3650} } if = { limit = { country_exists = HES } create_wargoal = { type = SP103_rhine_reunification target = HES  expiry = 3650} } if = { limit = { country_exists = HAN } create_wargoal = { type = SP103_rhine_reunification target = HAN  expiry = 3650} } if = { limit = { country_exists = THU } create_wargoal = { type = SP103_rhine_reunification target = THU  expiry = 3650} } }
  }
  focus = {
  id = SP32_GER_remaining_claims icon = GFX_SP55_goal_abe7838e9ddc3d
@@ -169,7 +169,7 @@ focus_tree = {
  prerequisite = { focus = SP29_GER_delegates }
  available = { has_global_flag = SP29_rhine_collapsed OR = { country_exists = BAY country_exists = WUR country_exists = HES country_exists = HAN country_exists = THU } }
  cancel_if_invalid = yes
- completion_reward = { if = { limit = { country_exists = BAY } create_wargoal = { type = annex_everything target = BAY  expiry = 3650} } if = { limit = { country_exists = WUR } create_wargoal = { type = annex_everything target = WUR  expiry = 3650} } if = { limit = { country_exists = HES } create_wargoal = { type = annex_everything target = HES  expiry = 3650} } if = { limit = { country_exists = HAN } create_wargoal = { type = annex_everything target = HAN  expiry = 3650} } if = { limit = { country_exists = THU } create_wargoal = { type = annex_everything target = THU  expiry = 3650} } }
+ completion_reward = { if = { limit = { country_exists = BAY } create_wargoal = { type = SP103_rhine_reunification target = BAY  expiry = 3650} } if = { limit = { country_exists = WUR } create_wargoal = { type = SP103_rhine_reunification target = WUR  expiry = 3650} } if = { limit = { country_exists = HES } create_wargoal = { type = SP103_rhine_reunification target = HES  expiry = 3650} } if = { limit = { country_exists = HAN } create_wargoal = { type = SP103_rhine_reunification target = HAN  expiry = 3650} } if = { limit = { country_exists = THU } create_wargoal = { type = SP103_rhine_reunification target = THU  expiry = 3650} } }
  }
  focus = {
  id = SP29_GER_union icon = GFX_SP55_goal_debf682bc91612
@@ -428,7 +428,7 @@ focus_tree = {
  completion_reward = { add_manpower = 35000 add_equipment_to_stockpile = { type = infantry_equipment amount = 3500 producer = GER } army_experience = 15 }
  }
 
- focus = { id = SP53_GER_thuringia icon = GFX_SP55_goal_7c0da28eb8d7a1 x = 18 y = 7 cost = 5 prerequisite = { focus = SP29_GER_delegates focus = SP29_GER_coercion } available = { has_global_flag = SP29_rhine_collapsed } cancel_if_invalid = yes ai_will_do = { factor = 60 modifier = { factor = 0 NOT = { has_government = fascism } } } bypass = { controls_state = 60 } completion_reward = { if = { limit = { country_exists = THU } create_wargoal = { type = annex_everything target = THU  expiry = 3650} } if = { limit = { controls_state = 60 } add_state_core = 60 } } }
+ focus = { id = SP53_GER_thuringia icon = GFX_SP55_goal_7c0da28eb8d7a1 x = 18 y = 7 cost = 5 prerequisite = { focus = SP29_GER_delegates focus = SP29_GER_coercion } available = { has_global_flag = SP29_rhine_collapsed } cancel_if_invalid = yes ai_will_do = { factor = 60 modifier = { factor = 0 NOT = { has_government = fascism } } } bypass = { controls_state = 60 } completion_reward = { if = { limit = { country_exists = THU } create_wargoal = { type = SP103_rhine_reunification target = THU  expiry = 3650} } if = { limit = { controls_state = 60 } add_state_core = 60 } } }
 
  focus = { id = SP53_GER_continental_victory icon = GFX_SP55_goal_109bd3c11f30d4 x = 12 y = 16 cost = 5 prerequisite = { focus = SP39_GER_settlement } available = { has_completed_focus = SP39_GER_settlement NOT = { has_war_with = FRA } OR = { NOT = { country_exists = FRA } FRA = { has_capitulated = yes } has_country_flag = SP53_france_defeated FRA = { is_subject_of = GER } is_in_faction_with = FRA } } cancel_if_invalid = yes ai_will_do = { factor = 60 }  completion_reward = { add_political_power = 75 add_stability = 0.05  SP61_news_continental_victory = yes } }
 
