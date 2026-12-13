@@ -1,0 +1,1 @@
+SP109_border_disputes = { icon = generic_political_discourse allowed = { OR = { original_tag = LIT original_tag = UKR } } visible = { is_subject = no } }

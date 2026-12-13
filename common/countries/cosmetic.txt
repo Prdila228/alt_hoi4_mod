@@ -2021,3 +2021,9 @@ RHI_GDR = {
 }
 SP106_BALTIC_UNION = { color = rgb { 54 115 131 } color_ui = rgb { 54 115 131 } }
 SP106_NORDIC_BALTIC_UNION = { color = rgb { 54 115 131 } color_ui = rgb { 54 115 131 } }
+
+# German Federation adopts the German map palette.
+SP29_RHINE_UNION = {
+ color = HSV { 0.1 0.15 0.4 }
+ color_ui = rgb { 138 155 116 }
+}

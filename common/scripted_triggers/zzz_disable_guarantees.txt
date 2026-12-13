@@ -1,0 +1,3 @@
+# Global diplomatic action restriction (both human and AI).
+DIPLOMACY_GUARANTEE_ENABLE_TRIGGER = { custom_trigger_tooltip = { tooltip = SP109_no_guarantees always = no } }
+DIPLOMACY_GUARANTEE_ENABLE_TRIGGER_OVERRIDES_GAME = { always = yes }

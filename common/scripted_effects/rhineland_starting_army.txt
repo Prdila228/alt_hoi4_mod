@@ -1,0 +1,9 @@
+SP109_RHI_starting_army = {
+ if = { limit = { original_tag = RHI NOT = { has_country_flag = SP109_RHI_army_created } OR = { owns_state = 42 owns_state = 51 } }
+  set_country_flag = SP109_RHI_army_created
+  set_technology = { infantry_weapons = 1 }
+  division_template = { name = "Rhenish Infantry Division" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } } }
+  if = { limit = { owns_state = 42 controls_state = 42 } 42 = { create_unit = { division = "name = \"Rhenish Infantry Division\" division_template = \"Rhenish Infantry Division\" start_experience_factor = 0.1 start_equipment_factor = 0.75" owner = RHI count = 4 } } }
+  if = { limit = { owns_state = 51 controls_state = 51 } 51 = { create_unit = { division = "name = \"Rhenish Infantry Division\" division_template = \"Rhenish Infantry Division\" start_experience_factor = 0.1 start_equipment_factor = 0.75" owner = RHI count = 4 } } }
+ }
+}

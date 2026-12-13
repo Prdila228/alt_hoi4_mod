@@ -1,0 +1,3 @@
+# gfx/interface/goals
+
+All custom national focus artwork is stored directly in this folder, including unused legacy focus art. Both DDS and PNG textures are kept in their original formats. Sprite definitions in `interface/*.gfx` use these files for `texturefile` and, for completed/available-focus shine animations, `animationmaskfile`. The vanilla `shine_overlay.dds` and other base-game resources remain external. Use `../../../docs/asset_path_index.csv` from here to find former locations, sprite IDs and source names (where recorded). Keep sprite IDs stable; renaming a texture requires updating every reference.

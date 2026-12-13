@@ -589,7 +589,7 @@ if = {
 		CZE_skoda_works
 		CZE_divided_nation
 	}
-	give_guarantee = YUG
+	add_opinion_modifier = { target = YUG modifier = SP109_diplomatic_contacts }
 }
 
 if = {

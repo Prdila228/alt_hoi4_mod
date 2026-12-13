@@ -1,0 +1,6 @@
+v1.08 - Organized Assets
+
+Moved 1364 focus textures, 137 idea textures and 203 portraits.
+Updated texture paths in 23 existing files, including sprite declarations and source manifests.
+Added Markdown folder guides and asset migration index.
+No gameplay, sprite IDs or existing art changed.

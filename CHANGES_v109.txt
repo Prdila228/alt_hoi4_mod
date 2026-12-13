@@ -1,0 +1,8 @@
+Sixtus Peace v1.09
+- WGR federation cosmetic colour matches GER palette; Berlin/current capital event.
+- SOV: removed 114 vanilla recruit statements; independent white roster (11 characters, 6 military leaders); NKVD template removed on startup.
+- RHI only: 8 starting divisions on normal collapse; WGR OOB untouched.
+- LIT border conflict for 814, UKR after civil war for 1087; adjacent states verified against provinces.bmp.
+- Global guarantee action disabled; 58 scripted guarantee grants in mod changed to diplomatic contacts. Base-game scripted grants outside mod files not overridden.
+- Perm 1 -> 6 VP; historical city names in English and Russian.
+- Static checks only; in-game tests not performed.

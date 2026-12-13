@@ -160,7 +160,7 @@ if = { limit = { has_country_flag = SP101_accepted_RSF_KYR country_exists = KYR 
   if = { limit = { country_exists = KYR KYR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KYR } }
    if = { limit = { is_in_faction_with = KYR is_faction_leader = yes } remove_from_faction = KYR }
    else_if = { limit = { is_in_faction_with = KYR KYR = { is_faction_leader = no has_war = no } } KYR = { leave_faction = yes } }
-   if = { limit = { NOT = { is_in_faction_with = KYR } } declare_war_on = { target = KYR type = SP102_turkestan_annex } if = { limit = { has_war_with = KYR } KYR = { clr_country_flag = SP100_refused_RSF } } }
+   if = { limit = { NOT = { is_in_faction_with = KYR } } declare_war_on = { target = KYR type = annex_everything } if = { limit = { has_war_with = KYR } KYR = { clr_country_flag = SP100_refused_RSF } } }
   }
 if = { limit = { has_country_flag = SP101_accepted_RSF_LAT country_exists = LAT }
    if = { limit = { LAT = { is_subject_of = RSF } } set_autonomy = { target = LAT autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_LAT clr_country_flag = SP83_RSF_pending_LAT country_event = { id = sp83.900 } }
@@ -241,7 +241,7 @@ if = { limit = { has_country_flag = SP101_accepted_RSF_TMS country_exists = TMS 
   if = { limit = { country_exists = TMS TMS = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TMS } }
    if = { limit = { is_in_faction_with = TMS is_faction_leader = yes } remove_from_faction = TMS }
    else_if = { limit = { is_in_faction_with = TMS TMS = { is_faction_leader = no has_war = no } } TMS = { leave_faction = yes } }
-   if = { limit = { NOT = { is_in_faction_with = TMS } } declare_war_on = { target = TMS type = SP102_turkestan_annex } if = { limit = { has_war_with = TMS } TMS = { clr_country_flag = SP100_refused_RSF } } }
+   if = { limit = { NOT = { is_in_faction_with = TMS } } declare_war_on = { target = TMS type = annex_everything } if = { limit = { has_war_with = TMS } TMS = { clr_country_flag = SP100_refused_RSF } } }
   }
 if = { limit = { has_country_flag = SP101_accepted_RSF_UDM country_exists = UDM }
    if = { limit = { UDM = { is_subject_of = RSF } } set_autonomy = { target = UDM autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_UDM clr_country_flag = SP83_RSF_pending_UDM country_event = { id = sp83.900 } }
@@ -268,7 +268,7 @@ if = { limit = { has_country_flag = SP101_accepted_RSF_UZB country_exists = UZB 
   if = { limit = { country_exists = UZB UZB = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UZB } }
    if = { limit = { is_in_faction_with = UZB is_faction_leader = yes } remove_from_faction = UZB }
    else_if = { limit = { is_in_faction_with = UZB UZB = { is_faction_leader = no has_war = no } } UZB = { leave_faction = yes } }
-   if = { limit = { NOT = { is_in_faction_with = UZB } } declare_war_on = { target = UZB type = SP102_turkestan_annex } if = { limit = { has_war_with = UZB } UZB = { clr_country_flag = SP100_refused_RSF } } }
+   if = { limit = { NOT = { is_in_faction_with = UZB } } declare_war_on = { target = UZB type = annex_everything } if = { limit = { has_war_with = UZB } UZB = { clr_country_flag = SP100_refused_RSF } } }
   }
 if = { limit = { has_country_flag = SP101_accepted_RSF_VGE country_exists = VGE }
    if = { limit = { VGE = { is_subject_of = RSF } } set_autonomy = { target = VGE autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_VGE clr_country_flag = SP83_RSF_pending_VGE country_event = { id = sp83.900 } }
@@ -322,7 +322,7 @@ if = { limit = { has_country_flag = SP101_accepted_RSF_TSR country_exists = TSR 
   if = { limit = { country_exists = TSR TSR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TSR } }
    if = { limit = { is_in_faction_with = TSR is_faction_leader = yes } remove_from_faction = TSR }
    else_if = { limit = { is_in_faction_with = TSR TSR = { is_faction_leader = no has_war = no } } TSR = { leave_faction = yes } }
-   if = { limit = { NOT = { is_in_faction_with = TSR } } declare_war_on = { target = TSR type = SP102_turkestan_annex } if = { limit = { has_war_with = TSR } TSR = { clr_country_flag = SP100_refused_RSF } } }
+   if = { limit = { NOT = { is_in_faction_with = TSR } } declare_war_on = { target = TSR type = annex_everything } if = { limit = { has_war_with = TSR } TSR = { clr_country_flag = SP100_refused_RSF } } }
   }
 if = { limit = { has_country_flag = SP101_accepted_RSF_ZKS country_exists = ZKS }
    if = { limit = { ZKS = { is_subject_of = RSF } } set_autonomy = { target = ZKS autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_ZKS clr_country_flag = SP83_RSF_pending_ZKS country_event = { id = sp83.900 } }
@@ -331,7 +331,7 @@ if = { limit = { has_country_flag = SP101_accepted_RSF_ZKS country_exists = ZKS 
   if = { limit = { country_exists = ZKS ZKS = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = ZKS } }
    if = { limit = { is_in_faction_with = ZKS is_faction_leader = yes } remove_from_faction = ZKS }
    else_if = { limit = { is_in_faction_with = ZKS ZKS = { is_faction_leader = no has_war = no } } ZKS = { leave_faction = yes } }
-   if = { limit = { NOT = { is_in_faction_with = ZKS } } declare_war_on = { target = ZKS type = SP102_turkestan_annex } if = { limit = { has_war_with = ZKS } ZKS = { clr_country_flag = SP100_refused_RSF } } }
+   if = { limit = { NOT = { is_in_faction_with = ZKS } } declare_war_on = { target = ZKS type = annex_everything } if = { limit = { has_war_with = ZKS } ZKS = { clr_country_flag = SP100_refused_RSF } } }
   }
 } }
  on_daily_WHT = { effect = {
@@ -495,7 +495,7 @@ if = { limit = { has_country_flag = SP101_accepted_WHT_KYR country_exists = KYR 
   if = { limit = { country_exists = KYR KYR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KYR } }
    if = { limit = { is_in_faction_with = KYR is_faction_leader = yes } remove_from_faction = KYR }
    else_if = { limit = { is_in_faction_with = KYR KYR = { is_faction_leader = no has_war = no } } KYR = { leave_faction = yes } }
-   if = { limit = { NOT = { is_in_faction_with = KYR } } declare_war_on = { target = KYR type = SP102_turkestan_annex } if = { limit = { has_war_with = KYR } KYR = { clr_country_flag = SP100_refused_WHT } } }
+   if = { limit = { NOT = { is_in_faction_with = KYR } } declare_war_on = { target = KYR type = annex_everything } if = { limit = { has_war_with = KYR } KYR = { clr_country_flag = SP100_refused_WHT } } }
   }
 if = { limit = { has_country_flag = SP101_accepted_WHT_LAT country_exists = LAT }
    if = { limit = { LAT = { is_subject_of = WHT } } set_autonomy = { target = LAT autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_LAT clr_country_flag = SP83_WHT_pending_LAT country_event = { id = sp83.900 } }
@@ -576,7 +576,7 @@ if = { limit = { has_country_flag = SP101_accepted_WHT_TMS country_exists = TMS 
   if = { limit = { country_exists = TMS TMS = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TMS } }
    if = { limit = { is_in_faction_with = TMS is_faction_leader = yes } remove_from_faction = TMS }
    else_if = { limit = { is_in_faction_with = TMS TMS = { is_faction_leader = no has_war = no } } TMS = { leave_faction = yes } }
-   if = { limit = { NOT = { is_in_faction_with = TMS } } declare_war_on = { target = TMS type = SP102_turkestan_annex } if = { limit = { has_war_with = TMS } TMS = { clr_country_flag = SP100_refused_WHT } } }
+   if = { limit = { NOT = { is_in_faction_with = TMS } } declare_war_on = { target = TMS type = annex_everything } if = { limit = { has_war_with = TMS } TMS = { clr_country_flag = SP100_refused_WHT } } }
   }
 if = { limit = { has_country_flag = SP101_accepted_WHT_UDM country_exists = UDM }
    if = { limit = { UDM = { is_subject_of = WHT } } set_autonomy = { target = UDM autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_UDM clr_country_flag = SP83_WHT_pending_UDM country_event = { id = sp83.900 } }
@@ -603,7 +603,7 @@ if = { limit = { has_country_flag = SP101_accepted_WHT_UZB country_exists = UZB 
   if = { limit = { country_exists = UZB UZB = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UZB } }
    if = { limit = { is_in_faction_with = UZB is_faction_leader = yes } remove_from_faction = UZB }
    else_if = { limit = { is_in_faction_with = UZB UZB = { is_faction_leader = no has_war = no } } UZB = { leave_faction = yes } }
-   if = { limit = { NOT = { is_in_faction_with = UZB } } declare_war_on = { target = UZB type = SP102_turkestan_annex } if = { limit = { has_war_with = UZB } UZB = { clr_country_flag = SP100_refused_WHT } } }
+   if = { limit = { NOT = { is_in_faction_with = UZB } } declare_war_on = { target = UZB type = annex_everything } if = { limit = { has_war_with = UZB } UZB = { clr_country_flag = SP100_refused_WHT } } }
   }
 if = { limit = { has_country_flag = SP101_accepted_WHT_VGE country_exists = VGE }
    if = { limit = { VGE = { is_subject_of = WHT } } set_autonomy = { target = VGE autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_VGE clr_country_flag = SP83_WHT_pending_VGE country_event = { id = sp83.900 } }
@@ -657,7 +657,7 @@ if = { limit = { has_country_flag = SP101_accepted_WHT_TSR country_exists = TSR 
   if = { limit = { country_exists = TSR TSR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TSR } }
    if = { limit = { is_in_faction_with = TSR is_faction_leader = yes } remove_from_faction = TSR }
    else_if = { limit = { is_in_faction_with = TSR TSR = { is_faction_leader = no has_war = no } } TSR = { leave_faction = yes } }
-   if = { limit = { NOT = { is_in_faction_with = TSR } } declare_war_on = { target = TSR type = SP102_turkestan_annex } if = { limit = { has_war_with = TSR } TSR = { clr_country_flag = SP100_refused_WHT } } }
+   if = { limit = { NOT = { is_in_faction_with = TSR } } declare_war_on = { target = TSR type = annex_everything } if = { limit = { has_war_with = TSR } TSR = { clr_country_flag = SP100_refused_WHT } } }
   }
 if = { limit = { has_country_flag = SP101_accepted_WHT_ZKS country_exists = ZKS }
    if = { limit = { ZKS = { is_subject_of = WHT } } set_autonomy = { target = ZKS autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_ZKS clr_country_flag = SP83_WHT_pending_ZKS country_event = { id = sp83.900 } }
@@ -666,7 +666,7 @@ if = { limit = { has_country_flag = SP101_accepted_WHT_ZKS country_exists = ZKS 
   if = { limit = { country_exists = ZKS ZKS = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = ZKS } }
    if = { limit = { is_in_faction_with = ZKS is_faction_leader = yes } remove_from_faction = ZKS }
    else_if = { limit = { is_in_faction_with = ZKS ZKS = { is_faction_leader = no has_war = no } } ZKS = { leave_faction = yes } }
-   if = { limit = { NOT = { is_in_faction_with = ZKS } } declare_war_on = { target = ZKS type = SP102_turkestan_annex } if = { limit = { has_war_with = ZKS } ZKS = { clr_country_flag = SP100_refused_WHT } } }
+   if = { limit = { NOT = { is_in_faction_with = ZKS } } declare_war_on = { target = ZKS type = annex_everything } if = { limit = { has_war_with = ZKS } ZKS = { clr_country_flag = SP100_refused_WHT } } }
   }
 } }
  on_daily_TSR = { effect = { SP100_turkestan_tick = yes } }

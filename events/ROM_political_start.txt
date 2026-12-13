@@ -34,11 +34,11 @@ country_event = {
         name = ROM_poland.1.a
 
         # Польша гарантирует Румынию
-        give_guarantee = ROM
+        add_opinion_modifier = { target = ROM modifier = SP109_diplomatic_contacts }
 
         # Румыния гарантирует Польшу
         ROM = {
-            give_guarantee = POL
+            add_opinion_modifier = { target = POL modifier = SP109_diplomatic_contacts }
         }
 
         ROM = {

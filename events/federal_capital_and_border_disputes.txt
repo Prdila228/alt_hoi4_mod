@@ -1,0 +1,18 @@
+add_namespace = sp109
+country_event = {
+ id = sp109.1 title = sp109.1.t desc = sp109.1.d is_triggered_only = yes fire_only_once = yes
+ option = { name = sp109.1.a trigger = { owns_state = 64 controls_state = 64 } ai_chance = { factor = 70 } set_capital = { state = 64 remember_old_capital = no } }
+ option = { name = sp109.1.b ai_chance = { factor = 30 } }
+}
+country_event = { id = sp109.11 title = sp109.11.t desc = sp109.11.d is_triggered_only = yes immediate = { if = { limit = { 814 = { NOT = { is_owned_by = LIT } owner = { has_country_flag = SP109_defender_814 } } } transfer_state = 814 add_state_core = 814 } every_country = { limit = { has_country_flag = SP109_defender_814 } clr_country_flag = SP109_defender_814 } } option = { name = SP109_ack add_war_support = 0.02 } }
+country_event = { id = sp109.12 title = sp109.12.t desc = sp109.12.d is_triggered_only = yes immediate = { every_country = { limit = { has_country_flag = SP109_defender_814 } clr_country_flag = SP109_defender_814 } } option = { name = SP109_ack add_war_support = -0.02 } }
+country_event = { id = sp109.13 title = sp109.13.t desc = sp109.13.d is_triggered_only = yes immediate = { every_country = { limit = { has_country_flag = SP109_defender_814 } clr_country_flag = SP109_defender_814 } } option = { name = SP109_ack  } }
+country_event = { id = sp109.14 title = sp109.14.t desc = sp109.14.d is_triggered_only = yes option = { name = SP109_ack  } }
+country_event = { id = sp109.15 title = sp109.15.t desc = sp109.15.d is_triggered_only = yes option = { name = SP109_ack  } }
+country_event = { id = sp109.16 title = sp109.16.t desc = sp109.16.d is_triggered_only = yes option = { name = SP109_ack  } }
+country_event = { id = sp109.21 title = sp109.21.t desc = sp109.21.d is_triggered_only = yes immediate = { if = { limit = { 1087 = { NOT = { is_owned_by = UKR } owner = { has_country_flag = SP109_defender_1087 } } } transfer_state = 1087 add_state_core = 1087 } every_country = { limit = { has_country_flag = SP109_defender_1087 } clr_country_flag = SP109_defender_1087 } } option = { name = SP109_ack add_war_support = 0.02 } }
+country_event = { id = sp109.22 title = sp109.22.t desc = sp109.22.d is_triggered_only = yes immediate = { every_country = { limit = { has_country_flag = SP109_defender_1087 } clr_country_flag = SP109_defender_1087 } } option = { name = SP109_ack add_war_support = -0.02 } }
+country_event = { id = sp109.23 title = sp109.23.t desc = sp109.23.d is_triggered_only = yes immediate = { every_country = { limit = { has_country_flag = SP109_defender_1087 } clr_country_flag = SP109_defender_1087 } } option = { name = SP109_ack  } }
+country_event = { id = sp109.24 title = sp109.24.t desc = sp109.24.d is_triggered_only = yes option = { name = SP109_ack  } }
+country_event = { id = sp109.25 title = sp109.25.t desc = sp109.25.d is_triggered_only = yes option = { name = SP109_ack  } }
+country_event = { id = sp109.26 title = sp109.26.t desc = sp109.26.d is_triggered_only = yes option = { name = SP109_ack  } }

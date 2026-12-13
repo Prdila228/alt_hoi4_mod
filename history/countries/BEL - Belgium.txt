@@ -79,8 +79,8 @@ if = {
 	limit = {
 		has_dlc = "Gotterdammerung"
 	}
-	give_guarantee = FRA
-	give_guarantee = ENG
+	add_opinion_modifier = { target = FRA modifier = SP109_diplomatic_contacts }
+	add_opinion_modifier = { target = ENG modifier = SP109_diplomatic_contacts }
 }
 
 set_research_slots = 3

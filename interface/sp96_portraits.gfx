@@ -1,1 +1,1 @@
-spriteTypes = { spriteType = { name = "GFX_SP96_provisional_government" texturefile = "gfx/leaders/SP96/provisional_kerensky.dds" } }
+spriteTypes = { spriteType = { name = "GFX_SP96_provisional_government" texturefile = "gfx/leaders/russian_provisional_government/provisional_kerensky.dds" } }

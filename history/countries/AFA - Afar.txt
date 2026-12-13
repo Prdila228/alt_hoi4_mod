@@ -15,7 +15,7 @@ add_ideas = {
 }
 
 ITA = {
-	give_guarantee = AFA
+	add_opinion_modifier = { target = AFA modifier = SP109_diplomatic_contacts }
 }
 
 set_convoys = 10

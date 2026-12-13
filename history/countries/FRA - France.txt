@@ -230,7 +230,7 @@ if = {
 	limit = {
 		has_dlc = "Gotterdammerung"
 	}
-	give_guarantee = BEL
+	add_opinion_modifier = { target = BEL modifier = SP109_diplomatic_contacts }
 }
 1939.1.1 = {
 
@@ -259,7 +259,7 @@ if = {
 	complete_national_focus = FRA_devalue_the_franc
 	complete_national_focus = FRA_invest_in_the_metropole
 
-	give_guarantee = POL
+	add_opinion_modifier = { target = POL modifier = SP109_diplomatic_contacts }
 	ENG = { add_to_faction = FRA }
 
 

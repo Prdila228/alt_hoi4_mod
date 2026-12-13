@@ -1,0 +1,61 @@
+characters = {
+ SP109_SOV_struve = {
+  name = SP74_WHT_struve
+  portraits = { civilian = { large = "GFX_SP102_struve" small = "GFX_SP102_struve_small" } }
+  advisor = { slot = political_advisor idea_token = SP109_SOV_struve_advisor allowed = { original_tag = SOV } traits = { captain_of_industry } cost = 150 }
+ }
+ SP109_SOV_maklakov = {
+  name = SP74_WHT_maklakov
+  portraits = { civilian = { large = "GFX_SP95_portrait_fd7f5c33cb32" small = "GFX_SP95_advisor_fd7f5c33cb32" } }
+  advisor = { slot = political_advisor idea_token = SP109_SOV_maklakov_advisor allowed = { original_tag = SOV } traits = { silent_workhorse } cost = 150 }
+ }
+ SP109_SOV_prokopovich = {
+  name = SP74_WHT_prokopovich
+  portraits = { civilian = { large = "GFX_SP102_prokopovich" small = "GFX_SP102_prokopovich_small" } }
+  advisor = { slot = political_advisor idea_token = SP109_SOV_prokopovich_advisor allowed = { original_tag = SOV } traits = { captain_of_industry } cost = 150 }
+ }
+ SP109_SOV_sikorsky = {
+  name = SP74_WHT_sikorsky
+  portraits = { civilian = { large = "GFX_SP95_portrait_2a8a3762bad8" small = "GFX_SP95_advisor_2a8a3762bad8" } }
+  advisor = { slot = political_advisor idea_token = SP109_SOV_sikorsky_advisor allowed = { original_tag = SOV } traits = { war_industrialist } cost = 150 }
+ }
+ SP109_SOV_avksentiev = {
+  name = SP74_WHT_avksentiev
+  portraits = { civilian = { large = "GFX_SP95_portrait_76ba61e46024" small = "GFX_SP95_advisor_76ba61e46024" } }
+  advisor = { slot = political_advisor idea_token = SP109_SOV_avksentiev_advisor allowed = { original_tag = SOV } traits = { popular_figurehead } cost = 150 }
+ }
+ SP109_SOV_miller = {
+  name = SP74_WHT_miller
+  portraits = { civilian = { large = "GFX_SP101_miller" small = "GFX_SP95_advisor_87823317ec90" } army = { large = "GFX_SP101_miller" small = "GFX_SP95_advisor_87823317ec90" } }
+  field_marshal = { skill = 4 attack_skill = 3 defense_skill = 4 planning_skill = 4 logistics_skill = 3 }
+  advisor = { slot = army_chief idea_token = SP109_SOV_miller_advisor allowed = { original_tag = SOV } traits = { army_chief_defensive_2 } cost = 150 }
+ }
+ SP109_SOV_lukomsky = {
+  name = SP74_WHT_lukomsky
+  portraits = { civilian = { large = "GFX_SP101_lukomsky" small = "GFX_SP95_advisor_88d4840e601f" } army = { large = "GFX_SP101_lukomsky" small = "GFX_SP95_advisor_88d4840e601f" } }
+  field_marshal = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
+  advisor = { slot = army_chief idea_token = SP109_SOV_lukomsky_advisor allowed = { original_tag = SOV } traits = { army_chief_offensive_2 } cost = 150 }
+ }
+ SP109_SOV_voitsehovsky = {
+  name = SP74_WHT_voitsehovsky
+  portraits = { civilian = { large = "GFX_SP101_voitsehovsky" small = "GFX_SP95_advisor_b24701c04c5c" } army = { large = "GFX_SP101_voitsehovsky" small = "GFX_SP95_advisor_b24701c04c5c" } }
+  corps_commander = { skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
+  advisor = { slot = high_command ledger = army idea_token = SP109_SOV_voitsehovsky_advisor allowed = { original_tag = SOV } traits = { army_infantry_2 } cost = 150 }
+ }
+ SP109_SOV_molchanov = {
+  name = SP74_WHT_molchanov
+  portraits = { civilian = { large = "GFX_SP101_molchanov" small = "GFX_SP95_advisor_ff8d457ded05" } army = { large = "GFX_SP101_molchanov" small = "GFX_SP95_advisor_ff8d457ded05" } }
+  corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 4 }
+  advisor = { slot = high_command ledger = army idea_token = SP109_SOV_molchanov_advisor allowed = { original_tag = SOV } traits = { army_logistics_2 } cost = 150 }
+ }
+ SP109_SOV_kislitsin = {
+  name = SP74_WHT_kislitsin
+  portraits = { civilian = { large = "GFX_SP101_kislitsin" small = "GFX_SP95_advisor_6c110795227e" } army = { large = "GFX_SP101_kislitsin" small = "GFX_SP95_advisor_6c110795227e" } }
+  corps_commander = { skill = 3 attack_skill = 3 defense_skill = 2 planning_skill = 3 logistics_skill = 3 }
+ }
+ SP109_SOV_sakharov = {
+  name = SP74_WHT_sakharov
+  portraits = { civilian = { large = "GFX_SP102_sakharov" small = "GFX_SP102_sakharov_small" } army = { large = "GFX_SP102_sakharov" small = "GFX_SP102_sakharov_small" } }
+  corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 2 logistics_skill = 3 }
+ }
+}

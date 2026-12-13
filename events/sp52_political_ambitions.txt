@@ -6,7 +6,7 @@ country_event = { id = sp52.1 title = sp52.1.t desc = sp52.1.d is_triggered_only
 }
 
 country_event = { id = sp52.2 title = sp52.2.t desc = sp52.2.d is_triggered_only = yes
- option = { name = sp52.2.a trigger = { FRA = { has_government = democratic NOT = { has_war_with = AUS } } } ai_chance = { factor = 90 modifier = { factor = 0.5 has_stability < 0.4 } } add_timed_idea = { idea = SP52_austrian_gold_cost days = 730 } FRA = { give_guarantee = AUS add_timed_idea = { idea = SP52_french_gold days = 730 } set_country_flag = SP52_gold_agreement } }
+ option = { name = sp52.2.a trigger = { FRA = { has_government = democratic NOT = { has_war_with = AUS } } } ai_chance = { factor = 90 modifier = { factor = 0.5 has_stability < 0.4 } } add_timed_idea = { idea = SP52_austrian_gold_cost days = 730 } FRA = { add_opinion_modifier = { target = AUS modifier = SP109_diplomatic_contacts } add_timed_idea = { idea = SP52_french_gold days = 730 } set_country_flag = SP52_gold_agreement } }
  option = { name = sp52.2.b ai_chance = { factor = 10 } FRA = { add_political_power = 25 } }
 }
 
