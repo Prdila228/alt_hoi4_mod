@@ -3,12 +3,12 @@ focus_tree = {
  country = { factor = 0 modifier = { add = 1000010 original_tag = DON } }
  default = no
  reset_on_civilwar = no
- continuous_focus_position = { x = 25 y = 870 }
+ continuous_focus_position = { x = 50 y = 900 }
 
  focus = {
   id = SP101_DON_p0_0
   icon = GFX_SP40_goal_GEN_political_debate
-  x = 12
+  x = 9
   y = 0
   cost = 5
   ai_will_do = { factor = 35 }
@@ -20,7 +20,7 @@ focus_tree = {
  focus = {
   id = SP101_DON_elected_circle
   icon = GFX_SP40_goal_GEN_choose_democratic
-  x = 4
+  x = 3
   y = 1
   cost = 7
   prerequisite = { focus = SP101_DON_p0_0 }
@@ -37,7 +37,7 @@ focus_tree = {
  focus = {
   id = SP101_DON_land_arbitration
   icon = GFX_SP40_goal_GEN_civil_rights
-  x = 2
+  x = 1
   y = 2
   cost = 6
   prerequisite = { focus = SP101_DON_elected_circle }
@@ -50,7 +50,7 @@ focus_tree = {
  focus = {
   id = SP101_DON_rostov_council
   icon = GFX_SP40_goal_GEN_parliament_reform
-  x = 6
+  x = 5
   y = 2
   cost = 5
   prerequisite = { focus = SP101_DON_elected_circle }
@@ -66,7 +66,7 @@ focus_tree = {
  focus = {
   id = SP101_DON_don_republic
   icon = GFX_SP40_goal_GEN_consolidated_democracy
-  x = 4
+  x = 3
   y = 3
   cost = 7
   prerequisite = { focus = SP101_DON_land_arbitration }
@@ -86,7 +86,7 @@ focus_tree = {
  focus = {
   id = SP101_DON_atamans_command
   icon = GFX_SP40_goal_GEN_executive_authority
-  x = 12
+  x = 15
   y = 1
   cost = 7
   prerequisite = { focus = SP101_DON_p0_0 }
@@ -103,7 +103,7 @@ focus_tree = {
  focus = {
   id = SP101_DON_service_compact
   icon = GFX_SP40_goal_GEN_civil_service
-  x = 12
+  x = 15
   y = 2
   cost = 6
   prerequisite = { focus = SP101_DON_atamans_command }
@@ -117,7 +117,7 @@ focus_tree = {
  focus = {
   id = SP101_DON_white_mission
   icon = GFX_SP40_goal_GEN_joint_planning
-  x = 10
+  x = 13
   y = 3
   cost = 5
   prerequisite = { focus = SP101_DON_service_compact }
@@ -135,7 +135,7 @@ focus_tree = {
  focus = {
   id = SP101_DON_host_autonomy
   icon = GFX_SP40_goal_GEN_neu_guaranteed
-  x = 14
+  x = 16
   y = 3
   cost = 6
   prerequisite = { focus = SP101_DON_service_compact }
@@ -149,7 +149,7 @@ focus_tree = {
  focus = {
   id = SP101_DON_krasnov_directorate
   icon = GFX_SP40_goal_GEN_strong_state
-  x = 20
+  x = 9
   y = 1
   cost = 8
   prerequisite = { focus = SP101_DON_p0_0 }
@@ -167,7 +167,7 @@ focus_tree = {
  focus = {
   id = SP101_DON_rostov_orders
   icon = GFX_SP40_goal_GEN_economic_mobilization
-  x = 20
+  x = 9
   y = 2
   cost = 7
   prerequisite = { focus = SP101_DON_krasnov_directorate }
@@ -183,7 +183,7 @@ focus_tree = {
  focus = {
   id = SP101_DON_steppe_claim
   icon = GFX_SP40_goal_GEN_fas_spheres
-  x = 20
+  x = 9
   y = 3
   cost = 7
   prerequisite = { focus = SP101_DON_rostov_orders }
@@ -198,8 +198,8 @@ focus_tree = {
  focus = {
   id = SP101_DON_riding_school
   icon = GFX_SP40_goal_GEN_staff_college
-  x = 0
-  y = 5
+  x = 19
+  y = 1
   cost = 5
   ai_will_do = { factor = 60 }
   completion_reward = {
@@ -211,8 +211,8 @@ focus_tree = {
  focus = {
   id = SP101_DON_sotnia_reserves
   icon = GFX_SP40_goal_GEN_dem_citizen_militia
-  x = 0
-  y = 6
+  x = 19
+  y = 2
   cost = 6
   prerequisite = { focus = SP101_DON_riding_school }
   ai_will_do = { factor = 35 }
@@ -225,8 +225,8 @@ focus_tree = {
  focus = {
   id = SP101_DON_mobile_staff
   icon = GFX_SP40_goal_GEN_motorised_corps
-  x = 2
-  y = 7
+  x = 21
+  y = 3
   cost = 7
   prerequisite = { focus = SP101_DON_sotnia_reserves }
   prerequisite = { focus = SP101_DON_bridge_works }
@@ -240,8 +240,8 @@ focus_tree = {
  focus = {
   id = SP101_DON_bridge_works
   icon = GFX_SP40_goal_GEN_infrastructure_program
-  x = 8
-  y = 5
+  x = 23
+  y = 2
   cost = 5
   available = { owns_state = 218 controls_state = 218 }
   cancel_if_invalid = yes
@@ -255,8 +255,8 @@ focus_tree = {
  focus = {
   id = SP101_DON_rail_depots
   icon = GFX_SP40_goal_GEN_supply_depots
-  x = 8
-  y = 6
+  x = 23
+  y = 3
   cost = 6
   prerequisite = { focus = SP101_DON_bridge_works }
   available = { owns_state = 238 controls_state = 238 }
@@ -271,8 +271,8 @@ focus_tree = {
  focus = {
   id = SP101_DON_rostov_works
   icon = GFX_SP40_goal_GEN_heavy_industry
-  x = 12
-  y = 6
+  x = 26
+  y = 3
   cost = 7
   prerequisite = { focus = SP101_DON_bridge_works }
   available = { owns_state = 218 controls_state = 218 }

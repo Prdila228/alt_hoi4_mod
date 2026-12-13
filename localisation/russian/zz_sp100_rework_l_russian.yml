@@ -842,6 +842,8 @@
  SP100_USA_selfreliance:0 "Самодостаточная республика"
  SP100_USA_twooceans:0 "Флот двух океанов"
  SP100_turkestan_category:0 "Война за Туркестан"
+ SP102_turkestan_annex:0 "Объединение Туркестана"
+ SP102_turkestan_annex_desc:0 "Региональная война за объединение Туркестана под властью одного правительства."
  SP100_turkestan_deadline_mission:0 "Решающий исход войны"
  SP100_turkestan_deadline_mission_desc:0 "Если ни одна сторона не капитулирует раньше, через год исход войны определит контроль над ключевыми территориями."
  SP100_turkestan_final_offensive:0 "Последнее наступление"

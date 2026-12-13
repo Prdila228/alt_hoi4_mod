@@ -72,5 +72,83 @@ ideas = {
    removal_cost = -1
    modifier = { supply_consumption_factor = -0.10 special_forces_cap = 0.05 }
   }
+  SP103_DAG_diplomats = {
+   picture = SP95_db89e90c6b00
+   allowed = { original_tag = DAG }
+   removal_cost = -1
+   modifier = { opinion_gain_monthly_factor = 0.15 trade_opinion_factor = 0.15 }
+  }
+  SP103_DAG_schools = {
+   picture = SP95_db89e90c6b00
+   allowed = { original_tag = DAG }
+   removal_cost = -1
+   modifier = { research_speed_factor = 0.04 }
+  }
+  SP103_DAG_treasury = {
+   picture = SP95_db89e90c6b00
+   allowed = { original_tag = DAG }
+   removal_cost = -1
+   modifier = { consumer_goods_factor = -0.04 political_power_gain = 0.08 }
+  }
+  SP103_DAG_constitution = {
+   picture = SP95_db89e90c6b00
+   allowed = { original_tag = DAG }
+   removal_cost = -1
+   modifier = { stability_factor = 0.10 political_power_gain = 0.15 }
+  }
+  SP103_DAG_districts = {
+   picture = SP95_db89e90c6b00
+   allowed = { original_tag = DAG }
+   removal_cost = -1
+   modifier = { production_speed_buildings_factor = 0.06 }
+  }
+  SP103_DAG_compact = {
+   picture = SP95_db89e90c6b00
+   allowed = { original_tag = DAG }
+   removal_cost = -1
+   modifier = { stability_factor = 0.08 consumer_goods_factor = -0.06 }
+  }
+  SP103_DAG_neutrality = {
+   picture = SP95_db89e90c6b00
+   allowed = { original_tag = DAG }
+   removal_cost = -1
+   modifier = { army_defence_factor = 0.06 max_dig_in = 2 }
+  }
+  SP103_DAG_command = {
+   picture = SP95_db89e90c6b00
+   allowed = { original_tag = DAG }
+   removal_cost = -1
+   modifier = { planning_speed = 0.10 army_org_factor = 0.03 }
+  }
+  SP103_DAG_levies = {
+   picture = SP95_db89e90c6b00
+   allowed = { original_tag = DAG }
+   removal_cost = -1
+   modifier = { conscription = 0.01 war_support_factor = 0.04 }
+  }
+  SP103_DAG_military_state = {
+   picture = SP95_db89e90c6b00
+   allowed = { original_tag = DAG }
+   removal_cost = -1
+   modifier = { mobilization_speed = 0.18 army_org_factor = 0.08 industrial_capacity_factory = 0.08 stability_factor = -0.04 }
+  }
+  SP103_DAG_pack_service = {
+   picture = SP95_db89e90c6b00
+   allowed = { original_tag = DAG }
+   removal_cost = -1
+   modifier = { supply_consumption_factor = -0.15 special_forces_cap = 0.05 }
+  }
+  SP103_DAG_general_staff = {
+   picture = SP95_db89e90c6b00
+   allowed = { original_tag = DAG }
+   removal_cost = -1
+   modifier = { army_defence_factor = 0.05 land_reinforce_rate = 0.02 }
+  }
+  SP103_DAG_machine_tools = {
+   picture = SP95_db89e90c6b00
+   allowed = { original_tag = DAG }
+   removal_cost = -1
+   modifier = { production_factory_efficiency_gain_factor = 0.08 production_factory_max_efficiency_factor = 0.05 }
+  }
  }
 }

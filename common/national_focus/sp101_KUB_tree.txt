@@ -3,12 +3,12 @@ focus_tree = {
  country = { factor = 0 modifier = { add = 1000010 original_tag = KUB } }
  default = no
  reset_on_civilwar = no
- continuous_focus_position = { x = 25 y = 870 }
+ continuous_focus_position = { x = 50 y = 900 }
 
  focus = {
   id = SP101_KUB_p0_0
   icon = GFX_SP40_goal_GEN_parliament_reform
-  x = 14
+  x = 9
   y = 0
   cost = 5
   ai_will_do = { factor = 35 }
@@ -21,7 +21,7 @@ focus_tree = {
  focus = {
   id = SP101_KUB_ivanis_mandate
   icon = GFX_SP40_goal_GEN_dem_concert
-  x = 6
+  x = 3
   y = 1
   cost = 7
   prerequisite = { focus = SP101_KUB_p0_0 }
@@ -38,7 +38,7 @@ focus_tree = {
  focus = {
   id = SP101_KUB_black_sea_trade
   icon = GFX_SP40_goal_GEN_neu_open_trade
-  x = 3
+  x = 1
   y = 2
   cost = 6
   prerequisite = { focus = SP101_KUB_ivanis_mandate }
@@ -56,7 +56,7 @@ focus_tree = {
  focus = {
   id = SP101_KUB_citizenship
   icon = GFX_SP40_goal_GEN_dem_sovereign_guard
-  x = 9
+  x = 5
   y = 2
   cost = 6
   prerequisite = { focus = SP101_KUB_ivanis_mandate }
@@ -70,7 +70,7 @@ focus_tree = {
  focus = {
   id = SP101_KUB_open_rada
   icon = GFX_SP40_goal_GEN_dem_international_missions
-  x = 6
+  x = 3
   y = 3
   cost = 7
   prerequisite = { focus = SP101_KUB_black_sea_trade }
@@ -90,7 +90,7 @@ focus_tree = {
  focus = {
   id = SP101_KUB_naumenko_regency
   icon = GFX_SP40_goal_GEN_choose_neutrality
-  x = 14
+  x = 15
   y = 1
   cost = 7
   prerequisite = { focus = SP101_KUB_p0_0 }
@@ -107,7 +107,7 @@ focus_tree = {
  focus = {
   id = SP101_KUB_stanitsa_pact
   icon = GFX_SP40_goal_GEN_stable_order
-  x = 14
+  x = 15
   y = 2
   cost = 6
   prerequisite = { focus = SP101_KUB_naumenko_regency }
@@ -121,8 +121,8 @@ focus_tree = {
  focus = {
   id = SP101_KUB_coastal_neutrality
   icon = GFX_SP40_goal_GEN_neu_fortress
-  x = 14
-  y = 4
+  x = 15
+  y = 3
   cost = 7
   prerequisite = { focus = SP101_KUB_stanitsa_pact }
   prerequisite = { focus = SP101_KUB_coastal_watch }
@@ -139,7 +139,7 @@ focus_tree = {
  focus = {
   id = SP101_KUB_shkuro_command
   icon = GFX_SP40_goal_GEN_choose_fascism
-  x = 23
+  x = 9
   y = 1
   cost = 8
   prerequisite = { focus = SP101_KUB_p0_0 }
@@ -157,7 +157,7 @@ focus_tree = {
  focus = {
   id = SP101_KUB_commandeer_grain
   icon = GFX_SP40_goal_GEN_corporative_state
-  x = 21
+  x = 7
   y = 2
   cost = 6
   prerequisite = { focus = SP101_KUB_shkuro_command }
@@ -173,7 +173,7 @@ focus_tree = {
  focus = {
   id = SP101_KUB_strait_claim
   icon = GFX_SP40_goal_GEN_fas_spheres
-  x = 25
+  x = 11
   y = 2
   cost = 6
   prerequisite = { focus = SP101_KUB_shkuro_command }
@@ -187,7 +187,7 @@ focus_tree = {
  focus = {
   id = SP101_KUB_black_sea_command
   icon = GFX_SP40_goal_GEN_fas_war_staff
-  x = 23
+  x = 9
   y = 3
   cost = 7
   prerequisite = { focus = SP101_KUB_commandeer_grain }
@@ -203,8 +203,8 @@ focus_tree = {
  focus = {
   id = SP101_KUB_grain_silos
   icon = GFX_SP40_goal_GEN_agriculture_program
-  x = 3
-  y = 5
+  x = 24
+  y = 1
   cost = 5
   available = { owns_state = 235 controls_state = 235 }
   cancel_if_invalid = yes
@@ -218,8 +218,8 @@ focus_tree = {
  focus = {
   id = SP101_KUB_port_rail
   icon = GFX_SP40_goal_GEN_infrastructure_program
-  x = 3
-  y = 6
+  x = 24
+  y = 2
   cost = 6
   prerequisite = { focus = SP101_KUB_grain_silos }
   available = { owns_state = 234 controls_state = 234 }
@@ -234,8 +234,8 @@ focus_tree = {
  focus = {
   id = SP101_KUB_shipyards
   icon = GFX_SP40_goal_GEN_industry_drive
-  x = 3
-  y = 7
+  x = 24
+  y = 3
   cost = 7
   prerequisite = { focus = SP101_KUB_port_rail }
   available = { owns_state = 234 controls_state = 234 }
@@ -250,8 +250,8 @@ focus_tree = {
  focus = {
   id = SP101_KUB_coastal_watch
   icon = GFX_SP40_goal_GEN_neu_frontier
-  x = 17
-  y = 3
+  x = 19
+  y = 2
   cost = 5
   ai_will_do = { factor = 60 }
   completion_reward = {
@@ -263,8 +263,8 @@ focus_tree = {
  focus = {
   id = SP101_KUB_port_batteries
   icon = GFX_SP40_goal_GEN_artillery_school
-  x = 18
-  y = 5
+  x = 19
+  y = 3
   cost = 6
   prerequisite = { focus = SP101_KUB_coastal_watch }
   available = { owns_state = 234 controls_state = 234 }
@@ -279,8 +279,8 @@ focus_tree = {
  focus = {
   id = SP101_KUB_escort_service
   icon = GFX_SP40_goal_GEN_joint_planning
-  x = 12
-  y = 8
+  x = 22
+  y = 4
   cost = 7
   prerequisite = { focus = SP101_KUB_port_batteries }
   prerequisite = { focus = SP101_KUB_shipyards }
