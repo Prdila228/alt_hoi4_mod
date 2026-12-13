@@ -59,8 +59,8 @@ germany_formable_category = {
             controls_state = 56
             controls_state = 57
             controls_state = 55
-            controls_state = 51
-            controls_state = 42
+
+
             controls_state = 978
             controls_state = 50
             controls_state = 54
@@ -82,8 +82,8 @@ germany_formable_category = {
                 state = 56
                 state = 57
                 state = 55
-                state = 51
-                state = 42
+
+
                 state = 978
                 state = 50
                 state = 54
@@ -109,8 +109,8 @@ germany_formable_category = {
                     56 = { add_core_of = ROOT }
                     57 = { add_core_of = ROOT }
                     55 = { add_core_of = ROOT }
-                    51 = { add_core_of = ROOT }
-                    42 = { add_core_of = ROOT }
+                    if = { limit = { owns_state = 51 } 51 = { add_core_of = ROOT } }
+                    if = { limit = { owns_state = 42 } 42 = { add_core_of = ROOT } }
                     978 = { add_core_of = ROOT }
                     50 = { add_core_of = ROOT }
                     54 = { add_core_of = ROOT }

@@ -31,6 +31,7 @@ SP91_GER_can_offer_HAN = {
  HAN = { is_subject = no has_war = no }
 }
 SP91_GER_can_offer_RHI = {
+ always = no
  country_exists = RHI
  NOT = { has_country_flag = SP91_GER_offered_RHI }
  NOT = { has_war_with = RHI }

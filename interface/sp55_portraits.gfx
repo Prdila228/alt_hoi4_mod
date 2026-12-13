@@ -33,4 +33,16 @@ spriteTypes = {
  spriteType = { name = "GFX_SP55_portrait_SP26_SOV_directorate_leader" texturefile = "gfx/leaders/SP55/SP26_SOV_directorate_leader.dds" }
  spriteType = { name = "GFX_SP55_portrait_SP26_SOV_romanov_leader" texturefile = "gfx/leaders/SP55/SP26_SOV_romanov_leader.dds" }
  spriteType = { name = "GFX_SP55_portrait_SP26_SOV_revolution_leader" texturefile = "gfx/leaders/SP55/SP26_SOV_revolution_leader.dds" }
+	spriteType = {
+		name = "GFX_SP55_portrait_SP26_RHI_landtag"
+		texturefile = "gfx/leaders/SP55/RHI_landtag.dds"
+	}
+	spriteType = {
+		name = "GFX_SP55_portrait_SP26_RHI_wilhelm_marx"
+		texturefile = "gfx/leaders/SP55/RHI_wilhelm_marx.png"
+	}
+	spriteType = {
+		name = "GFX_SP55_portrait_SP26_RHI_ernst_telman"
+		texturefile = "gfx/leaders/SP55/SP26_GER_workers_leader.dds"
+	}
 }

@@ -81,4 +81,40 @@ SP26_SOV_romanov_leader = { name = SP26_SOV_romanov_leader portraits = { civilia
 SP26_SOV_revolution_leader = { name = SP26_SOV_revolution_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_SOV_revolution_leader" } }  country_leader = { ideology = marxism expire = "1965.1.1" } }
 SP26_POL_founder_leader = { name = SP26_POL_founder_leader portraits = { civilian = { large = "GFX_portrait_POL_ignacy_moscicki" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
 SP26_TUR_communist_leader = { name = SP26_TUR_communist_leader portraits = { civilian = { large = "GFX_SP40_portrait_TUR_sefik_husnu" } } country_leader = { ideology = marxism expire = "1965.1.1" } }
+	SP26_RHI_wilhelm_marx = {
+		name = SP26_RHI_wilhelm_marx
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_RHI_wilhelm_marx"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1"
+		}
+	}
+	SP26_RHI_landtag = {
+		name = SP26_RHI_landtag
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_RHI_landtag"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1"
+		}
+	}
+	SP26_RHI_ernst_telman = {
+		name = SP26_RHI_ernst_telman
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_RHI_ernst_telman"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "1965.1.1"
+		}
+	}
 }

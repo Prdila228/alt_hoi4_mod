@@ -156,6 +156,12 @@ set_popularities = {
 }
 
 add_ideas = {
+ RHI_idled_production
+ RHI_power_strugle
+ RHI_mass_strikes
 }
 
+recruit_character = SP26_RHI_landtag
+recruit_character = SP26_RHI_wilhelm_marx
+recruit_character = SP26_RHI_ernst_telman
 recruit_character = RHI_josef_friedrich_matthes 

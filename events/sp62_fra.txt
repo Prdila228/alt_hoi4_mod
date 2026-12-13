@@ -30,13 +30,8 @@ country_event = {
 		ai_chance = {
 			factor = 50
 			}
-		RHI = { change_tag_from = FRA }
-        RHI = {
-            country_event = {
-                id = sp94_fra_rhein.2
-                days = 1
-            }
-        }
+		give_guarantee = RHI
+        RHI = { add_stability = 0.05 }
     }
 }
 country_event = {
