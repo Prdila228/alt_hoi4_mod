@@ -86,4 +86,4 @@ set_popularities = {
 }
 
 recruit_character = KUB_ivanis_vasily_nikolaevich
-promote_character = SP94_KUB_ivanys
+promote_character = { character = SP94_KUB_ivanys ideology = despotism }
