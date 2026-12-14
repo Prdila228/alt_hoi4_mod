@@ -16,9 +16,8 @@ state={
 			512 15
 		}
 		buildings = {
-			arms_factory = 1
 			infrastructure = 4
-			industrial_complex = 3
+			industrial_complex = 4
 
 		}
 		add_core_of = FRA

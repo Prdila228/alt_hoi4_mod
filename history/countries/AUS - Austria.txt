@@ -118,4 +118,3 @@ recruit_character = SP110_AUS_mises
 recruit_character = SP110_AUS_raab
 recruit_character = SP110_AUS_mandl
 # Starting establishment. The custom SP37 reform spirits remain the only industrial/army reform chains.
-set_war_support = 0.45

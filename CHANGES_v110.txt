@@ -1,8 +1,0 @@
-Sixtus Peace v1.10 — European Balance
-- Rebuilt Austrian military and political roster; removed recurring vanilla depression.
-- New communist leader for Austria-Hungary: Otto Bauer.
-- Reduced French focus rewards, national spirit modifiers and research slots; fixed +1000% attack error.
-- RHI AI prioritises political focuses.
-- Restored guarantees; 50% WT justification requirement for fascism and communism.
-- Disabled historical Spanish Civil War and its 1936 setup.
-See docs/v110_notes.md for implementation and limitations.

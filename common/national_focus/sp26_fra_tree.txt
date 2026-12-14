@@ -1130,7 +1130,7 @@ focus_tree = {
         icon = GFX_SP36_goal_033ce3f1e1b4c7
         x = 8
         y = 0
-        cost = 7
+        cost = 5
 		available = {
             OR = {
                 has_country_flag = FRA_path_popular_front
@@ -1142,8 +1142,8 @@ focus_tree = {
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_extra_state_shared_building_slots = 3
+                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
             }
         }
     }
@@ -1153,7 +1153,7 @@ focus_tree = {
         icon = GFX_SP55_goal_070141b64583fc
         x = 10
         y = 1
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_NEW_DIRECTION }
         completion_reward = {
 			remove_ideas = {
@@ -1161,8 +1161,7 @@ focus_tree = {
 			}
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
             }
         }
     }
@@ -1172,13 +1171,12 @@ focus_tree = {
         icon = GFX_SP53_goal_0b710c87fe2e75
         x = 6
         y = 1
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_NEW_DIRECTION }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
             }
         }
     }
@@ -1188,12 +1186,12 @@ focus_tree = {
         icon = GFX_SP55_goal_300a3b01c63525
         x = 8
         y = 1
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_NEW_DIRECTION }
         completion_reward = {
 			add_tech_bonus = {
 				name = my_tech_boost_focus
-				bonus = 0.5 
+				bonus = 1.0 
 				uses = 2 
 				category = industry 
 			}
@@ -1204,7 +1202,7 @@ focus = {
     icon = GFX_SP36_goal_bdaddb4818fda8
     x = 10
     y = 2
-    cost = 7
+    cost = 5
 
     mutually_exclusive = {
         focus = FRA_ECO_LIBERAL_CHOICE
@@ -1217,10 +1215,9 @@ focus = {
 		add_ideas = { FRA_social_economy }
         random_owned_controlled_state = {
             limit = { is_core_of = FRA }
-            add_extra_state_shared_building_slots = 1
             add_building_construction = {
                 type = industrial_complex
-                level = 1
+                level = 2
                 instant_build = yes
             }
         }
@@ -1232,7 +1229,7 @@ focus = {
     icon = GFX_SP36_goal_e8b1349dedf257
     x = 6
     y = 2
-    cost = 7
+    cost = 5
 
     mutually_exclusive = {
         focus = FRA_ECO_NEW_MODEL
@@ -1245,10 +1242,9 @@ focus = {
 		add_ideas = { FRA_market_economy }
         random_owned_controlled_state = {
             limit = { is_core_of = FRA }
-            add_extra_state_shared_building_slots = 1
             add_building_construction = {
                 type = industrial_complex
-                level = 1
+                level = 3
                 instant_build = yes
             }
         }
@@ -1259,15 +1255,14 @@ focus = {
         icon = GFX_SP55_goal_20e86d230a97d5
         x = 5
         y = 3
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_LIBERAL_CHOICE }
         completion_reward = {
 			add_ideas = { FRA_market_economy2 }
 			remove_ideas = { FRA_market_economy }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
             }
         }
     }
@@ -1277,15 +1272,14 @@ focus = {
         icon = GFX_SP51_goal_96e8196eebc834
         x = 5
         y = 4
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_COMPETITION }
         completion_reward = {
 			remove_ideas = { FRA_market_economy2 }
 			add_ideas = { FRA_market_economy3 }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
             }
         }
     }
@@ -1295,7 +1289,7 @@ focus = {
         icon = GFX_SP51_goal_ef13e0a5e949cc
         x = 8
         y = 5
-        cost = 7
+        cost = 5
         prerequisite = { 
 			focus = FRA_ECO_SMALL_BUSINESS 
 			focus = FRA_ECO_WORKERS_PROTECTION
@@ -1304,8 +1298,7 @@ focus = {
 			add_ideas = { FRA_De_Wendel }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
             }
         }
     }
@@ -1315,13 +1308,12 @@ focus = {
         icon = GFX_SP36_goal_45dd77399cbb41
         x = 8
         y = 6
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_PRIVATE_CAPITAL }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
             }
         }
     }
@@ -1331,13 +1323,12 @@ focus = {
         icon = GFX_SP51_goal_f63bc2172cb963
         x = 10
         y = 6
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_PRIVATE_CAPITAL }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
             }
         }
     }
@@ -1347,13 +1338,12 @@ focus = {
         icon = GFX_SP36_goal_36ef6a6e864984
         x = 6
         y = 6
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_PRIVATE_CAPITAL }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
             }
         }
     }
@@ -1362,15 +1352,14 @@ focus = {
         icon = GFX_SP51_goal_7cafc1ab9ab547
         x = 11
         y = 3
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_NEW_MODEL }
         completion_reward = {
 			remove_ideas = { FRA_social_economy }
 			add_ideas = { FRA_social_economy2 }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
             }
         }
     }
@@ -1380,15 +1369,14 @@ focus = {
         icon = GFX_SP53_goal_41d0d4d92fe939
         x = 11
         y = 4
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_SOCIAL_CHOICE }
         completion_reward = {
 			remove_ideas = { FRA_social_economy2 }
 			add_ideas = { FRA_social_economy3 }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
             }
         }
     }
@@ -1398,13 +1386,12 @@ focus = {
         icon = GFX_SP51_goal_ea2b7233a6b04d
         x = 0
         y = 1
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_NEW_DIRECTION }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
             }
         }
     }
@@ -1414,13 +1401,12 @@ focus = {
         icon = GFX_SP51_goal_7b11ae6e1e707a
         x = 0
         y = 2
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_PUBLIC_INVESTMENT }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
             }
         }
     }
@@ -1430,14 +1416,13 @@ focus = {
         icon = GFX_SP36_goal_1c36d64b5be46e
         x = 2
         y = 1
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_NEW_DIRECTION }
         completion_reward = {
 			add_ideas = { FRA_research }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
             }
         }
     }
@@ -1447,13 +1432,12 @@ focus = {
         icon = GFX_SP55_goal_b6654eea4215c8
         x = -2
         y = 1
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_NEW_DIRECTION }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
             }
         }
     }
@@ -1462,13 +1446,12 @@ focus = {
         icon = GFX_SP51_goal_8f02e18091ebc2
         x = 0
         y = 3
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_SOCIAL_HOUSING }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_extra_state_shared_building_slots = 1
-                add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
             }
         }
     }
@@ -1478,7 +1461,7 @@ focus = {
         icon = GFX_SP51_goal_ce889628c68fc2
         x = 0
         y = 4
-        cost = 7
+        cost = 5
         prerequisite = { focus = FRA_ECO_STRATEGIC_INDUSTRY }
 			completion_reward = {
 			add_research_slot = 1

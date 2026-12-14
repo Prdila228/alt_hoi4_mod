@@ -13,7 +13,6 @@ state={
 		}
 		
 		buildings = {
-			arms_factory = 1
 			infrastructure = 4
 			industrial_complex = 2
 			dockyard = 1
