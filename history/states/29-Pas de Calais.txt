@@ -23,8 +23,9 @@ state={
 			11548 15
 		}
 		buildings = {
+			arms_factory = 1
 			infrastructure = 4
-			industrial_complex = 3
+			industrial_complex = 5
 			air_base = 10
 			575 = {
 				naval_base = 6
