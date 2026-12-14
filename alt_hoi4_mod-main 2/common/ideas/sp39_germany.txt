@@ -1,9 +1,0 @@
-ideas = { country = {
- SP39_GER_war_industry = { picture = SP36_idea_39d39d17f677c8 allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.08 production_speed_arms_factory_factor = 0.08 } }
- SP39_GER_joint_staff = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.05 planning_speed = 0.10 } }
- SP39_GER_logistics_spirit = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { supply_consumption_factor = -0.08 } }
- SP39_GER_axis_planning = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { planning_speed = 0.10 army_org_factor = 0.02 } }
- SP39_GER_revenge = { picture = SP31_GEN_people_idea allowed = { always = no } removal_cost = -1 modifier = { war_support_factor = 0.10 stability_factor = -0.05 army_attack_factor = 0.04 } }
- SP39_GER_reconstruction = { picture = SP36_idea_1c8c37ec21f0eb allowed = { always = no } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.05 political_power_gain = 0.05 } }
- SP39_GER_alpine_command = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.03 supply_consumption_factor = -0.05 } }
-} }

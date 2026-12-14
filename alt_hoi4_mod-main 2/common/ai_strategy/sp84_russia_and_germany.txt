@@ -1,7 +1,0 @@
-SP84_prussia_wait_for_union = {
- enable = { OR = { original_tag = GER original_tag = PRE } NOT = { SP84_germany_united = yes } country_exists = POL }
- abort = { OR = { SP84_germany_united = yes NOT = { country_exists = POL } } }
- ai_strategy = { type = declare_war id = POL value = -1000 }
- ai_strategy = { type = conquer id = POL value = -1000 }
- ai_strategy = { type = antagonize id = POL value = -1000 }
-}

@@ -1,8 +1,0 @@
-ideas = { country = {
- SP37_army_0 = { picture = SP36_idea_3877287aeb4a80 allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = -0.10 training_time_army_factor = 0.10 } }
- SP37_army_1 = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.03 training_time_army_factor = -0.05 } }
- SP37_army_2 = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.06 army_defence_factor = 0.05 supply_consumption_factor = -0.05 } }
- SP37_industry_0 = { picture = SP36_idea_1c8c37ec21f0eb allowed = { always = no } removal_cost = -1 modifier = { production_speed_buildings_factor = -0.08 industrial_capacity_factory = -0.05 } }
- SP37_industry_1 = { picture = SP36_idea_1c8c37ec21f0eb allowed = { always = no } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.05 production_factory_efficiency_gain_factor = 0.05 } }
- SP37_industry_2 = { picture = SP36_idea_39d39d17f677c8 allowed = { always = no } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.08 industrial_capacity_factory = 0.08 production_factory_max_efficiency_factor = 0.05 } }
-} }

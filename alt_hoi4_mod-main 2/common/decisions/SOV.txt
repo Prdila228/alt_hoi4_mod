@@ -1,2 +1,0 @@
-# SP68: Vanilla Soviet-only decisions intentionally disabled for the custom Russian State / RSFSR.
-# All Sixtus Peace decisions are defined in separate sp*.txt files.

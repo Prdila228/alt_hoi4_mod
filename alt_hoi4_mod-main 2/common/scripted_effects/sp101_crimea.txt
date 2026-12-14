@@ -1,8 +1,0 @@
-SP101_crimea_break = {
- set_country_flag = SP97_crimea_independent
- if = { limit = { is_subject_of = WHT } WHT = { set_autonomy = { target = CRI autonomy_state = autonomy_free end_wars = yes } } }
- if = { limit = { has_war_with = RSF } white_peace = { tag = RSF } }
- if = { limit = { is_in_faction = yes is_faction_leader = no } leave_faction = yes }
- if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
- drop_cosmetic_tag = yes
-}

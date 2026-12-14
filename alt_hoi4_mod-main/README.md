@@ -2,13 +2,20 @@
 
 ## What this mod contains
 
-The Sixtus Peace is an alternate-history Hearts of Iron IV mod, starting in 1936. The descriptor identifies version 1.06 and supports HOI4 1.20.*.
+The Sixtus Peace is an alternate-history Hearts of Iron IV mod, starting in 1936. The descriptor identifies version 1.08 and supports HOI4 1.20.*.
 
 - Country tags and their country-definition file paths are registered in `common/country_tags/00_countries.txt` and `common/country_tags/01_sixtus_static_countries.txt`. The former includes vanilla and many mod-used tags; the latter adds BSM, FOZ, GGG, WHT, DNC, and RSF.
 - Version 1.06 adds dedicated Estonian, Latvian, Lithuanian, Finnish, and Rhenish focus trees to the existing national-focus files. They cover major vanilla countries and mod countries including Germany/West Germany, Ukraine, RSF, the Far Eastern Republic, White Russia, Central Asia, Malorossiya, Soviet Ukraine, China, Crimea, Don, and Kuban; `sp26_generic_tree.txt` supplies shared focuses.
 - The 36 event scripts cover story and lore, diplomacy, wars, civil conflicts, and regional/world developments. Decisions and supporting systems are also implemented under `common/decisions`, `common/on_actions`, `common/scripted_effects`, `common/scripted_triggers`, and `common/ideas`.
 - Localization is present in English and Russian (`localisation/english` and `localisation/russian`), with replacement files in `localisation/replace`. All current `.yml` localization files use UTF-8 with BOM.
 - Other substantial content includes country and state history, characters, bookmarks, map data, UI definitions, flags, portraits, and focus/interface artwork.
+
+## Art organisation (v1.08)
+
+- All custom focus textures are directly under `gfx/interface/goals/`.
+- Idea artwork is under `gfx/interface/ideas/`; portraits use descriptive subfolder names under `gfx/leaders/`.
+- `docs/asset_path_index.csv` maps old texture paths to new ones, sprite IDs and recorded source names. `docs/asset_directory_migration.md` explains the directory changes.
+- Sprite IDs and script filenames are unchanged. Base-game artwork is referenced in place, not copied.
 
 ## Repository layout
 

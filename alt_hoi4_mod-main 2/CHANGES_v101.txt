@@ -1,7 +1,0 @@
-v1.01 Diplomacy and Frontlines
-236 additional national focuses; 60 diplomatic events, 27 news events.
-613 custom goal shine sprites. New Cossack and Crimean trees.
-Russian restoration subject/war retry, Soviet Ukrainian emergency aid.
-Starting air forces RSF/WHT, German cores 86/807, stage 4 surrender limit -0.50.
-32 supplied portrait files imported; some specific historical portraits remain unavailable.
-Main civil-war effect and all state histories preserved. Static validation only; HOI4 runtime test required.

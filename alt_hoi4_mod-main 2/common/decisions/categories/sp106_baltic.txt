@@ -1,1 +1,0 @@
-SP106_baltic_integration = { icon = generic_political_discourse allowed = { OR = { original_tag = EST original_tag = LAT original_tag = LIT original_tag = FIN } } visible = { OR = { has_country_flag = SP106_baltic_agenda has_country_flag = SP106_independence_refused } } }

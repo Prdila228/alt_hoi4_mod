@@ -1,1 +1,0 @@
-SP46_GER_reunification = { allowed = { original_tag = GER } visible = { has_completed_focus = SP29_GER_intact country_exists = WGR } }

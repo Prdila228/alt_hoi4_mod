@@ -1,8 +1,0 @@
-SP98_wupr_peace_category = { icon = generic_political_discourse allowed = { original_tag = GGG } visible = { has_global_flag = SP94_wupr_created has_war_with = POL } }
-SP98_white_deadline_category = { icon = generic_political_discourse allowed = { original_tag = WHT } visible = { has_war_with = RSF has_global_flag = SP94_revolution_started } }
-SP98_red_deadline_category = { icon = generic_political_discourse allowed = { original_tag = RSF } visible = { SP97_main_war = yes } }
-SP98_polish_administration = { icon = generic_political_discourse allowed = { OR = { original_tag = GER original_tag = PRE original_tag = WGR } } visible = { SP98_polish_settlement_ready = yes } }
-SP98_DON_mob = { icon = generic_political_discourse allowed = { original_tag = DON } visible = { SP98_mobilisation_war = yes } }
-SP98_KUB_mob = { icon = generic_political_discourse allowed = { original_tag = KUB } visible = { SP98_mobilisation_war = yes } }
-SP98_WHT_mob = { icon = generic_political_discourse allowed = { original_tag = WHT } visible = { SP98_mobilisation_war = yes has_war_with = RSF NOT = { has_country_flag = SP98_white_split } } }
-SP98_RSF_mob = { icon = generic_political_discourse allowed = { original_tag = RSF } visible = { SP98_mobilisation_war = yes SP97_main_war = yes } }

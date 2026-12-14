@@ -1,7 +1,0 @@
-opinion_modifiers = {
- SP26_mutual_recognition = { value = 35 months = 36 }
- SP26_failed_talks = { value = -25 months = 18 }
-
- SP26_GEN_diplomatic_goodwill = { value = 25 months = 36 }
- SP26_GEN_imperial_bluster = { value = -20 months = 24 }
-}

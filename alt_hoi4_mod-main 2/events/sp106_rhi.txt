@@ -1,6 +1,0 @@
-add_namespace = sp106_rhi
-country_event = {
- id = sp106_rhi.1 title = sp106_rhi.1.t desc = sp106_rhi.1.d
- picture = GFX_report_event_generic_sign_treaty2 is_triggered_only = yes
- option = { name = sp106_rhi.1.a if = { limit = { NOT = { has_completed_focus = FRA_rhein_collapse } country_exists = RHI } complete_national_focus = FRA_rhein_collapse } }
-}

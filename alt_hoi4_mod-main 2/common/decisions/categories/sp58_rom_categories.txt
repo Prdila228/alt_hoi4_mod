@@ -1,1 +1,0 @@
-SP58_ROM_transylvania_category = { allowed = { original_tag = ROM } visible = { has_completed_focus = ROM_war_with_austria_hungary NOT = { owns_state = 76 } } }

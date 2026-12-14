@@ -1,9 +1,0 @@
-﻿l_english:
- SP47_WGR_national_leader:0 "Otto Strasser"
- SP47_WGR_reunification:0 "The German Federation"
- SP47_WGR_reunification_desc:0 "The federal project cannot be left unfinished. If Berlin rejects our invitation, the Confederation may resort to arms."
- SP47_WGR_force_federation:0 "Enforce German Reunification"
- SP47_WGR_force_federation_desc:0 "The time for negotiations is over. Unite the German lands under the federal constitution."
- sp47.1.t:0 "Berlin Rejects the Federation"
- sp47.1.d:0 "The Prussian government has refused our federal invitation. The Confederation now has a war goal against Prussia and may choose to enforce reunification."
- sp47.1.a:0 "The federal question remains open."

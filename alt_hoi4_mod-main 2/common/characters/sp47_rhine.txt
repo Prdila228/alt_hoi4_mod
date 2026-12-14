@@ -1,6 +1,0 @@
-characters = {
- SP47_WGR_national_leader = {
-  name = SP47_WGR_national_leader
-  country_leader = { ideology = fascism_ideology expire = "1965.1.1" }
- }
-}

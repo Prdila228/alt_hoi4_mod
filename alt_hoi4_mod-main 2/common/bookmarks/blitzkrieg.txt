@@ -1,2 +1,0 @@
-# Intentionally no 1939 scenario.
-bookmarks = { }

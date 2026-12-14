@@ -1,9 +1,0 @@
-SIXTUS PEACE v1.06 — BALTIC FEDERATION & RHINELAND
-Base: supplied v1.05 repository; existing start borders retained.
-- 183 new Baltic/Finnish focuses (EST 46, LAT 46, LIT 46, FIN 45). Economic, defence, air/naval, political, peaceful or coercive federation paths.
-- Baltic republics remain releasable/occupied at game start. Finland starts as Russian puppet, with a new negotiated independence or revolt route. Released Baltic subjects use the same route.
-- Federation requires ownership of 13 home states (EST 13/191/811/812/813, LAT 12/190/808/809/810, LIT 11/189/815). Memel, Suduva and Ermland-Masuren are not required. Finland can form the Nordic-Baltic Federation; other members can extend the federation to Finland.
-- Added invitations, consent/refusal events, liberation negotiations and targeted claims. AI avoids scripted wars against occupying majors; players can use claims manually. Federation grants cores, flags, colours, federal army/industry.
-- Integrated RHI archive's 49-focus tree, RHI events, ideas, new characters, RHI_GDR flag and portrait resources. Existing shared German/French AI and political fixes retained instead of overwriting them with older versions. Fixed malformed RHI communist event, French collapse trigger, and RHI focus selection.
-- German unification requires the other former WGR territories, not the Rhineland (42 and 51). Removed automatic RHI annexation offers/wargoals; optional post-union claim decision retained. Core rewards for RHI states are conditional on ownership. Vanilla formable also excludes these requirements.
-- English/Russian localisation and focus shine references checked. Game runtime/multiplayer not tested.

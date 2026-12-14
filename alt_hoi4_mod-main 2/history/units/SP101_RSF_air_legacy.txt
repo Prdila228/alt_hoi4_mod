@@ -1,1 +1,0 @@
-air_wings = { 219 = { fighter_equipment_0 = { owner = "RSF" amount = 48 } } }

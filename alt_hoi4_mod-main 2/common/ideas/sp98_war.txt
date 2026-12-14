@@ -1,7 +1,0 @@
-ideas = { country = {
- SP98_white_desertion = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = -0.20 army_defence_factor = -0.15 army_org_factor = -0.18 supply_consumption_factor = 0.20 surrender_limit = -0.20 conscription_factor = -0.20 war_support_factor = -0.15 } }
- SP98_red_aggression = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.30 army_speed_factor = 0.15 army_morale_factor = 0.15 supply_consumption_factor = -0.20 planning_speed = 0.25 army_defence_factor = -0.10 } }
- SP98_turkestan_push_1 = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.25 army_defence_factor = -0.15 army_speed_factor = 0.12 supply_consumption_factor = -0.20 army_morale_factor = 0.10 surrender_limit = -0.10 } }
- SP98_turkestan_push_2 = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.45 army_defence_factor = -0.25 army_speed_factor = 0.22 supply_consumption_factor = -0.30 army_morale_factor = 0.20 surrender_limit = -0.25 } }
- SP98_usr_aid = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.08 army_attack_factor = 0.12 supply_consumption_factor = -0.10 } }
-} }

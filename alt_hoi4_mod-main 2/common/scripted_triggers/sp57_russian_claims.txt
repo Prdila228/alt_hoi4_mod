@@ -1,1 +1,0 @@
-SP57_SOV_claims_enabled = { tag = SOV has_government = neutrality has_country_flag = SP64_reunification has_civil_war = no }

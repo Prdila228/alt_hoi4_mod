@@ -1,7 +1,0 @@
-characters = {
- GM_KUR_bedir = { name = GM_KUR_bedir portraits = { civilian = { large = "GFX_SP40_portrait_KUR_bedir" } } country_leader = { ideology = neutrality expire = "1965.1.1" } }
- KUR_mahmud_barzanji = { name = KUR_mahmud_barzanji portraits = { civilian = { large = "GFX_SP40_portrait_KUR_mahmud_barzanji" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
- KUR_haji_baba = { name = KUR_haji_baba portraits = { civilian = { large = "GFX_SP40_portrait_KUR_haji_baba" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
- KUR_seyid_riza = { name = KUR_seyid_riza portraits = { civilian = { large = "GFX_SP40_portrait_KUR_seyid_riza" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
- KUR_qazi_muhamad = { name = KUR_qazi_muhamad portraits = { civilian = { large = "GFX_SP40_portrait_KUR_qazi_muhamad" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
-}

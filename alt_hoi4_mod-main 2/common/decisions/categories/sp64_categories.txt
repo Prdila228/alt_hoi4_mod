@@ -1,1 +1,0 @@
-SP64_RUS_reintegration = { allowed = { original_tag = SOV } visible = { has_country_flag = SP64_reunification has_government = neutrality } }

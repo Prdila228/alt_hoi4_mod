@@ -1,2 +1,0 @@
-SP53_GER_strategy = { allowed = { original_tag = GER } visible = { OR = { has_completed_focus = SP29_GER_fractured has_completed_focus = SP29_GER_union } } }
-SP53_ITA_africa = { allowed = { original_tag = ITA } visible = { has_government = fascism } }

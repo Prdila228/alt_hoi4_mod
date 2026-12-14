@@ -1,2 +1,0 @@
-SP100_RSF_supply = { icon = generic_political_discourse allowed = { original_tag = RSF } visible = { SP97_main_war = yes } }
-SP100_turkestan_category = { icon = generic_political_discourse allowed = { OR = { original_tag = TSR original_tag = ZKS original_tag = TMS original_tag = UZB original_tag = KYR } } visible = { SP100_turkestan_war = yes } }

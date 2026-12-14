@@ -1,2 +1,0 @@
-SP39_AUS_integration = { allowed = { original_tag = AUS } visible = { has_completed_focus = SP38_AUS_claims } }
-

@@ -1,5 +1,0 @@
-SP90_sakhalin = {
- icon = generic_political_discourse
- allowed = { OR = { original_tag = RSF original_tag = WHT original_tag = FER } }
- visible = { SP83_has_won_russia = yes country_exists = JAP 655 = { is_owned_by = JAP } }
-}

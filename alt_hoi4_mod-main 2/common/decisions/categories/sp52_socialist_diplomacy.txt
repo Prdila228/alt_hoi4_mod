@@ -1,1 +1,0 @@
-SP52_socialist_diplomacy = { allowed = { OR = { original_tag = FRA original_tag = ITA } } visible = { has_government = communism OR = { has_completed_focus = FRA_french_international has_completed_focus = SP52_ITA_workers_alliance } } }

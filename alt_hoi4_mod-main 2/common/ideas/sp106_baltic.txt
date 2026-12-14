@@ -1,8 +1,0 @@
-ideas = { country = {
-  SP106_Baltic_industry = { picture = SP95_e2bc0b13f19c allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.08 production_factory_max_efficiency_factor = 0.05 } }
-  SP106_Baltic_defence = { picture = SP95_8ba3dffe27a3 allowed = { always = no } removal_cost = -1 modifier = { army_core_defence_factor = 0.10 army_org_factor = 0.03 } }
-  SP106_Baltic_logistics = { picture = SP95_98a55e307f8d allowed = { always = no } removal_cost = -1 modifier = { supply_consumption_factor = -0.07 } }
-  SP106_Baltic_army = { picture = SP95_84d892fe18a6 allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.05 training_time_factor = -0.08 } }
-  SP106_Baltic_congress = { picture = SP95_0518affdb40e allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.08 stability_factor = 0.03 } }
-  SP106_Baltic_federal_army = { picture = SP95_8ba3dffe27a3 allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.05 mobilization_speed = 0.10 } }
-} }

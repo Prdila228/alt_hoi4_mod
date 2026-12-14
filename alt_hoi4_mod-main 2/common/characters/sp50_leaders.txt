@@ -1,1 +1,0 @@
-characters = { SP50_FRA_nationalist = { name = SP50_FRA_nationalist portraits = { civilian = { large = "GFX_SP55_portrait_SP50_FRA_nationalist" } } country_leader = { ideology = fascism_ideology expire = "1965.1.1" } } }

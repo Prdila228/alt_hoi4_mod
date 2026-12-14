@@ -1,5 +1,0 @@
-spriteTypes = {
- spriteType = { name = "GFX_SP97_vynnychenko" texturefile = "gfx/leaders/SP97/vynnychenko.dds" }
- spriteType = { name = "GFX_SP97_shulhyn" texturefile = "gfx/leaders/SP97/shulhyn.dds" }
- spriteType = { name = "GFX_SP97_voroshilov" texturefile = "gfx/leaders/SP97/voroshilov.dds" }
-}

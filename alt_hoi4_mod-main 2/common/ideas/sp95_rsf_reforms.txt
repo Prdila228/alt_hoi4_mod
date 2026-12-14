@@ -1,6 +1,0 @@
-ideas = { country = {
- SP95_RSF_army_reorganising = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = -0.07 army_defence_factor = -0.05 army_org_factor = -0.06 supply_consumption_factor = 0.05 } }
- SP95_RSF_professional = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.05 army_morale_factor = 0.05 planning_speed = 0.10 } }
- SP95_RSF_rail_service = { picture = SP95_f104b02df770 allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = -0.10 } }
- SP95_RSF_five_year_plan = { picture = SP95_f104b02df770 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.10 industrial_capacity_factory = 0.10 } }
-} }

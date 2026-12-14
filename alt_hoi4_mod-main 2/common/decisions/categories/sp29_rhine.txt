@@ -1,1 +1,0 @@
-SP29_rhine_crisis = { allowed = { original_tag = WGR } visible = { NOT = { has_global_flag = SP29_rhine_saved } NOT = { has_global_flag = SP29_rhine_collapsed } } }

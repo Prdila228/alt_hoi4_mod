@@ -1,5 +1,0 @@
-SP83_restoration = {
- icon = generic_political_discourse
- allowed = { OR = { original_tag = RSF original_tag = WHT } }
- visible = { SP83_has_won_russia = yes }
-}

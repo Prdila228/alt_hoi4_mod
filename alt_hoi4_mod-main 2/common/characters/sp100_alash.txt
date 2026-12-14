@@ -1,1 +1,0 @@
-characters = { SP100_KAZ_democratic = { name = SP100_KAZ_democratic portraits = { civilian = { large = "GFX_SP95_portrait_f4c11206c547" } } country_leader = { ideology = conservatism expire = "1965.1.1" } } }
