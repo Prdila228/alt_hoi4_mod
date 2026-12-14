@@ -1,0 +1,30 @@
+ideas = { country = {
+	# SP102 Poland - shared foundations
+	SP102_POL_cop_programme = { picture = SP102_POL_cop_programme allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.06 production_speed_buildings_factor = 0.05 consumer_goods_factor = -0.03 } }
+	SP102_POL_fortified_west = { picture = SP102_POL_fortified_west allowed = { always = no } removal_cost = -1 modifier = { army_defence_factor = 0.06 war_support_factor = 0.03 } }
+	SP102_POL_gdynia_fleet = { picture = SP102_POL_gdynia_fleet allowed = { always = no } removal_cost = -1 modifier = { navy_org_factor = 0.06 stability_factor = 0.02 } }
+	SP102_POL_sky_shield = { picture = SP102_POL_sky_shield allowed = { always = no } removal_cost = -1 modifier = { war_support_factor = 0.03 stability_factor = 0.02 } }
+
+	# SP102 Federal route endings
+	SP102_POL_fed_parliament = { picture = SP102_POL_fed_parliament allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.07 political_power_gain = -0.03 } }
+	SP102_POL_fed_common_market = { picture = SP102_POL_fed_common_market allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.06 stability_factor = 0.03 consumer_goods_factor = -0.02 } }
+	SP102_POL_fed_joint_command = { picture = SP102_POL_fed_joint_command allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.06 army_defence_factor = 0.04 } }
+
+	# SP102 Marshal route endings
+	SP102_POL_mar_emergency_state = { picture = SP102_POL_mar_emergency_state allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.08 stability_factor = -0.03 war_support_factor = 0.05 } }
+	SP102_POL_mar_war_economy = { picture = SP102_POL_mar_war_economy allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.05 production_factory_max_efficiency_factor = 0.05 consumer_goods_factor = 0.03 } }
+	SP102_POL_mar_mechanized = { picture = SP102_POL_mar_mechanized allowed = { always = no } removal_cost = -1 modifier = { army_attack_factor = 0.05 army_org_factor = 0.05 } }
+
+	# SP102 Social route endings
+	SP102_POL_soc_peoples_power = { picture = SP102_POL_soc_peoples_power allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.04 political_power_gain = 0.04 war_support_factor = 0.04 } }
+	SP102_POL_soc_planned_economy = { picture = SP102_POL_soc_planned_economy allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.08 production_speed_buildings_factor = 0.05 consumer_goods_factor = 0.02 } }
+	SP102_POL_soc_people_army = { picture = SP102_POL_soc_people_army allowed = { always = no } removal_cost = -1 modifier = { recruitable_population_factor = 0.08 army_org_factor = 0.04 stability_factor = -0.02 } }
+
+	# SP102 National route settlement and endings
+	SP102_POL_nat_negotiated_policy = { picture = SP102_POL_nat_negotiated_policy allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.04 political_power_gain = -0.04 } }
+	SP102_POL_nat_centralized_policy = { picture = SP102_POL_nat_centralized_policy allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.08 stability_factor = -0.04 } }
+	SP102_POL_nat_legacy = { picture = SP102_POL_nat_legacy allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.05 war_support_factor = 0.06 army_attack_factor = 0.04 } }
+	SP102_POL_nat_corporate_state = { picture = SP102_POL_nat_corporate_state allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.07 stability_factor = 0.03 consumer_goods_factor = 0.02 } }
+	SP102_POL_nat_own_capital = { picture = SP102_POL_nat_own_capital allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.06 production_factory_max_efficiency_factor = 0.04 } }
+	SP102_POL_nat_border_shield = { picture = SP102_POL_nat_border_shield allowed = { always = no } removal_cost = -1 modifier = { army_defence_factor = 0.06 recruitable_population_factor = 0.06 } }
+} }

@@ -1,0 +1,1 @@
+SP102_POL_category = { icon = generic_political_discourse allowed = { original_tag = POL } visible = { original_tag = POL } }

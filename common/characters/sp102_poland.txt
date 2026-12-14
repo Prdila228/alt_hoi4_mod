@@ -1,0 +1,14 @@
+characters = {
+	SP102_POL_nat_leader = {
+		name = SP102_POL_nat_leader
+		portraits = {
+			civilian = {
+				large = "GFX_SP102_portrait_POL_piasecki"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1965.1.1"
+		}
+	}
+}

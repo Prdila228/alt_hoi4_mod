@@ -1,0 +1,135 @@
+SP102_POL_category = {
+	SP102_POL_fortify_poznan = {
+		icon = generic_political_discourse
+		cost = 50
+		days_re_enable = 180
+		fire_only_once = no
+		visible = { owns_state = 86 }
+		available = { owns_state = 86 controls_state = 86 }
+		complete_effect = {
+			86 = { add_building_construction = { type = bunker level = 1 instant_build = yes } }
+			add_stability = 0.01
+		}
+		ai_will_do = { factor = 60 }
+	}
+	SP102_POL_fortify_gdynia = {
+		icon = generic_political_discourse
+		cost = 50
+		days_re_enable = 180
+		fire_only_once = no
+		visible = { owns_state = 807 }
+		available = { owns_state = 807 controls_state = 807 }
+		complete_effect = {
+			807 = { add_building_construction = { type = bunker level = 1 instant_build = yes } add_building_construction = { type = naval_base level = 1 instant_build = yes } }
+			add_stability = 0.01
+		}
+		ai_will_do = { factor = 60 }
+	}
+	SP102_POL_cop_housing = {
+		icon = generic_political_discourse
+		cost = 60
+		fire_only_once = yes
+		visible = { has_completed_focus = SP102_POL_cop_programme }
+		available = { has_completed_focus = SP102_POL_cop_programme }
+		complete_effect = {
+			add_offsite_building = { type = industrial_complex level = 1 }
+			add_stability = 0.03
+			add_manpower = 15000
+		}
+		ai_will_do = { factor = 70 }
+	}
+	SP102_POL_request_romanian_guarantee = {
+		icon = generic_political_discourse
+		cost = 50
+		fire_only_once = yes
+		visible = { has_completed_focus = SP102_POL_romanian_bridge }
+		available = { has_completed_focus = SP102_POL_romanian_bridge country_exists = ROM NOT = { has_war_with = ROM } NOT = { is_in_faction_with = ROM } }
+		complete_effect = { ROM = { country_event = { id = sp102.1 } } }
+		ai_will_do = { factor = 80 }
+	}
+	SP102_POL_baltic_guarantees = {
+		icon = generic_political_discourse
+		cost = 60
+		fire_only_once = yes
+		visible = { has_completed_focus = SP102_POL_fed_baltic_forum country_exists = LIT }
+		available = { has_completed_focus = SP102_POL_fed_baltic_forum country_exists = LIT NOT = { has_war_with = LIT } }
+		complete_effect = { LIT = { country_event = { id = sp102.13 } } }
+		ai_will_do = { factor = 80 }
+	}
+	SP102_POL_emergency_mobilization = {
+		icon = generic_political_discourse
+		cost = 75
+		days_re_enable = 180
+		fire_only_once = no
+		visible = { has_completed_focus = SP102_POL_mar_emergency_law }
+		available = { has_completed_focus = SP102_POL_mar_emergency_law has_war_support > 0.30 }
+		complete_effect = {
+			add_war_support = 0.05
+			add_manpower = 30000
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2500 producer = POL }
+		}
+		ai_will_do = { factor = 50 }
+	}
+	SP102_POL_factory_committees = {
+		icon = generic_political_discourse
+		cost = 40
+		days_re_enable = 120
+		fire_only_once = no
+		visible = { has_completed_focus = SP102_POL_soc_councils }
+		available = { has_completed_focus = SP102_POL_soc_councils }
+		complete_effect = {
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2000 producer = POL }
+			add_stability = 0.02
+		}
+		ai_will_do = { factor = 60 }
+	}
+	SP102_POL_send_rsf_aid = {
+		icon = generic_political_discourse
+		cost = 60
+		fire_only_once = yes
+		visible = { has_completed_focus = SP102_POL_soc_red_bridge }
+		available = { has_completed_focus = SP102_POL_soc_red_bridge country_exists = RSF NOT = { has_war_with = RSF } }
+		complete_effect = { RSF = { country_event = { id = sp102.14 } } }
+		ai_will_do = { factor = 80 }
+	}
+	SP102_POL_border_protection_corps = {
+		icon = generic_political_discourse
+		cost = 60
+		fire_only_once = yes
+		visible = { has_completed_focus = SP102_POL_nat_border_wall }
+		available = { has_completed_focus = SP102_POL_nat_border_wall }
+		complete_effect = {
+			army_experience = 25
+			add_manpower = 25000
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2500 producer = POL }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 150 producer = POL }
+		}
+		ai_will_do = { factor = 70 }
+	}
+	SP102_POL_national_capital_campaign = {
+		icon = generic_political_discourse
+		cost = 50
+		fire_only_once = yes
+		visible = { has_completed_focus = SP102_POL_nat_polish_capital }
+		available = { has_completed_focus = SP102_POL_nat_polish_capital }
+		complete_effect = {
+			add_offsite_building = { type = industrial_complex level = 1 }
+			add_stability = 0.03
+		}
+		ai_will_do = { factor = 70 }
+	}
+	SP102_POL_dissolve_union = {
+		icon = generic_political_discourse
+		cost = 100
+		fire_only_once = yes
+		visible = { has_completed_focus = SP102_POL_nat_corporate_state }
+		available = { has_completed_focus = SP102_POL_nat_corporate_state }
+		complete_effect = {
+			set_country_flag = SP102_POL_union_dissolved
+			add_political_power = 50
+			add_war_support = 0.03
+			add_stability = -0.04
+		}
+		ai_will_do = { factor = 60 }
+	}
+}

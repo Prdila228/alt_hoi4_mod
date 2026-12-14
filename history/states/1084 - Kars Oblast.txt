@@ -12,7 +12,7 @@ state={
 		add_core_of = ARM
 		victory_points = {
 			10472
-			5
+			1
 		}
 		buildings = {
 			infrastructure = 2

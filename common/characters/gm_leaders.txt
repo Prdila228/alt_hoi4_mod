@@ -11,10 +11,6 @@ characters = {
  GM_WGR_adenauer = {
   name = GM_WGR_adenauer portraits = { civilian = { large = "GFX_SP55_portrait_GM_WGR_adenauer" } } country_leader = { ideology = conservatism expire = "1965.1.1" }
  }
- GM_KUR_bedir = {
-  name = GM_KUR_bedir
-  country_leader = { ideology = despotism expire = "1965.1.1" }
- }
  GM_ARM_khatissian = {
   name = GM_ARM_khatissian portraits = { civilian = { large = "GFX_SP55_portrait_GM_ARM_khatissian" } } country_leader = { ideology = conservatism expire = "1965.1.1" }
  }

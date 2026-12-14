@@ -1524,21 +1524,26 @@ country_event = {
  title = sp26_story.1093.t
  desc = sp26_story.1093.d
  is_triggered_only = yes
- option = {
-  name = sp26_story.1093.a
-  ai_chance = { factor = 55 }
-  set_country_flag = SP26_POL_federal_mandate add_popularity = { ideology = democratic popularity = 0.05 } custom_effect_tooltip = SP26_POL_federal_selected_tt add_political_power = 25
- }
- option = {
-  name = sp26_story.1093.b
-  ai_chance = { factor = 30 }
-  set_country_flag = SP26_POL_marshal_mandate add_popularity = { ideology = neutrality popularity = 0.05 } custom_effect_tooltip = SP26_POL_marshal_selected_tt add_political_power = 25
- }
- option = {
-  name = sp26_story.1093.c
-  ai_chance = { factor = 15 }
-  set_country_flag = SP26_POL_social_mandate add_popularity = { ideology = communism popularity = 0.05 } custom_effect_tooltip = SP26_POL_social_selected_tt add_political_power = 25
- }
+  option = {
+   name = sp26_story.1093.a
+   ai_chance = { factor = 40 }
+   set_country_flag = SP26_POL_federal_mandate add_popularity = { ideology = democratic popularity = 0.05 } custom_effect_tooltip = SP26_POL_federal_selected_tt add_political_power = 25
+  }
+  option = {
+   name = sp26_story.1093.b
+   ai_chance = { factor = 25 }
+   set_country_flag = SP26_POL_marshal_mandate add_popularity = { ideology = neutrality popularity = 0.05 } custom_effect_tooltip = SP26_POL_marshal_selected_tt add_political_power = 25
+  }
+  option = {
+   name = sp26_story.1093.c
+   ai_chance = { factor = 12 }
+   set_country_flag = SP26_POL_social_mandate add_popularity = { ideology = communism popularity = 0.05 } custom_effect_tooltip = SP26_POL_social_selected_tt add_political_power = 25
+  }
+  option = {
+   name = sp26_story.1093.d
+   ai_chance = { factor = 23 }
+   set_country_flag = SP102_POL_nat_mandate add_popularity = { ideology = fascism popularity = 0.06 } custom_effect_tooltip = SP102_POL_nat_selected_tt add_political_power = 25
+  }
 }
 
 country_event = {

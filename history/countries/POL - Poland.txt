@@ -365,11 +365,9 @@ set_popularities = {
 	}
 }
 
-recruit_character = POL_ignacy_moscicki
 recruit_character = POL_wladyslaw_sikorski
 recruit_character = POL_boleslaw_wieniawa_glugoszowski
 recruit_character = POL_wladyslaw_gomulka
-recruit_character = POL_maria_koszutska
 recruit_character = POL_stanislaw_mikolajczyk
 recruit_character = POL_wincenty_witos
 recruit_character = POL_wladyslaw_raczkiewicz
@@ -772,6 +770,7 @@ recruit_character = SP26_POL_federal_leader
 recruit_character = SP26_POL_marshal_leader
 recruit_character = SP26_POL_social_leader
 recruit_character = SP26_POL_founder_leader
+recruit_character = SP102_POL_nat_leader
 
 # Commonwealth of Poland and Lithuania
 set_politics = { ruling_party = neutrality elections_allowed = no }
