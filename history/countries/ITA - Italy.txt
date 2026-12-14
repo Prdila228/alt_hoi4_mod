@@ -485,7 +485,7 @@ if = {
 	}
 
 	
-	add_opinion_modifier = { target = ALB modifier = SP109_diplomatic_contacts }
+	give_guarantee = ALB
 }
 
 # SP26: legacy spirit block removed

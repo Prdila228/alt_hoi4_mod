@@ -176,27 +176,27 @@ if = {
 #}
 #IF = {
 #	limit = { NOT = { has_dlc = "Trial of Allegiance" }	}
-#	add_opinion_modifier = { target = CAN modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = MEX modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = CUB modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = HAI modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = DOM modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = GUA modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = HON modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = ELS modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = NIC modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = COS modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = PAN modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = VEN modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = COL modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = ECU modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = PRU modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = BRA modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = BOL modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = CHL modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = PAR modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = ARG modifier = SP109_diplomatic_contacts }
-#	add_opinion_modifier = { target = URG modifier = SP109_diplomatic_contacts }
+#	give_guarantee = CAN
+#	give_guarantee = MEX
+#	give_guarantee = CUB
+#	give_guarantee = HAI
+#	give_guarantee = DOM
+#	give_guarantee = GUA
+#	give_guarantee = HON
+#	give_guarantee = ELS
+#	give_guarantee = NIC
+#	give_guarantee = COS
+#	give_guarantee = PAN
+#	give_guarantee = VEN
+#	give_guarantee = COL
+#	give_guarantee = ECU
+#	give_guarantee = PRU
+#	give_guarantee = BRA
+#	give_guarantee = BOL
+#	give_guarantee = CHL
+#	give_guarantee = PAR
+#	give_guarantee = ARG
+#	give_guarantee = URG
 #}
 
 

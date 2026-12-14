@@ -1,0 +1,4 @@
+on_actions = {
+ on_startup = { effect = { if = { limit = { country_exists = AUS } AUS = { SP110_clear_vanilla_austrian_depression = yes } } } }
+ on_daily_AUS = { effect = { SP110_clear_vanilla_austrian_depression = yes } }
+}

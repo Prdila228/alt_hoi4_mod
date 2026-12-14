@@ -1,0 +1,12 @@
+# Sixtus scenario: historical Spanish Civil War disabled.
+add_namespace = lar_spain
+country_event = { id = lar_spain.1 hidden = yes is_triggered_only = yes trigger = { always = no } immediate = { } }
+country_event = { id = lar_spain.2 hidden = yes is_triggered_only = yes trigger = { always = no } immediate = { } }
+country_event = { id = lar_spain.3 hidden = yes is_triggered_only = yes trigger = { always = no } immediate = { } }
+country_event = { id = lar_spain.4 hidden = yes is_triggered_only = yes trigger = { always = no } immediate = { } }
+country_event = { id = lar_spain.5 hidden = yes is_triggered_only = yes trigger = { always = no } immediate = { } }
+country_event = { id = lar_spain.6 hidden = yes is_triggered_only = yes trigger = { always = no } immediate = { } }
+country_event = { id = lar_spain.7 hidden = yes is_triggered_only = yes trigger = { always = no } immediate = { } }
+country_event = { id = lar_spain.8 hidden = yes is_triggered_only = yes trigger = { always = no } immediate = { } }
+country_event = { id = lar_spain.9 hidden = yes is_triggered_only = yes trigger = { always = no } immediate = { } }
+country_event = { id = lar_spain.10 hidden = yes is_triggered_only = yes trigger = { always = no } immediate = { } }

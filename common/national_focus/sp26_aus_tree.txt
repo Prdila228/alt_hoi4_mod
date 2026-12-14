@@ -380,7 +380,7 @@ focus_tree = {
     }
 
     focus = {
-        id = SP25_aus_western icon = GFX_SP36_goal_200cde94625eb8 x = 46 y = 1 cost = 7.429  prerequisite = { focus = SP25_aus_legacy }  ai_will_do = { factor = 30 } completion_reward = { if = { limit = { country_exists = FRA } FRA = { add_opinion_modifier = { target = AUS modifier = SP109_diplomatic_contacts } } } add_stability = 0.02 }
+        id = SP25_aus_western icon = GFX_SP36_goal_200cde94625eb8 x = 46 y = 1 cost = 7.429  prerequisite = { focus = SP25_aus_legacy }  ai_will_do = { factor = 30 } completion_reward = { if = { limit = { country_exists = FRA } FRA = { give_guarantee = AUS } } add_stability = 0.02 }
     }
 
     focus = {

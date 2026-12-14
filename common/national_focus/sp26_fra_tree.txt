@@ -20,8 +20,8 @@ focus_tree = {
 		}
         completion_reward = {
             country_event = { id = sp94_fra.2000 }
-            add_political_power = 50
-                        add_stability = 0.05
+            add_political_power = 25
+                        add_stability = 0.025
         }
     }
 
@@ -70,8 +70,8 @@ focus_tree = {
         prerequisite = { focus = FRA_common_debts }
         completion_reward = {
             country_event = { id = sp94_fra.2003 }
-            army_experience = 25
-                        add_tech_bonus = { category = land_doctrine bonus = 0.5 }
+            army_experience = 12.5
+                        add_tech_bonus = { category = land_doctrine bonus = 0.25 }
         }
     }
 
@@ -88,20 +88,20 @@ focus_tree = {
         completion_reward = {
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
-				amount = 4200
+				amount = 2100
 			}
 
 			add_equipment_to_stockpile = {
 				type = artillery_equipment
-				amount = 200
+				amount = 100
 			}
 
 			add_equipment_to_stockpile = {
 				type = support_equipment
-				amount = 500
+				amount = 250
 			}
             country_event = { id = sp94_fra.2004 }
-            add_political_power = 50
+            add_political_power = 25
                         add_opinion_modifier = { target = RHI modifier = FRA_support_for_rhineland }
         }
     }
@@ -118,8 +118,8 @@ focus_tree = {
         prerequisite = { focus = FRA_common_debts }
         completion_reward = {
             country_event = { id = sp94_fra.2005 }
-            add_political_power = 75
-                        add_stability = 0.02
+            add_political_power = 37.5
+                        add_stability = 0.01
         }
     }
 
@@ -174,7 +174,7 @@ focus_tree = {
         icon = GFX_SP36_goal_18fd942ede027f
         x = 13
         y = 8
-        cost = 5
+        cost = 7
         available = {
             has_country_flag = FRA_path_republican
         }
@@ -182,7 +182,7 @@ focus_tree = {
             country_event = { id = sp94_fra.2008 }
             set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 fascism = 10 neutrality = 10 communism = 10 }
             promote_character = SP26_FRA_start_leader
-                        add_political_power = 75
+                        add_political_power = 37.5
         }
     }
 
@@ -191,7 +191,7 @@ focus_tree = {
         icon = GFX_SP36_goal_1aa3466352444c
         x = 12
         y = 9
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rep_parliament
         }
@@ -205,7 +205,7 @@ focus_tree = {
         icon = GFX_SP36_goal_1b5c0a5bc9703e
         x = 14
         y = 9
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_rep_parliament
         }
@@ -220,7 +220,7 @@ focus_tree = {
         icon = GFX_SP36_goal_1c36d64b5be46e
         x = 11
         y = 10
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rep_coalition
         }
@@ -235,13 +235,13 @@ focus_tree = {
         icon = GFX_SP36_goal_1c5b02f075f3e4
         x = 15
         y = 10
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_rep_bureaucracy
         }
         completion_reward = {
             country_event = { id = sp94_fra.2012 }
-            add_stability = 0.05
+            add_stability = 0.025
         }
     }
 
@@ -250,7 +250,7 @@ focus_tree = {
         icon = GFX_SP36_goal_200cde94625eb8
         x = 13
         y = 11
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rep_institutions
             focus = FRA_rep_local
@@ -265,7 +265,7 @@ focus_tree = {
         icon = GFX_SP36_goal_24a378bf1200ba
         x = 12
         y = 12
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_rep_reconciliation
         }
@@ -279,7 +279,7 @@ focus_tree = {
         icon = GFX_SP36_goal_2de2b477b97dc2
         x = 14
         y = 12
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rep_reconciliation
         }
@@ -307,10 +307,10 @@ focus_tree = {
                         }
                     }
                 }
-                add_extra_state_shared_building_slots = 4
+                add_extra_state_shared_building_slots = 2
                 add_building_construction = {
                     type = industrial_complex
-                    level = 4
+                    level = 2
                     instant_build = yes
                 }
             }
@@ -324,13 +324,13 @@ focus_tree = {
         icon = GFX_SP36_goal_330b86093ec914
         x = 11
         y = 13
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_rep_vienna
         }
         completion_reward = {
             country_event = { id = sp94_fra.2016 }
-            add_political_power = 50
+            add_political_power = 25
                         add_opinion_modifier = { target = AUS modifier = FRA_diplomatic_guarantees }
         }
     }
@@ -340,7 +340,7 @@ focus_tree = {
         icon = GFX_SP36_goal_35a0c8e678516c
         x = 15
         y = 13
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rep_investment
         }
@@ -354,7 +354,7 @@ focus_tree = {
         icon = GFX_SP36_goal_36ef6a6e864984
         x = 13
         y = 14
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rep_guarantees
             focus = FRA_rep_talks
@@ -401,7 +401,7 @@ focus_tree = {
         icon = GFX_SP36_goal_36ef93470dbf1c
         x = 12
         y = 15
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_rep_entente
         }
@@ -416,14 +416,14 @@ focus_tree = {
         icon = GFX_SP36_goal_375eac59d8f94f
         x = 14
         y = 15
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rep_entente
         }
         completion_reward = {
             country_event = { id = sp94_fra.2020 }
-            army_experience = 25
-                        add_tech_bonus = { category = land_doctrine bonus = 0.5 }
+            army_experience = 12.5
+                        add_tech_bonus = { category = land_doctrine bonus = 0.25 }
         }
     }
 
@@ -432,7 +432,7 @@ focus_tree = {
         icon = GFX_SP36_goal_3897ac312801fd
         x = 13
         y = 16
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_rep_border
             focus = FRA_rep_staff
@@ -447,7 +447,7 @@ focus_tree = {
         icon = GFX_SP36_goal_3b20e1ef69f926
         x = 13
         y = 17
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rep_guarantee
         }
@@ -462,7 +462,7 @@ focus_tree = {
         icon = GFX_SP36_goal_3bdb33b01d47aa
         x = 18
         y = 8
-        cost = 5
+        cost = 7
         available = {
             has_country_flag = FRA_path_popular_front
         }
@@ -478,14 +478,14 @@ focus_tree = {
         icon = GFX_SP36_goal_3cc959901f4811
         x = 17
         y = 9
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_pop_victory
         }
         completion_reward = {
             country_event = { id = sp94_fra.2024 }
-            add_political_power = 100
-                        add_stability = 0.03
+            add_political_power = 50
+                        add_stability = 0.015
         }
     }
 
@@ -494,13 +494,13 @@ focus_tree = {
         icon = GFX_SP36_goal_40375ba785ddc4
         x = 19
         y = 9
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_pop_victory
         }
         completion_reward = {
             country_event = { id = sp94_fra.2025 }
-            add_stability = 0.05
+            add_stability = 0.025
         }
     }
 
@@ -509,7 +509,7 @@ focus_tree = {
         icon = GFX_SP36_goal_45dd77399cbb41
         x = 16
         y = 10
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_pop_blum
         }
@@ -524,7 +524,7 @@ focus_tree = {
         icon = GFX_SP36_goal_4606cae690e527
         x = 20
         y = 10
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_pop_workers
         }
@@ -539,7 +539,7 @@ focus_tree = {
         icon = GFX_SP36_goal_47f9bf3c7e4f76
         x = 18
         y = 11
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_pop_social
             focus = FRA_pop_rights
@@ -554,7 +554,7 @@ focus_tree = {
         icon = GFX_SP36_goal_4c770e73df58e8
         x = 17
         y = 12
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_pop_newrepublic
         }
@@ -569,7 +569,7 @@ focus_tree = {
         icon = GFX_SP36_goal_4c7fe46b87f492
         x = 19
         y = 12
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_pop_newrepublic
         }
@@ -583,13 +583,13 @@ focus_tree = {
         icon = GFX_SP36_goal_4cb27574dc0d72
         x = 16
         y = 13
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_pop_nationalise
         }
         completion_reward = {
             country_event = { id = sp94_fra.2031 }
-            add_stability = 0.05
+            add_stability = 0.025
         }
     }
 
@@ -598,7 +598,7 @@ focus_tree = {
         icon = GFX_SP36_goal_54754bd2a59e5f
         x = 20
         y = 13
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_pop_hours
         }
@@ -613,7 +613,7 @@ focus_tree = {
         icon = GFX_SP36_goal_55136b9c6aeffa
         x = 18
         y = 14
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_pop_unions
             focus = FRA_pop_investment
@@ -629,7 +629,7 @@ focus_tree = {
         icon = GFX_SP36_goal_57714d8fda881e
         x = 17
         y = 15
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_pop_works
         }
@@ -643,13 +643,13 @@ focus_tree = {
         icon = GFX_SP36_goal_57aa7874940809
         x = 19
         y = 15
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_pop_works
         }
         completion_reward = {
             country_event = { id = sp94_fra.2035 }
-            add_political_power = 75
+            add_political_power = 37.5
                         add_ideas = FRA_international_solidarity
         }
     }
@@ -659,7 +659,7 @@ focus_tree = {
         icon = GFX_SP36_goal_5913049c399a10
         x = 18
         y = 16
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_pop_socialist
             focus = FRA_pop_movement
@@ -675,7 +675,7 @@ focus_tree = {
         icon = GFX_SP36_goal_5b79a111c54055
         x = 18
         y = 17
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_pop_antiwar
         }
@@ -690,7 +690,7 @@ focus_tree = {
         icon = GFX_SP36_goal_5d77a35159384e
         x = 26
         y = 8
-        cost = 5
+        cost = 7
         available = {
             has_country_flag = FRA_path_nationalist
         }
@@ -698,7 +698,7 @@ focus_tree = {
             country_event = { id = sp94_fra.2038 }
             set_politics = { ruling_party = fascism elections_allowed = no } set_popularities = { democratic = 10 fascism = 70 neutrality = 10 communism = 10 }
             promote_character = SP26_FRA_nationists_leader
-                        add_political_power = 75
+                        add_political_power = 37.5
         }
     }
 
@@ -707,7 +707,7 @@ focus_tree = {
         icon = GFX_SP36_goal_5f4a9a4a9e0429
         x = 25
         y = 9
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_nat_awakening
         }
@@ -721,14 +721,14 @@ focus_tree = {
         icon = GFX_SP36_goal_64b8a97d22a8c5
         x = 27
         y = 9
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_nat_awakening
         }
         completion_reward = {
             country_event = { id = sp94_fra.2040 }
-            add_political_power = 50
-                        add_stability = 0.03
+            add_political_power = 25
+                        add_stability = 0.015
         }
     }
 
@@ -737,7 +737,7 @@ focus_tree = {
         icon = GFX_SP36_goal_661998f1b93e5f
         x = 24
         y = 10
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_nat_march
         }
@@ -752,13 +752,13 @@ focus_tree = {
         icon = GFX_SP36_goal_66b6661e3d4456
         x = 28
         y = 10
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_nat_government
         }
         completion_reward = {
             country_event = { id = sp94_fra.2042 }
-            add_stability = 0.10
+            add_stability = 0.05
         }
     }
 
@@ -767,7 +767,7 @@ focus_tree = {
         icon = GFX_SP36_goal_67136cb7d770d4
         x = 26
         y = 11
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_nat_parliament
             focus = FRA_nat_nation
@@ -782,13 +782,13 @@ focus_tree = {
         icon = GFX_SP36_goal_685dc663768d26
         x = 25
         y = 12
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_nat_constitution
         }
         completion_reward = {
             country_event = { id = sp94_fra.2044 }
-            army_experience = 25
+            army_experience = 12.5
         }
     }
 
@@ -797,7 +797,7 @@ focus_tree = {
         icon = GFX_SP36_goal_6a927d425fad97
         x = 27
         y = 12
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_nat_constitution
         }
@@ -812,7 +812,7 @@ focus_tree = {
         icon = GFX_SP36_goal_6c2296e4bfc9fe
         x = 24
         y = 13
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_nat_staff
         }
@@ -827,13 +827,13 @@ focus_tree = {
         icon = GFX_SP36_goal_70a8bc8c293b71
         x = 28
         y = 13
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_nat_prestige
         }
         completion_reward = {
             country_event = { id = sp94_fra.2047 }
-            add_tech_bonus = { category = armor bonus = 0.5 }
+            add_tech_bonus = { category = armor bonus = 0.25 }
         }
     }
 
@@ -842,15 +842,15 @@ focus_tree = {
         icon = GFX_SP36_goal_768ef9ce1cbd71
         x = 26
         y = 14
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_nat_rearm
             focus = FRA_nat_motor
         }
         completion_reward = {
             country_event = { id = sp94_fra.2048 }
-            add_tech_bonus = { category = land_doctrine bonus = 0.5 }
-                        army_experience = 25
+            add_tech_bonus = { category = land_doctrine bonus = 0.25 }
+                        army_experience = 12.5
         }
     }
 
@@ -859,7 +859,7 @@ focus_tree = {
         icon = GFX_SP36_goal_775181c056ae8c
         x = 25
         y = 15
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_nat_doctrine
         }
@@ -873,13 +873,13 @@ focus_tree = {
         icon = GFX_SP36_goal_7af0d025a581ac
         x = 27
         y = 15
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_nat_doctrine
         }
         completion_reward = {
             country_event = { id = sp94_fra.2050 }
-            add_political_power = 75
+            add_political_power = 37.5
                         add_opinion_modifier = { target = AUS modifier = FRA_central_europe_agreement }
         }
     }
@@ -889,7 +889,7 @@ focus_tree = {
         icon = GFX_SP36_goal_7c13d8b8a0627f
         x = 26
         y = 16
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_nat_mission
             focus = FRA_nat_central
@@ -904,7 +904,7 @@ focus_tree = {
         icon = GFX_SP36_goal_7fa92ff2a6bbaf
         x = 31
         y = 8
-        cost = 5
+        cost = 7
         available = {
             has_country_flag = FRA_path_royalist
         }
@@ -920,13 +920,13 @@ focus_tree = {
         icon = GFX_SP36_goal_893598a73c96c9
         x = 30
         y = 9
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_roy_crisis
         }
         completion_reward = {
             country_event = { id = sp94_fra.2054 }
-            add_political_power = 75
+            add_political_power = 37.5
         }
     }
 
@@ -935,7 +935,7 @@ focus_tree = {
         icon = GFX_SP36_goal_9023ebce0ffdb2
         x = 32
         y = 9
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_roy_crisis
         }
@@ -950,7 +950,7 @@ focus_tree = {
         icon = GFX_SP36_goal_904ed3ec663c00
         x = 30
         y = 10
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_roy_idea
         }
@@ -964,14 +964,14 @@ focus_tree = {
         icon = GFX_SP36_goal_9608795542d112
         x = 32
         y = 10
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_roy_leagues
         }
         completion_reward = {
             country_event = { id = sp94_fra.2057 }
             add_stability = -0.05
-                        add_political_power = 100
+                        add_political_power = 50
         }
     }
 
@@ -980,7 +980,7 @@ focus_tree = {
         icon = GFX_SP36_goal_987788b411c93b
         x = 31
         y = 11
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_roy_traditionalists
             focus = FRA_roy_parliament
@@ -995,7 +995,7 @@ focus_tree = {
         icon = GFX_SP36_goal_9dfade2a5a0911
         x = 30
         y = 12
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_roy_endrepublic
         }
@@ -1009,7 +1009,7 @@ focus_tree = {
         icon = GFX_SP36_goal_9f0d6504180c03
         x = 32
         y = 12
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_roy_endrepublic
         }
@@ -1023,7 +1023,7 @@ focus_tree = {
         icon = GFX_SP36_goal_9f121fa9760b64
         x = 29
         y = 13
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_roy_succession
         }
@@ -1038,7 +1038,7 @@ focus_tree = {
         icon = GFX_SP36_goal_a36cc93e248c6f
         x = 33
         y = 13
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_roy_coronation
         }
@@ -1053,14 +1053,14 @@ focus_tree = {
         icon = GFX_SP36_goal_a8f819244bc699
         x = 31
         y = 14
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_roy_charter
             focus = FRA_roy_administration
         }
         completion_reward = {
             country_event = { id = sp94_fra.2063 }
-            add_stability = 0.05
+            add_stability = 0.025
         }
     }
 
@@ -1069,7 +1069,7 @@ focus_tree = {
         icon = GFX_SP36_goal_a99fec2b6b80c4
         x = 30
         y = 15
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_roy_traditions
         }
@@ -1083,14 +1083,14 @@ focus_tree = {
         icon = GFX_SP36_goal_adb2a51a9fa5b9
         x = 32
         y = 15
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_roy_traditions
         }
         completion_reward = {
             country_event = { id = sp94_fra.2065 }
             add_opinion_modifier = { target = AUS modifier = FRA_dynastic_rapprochement }
-                        add_political_power = 50
+                        add_political_power = 25
         }
     }
 
@@ -1099,7 +1099,7 @@ focus_tree = {
         icon = GFX_SP36_goal_af75578ffde41b
         x = 31
         y = 16
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_roy_dynasty
             focus = FRA_roy_bourbons
@@ -1114,7 +1114,7 @@ focus_tree = {
         icon = GFX_SP36_goal_b10656762dd009
         x = 31
         y = 17
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_roy_monarchies
         }
@@ -1130,7 +1130,7 @@ focus_tree = {
         icon = GFX_SP36_goal_033ce3f1e1b4c7
         x = 8
         y = 0
-        cost = 5
+        cost = 7
 		available = {
 			has_country_flag = FRA_path_popular_front
 			has_country_flag = FRA_path_republican
@@ -1140,7 +1140,7 @@ focus_tree = {
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1150,7 +1150,7 @@ focus_tree = {
         icon = GFX_SP55_goal_070141b64583fc
         x = 10
         y = 1
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_NEW_DIRECTION }
         completion_reward = {
 			remove_ideas = {
@@ -1158,7 +1158,7 @@ focus_tree = {
 			}
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1168,12 +1168,12 @@ focus_tree = {
         icon = GFX_SP53_goal_0b710c87fe2e75
         x = 6
         y = 1
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_NEW_DIRECTION }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1183,12 +1183,12 @@ focus_tree = {
         icon = GFX_SP55_goal_300a3b01c63525
         x = 8
         y = 1
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_NEW_DIRECTION }
         completion_reward = {
 			add_tech_bonus = {
 				name = my_tech_boost_focus
-				bonus = 1.0 
+				bonus = 0.5 
 				uses = 2 
 				category = industry 
 			}
@@ -1199,7 +1199,7 @@ focus = {
     icon = GFX_SP36_goal_bdaddb4818fda8
     x = 10
     y = 2
-    cost = 5
+    cost = 7
 
     mutually_exclusive = {
         focus = FRA_ECO_LIBERAL_CHOICE
@@ -1214,7 +1214,7 @@ focus = {
             limit = { is_core_of = FRA }
             add_building_construction = {
                 type = industrial_complex
-                level = 2
+                level = 1
                 instant_build = yes
             }
         }
@@ -1226,7 +1226,7 @@ focus = {
     icon = GFX_SP36_goal_e8b1349dedf257
     x = 6
     y = 2
-    cost = 5
+    cost = 7
 
     mutually_exclusive = {
         focus = FRA_ECO_NEW_MODEL
@@ -1241,7 +1241,7 @@ focus = {
             limit = { is_core_of = FRA }
             add_building_construction = {
                 type = industrial_complex
-                level = 3
+                level = 1
                 instant_build = yes
             }
         }
@@ -1252,14 +1252,14 @@ focus = {
         icon = GFX_SP55_goal_20e86d230a97d5
         x = 5
         y = 3
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_LIBERAL_CHOICE }
         completion_reward = {
 			add_ideas = { FRA_market_economy2 }
 			remove_ideas = { FRA_market_economy }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1269,14 +1269,14 @@ focus = {
         icon = GFX_SP51_goal_96e8196eebc834
         x = 5
         y = 4
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_COMPETITION }
         completion_reward = {
 			remove_ideas = { FRA_market_economy2 }
 			add_ideas = { FRA_market_economy3 }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1286,7 +1286,7 @@ focus = {
         icon = GFX_SP51_goal_ef13e0a5e949cc
         x = 8
         y = 5
-        cost = 5
+        cost = 7
         prerequisite = { 
 			focus = FRA_ECO_SMALL_BUSINESS 
 			focus = FRA_ECO_WORKERS_PROTECTION
@@ -1295,7 +1295,7 @@ focus = {
 			add_ideas = { FRA_De_Wendel }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1305,12 +1305,12 @@ focus = {
         icon = GFX_SP36_goal_45dd77399cbb41
         x = 8
         y = 6
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_PRIVATE_CAPITAL }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1320,12 +1320,12 @@ focus = {
         icon = GFX_SP51_goal_f63bc2172cb963
         x = 10
         y = 6
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_PRIVATE_CAPITAL }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1335,12 +1335,12 @@ focus = {
         icon = GFX_SP36_goal_36ef6a6e864984
         x = 6
         y = 6
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_PRIVATE_CAPITAL }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1349,14 +1349,14 @@ focus = {
         icon = GFX_SP51_goal_7cafc1ab9ab547
         x = 11
         y = 3
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_NEW_MODEL }
         completion_reward = {
 			remove_ideas = { FRA_social_economy }
 			add_ideas = { FRA_social_economy2 }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1366,14 +1366,14 @@ focus = {
         icon = GFX_SP53_goal_41d0d4d92fe939
         x = 11
         y = 4
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_SOCIAL_CHOICE }
         completion_reward = {
 			remove_ideas = { FRA_social_economy2 }
 			add_ideas = { FRA_social_economy3 }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1383,12 +1383,12 @@ focus = {
         icon = GFX_SP51_goal_ea2b7233a6b04d
         x = 0
         y = 1
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_NEW_DIRECTION }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1398,12 +1398,12 @@ focus = {
         icon = GFX_SP51_goal_7b11ae6e1e707a
         x = 0
         y = 2
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_PUBLIC_INVESTMENT }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1413,13 +1413,13 @@ focus = {
         icon = GFX_SP36_goal_1c36d64b5be46e
         x = 2
         y = 1
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_NEW_DIRECTION }
         completion_reward = {
 			add_ideas = { FRA_research }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1429,12 +1429,12 @@ focus = {
         icon = GFX_SP55_goal_b6654eea4215c8
         x = -2
         y = 1
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_NEW_DIRECTION }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1443,12 +1443,12 @@ focus = {
         icon = GFX_SP51_goal_8f02e18091ebc2
         x = 0
         y = 3
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_SOCIAL_HOUSING }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1458,10 +1458,10 @@ focus = {
         icon = GFX_SP51_goal_ce889628c68fc2
         x = 0
         y = 4
-        cost = 5
+        cost = 7
         prerequisite = { focus = FRA_ECO_STRATEGIC_INDUSTRY }
 			completion_reward = {
-			add_research_slot = 1
+			if = { limit = { NOT = { has_country_flag = SP110_FRA_extra_research_slot } } add_research_slot = 1 set_country_flag = SP110_FRA_extra_research_slot } else = { add_tech_bonus = { name = SP110_FRA_research_bonus bonus = 0.5 uses = 1 category = industry } }
     }
     }
 
@@ -1470,7 +1470,7 @@ focus = {
         icon = GFX_SP51_goal_f63bc2172cb963
         x = 28
         y = 0
-        cost = 10
+        cost = 14
 		available = {
 			has_country_flag = FRA_path_republican
 		}
@@ -1488,7 +1488,7 @@ focus = {
         icon = GFX_SP55_goal_417b32ba88d6ab
         x = 27
         y = 1
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_european_unity
         }
@@ -1503,7 +1503,7 @@ focus = {
         icon = GFX_SP53_goal_8888b34eeba0dc
         x = 29
         y = 1
-        cost = 5
+        cost = 7
         prerequisite = {
             focus = FRA_european_unity
         }
@@ -1519,7 +1519,7 @@ focus = {
         icon = GFX_SP36_goal_24a378bf1200ba
         x = 27
         y = 2
-        cost = 10
+        cost = 14
         bypass = {
             NOT = {
                 WGR = {
@@ -1547,13 +1547,13 @@ focus = {
         icon = GFX_SP51_goal_5ffa363463e215
         x = 29
         y = 2
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_invite_england
         }
         completion_reward = {
-            add_stability = 0.05
-            add_political_power = 50
+            add_stability = 0.025
+            add_political_power = 25
         }
     }
 
@@ -1562,7 +1562,7 @@ focus = {
         icon = GFX_SP36_goal_70a8bc8c293b71
         x = 27
         y = 3
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_invite_rhein
         }
@@ -1578,13 +1578,13 @@ focus = {
         icon = GFX_SP36_goal_fcb7fdb0250d01
         x = 29
         y = 3
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_spanish_guarantees
         }
         completion_reward = {
-            navy_experience = 25
-            add_command_power = 15
+            navy_experience = 12.5
+            add_command_power = 7.5
         }
     }
 
@@ -1593,14 +1593,14 @@ focus = {
         icon = GFX_SP53_goal_41d0d4d92fe939
         x = 28
         y = 4
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_invite_aus
             focus = FRA_mediterranean_partnership
         }
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.05
+            add_political_power = 37.5
+            add_stability = 0.025
         }
     }
 
@@ -1609,13 +1609,13 @@ focus = {
         icon = GFX_SP51_goal_40d079ffa247aa
         x = 28
         y = 5
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_european_economic_integration
         }
         completion_reward = {
-            add_research_slot = 1
-            add_political_power = 75
+            if = { limit = { NOT = { has_country_flag = SP110_FRA_extra_research_slot } } add_research_slot = 1 set_country_flag = SP110_FRA_extra_research_slot } else = { add_tech_bonus = { name = SP110_FRA_research_bonus bonus = 0.5 uses = 1 category = industry } }
+            add_political_power = 37.5
         }
     }
 
@@ -1624,7 +1624,7 @@ focus = {
         icon = GFX_SP55_goal_0eb89addf09334
         x = 28
         y = 6
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_european_federation
         }
@@ -1641,14 +1641,14 @@ focus = {
         icon = GFX_SP51_goal_18e4f99d7167f9
         x = 32
         y = 0
-        cost = 10
+        cost = 14
 		available = {
 			has_country_flag = FRA_path_popular_front
 			}
         completion_reward = {
             add_ideas = FRA_revolutionary_spirit
-            add_political_power = 75
-            add_stability = 0.05
+            add_political_power = 37.5
+            add_stability = 0.025
         }
     }
 
@@ -1657,13 +1657,13 @@ focus = {
         icon = GFX_SP51_goal_ae6ee738306da5
         x = 32
         y = 1
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_international_revolution
         }
         completion_reward = {
-            add_political_power = 50
-            add_war_support = 0.05
+            add_political_power = 25
+            add_war_support = 0.025
         }
     }
 
@@ -1672,13 +1672,13 @@ focus = {
         icon = GFX_SP36_goal_330b86093ec914
         x = 33
         y = 2
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_international_revolution
         }
         completion_reward = {
-            add_stability = 0.05
-            add_war_support = 0.05
+            add_stability = 0.025
+            add_war_support = 0.025
         }
     }
 
@@ -1687,13 +1687,13 @@ focus = {
         icon = GFX_SP51_goal_148f9cfcf4bc6d
         x = 31
         y = 2
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_export_revolution
         }
         completion_reward = {
-            add_political_power = 50
-            army_experience = 15
+            add_political_power = 25
+            army_experience = 7.5
             if = {
                 limit = { BEL = { exists = yes } }
                 create_wargoal = { type = annex_everything target = BEL  expiry = 3650}
@@ -1714,7 +1714,7 @@ focus = {
         icon = GFX_SP51_goal_b9b76f1dbb3bd6
         x = 33
         y = 3
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_european_proletariat
         }
@@ -1728,13 +1728,13 @@ focus = {
         icon = GFX_SP51_goal_6473bcabca76bb
         x = 31
         y = 3
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_french_international
         }
         completion_reward = {
-            add_political_power = 75
-            army_experience = 20
+            add_political_power = 37.5
+            army_experience = 10
             if = {
                 limit = { SPR = { exists = yes } }
                 create_wargoal = { type = annex_everything target = SPR  expiry = 3650}
@@ -1747,13 +1747,13 @@ focus = {
         icon = GFX_SP51_goal_535af68423daa2
         x = 33
         y = 4
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_support_communist_movements
         }
         completion_reward = {
-            add_stability = 0.05
-            add_command_power = 20
+            add_stability = 0.025
+            add_command_power = 10
             if = {
                 limit = { GER = { exists = yes } }
                 create_wargoal = { type = annex_everything target = GER  expiry = 3650}
@@ -1766,15 +1766,15 @@ focus = {
         icon = GFX_SP36_goal_a99fec2b6b80c4
         x = 32
         y = 5
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_revolutionary_connections
             focus = FRA_peoples_republics
         }
         completion_reward = {
-            army_experience = 35
-            add_war_support = 0.1
-            add_command_power = 25
+            army_experience = 17.5
+            add_war_support = 0.05
+            add_command_power = 12.5
             if = {
                 limit = { ITA = { exists = yes } }
                 create_wargoal = { type = annex_everything target = ITA  expiry = 3650}
@@ -1787,13 +1787,13 @@ focus = {
         icon = GFX_SP51_goal_2eb9fb6097df21
         x = 32
         y = 6
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_continental_revolution
         }
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.05
+            add_political_power = 37.5
+            add_stability = 0.025
             add_ideas = FRA_revolutionary_army_spirit
         }
     }
@@ -1803,16 +1803,16 @@ focus = {
         icon = GFX_SP36_goal_4606cae690e527
         x = 32
         y = 7
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_revolutionary_commissariat
         }
         completion_reward = {
             remove_ideas = FRA_revolutionary_spirit
             add_ideas = FRA_red_europe_spirit
-            add_political_power = 150
-            add_war_support = 0.1
-            army_experience = 25
+            add_political_power = 75
+            add_war_support = 0.05
+            army_experience = 12.5
             # Final revolutionary objective: Switzerland.
             if = {
                 limit = { SWI = { exists = yes } }
@@ -1828,15 +1828,15 @@ focus = {
         icon = GFX_SP51_goal_765a2335b4da97
         x = 36
         y = 0
-        cost = 10
+        cost = 14
 		available = {
 			has_country_flag = FRA_path_nationalist
 			}
         completion_reward = {
             create_faction = "Continental Pact"
             add_ideas = FRA_continental_pact_spirit
-            add_political_power = 100
-            add_stability = 0.05
+            add_political_power = 50
+            add_stability = 0.025
 
             if = {
                 limit = { BEL = { exists = yes } }
@@ -1861,7 +1861,7 @@ focus = {
         icon = GFX_SP53_goal_23de512d619e22
         x = 35
         y = 1
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_continental_pact
         }
@@ -1877,14 +1877,14 @@ focus = {
         icon = GFX_SP51_goal_197a6c3d70f9af
         x = 37
         y = 1
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_continental_pact
         }
         completion_reward = {
             add_ideas = FRA_pact_rearmament
-            army_experience = 20
-            add_war_support = 0.05
+            army_experience = 10
+            add_war_support = 0.025
         }
     }
 
@@ -1893,13 +1893,13 @@ focus = {
         icon = GFX_SP53_goal_6a5d280233968b
         x = 35
         y = 2
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rapprochement_with_prussia
         }
         completion_reward = {
-            add_political_power = 75
-            add_command_power = 20
+            add_political_power = 37.5
+            add_command_power = 10
             if = {
                 limit = { GER = { exists = yes } }
                 GER = {
@@ -1914,14 +1914,14 @@ focus = {
         icon = GFX_SP51_goal_df46a100b753a9
         x = 37
         y = 2
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rearmament_programme
         }
         completion_reward = {
             add_ideas = FRA_continental_coordination
-            army_experience = 30
-            add_war_support = 0.05
+            army_experience = 15
+            add_war_support = 0.025
         }
     }
 
@@ -1930,14 +1930,14 @@ focus = {
         icon = GFX_SP55_goal_7625640109dd62
         x = 36
         y = 3
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_franco_prussian_treaty
             focus = FRA_continental_military_coordination
         }
         completion_reward = {
-            add_political_power = 75
-            add_war_support = 0.1
+            add_political_power = 37.5
+            add_war_support = 0.05
         }
     }
 
@@ -1946,13 +1946,13 @@ focus = {
         icon = GFX_SP53_goal_cb6e292f1003a6
         x = 35
         y = 4
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_continental_axis
         }
         completion_reward = {
-            army_experience = 20
-            add_command_power = 15
+            army_experience = 10
+            add_command_power = 7.5
         }
     }
 
@@ -1961,13 +1961,13 @@ focus = {
         icon = GFX_SP36_goal_0b7dd143b64955
         x = 36
         y = 4
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_continental_axis
         }
         completion_reward = {
-            add_political_power = 50
-            add_war_support = 0.05
+            add_political_power = 25
+            add_war_support = 0.025
         }
     }
 
@@ -1976,13 +1976,13 @@ focus = {
         icon = GFX_SP36_goal_ed14b13972cd85
         x = 37
         y = 4
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_continental_axis
         }
         completion_reward = {
-            navy_experience = 25
-            add_war_support = 0.10
+            navy_experience = 12.5
+            add_war_support = 0.05
             if = {
                 limit = { ITA = { exists = yes } }
                 create_wargoal = {
@@ -1998,7 +1998,7 @@ focus = {
         icon = GFX_SP36_goal_fe9192e2651da3
         x = 38
         y = 4
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_continental_axis
         }
@@ -2008,8 +2008,8 @@ focus = {
             }
         }
         completion_reward = {
-            add_political_power = 75
-            army_experience = 25
+            add_political_power = 37.5
+            army_experience = 12.5
             if = {
                 limit = { SWI = { exists = yes } }
                 create_wargoal = {
@@ -2026,7 +2026,7 @@ focus = {
         icon = GFX_SP55_goal_6030f36d233651
         x = 36
         y = 5
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_benelux_question
             focus = FRA_spanish_question
@@ -2040,10 +2040,10 @@ focus = {
                 FRA_continental_coordination
             }
             add_ideas = FRA_european_hegemony
-            add_research_slot = 1
-            add_political_power = 150
-            army_experience = 40
-            add_command_power = 30
+            if = { limit = { NOT = { has_country_flag = SP110_FRA_extra_research_slot } } add_research_slot = 1 set_country_flag = SP110_FRA_extra_research_slot } else = { add_tech_bonus = { name = SP110_FRA_research_bonus bonus = 0.5 uses = 1 category = industry } }
+            add_political_power = 75
+            army_experience = 20
+            add_command_power = 15
         }
     }
 
@@ -2054,7 +2054,7 @@ focus = {
         icon = GFX_SP36_goal_904ed3ec663c00
         x = 40
         y = 0
-        cost = 10
+        cost = 14
 		available = { 
 			has_country_flag = FRA_path_royalist
 			}
@@ -2068,7 +2068,7 @@ focus = {
         icon = GFX_SP36_goal_18343c93e4561b
         x = 39
         y = 1
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_crown_and_fatherland
         }
@@ -2083,13 +2083,13 @@ focus = {
         icon = GFX_SP51_goal_abafea2f10339f
         x = 41
         y = 1
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_crown_and_fatherland
         }
         completion_reward = {
-            army_experience = 20
-            add_stability = 0.03
+            army_experience = 10
+            add_stability = 0.015
         }
     }
 
@@ -2098,7 +2098,7 @@ focus = {
         icon = GFX_SP36_goal_57aa7874940809
         x = 39
         y = 2
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_return_of_monarchy
         }
@@ -2112,13 +2112,13 @@ focus = {
         icon = GFX_SP36_goal_e406d44a4925f5
         x = 41
         y = 2
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_royal_guard
         }
         completion_reward = {
-            navy_experience = 25
-            add_command_power = 15
+            navy_experience = 12.5
+            add_command_power = 7.5
         }
     }
 
@@ -2127,13 +2127,13 @@ focus = {
         icon = GFX_SP55_goal_e1c7e4f7f0ecad
         x = 39
         y = 3
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_royal_diplomacy
         }
         completion_reward = {
-            add_political_power = 75
-            add_stability = 0.05
+            add_political_power = 37.5
+            add_stability = 0.025
         }
     }
 
@@ -2142,7 +2142,7 @@ focus = {
         icon = GFX_SP36_goal_5913049c399a10
         x = 41
         y = 3
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_mediterranean_policy
         }
@@ -2157,13 +2157,13 @@ focus = {
         icon = GFX_SP53_goal_12c2fc4915204a
         x = 39
         y = 4
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_dynastic_agreements
         }
         completion_reward = {
-            add_political_power = 50
-            add_command_power = 15
+            add_political_power = 25
+            add_command_power = 7.5
         }
     }
 
@@ -2172,7 +2172,7 @@ focus = {
         icon = GFX_SP51_goal_e38f65d1a6336c
         x = 40
         y = 5
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rapprochement_with_spain
             focus = FRA_alliance_with_italy
@@ -2187,14 +2187,14 @@ focus = {
         icon = GFX_SP51_goal_f301a7889446c6
         x = 40
         y = 6
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_league_of_crowns
         }
         completion_reward = {
-            add_war_support = 0.05
-            add_stability = 0.05
-            add_command_power = 20
+            add_war_support = 0.025
+            add_stability = 0.025
+            add_command_power = 10
         }
     }
 # MILITARY BRANCH — ARMY REFORM
@@ -2204,10 +2204,10 @@ focus = {
         icon = GFX_SP51_goal_08c1ae71699ee7
         x = 46
         y = 0
-        cost = 10
+        cost = 14
         completion_reward = {
             add_ideas = FRA_army_organization_spirit
-            add_political_power = 50
+            add_political_power = 25
         }
     }
 
@@ -2216,14 +2216,14 @@ focus = {
         icon = GFX_SP51_goal_bf47125a6fcfc0
         x = 45
         y = 1
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_army_reorganization
         }
         completion_reward = {
             add_tech_bonus = {
                 name = FRA_infantry_research_bonus_1
-                bonus = 0.5
+                bonus = 0.25
                 uses = 1
                 category = infantry_weapons
             }
@@ -2235,14 +2235,14 @@ focus = {
         icon = GFX_SP51_goal_b12c6c79471e80
         x = 47
         y = 1
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_army_reorganization
         }
         completion_reward = {
             add_tech_bonus = {
                 name = FRA_armor_research_bonus
-                bonus = 1.0
+                bonus = 0.5
                 uses = 1
                 category = armor
             }
@@ -2254,19 +2254,19 @@ focus = {
         icon = GFX_SP51_goal_3a4b54cef8b941
         x = 45
         y = 2
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_infantry_modernization
         }
         completion_reward = {
             add_equipment_to_stockpile = {
                 type = infantry_equipment
-                amount = 1000
+                amount = 500
                 producer = FRA
             }
             add_equipment_to_stockpile = {
                 type = support_equipment
-                amount = 200
+                amount = 100
                 producer = FRA
             }
         }
@@ -2277,19 +2277,19 @@ focus = {
         icon = GFX_SP51_goal_0562ff5b187528
         x = 47
         y = 2
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_armored_doctrine
         }
         completion_reward = {
             add_equipment_to_stockpile = {
                 type = artillery_equipment
-                amount = 150
+                amount = 75
                 producer = FRA
             }
             add_equipment_to_stockpile = {
                 type = motorized_equipment
-                amount = 300
+                amount = 150
                 producer = FRA
             }
         }
@@ -2300,14 +2300,14 @@ focus = {
         icon = GFX_SP51_goal_f2f067af4667ed
         x = 46
         y = 3
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_infantry_stockpile
             focus = FRA_artillery_motor_stockpile
         }
         completion_reward = {
             add_ideas = FRA_army_defence_spirit
-            add_political_power = 50
+            add_political_power = 25
         }
     }
 
@@ -2316,19 +2316,19 @@ focus = {
         icon = GFX_SP36_goal_adb2a51a9fa5b9
         x = 46
         y = 4
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_defensive_doctrine
         }
         completion_reward = {
             add_tech_bonus = {
                 name = FRA_infantry_research_bonus_2
-                bonus = 0.5
+                bonus = 0.25
                 uses = 1
                 category = infantry_weapons
             }
-            army_experience = 25
-            add_command_power = 20
+            army_experience = 12.5
+            add_command_power = 10
         }
     }
     focus = {
@@ -2336,7 +2336,7 @@ focus = {
         icon = GFX_SP53_goal_7660f0db6f4026
         x = 51
         y = 0
-        cost = 10
+        cost = 14
 		available = {
 			has_global_flag = SP29_rhine_collapsed
 			}
@@ -2351,7 +2351,7 @@ focus = {
         icon = GFX_SP53_goal_ae6600e5e71c30
         x = 50
         y = 1
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rhein_collapse
         }
@@ -2359,11 +2359,11 @@ focus = {
             if = {
                 limit = { RHI = { exists = yes } }
                 RHI = {
-                    add_stability = 0.10
-                    add_political_power = 100
+                    add_stability = 0.05
+                    add_political_power = 50
                 }
             }
-            add_political_power = 25
+            add_political_power = 12.5
         }
     }
  
@@ -2372,7 +2372,7 @@ focus = {
         icon = GFX_SP53_goal_52c963c344da93
         x = 52
         y = 1
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rhein_collapse
         }
@@ -2404,7 +2404,7 @@ focus = {
         icon = GFX_SP55_goal_7259cb6123a67c
         x = 50
         y = 2
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rhine_administration
         }
@@ -2412,15 +2412,15 @@ focus = {
             if = {
                 limit = { RHI = { exists = yes } }
                 RHI = {
-                    add_manpower = 20000
+                    add_manpower = 10000
                     add_equipment_to_stockpile = {
                         type = infantry_equipment
-                        amount = 2000
+                        amount = 1000
                         producer = FRA
                     }
                     add_equipment_to_stockpile = {
                         type = support_equipment
-                        amount = 300
+                        amount = 150
                         producer = FRA
                     }
                 }
@@ -2433,7 +2433,7 @@ focus = {
         icon = GFX_SP55_goal_789012fda870c0
         x = 52
         y = 2
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rhine_industrialization
         }
@@ -2452,14 +2452,14 @@ focus = {
         icon = GFX_SP51_goal_7c461a881d1355
         x = 51
         y = 3
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rhine_army
             focus = FRA_rhine_fortification
         }
         completion_reward = {
-            army_experience = 20
-            add_command_power = 20
+            army_experience = 10
+            add_command_power = 10
             if = {
                 limit = {
                     is_in_faction = yes
@@ -2475,7 +2475,7 @@ focus = {
         icon = GFX_SP51_goal_6d390abae57208
         x = 50
         y = 4
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rhine_joint_command
         }
@@ -2483,15 +2483,15 @@ focus = {
             if = {
                 limit = { RHI = { exists = yes } }
                 RHI = {
-                    add_manpower = 30000
+                    add_manpower = 15000
                     add_equipment_to_stockpile = {
                         type = infantry_equipment
-                        amount = 2000
+                        amount = 1000
                         producer = FRA
                     }
                     add_equipment_to_stockpile = {
                         type = artillery_equipment
-                        amount = 100
+                        amount = 50
                         producer = FRA
                     }
                 }
@@ -2504,7 +2504,7 @@ focus = {
         icon = GFX_SP55_goal_f91119c75ef070
         x = 52
         y = 4
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rhine_joint_command
         }
@@ -2513,10 +2513,10 @@ focus = {
                 limit = { RHI = { exists = yes } }
                 RHI = {
                     add_ideas = FRA_rhine_war_readiness
-                    add_war_support = 0.10
+                    add_war_support = 0.05
                 }
             }
-            add_war_support = 0.05
+            add_war_support = 0.025
         }
     }
  
@@ -2525,7 +2525,7 @@ focus = {
         icon = GFX_SP53_goal_6ce0128d0b13d2
         x = 51
         y = 5
-        cost = 10
+        cost = 14
         prerequisite = {
             focus = FRA_rhine_mobilization
             focus = FRA_rhine_revanche
@@ -2534,8 +2534,8 @@ focus = {
             NOT = { country_exists = GER }
         }
         completion_reward = {
-            add_political_power = 100
-            army_experience = 30
+            add_political_power = 50
+            army_experience = 15
             if = {
                 limit = { GER = { exists = yes } }
                 create_wargoal = {

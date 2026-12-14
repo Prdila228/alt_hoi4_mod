@@ -483,7 +483,7 @@ country_event = {
  option = {
   name = sp26_story.1036.a
   ai_chance = { factor = 65 }
-  add_opinion_modifier = { target = POL modifier = SP26_mutual_recognition } POL = { add_opinion_modifier = { target = AUS modifier = SP26_mutual_recognition } set_country_flag = SP26_POL_AUS_accepted country_event = { id = sp26_story.1034 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } POL = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } add_opinion_modifier = { target = POL modifier = SP109_diplomatic_contacts } if = { limit = { is_faction_leader = yes POL = { is_in_faction = no } } add_to_faction = POL }
+  add_opinion_modifier = { target = POL modifier = SP26_mutual_recognition } POL = { add_opinion_modifier = { target = AUS modifier = SP26_mutual_recognition } set_country_flag = SP26_POL_AUS_accepted country_event = { id = sp26_story.1034 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } POL = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } give_guarantee = POL if = { limit = { is_faction_leader = yes POL = { is_in_faction = no } } add_to_faction = POL }
  }
  option = {
   name = sp26_story.1036.b

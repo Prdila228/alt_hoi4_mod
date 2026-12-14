@@ -1,1 +1,0 @@
-opinion_modifiers = { SP109_diplomatic_contacts = { value = 10 decay = 1 } }

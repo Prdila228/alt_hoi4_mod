@@ -22,15 +22,15 @@ SP26_USA_labour_negotiated_policy = { picture = SP36_idea_6b97e402502486  allowe
 SP26_USA_labour_centralized_policy = { picture = SP31_USA_workers_idea  allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.08 stability_factor = -0.04 } }
 SP26_USA_labour_legacy = { picture = SP36_idea_39d39d17f677c8  allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.08 production_speed_buildings_factor = 0.06 political_power_gain = -0.02 } }
 SP26_FRA_crisis = { picture = SP31_FRA_crisis_idea  allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = -0.12 stability_factor = -0.06 army_org_factor = -0.03 } }
-SP26_FRA_front_negotiated_policy = { picture = SP36_idea_6b97e402502486  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.04 political_power_gain = -0.04 } }
-SP26_FRA_front_centralized_policy = { picture = SP31_FRA_assembly_idea  allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.08 stability_factor = -0.04 } }
-SP26_FRA_front_legacy = { picture = SP31_FRA_assembly_idea  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.06 political_power_gain = 0.06 industrial_capacity_factory = 0.04 } }
-SP26_FRA_order_negotiated_policy = { picture = SP36_idea_6b97e402502486  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.04 political_power_gain = -0.04 } }
-SP26_FRA_order_centralized_policy = { picture = SP31_FRA_assembly_idea  allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.08 stability_factor = -0.04 } }
-SP26_FRA_order_legacy = { picture = SP31_FRA_assembly_idea  allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.06 political_power_gain = 0.05 stability_factor = 0.02 } }
-SP26_FRA_commune_negotiated_policy = { picture = SP36_idea_5daf4923d4aa45  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.04 political_power_gain = -0.04 } }
-SP26_FRA_commune_centralized_policy = { picture = SP36_idea_5daf4923d4aa45  allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.08 stability_factor = -0.04 } }
-SP26_FRA_commune_legacy = { picture = SP36_idea_b6e5156cdb7484  allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.08 production_speed_buildings_factor = 0.06 political_power_gain = -0.02 } }
+SP26_FRA_front_negotiated_policy = { picture = SP36_idea_6b97e402502486  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.02 political_power_gain = -0.04 } }
+SP26_FRA_front_centralized_policy = { picture = SP31_FRA_assembly_idea  allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.04 stability_factor = -0.04 } }
+SP26_FRA_front_legacy = { picture = SP31_FRA_assembly_idea  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.03 political_power_gain = 0.03 industrial_capacity_factory = 0.02 } }
+SP26_FRA_order_negotiated_policy = { picture = SP36_idea_6b97e402502486  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.02 political_power_gain = -0.04 } }
+SP26_FRA_order_centralized_policy = { picture = SP31_FRA_assembly_idea  allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.04 stability_factor = -0.04 } }
+SP26_FRA_order_legacy = { picture = SP31_FRA_assembly_idea  allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.03 political_power_gain = 0.025 stability_factor = 0.01 } }
+SP26_FRA_commune_negotiated_policy = { picture = SP36_idea_5daf4923d4aa45  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.02 political_power_gain = -0.04 } }
+SP26_FRA_commune_centralized_policy = { picture = SP36_idea_5daf4923d4aa45  allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.04 stability_factor = -0.04 } }
+SP26_FRA_commune_legacy = { picture = SP36_idea_b6e5156cdb7484  allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.04 production_speed_buildings_factor = 0.03 political_power_gain = -0.02 } }
 SP26_ENG_crisis = { picture = SP31_ENG_crisis_idea  allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = -0.08 war_support_factor = -0.08 consumer_goods_factor = 0.04 } }
 SP26_ENG_balance_negotiated_policy = { picture = SP36_idea_6b97e402502486  allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.04 political_power_gain = -0.04 } }
 SP26_ENG_balance_centralized_policy = { picture = SP31_ENG_assembly_idea  allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.08 stability_factor = -0.04 } }

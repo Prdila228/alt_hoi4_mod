@@ -70,7 +70,7 @@ SP26_TUR_sultan_leader = { name = SP26_TUR_sultan_leader portraits = { civilian 
 SP26_TUR_republic_leader = { name = SP26_TUR_republic_leader portraits = { civilian = { large = "GFX_SP40_portrait_TUR_mustafa_kemal" } }  country_leader = { ideology = conservatism expire = "1965.1.1" } }
 SP26_TUR_revenge_leader = { name = SP26_TUR_revenge_leader portraits = { civilian = { large = "GFX_SP40_portrait_TUR_fevzi_cakmak" } }  country_leader = { ideology = fascism_ideology expire = "1965.1.1" } }
 SP26_AUS_federal_leader = { name = SP26_AUS_federal_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_AUS_federal_leader" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
-SP26_AUS_councils_leader = { name = SP26_AUS_councils_leader country_leader = { ideology = marxism expire = "1965.1.1" } }
+SP26_AUS_councils_leader = { name = SP26_AUS_councils_leader portraits = { civilian = { large = "GFX_portrait_AUS_otto_bauer" } } country_leader = { ideology = marxism expire = "1965.1.1" } }
 SP26_GER_reconcile_leader = { name = SP26_GER_reconcile_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_GER_reconcile_leader" } } country_leader = { ideology = socialism expire = "1965.1.1" } }
 SP26_GER_crown_leader = { name = SP26_GER_crown_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_GER_crown_leader" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
 SP26_GER_workers_leader = { name = SP26_GER_workers_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_GER_workers_leader" } }  country_leader = { ideology = marxism expire = "1965.1.1" } }

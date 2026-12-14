@@ -1,0 +1,83 @@
+characters = {
+ SP110_AUS_jansa = {
+  name = SP110_AUS_jansa
+  portraits = { civilian = { large = "GFX_portrait_AUS_alfred_jansa" small = "GFX_idea_generic_army_europe_2" } army = { large = "GFX_portrait_AUS_alfred_jansa" small = "GFX_idea_generic_army_europe_2" } }
+  field_marshal = { skill = 4 attack_skill = 3 defense_skill = 4 planning_skill = 4 logistics_skill = 3 }
+  advisor = { slot = army_chief idea_token = SP110_AUS_jansa_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { army_chief_defensive_2 } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_materna = {
+  name = SP110_AUS_materna
+  portraits = { civilian = { large = "GFX_portrait_AUS_friedrich_materna" small = "GFX_idea_generic_army_europe_2" } army = { large = "GFX_portrait_AUS_friedrich_materna" small = "GFX_idea_generic_army_europe_2" } }
+  field_marshal = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
+  advisor = { slot = army_chief idea_token = SP110_AUS_materna_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { army_chief_offensive_2 } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_bohme = {
+  name = SP110_AUS_bohme
+  portraits = { civilian = { large = "GFX_portrait_AUS_franz_bohme" small = "GFX_idea_generic_army_europe_2" } army = { large = "GFX_portrait_AUS_franz_bohme" small = "GFX_idea_generic_army_europe_2" } }
+  corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
+  advisor = { slot = high_command ledger = army idea_token = SP110_AUS_bohme_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_rendulic = {
+  name = SP110_AUS_rendulic
+  portraits = { civilian = { large = "GFX_portrait_AUS_lothar_rendulic" small = "GFX_idea_generic_army_europe_2" } army = { large = "GFX_portrait_AUS_lothar_rendulic" small = "GFX_idea_generic_army_europe_2" } }
+  corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
+  advisor = { slot = high_command ledger = army idea_token = SP110_AUS_rendulic_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { army_logistics_2 } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_zehner = {
+  name = SP110_AUS_zehner
+  portraits = { civilian = { large = "GFX_portrait_AUS_wilhelm_zehner" small = "GFX_idea_generic_army_europe_2" } army = { large = "GFX_portrait_AUS_wilhelm_zehner" small = "GFX_idea_generic_army_europe_2" } }
+  corps_commander = { skill = 3 attack_skill = 2 defense_skill = 4 planning_skill = 3 logistics_skill = 3 }
+  advisor = { slot = high_command ledger = army idea_token = SP110_AUS_zehner_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { army_regrouping_2 } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_hubicki = {
+  name = SP110_AUS_hubicki
+  portraits = { civilian = { large = "GFX_portrait_AUS_alfred_ritter_von_hubicki" small = "GFX_idea_generic_army_europe_2" } army = { large = "GFX_portrait_AUS_alfred_ritter_von_hubicki" small = "GFX_idea_generic_army_europe_2" } }
+  corps_commander = { skill = 3 attack_skill = 4 defense_skill = 2 planning_skill = 3 logistics_skill = 3 }
+  advisor = { slot = high_command ledger = army idea_token = SP110_AUS_hubicki_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { army_armored_2 } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_lohr = {
+  name = SP110_AUS_lohr
+  portraits = { civilian = { large = "GFX_portrait_AUS_alexander_lohr" small = "GFX_idea_generic_air_europe_1" } army = { large = "GFX_portrait_AUS_alexander_lohr" small = "GFX_idea_generic_air_europe_1" } }
+  advisor = { slot = air_chief idea_token = SP110_AUS_lohr_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { air_chief_ground_support_2 } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_banfield = {
+  name = SP110_AUS_banfield
+  portraits = { civilian = { large = "GFX_portrait_AUS_gottfried_freiherr_von_banfeld" small = "GFX_idea_generic_air_europe_1" } army = { large = "GFX_portrait_AUS_gottfried_freiherr_von_banfeld" small = "GFX_idea_generic_air_europe_1" } }
+  advisor = { slot = air_chief idea_token = SP110_AUS_banfield_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { air_chief_night_operations_2 } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_brumowski = {
+  name = SP110_AUS_brumowski
+  portraits = { civilian = { large = "GFX_portrait_AUS_godwin_von_brumowski" small = "GFX_idea_generic_air_europe_1" } army = { large = "GFX_portrait_AUS_godwin_von_brumowski" small = "GFX_idea_generic_air_europe_1" } }
+  advisor = { slot = high_command ledger = air idea_token = SP110_AUS_brumowski_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { air_air_superiority_2 } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_keil = {
+  name = SP110_AUS_keil
+  portraits = { civilian = { large = "GFX_portrait_AUS_franz_von_keil" small = "GFX_idea_generic_navy_europe_1" } army = { large = "GFX_portrait_AUS_franz_von_keil" small = "GFX_idea_generic_navy_europe_1" } }
+  advisor = { slot = navy_chief idea_token = SP110_AUS_keil_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { navy_chief_maneuver_2 } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_birnbacher = {
+  name = SP110_AUS_birnbacher
+  portraits = { civilian = { large = "GFX_portrait_AUS_carl_heinz_birnbacher" small = "GFX_idea_generic_navy_europe_1" } army = { large = "GFX_portrait_AUS_carl_heinz_birnbacher" small = "GFX_idea_generic_navy_europe_1" } }
+  advisor = { slot = high_command ledger = navy idea_token = SP110_AUS_birnbacher_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { navy_screen_2 } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_eimannsberger = {
+  name = SP110_AUS_eimannsberger
+  portraits = { civilian = { large = "GFX_portrait_AUS_ludwig_von_eimannsberger" small = "GFX_idea_generic_army_europe_2" } army = { large = "GFX_portrait_AUS_ludwig_von_eimannsberger" small = "GFX_idea_generic_army_europe_2" } }
+  advisor = { slot = theorist ledger = army idea_token = SP110_AUS_eimannsberger_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { military_theorist } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_mises = {
+  name = SP110_AUS_mises
+  portraits = { civilian = { large = "GFX_portrait_AUS_ludwig_von_mises" small = "GFX_idea_generic_political_advisor_europe_1" } army = { large = "GFX_portrait_AUS_ludwig_von_mises" small = "GFX_idea_generic_political_advisor_europe_1" } }
+  advisor = { slot = political_advisor idea_token = SP110_AUS_mises_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_raab = {
+  name = SP110_AUS_raab
+  portraits = { civilian = { large = "GFX_portrait_AUS_julius_raab" small = "GFX_idea_generic_political_advisor_europe_1" } army = { large = "GFX_portrait_AUS_julius_raab" small = "GFX_idea_generic_political_advisor_europe_1" } }
+  advisor = { slot = political_advisor idea_token = SP110_AUS_raab_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } }
+ }
+ SP110_AUS_mandl = {
+  name = SP110_AUS_mandl
+  portraits = { civilian = { large = "GFX_portrait_AUS_friedrich_mandl" small = "GFX_idea_generic_political_advisor_europe_1" } army = { large = "GFX_portrait_AUS_friedrich_mandl" small = "GFX_idea_generic_political_advisor_europe_1" } }
+  advisor = { slot = political_advisor idea_token = SP110_AUS_mandl_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { war_industrialist } cost = 150 ai_will_do = { factor = 1 } }
+ }
+}

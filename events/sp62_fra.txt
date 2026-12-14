@@ -30,7 +30,7 @@ country_event = {
 		ai_chance = {
 			factor = 50
 			}
-		add_opinion_modifier = { target = RHI modifier = SP109_diplomatic_contacts }
+		give_guarantee = RHI
         RHI = { add_stability = 0.05 }
     }
 }
