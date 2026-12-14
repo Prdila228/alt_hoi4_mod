@@ -1,0 +1,35 @@
+SP90_sakhalin = {
+ SP90_RSF_sakhalin_ultimatum = {
+  icon = generic_political_discourse
+  allowed = { original_tag = RSF }
+  visible = { SP83_has_won_russia = yes country_exists = JAP 655 = { is_owned_by = JAP } }
+  available = { SP83_has_won_russia = yes has_war = no country_exists = JAP JAP = { has_war = no } 655 = { is_owned_by = JAP is_controlled_by = JAP } NOT = { has_country_flag = SP90_RSF_sakhalin_pending } }
+  cost = 50
+  fire_only_once = no
+  days_re_enable = 120
+  complete_effect = { set_country_flag = { flag = SP90_RSF_sakhalin_pending days = 30 } JAP = { country_event = { id = sp90.1 } } }
+  ai_will_do = { factor = 100 }
+ }
+ SP90_WHT_sakhalin_ultimatum = {
+  icon = generic_political_discourse
+  allowed = { original_tag = WHT }
+  visible = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } country_exists = JAP 655 = { is_owned_by = JAP } }
+  available = { SP83_has_won_russia = yes OR = { has_completed_focus = SP96_WHT_den_for6 has_completed_focus = SP96_WHT_gov_for6 } has_war = no country_exists = JAP JAP = { has_war = no } 655 = { is_owned_by = JAP is_controlled_by = JAP } NOT = { has_country_flag = SP90_WHT_sakhalin_pending } }
+  cost = 50
+  fire_only_once = no
+  days_re_enable = 120
+  complete_effect = { set_country_flag = { flag = SP90_WHT_sakhalin_pending days = 30 } JAP = { country_event = { id = sp90.2 } } }
+  ai_will_do = { factor = 100 }
+ }
+ SP90_FER_sakhalin_ultimatum = {
+  icon = generic_political_discourse
+  allowed = { original_tag = FER }
+  visible = { SP83_has_won_russia = yes country_exists = JAP 655 = { is_owned_by = JAP } }
+  available = { SP83_has_won_russia = yes has_war = no country_exists = JAP JAP = { has_war = no } 655 = { is_owned_by = JAP is_controlled_by = JAP } NOT = { has_country_flag = SP90_FER_sakhalin_pending } }
+  cost = 50
+  fire_only_once = no
+  days_re_enable = 120
+  complete_effect = { set_country_flag = { flag = SP90_FER_sakhalin_pending days = 30 } JAP = { country_event = { id = sp90.3 } } }
+  ai_will_do = { factor = 100 }
+ }
+}

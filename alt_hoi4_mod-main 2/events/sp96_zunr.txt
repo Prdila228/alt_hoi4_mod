@@ -1,0 +1,5 @@
+add_namespace = sp96_zunr
+country_event = { id = sp96_zunr.1 title = sp96_zunr.1.t desc = sp96_zunr.1.d picture = GFX_report_event_generic is_triggered_only = yes
+ option = { name = sp96_zunr.1.a ai_chance = { factor = 90 } if = { limit = { country_exists = GGG } add_stability = 0.03 GGG = { add_stability = 0.05 } } }
+ option = { name = sp96_zunr.1.b ai_chance = { factor = 10 } }
+}

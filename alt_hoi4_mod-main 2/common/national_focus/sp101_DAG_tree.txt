@@ -1,0 +1,618 @@
+focus_tree = {
+ id = sp101_DAG_tree
+ country = { factor = 0 modifier = { add = 1000010 original_tag = DAG } }
+ default = no
+ reset_on_civilwar = no
+ continuous_focus_position = { x = 50 y = 1350 }
+
+ focus = {
+  id = SP101_DAG_p0_0
+  icon = GFX_SP40_goal_GEN_civil_service
+  x = 11
+  y = 0
+  cost = 5
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_political_power = 45
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_chermoev_mandate
+  icon = GFX_SP40_goal_GEN_political_debate
+  x = 3
+  y = 1
+  cost = 7
+  prerequisite = { focus = SP101_DAG_p0_0 }
+  mutually_exclusive = { focus = SP101_DAG_tarkovsky_regency focus = SP101_DAG_sultan_girey }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   set_politics = { ruling_party = democratic elections_allowed = yes }
+   set_party_name = { ideology = democratic name = SP102_DAG_party_democratic long_name = SP102_DAG_party_democratic }
+   set_popularities = { democratic = 62 neutrality = 25 fascism = 8 communism = 5 }
+   promote_character = { character = SP94_DAG_tchermoeff ideology = liberalism }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_language_charter
+  icon = GFX_SP40_goal_GEN_civil_rights
+  x = 1
+  y = 2
+  cost = 6
+  prerequisite = { focus = SP101_DAG_chermoev_mandate }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP102_DAG_majlis
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_baku_legation
+  icon = GFX_SP40_goal_GEN_dem_international_missions
+  x = 5
+  y = 2
+  cost = 6
+  prerequisite = { focus = SP101_DAG_chermoev_mandate }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   if = {
+    limit = { country_exists = AZR NOT = { has_war_with = AZR } }
+    add_opinion_modifier = { target = AZR modifier = SP101_treaty_opinion }
+    AZR = { add_opinion_modifier = { target = DAG modifier = SP101_treaty_opinion } }
+   }
+   if = {
+    limit = { country_exists = GEO NOT = { has_war_with = GEO } }
+    add_opinion_modifier = { target = GEO modifier = SP101_treaty_opinion }
+    GEO = { add_opinion_modifier = { target = DAG modifier = SP101_treaty_opinion } }
+   }
+   add_political_power = 35
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_federal_settlement
+  icon = GFX_SP40_goal_GEN_consolidated_democracy
+  x = 3
+  y = 3
+  cost = 7
+  prerequisite = { focus = SP101_DAG_language_charter }
+  prerequisite = { focus = SP101_DAG_baku_legation }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   if = { limit = { is_subject = yes } add_autonomy_score = { value = 400 localization = SP101_DAG_federal_settlement } }
+   add_stability = 0.06
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_tarkovsky_regency
+  icon = GFX_SP40_goal_GEN_choose_neutrality
+  x = 19
+  y = 1
+  cost = 7
+  prerequisite = { focus = SP101_DAG_p0_0 }
+  mutually_exclusive = { focus = SP101_DAG_chermoev_mandate focus = SP101_DAG_sultan_girey }
+  ai_will_do = { factor = 45 }
+  completion_reward = {
+   set_politics = { ruling_party = neutrality elections_allowed = no }
+   set_party_name = { ideology = neutrality name = SP102_DAG_party_neutrality long_name = SP102_DAG_party_neutrality }
+   set_popularities = { neutrality = 67 democratic = 20 fascism = 8 communism = 5 }
+   promote_character = { character = SP94_DAG_tarkovsky ideology = despotism }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_valley_mediation
+  icon = GFX_SP40_goal_GEN_neu_mediation
+  x = 19
+  y = 2
+  cost = 5
+  prerequisite = { focus = SP101_DAG_tarkovsky_regency }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP102_DAG_elders
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_guard_the_passes
+  icon = GFX_SP40_goal_GEN_territorial_defense
+  x = 21
+  y = 3
+  cost = 7
+  prerequisite = { focus = SP101_DAG_valley_mediation }
+  prerequisite = { focus = SP101_DAG_pass_engineers }
+  available = { owns_state = 232 controls_state = 232 }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   if = { limit = { is_subject = yes } add_autonomy_score = { value = 450 localization = SP101_DAG_guard_the_passes } }
+   232 = { add_building_construction = { type = bunker level = 2 instant_build = yes province = 6701 } }
+   add_manpower = 3500
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_sultan_girey
+  icon = GFX_SP40_goal_GEN_national_revival
+  x = 11
+  y = 1
+  cost = 8
+  prerequisite = { focus = SP101_DAG_p0_0 }
+  mutually_exclusive = { focus = SP101_DAG_chermoev_mandate focus = SP101_DAG_tarkovsky_regency }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   set_politics = { ruling_party = fascism elections_allowed = no }
+   set_party_name = { ideology = fascism name = SP102_DAG_party_fascism long_name = SP102_DAG_party_fascism }
+   set_popularities = { fascism = 55 neutrality = 28 democratic = 12 communism = 5 }
+   promote_character = { character = SP94_DAG_klych ideology = fascism_ideology }
+   add_stability = -0.07
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_central_garrisons
+  icon = GFX_SP40_goal_GEN_fas_war_staff
+  x = 11
+  y = 2
+  cost = 6
+  prerequisite = { focus = SP101_DAG_sultan_girey }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP102_DAG_garrisons
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 700 producer = DAG }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_terek_frontier
+  icon = GFX_SP40_goal_GEN_neu_frontier
+  x = 11
+  y = 3
+  cost = 7
+  prerequisite = { focus = SP101_DAG_central_garrisons }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_state_claim = 235
+   add_manpower = 5000
+   army_experience = 20
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_pass_engineers
+  icon = GFX_SP40_goal_GEN_infantry_school
+  x = 25
+  y = 2
+  cost = 5
+  ai_will_do = { factor = 60 }
+  completion_reward = {
+   add_tech_bonus = { name = SP101_DAG_pass_engineers bonus = 0.5 uses = 1 category = support_tech }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 75 producer = DAG }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_highland_school
+  icon = GFX_SP40_goal_GEN_army_doctrine
+  x = 25
+  y = 3
+  cost = 6
+  prerequisite = { focus = SP101_DAG_pass_engineers }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_tech_bonus = { name = SP101_DAG_highland_school bonus = 0.75 uses = 1 category = mountaineers_tech }
+   army_experience = 20
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_salt_road
+  icon = GFX_SP40_goal_GEN_supply_depots
+  x = 35
+  y = 2
+  cost = 5
+  available = { owns_state = 232 controls_state = 232 }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   232 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 65 producer = DAG }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_grozny_oil
+  icon = GFX_SP40_goal_GEN_power_grid
+  x = 35
+  y = 3
+  cost = 6
+  prerequisite = { focus = SP101_DAG_salt_road }
+  available = { owns_state = 232 controls_state = 232 }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   232 = { add_resource = { type = oil amount = 6 } }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_caspian_revenue
+  icon = GFX_SP40_goal_GEN_neu_open_trade
+  x = 33
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP101_DAG_grozny_oil }
+  available = { owns_state = 232 controls_state = 232 }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   232 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+   add_tech_bonus = { name = SP101_DAG_caspian_revenue bonus = 0.5 uses = 1 category = industry }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_refinery_workshops
+  icon = GFX_SP40_goal_GEN_heavy_industry
+  x = 37
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP101_DAG_grozny_oil }
+  available = { owns_state = 232 controls_state = 232 }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   232 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 80 producer = DAG }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_valley_supply
+  icon = GFX_SP40_goal_GEN_modern_army
+  x = 25
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP101_DAG_highland_school }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP102_DAG_supply
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 60 producer = DAG }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_municipal_budgets
+  icon = GFX_SP40_goal_GEN_welfare_state
+  x = 1
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP101_DAG_federal_settlement }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_stability = 0.04
+   add_political_power = 60
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_diplomatic_corps
+  icon = GFX_SP40_goal_GEN_dem_international_missions
+  x = 5
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP101_DAG_federal_settlement }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP103_DAG_diplomats
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_community_schools
+  icon = GFX_SP40_goal_GEN_research_program
+  x = 1
+  y = 5
+  cost = 8
+  prerequisite = { focus = SP101_DAG_municipal_budgets }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP103_DAG_schools
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_federal_treasury
+  icon = GFX_SP40_goal_GEN_economic_program
+  x = 3
+  y = 6
+  cost = 8
+  prerequisite = { focus = SP101_DAG_community_schools }
+  prerequisite = { focus = SP101_DAG_diplomatic_corps }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP103_DAG_treasury
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_federal_constitution
+  icon = GFX_SP40_goal_GEN_consolidated_democracy
+  x = 3
+  y = 7
+  cost = 10
+  prerequisite = { focus = SP101_DAG_federal_treasury }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   swap_ideas = { remove_idea = SP102_DAG_majlis add_idea = SP103_DAG_constitution }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_customary_courts
+  icon = GFX_SP40_goal_GEN_neu_mediation
+  x = 17
+  y = 3
+  cost = 7
+  prerequisite = { focus = SP101_DAG_valley_mediation }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_stability = 0.05
+   add_political_power = 50
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_district_councils
+  icon = GFX_SP40_goal_GEN_civil_service
+  x = 17
+  y = 4
+  cost = 8
+  prerequisite = { focus = SP101_DAG_customary_courts }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP103_DAG_districts
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_valley_reserves
+  icon = GFX_SP40_goal_GEN_dem_citizen_militia
+  x = 21
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP101_DAG_guard_the_passes }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_manpower = 3500
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 650 producer = DAG }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_council_compact
+  icon = GFX_SP40_goal_GEN_stable_order
+  x = 19
+  y = 5
+  cost = 8
+  prerequisite = { focus = SP101_DAG_district_councils }
+  prerequisite = { focus = SP101_DAG_valley_reserves }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   swap_ideas = { remove_idea = SP102_DAG_elders add_idea = SP103_DAG_compact }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_armed_neutrality
+  icon = GFX_SP40_goal_GEN_neu_fortress
+  x = 19
+  y = 6
+  cost = 9
+  prerequisite = { focus = SP101_DAG_council_compact }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP103_DAG_neutrality
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_command_staff
+  icon = GFX_SP40_goal_GEN_fas_war_staff
+  x = 9
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP101_DAG_terek_frontier }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP103_DAG_command
+   army_experience = 20
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_compulsory_levies
+  icon = GFX_SP40_goal_GEN_economic_mobilization
+  x = 13
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP101_DAG_terek_frontier }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP103_DAG_levies
+   add_stability = -0.03
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_arsenal_contracts
+  icon = GFX_SP40_goal_GEN_heavy_industry
+  x = 9
+  y = 5
+  cost = 8
+  prerequisite = { focus = SP101_DAG_command_staff }
+  available = { owns_state = 232 controls_state = 232 }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   232 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_frontier_depots
+  icon = GFX_SP40_goal_GEN_supply_depots
+  x = 13
+  y = 5
+  cost = 8
+  prerequisite = { focus = SP101_DAG_compulsory_levies }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 100 producer = DAG }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 100 producer = DAG }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_military_state
+  icon = GFX_SP40_goal_GEN_new_order
+  x = 11
+  y = 6
+  cost = 10
+  prerequisite = { focus = SP101_DAG_arsenal_contracts }
+  prerequisite = { focus = SP101_DAG_frontier_depots }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   swap_ideas = { remove_idea = SP102_DAG_garrisons add_idea = SP103_DAG_military_state }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_mountain_marksmen
+  icon = GFX_SP40_goal_GEN_infantry_school
+  x = 29
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP101_DAG_highland_school }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_tech_bonus = { name = SP101_DAG_mountain_marksmen bonus = 0.75 uses = 1 category = infantry_weapons }
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = DAG }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_pack_artillery
+  icon = GFX_SP40_goal_GEN_artillery_school
+  x = 29
+  y = 5
+  cost = 8
+  prerequisite = { focus = SP101_DAG_mountain_marksmen }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_tech_bonus = { name = SP101_DAG_pack_artillery bonus = 0.75 uses = 1 category = artillery }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 72 producer = DAG }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_pack_columns
+  icon = GFX_SP40_goal_GEN_supply_depots
+  x = 25
+  y = 5
+  cost = 7
+  prerequisite = { focus = SP101_DAG_valley_supply }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   swap_ideas = { remove_idea = SP102_DAG_supply add_idea = SP103_DAG_pack_service }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_field_signals
+  icon = GFX_SP40_goal_GEN_joint_planning
+  x = 25
+  y = 6
+  cost = 8
+  prerequisite = { focus = SP101_DAG_pack_columns }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_tech_bonus = { name = SP101_DAG_field_signals bonus = 0.75 uses = 1 category = signal_company_tech }
+   add_equipment_to_stockpile = { type = support_equipment_1 amount = 100 producer = DAG }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_mountain_general_staff
+  icon = GFX_SP40_goal_GEN_staff_college
+  x = 27
+  y = 7
+  cost = 10
+  prerequisite = { focus = SP101_DAG_field_signals }
+  prerequisite = { focus = SP101_DAG_pack_artillery }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP103_DAG_general_staff
+   army_experience = 30
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_valley_power
+  icon = GFX_SP40_goal_GEN_power_grid
+  x = 33
+  y = 5
+  cost = 8
+  prerequisite = { focus = SP101_DAG_caspian_revenue }
+  available = { owns_state = 232 controls_state = 232 }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   232 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_machine_tools
+  icon = GFX_SP40_goal_GEN_industry_drive
+  x = 37
+  y = 5
+  cost = 8
+  prerequisite = { focus = SP101_DAG_refinery_workshops }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP103_DAG_machine_tools
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_mineral_surveys
+  icon = GFX_SP40_goal_GEN_heavy_industry
+  x = 37
+  y = 6
+  cost = 7
+  prerequisite = { focus = SP101_DAG_machine_tools }
+  available = { owns_state = 232 controls_state = 232 }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   232 = { add_resource = { type = steel amount = 8 } add_resource = { type = aluminium amount = 4 } }
+  }
+ }
+
+ focus = {
+  id = SP101_DAG_polytechnic
+  icon = GFX_SP40_goal_GEN_research_program
+  x = 35
+  y = 7
+  cost = 10
+  prerequisite = { focus = SP101_DAG_valley_power }
+  prerequisite = { focus = SP101_DAG_mineral_surveys }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_research_slot = 1
+  }
+ }
+}

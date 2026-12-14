@@ -1,0 +1,1856 @@
+focus_tree = {
+ id = TUR_tree
+
+ country = {
+  factor = 0
+  modifier = {
+   add = 1000000
+   original_tag = TUR
+  }
+ }
+
+ default = no
+ reset_on_civilwar = no
+ continuous_focus_position = { x = 50 y = 1400 }
+
+ # =========================================================
+ # ВЕТКА 1: АРМИЯ, ВВС И ОБОРОНА ПРОЛИВОВ (13 ФОКУСОВ)
+ # =========================================================
+
+ focus = {
+  id = TUR_new_army_doctrine
+  icon = GFX_SP40_goal_TUR_new_army_doctrine
+  x = 6
+  y = 0
+  cost = 5
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   army_experience = 25
+   add_tech_bonus = {
+    name = TUR_army_doctrine_bonus
+    bonus = 0.5
+    uses = 2
+    category = land_doctrine
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_mountain_and_desert_corps
+  icon = GFX_SP40_goal_TUR_mountain_and_desert_corps
+  x = 2
+  y = 1
+  cost = 5
+  prerequisite = { focus = TUR_new_army_doctrine }
+  ai_will_do = { factor = 20 }
+  completion_reward = {
+   add_ideas = TUR_anatolian_rangers_idea
+   add_tech_bonus = {
+    name = TUR_special_forces_bonus
+    bonus = 0.75
+    uses = 2
+    category = mountaineers_tech
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_infantry_artillery_school
+  icon = GFX_SP40_goal_TUR_infantry_artillery_school
+  x = 5
+  y = 1
+  cost = 5
+  prerequisite = { focus = TUR_new_army_doctrine }
+  mutually_exclusive = { focus = TUR_mobile_warfare_school }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   add_ideas = TUR_firepower_doctrine_idea
+   add_tech_bonus = {
+    name = TUR_artillery_bonus
+    bonus = 0.5
+    uses = 2
+    category = artillery
+   }
+   add_equipment_to_stockpile = {
+    type = artillery_equipment
+    amount = 150
+    producer = TUR
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_mobile_warfare_school
+  icon = GFX_SP40_goal_TUR_mobile_warfare_school
+  x = 7
+  y = 1
+  cost = 5
+  prerequisite = { focus = TUR_new_army_doctrine }
+  mutually_exclusive = { focus = TUR_infantry_artillery_school }
+  ai_will_do = { factor = 20 }
+  completion_reward = {
+   add_ideas = TUR_mobile_corps_idea
+   add_tech_bonus = {
+    name = TUR_armor_bonus
+    bonus = 0.5
+    uses = 2
+    category = armor
+   }
+   add_equipment_to_stockpile = {
+    type = motorized_equipment
+    amount = 250
+    producer = TUR
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_straits_and_fleet_command
+  icon = GFX_SP40_goal_TUR_straits_and_fleet_command
+  x = 10
+  y = 1
+  cost = 5
+  prerequisite = { focus = TUR_new_army_doctrine }
+  ai_will_do = { factor = 15 }
+  completion_reward = {
+   navy_experience = 25
+   add_tech_bonus = {
+    name = TUR_naval_doctrine_bonus
+    bonus = 0.5
+    uses = 2
+    category = naval_doctrine
+   }
+   random_owned_controlled_state = {
+    limit = { is_coastal = yes is_core_of = TUR }
+    add_extra_state_shared_building_slots = 1
+    add_building_construction = { type = dockyard level = 1 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_caucasus_zagros_fortifications
+  icon = GFX_SP40_goal_TUR_caucasus_zagros_fortifications
+  x = 2
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_mountain_and_desert_corps }
+  ai_will_do = { factor = 18 }
+  completion_reward = {
+   add_war_support = 0.05
+   army_experience = 15
+   every_owned_state = {
+    limit = { OR = { state = 353 state = 800 state = 352 state = 1082 } }
+    add_building_construction = {
+     type = infrastructure
+     level = 1
+     instant_build = yes
+    }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_arsenal_standardization
+  icon = GFX_SP40_goal_TUR_arsenal_standardization
+  x = 5
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_infantry_artillery_school }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   add_equipment_to_stockpile = {
+    type = infantry_equipment
+    amount = 2500
+    producer = TUR
+   }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_armored_cavalry_brigades
+  icon = GFX_SP40_goal_TUR_armored_cavalry_brigades
+  x = 7
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_mobile_warfare_school }
+  ai_will_do = { factor = 22 }
+  completion_reward = {
+   add_tech_bonus = {
+    name = TUR_tank_modernization
+    bonus = 0.75
+    uses = 1
+    category = armor
+   }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_turkish_air_league
+  icon = GFX_SP40_goal_TUR_turkish_air_league
+  x = 9
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_straits_and_fleet_command }
+  ai_will_do = { factor = 18 }
+  completion_reward = {
+   air_experience = 30
+   add_tech_bonus = {
+    name = TUR_air_bonus
+    bonus = 0.5
+    uses = 2
+    category = air_equipment
+   }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_building_construction = { type = air_base level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_mediterranean_submarine_flotilla
+  icon = GFX_SP40_goal_TUR_mediterranean_submarine_flotilla
+  x = 11
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_straits_and_fleet_command }
+  ai_will_do = { factor = 15 }
+  completion_reward = {
+   add_ideas = TUR_straits_bastion_idea
+   random_owned_controlled_state = {
+    limit = { is_coastal = yes is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = dockyard level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_officer_academy_reform
+  icon = GFX_SP40_goal_TUR_officer_academy_reform
+  x = 4
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_caucasus_zagros_fortifications }
+  prerequisite = {
+   focus = TUR_arsenal_standardization
+   focus = TUR_armored_cavalry_brigades
+  }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   army_experience = 35
+   add_command_power = 30
+   add_ideas = TUR_modern_general_staff_idea
+  }
+ }
+
+ focus = {
+  id = TUR_combined_arms_maneuvers
+  icon = GFX_SP40_goal_TUR_combined_arms_maneuvers
+  x = 8
+  y = 3
+  cost = 5
+  prerequisite = {
+   focus = TUR_arsenal_standardization
+   focus = TUR_armored_cavalry_brigades
+  }
+  prerequisite = { focus = TUR_turkish_air_league }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   army_experience = 20
+   air_experience = 20
+   add_war_support = 0.05
+   add_tech_bonus = {
+    name = TUR_combined_arms_doctrine
+    bonus = 0.5
+    uses = 2
+    category = land_doctrine
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_modern_armed_forces
+  icon = GFX_SP40_goal_TUR_modern_armed_forces
+  x = 6
+  y = 4
+  cost = 7
+  prerequisite = { focus = TUR_officer_academy_reform }
+  prerequisite = { focus = TUR_combined_arms_maneuvers }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   remove_ideas = TUR_modern_general_staff_idea
+   add_ideas = TUR_reborn_turkish_army_idea
+   add_tech_bonus = {
+    name = TUR_capstone_doctrine
+    bonus = 1.0
+    uses = 1
+    category = land_doctrine
+   }
+  }
+ }
+
+ # =========================================================
+ # ВЕТКА 2: ЭКОНОМИКА — ДВА ВЗАИМОИСКЛЮЧАЮЩИХ ПУТИ (17 ФОКУСОВ)
+ # =========================================================
+
+ focus = {
+  id = TUR_economic_reconstruction_plan
+  icon = GFX_SP40_goal_TUR_economic_reconstruction_plan
+  x = 19
+  y = 0
+  cost = 5
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_political_power = 50
+   add_ideas = TUR_fragile_recovery_idea
+   add_tech_bonus = {
+    name = TUR_initial_industry_bonus
+    bonus = 0.5
+    uses = 2
+    category = industry
+   }
+  }
+ }
+
+ # ПУТЬ А: ЭТАТИЗМ И ГОСКАПИТАЛИЗМ
+ focus = {
+  id = TUR_etatism_state_plan
+  icon = GFX_SP40_goal_TUR_etatism_state_plan
+  x = 16
+  y = 1
+  cost = 5
+  prerequisite = { focus = TUR_economic_reconstruction_plan }
+  mutually_exclusive = { focus = TUR_liberal_market_concessions }
+  ai_will_do = {
+   factor = 25
+   modifier = { factor = 2 has_government = communism }
+  }
+  completion_reward = {
+   remove_ideas = TUR_fragile_recovery_idea
+   add_ideas = TUR_etatism_economy_1
+  }
+ }
+
+ focus = {
+  id = TUR_soviet_german_industrial_credits
+  icon = GFX_SP40_goal_TUR_soviet_german_industrial_credits
+  x = 14
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_etatism_state_plan }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_karabuk_steel_works
+  icon = GFX_SP40_goal_TUR_karabuk_steel_works
+  x = 16
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_etatism_state_plan }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   if = {
+    limit = { owns_state = 356 controls_state = 356 }
+    356 = {
+     add_resource = { type = steel amount = 12 }
+     add_extra_state_shared_building_slots = 1
+     add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+    }
+   }
+   else = {
+    random_owned_controlled_state = {
+     limit = { is_core_of = TUR }
+     add_resource = { type = steel amount = 12 }
+     add_extra_state_shared_building_slots = 1
+     add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+    }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_nationalize_strategic_mines
+  icon = GFX_SP40_goal_TUR_nationalize_strategic_mines
+  x = 18
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_etatism_state_plan }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   remove_ideas = TUR_etatism_economy_1
+   add_ideas = TUR_etatism_economy_2
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_resource = { type = chromium amount = 16 }
+   }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_resource = { type = steel amount = 8 }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_anatolian_railway_network
+  icon = GFX_SP40_goal_TUR_anatolian_railway_network
+  x = 15
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_soviet_german_industrial_credits }
+  prerequisite = { focus = TUR_karabuk_steel_works }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   add_equipment_to_stockpile = { type = train_equipment amount = 40 producer = TUR }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR infrastructure < 5 }
+    add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+   }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR infrastructure < 5 }
+    add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_state_defense_conglomerates
+  icon = GFX_SP40_goal_TUR_state_defense_conglomerates
+  x = 17
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_karabuk_steel_works }
+  prerequisite = { focus = TUR_nationalize_strategic_mines }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 3
+    add_building_construction = { type = arms_factory level = 3 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_five_year_industrial_autarky
+  icon = GFX_SP40_goal_TUR_five_year_industrial_autarky
+  x = 16
+  y = 4
+  cost = 6
+  prerequisite = { focus = TUR_anatolian_railway_network }
+  prerequisite = { focus = TUR_state_defense_conglomerates }
+  ai_will_do = { factor = 30 }
+  completion_reward = {
+   remove_ideas = TUR_etatism_economy_2
+   add_ideas = TUR_etatism_economy_3
+   add_tech_bonus = {
+    name = TUR_synth_bonus
+    bonus = 0.75
+    uses = 1
+    category = synth_resources
+   }
+  }
+ }
+
+ # ПУТЬ Б: СВОБОДНЫЙ РЫНОК И ЧАСТНЫЙ КАПИТАЛ
+ focus = {
+  id = TUR_liberal_market_concessions
+  icon = GFX_SP40_goal_TUR_liberal_market_concessions
+  x = 22
+  y = 1
+  cost = 5
+  prerequisite = { focus = TUR_economic_reconstruction_plan }
+  mutually_exclusive = { focus = TUR_etatism_state_plan }
+  ai_will_do = {
+   factor = 25
+   modifier = { factor = 2 has_government = democratic }
+  }
+  completion_reward = {
+   remove_ideas = TUR_fragile_recovery_idea
+   add_ideas = TUR_free_market_economy_1
+   add_political_power = 75
+  }
+ }
+
+ focus = {
+  id = TUR_izmir_mersin_free_ports
+  icon = GFX_SP40_goal_TUR_izmir_mersin_free_ports
+  x = 20
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_liberal_market_concessions }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   add_equipment_to_stockpile = { type = convoy amount = 30 producer = TUR }
+   random_owned_controlled_state = {
+    limit = { is_coastal = yes is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+    add_building_construction = { type = dockyard level = 1 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_foreign_capital_investment
+  icon = GFX_SP40_goal_TUR_foreign_capital_investment
+  x = 22
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_liberal_market_concessions }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   remove_ideas = TUR_free_market_economy_1
+   add_ideas = TUR_free_market_economy_2
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_agrarian_mechanization
+  icon = GFX_SP40_goal_TUR_agrarian_mechanization
+  x = 24
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_liberal_market_concessions }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   add_stability = 0.04
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+   }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_electrification_and_dams
+  icon = GFX_SP40_goal_TUR_electrification_and_dams
+  x = 21
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_izmir_mersin_free_ports }
+  prerequisite = { focus = TUR_foreign_capital_investment }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   add_tech_bonus = {
+    name = TUR_electronics_bonus
+    bonus = 0.75
+    uses = 1
+    category = electronics
+   }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR infrastructure < 5 }
+    add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+   }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR infrastructure < 5 }
+    add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_private_arms_contracts
+  icon = GFX_SP40_goal_TUR_private_arms_contracts
+  x = 23
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_foreign_capital_investment }
+  prerequisite = { focus = TUR_agrarian_mechanization }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_mediterranean_export_hub
+  icon = GFX_SP40_goal_TUR_mediterranean_export_hub
+  x = 22
+  y = 4
+  cost = 6
+  prerequisite = { focus = TUR_electrification_and_dams }
+  prerequisite = { focus = TUR_private_arms_contracts }
+  ai_will_do = { factor = 30 }
+  completion_reward = {
+   remove_ideas = TUR_free_market_economy_2
+   add_ideas = TUR_free_market_economy_3
+   add_political_power = 75
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+   }
+  }
+ }
+
+  # ЗАВЕРШЕНИЕ ЭКОНОМИКИ: ЭТАТИЗМ
+  focus = {
+   id = TUR_istanbul_ankara_universities
+   icon = GFX_SP40_goal_TUR_istanbul_ankara_universities
+   x = 16
+   y = 5
+   cost = 6
+   prerequisite = {
+    focus = TUR_five_year_industrial_autarky
+   }
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   add_research_slot = 1
+   add_tech_bonus = {
+    name = TUR_university_tech
+    bonus = 0.5
+    uses = 2
+    category = electronics
+   }
+  }
+ }
+
+ focus = {
+   id = TUR_economic_miracle
+   icon = GFX_SP36_goal_9023ebce0ffdb2
+   x = 16
+   y = 6
+  cost = 7
+  prerequisite = { focus = TUR_istanbul_ankara_universities }
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   add_ideas = TUR_economic_miracle_idea
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+   }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 1
+    add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+   }
+  }
+ }
+
+ # =========================================================
+ # ВЕТКА 3: ПОЛИТИКА И ДИПЛОМАТИЯ (3 ВЕТКИ ПО 11 ФОКУСОВ)
+ # =========================================================
+
+ focus = {
+  id = TUR_fate_of_the_nation
+  icon = GFX_SP40_goal_TUR_fate_of_the_nation
+   x = 38
+   y = 0
+   cost = 5
+   prerequisite = { focus = TUR_partition_legacy }
+   ai_will_do = { factor = 100 }
+  completion_reward = {
+   add_political_power = 75
+   add_stability = 0.05
+  }
+ }
+
+ # ОБЩЕЕ НАСЛЕДИЕ РАЗДЕЛА 1917 (СТАВИТСЯ ПЕРЕД «СУДЬБОЙ НАЦИИ»)
+ focus = {
+  id = TUR_partition_legacy
+  icon = GFX_SP40_goal_TUR_partition_legacy
+  x = 35
+  y = 0
+  cost = 5
+  ai_will_do = { factor = 100 }
+  completion_reward = {
+   add_political_power = 50
+   add_stability = 0.03
+   set_country_flag = TUR_partition_legacy_taken
+  }
+ }
+
+ # ВОСТОЧНОЕ КРЫЛО: ГАРНИЗОНЫ И ЖАНДАРМЕРИЯ
+ focus = {
+  id = TUR_eastern_garrisons
+  icon = GFX_SP40_goal_TUR_eastern_garrisons
+  x = 2
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_caucasus_zagros_fortifications }
+  ai_will_do = { factor = 60 }
+  completion_reward = {
+   add_political_power = 50
+   add_stability = 0.03
+   add_ideas = TUR_anatolian_rangers_idea
+  }
+ }
+
+ # ЛИБЕРАЛЬНАЯ ЭКОНОМИКА: ФИНАЛ СРЕДНЕЗЕМОРНОГО УЗЛА
+ focus = {
+  id = TUR_liberal_universities
+  icon = GFX_goal_generic_scientific_exchange
+  x = 22
+  y = 5
+  cost = 6
+  prerequisite = { focus = TUR_mediterranean_export_hub }
+  mutually_exclusive = { focus = TUR_istanbul_ankara_universities }
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   add_research_slot = 1
+   add_tech_bonus = {
+    name = TUR_university_tech
+    bonus = 0.5
+    uses = 2
+    category = electronics
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_liberal_economic_miracle
+  icon = GFX_goal_generic_construct_civ_factory
+  x = 22
+  y = 6
+  cost = 7
+   prerequisite = { focus = TUR_liberal_universities }
+   ai_will_do = { factor = 40 }
+   completion_reward = {
+    add_ideas = TUR_liberal_miracle_idea
+   add_political_power = 100
+   add_stability = 0.08
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ # ДЕМОКРАТИЯ: ПРОЛИВЫ ПРИ ГАРАНТАХ МИРА
+ focus = {
+   id = TUR_dem_straits_convention
+   icon = GFX_SP40_goal_TUR_dem_straits_convention
+   x = 34
+   y = 5
+  cost = 5
+  prerequisite = { focus = TUR_dem_aegean_detente }
+  available = { has_government = democratic }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_political_power = 75
+   add_stability = 0.05
+   set_country_flag = TUR_straits_convention_signed
+  }
+ }
+
+ # ИМПЕРИЯ: ВОПРОС БОСРФОРСКОГО МАНДАТА
+ focus = {
+  id = TUR_neu_straits_mandate
+  icon = GFX_SP40_goal_TUR_neu_straits_mandate
+  x = 38
+  y = 4
+  cost = 5
+  prerequisite = { focus = TUR_neu_caliphate_legitimacy }
+  available = { has_government = neutrality }
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   add_political_power = 75
+   add_war_support = 0.05
+   set_country_flag = TUR_straits_mandate_opened
+  }
+ }
+
+ # КОММУНИЗМ: ВОЗВРАЩЕНИЕ ИЗГНАННИКОВ
+ focus = {
+   id = TUR_com_return_of_exiles
+   icon = GFX_SP40_goal_TUR_com_return_of_exiles
+   x = 51
+   y = 3
+  cost = 5
+  prerequisite = { focus = TUR_com_brotherhood_of_peoples }
+  available = { has_government = communism }
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   add_political_power = 75
+   add_stability = 0.05
+   set_country_flag = TUR_exiles_returned
+  }
+ }
+
+ # ---------------------------------------------------------
+ # ПОЛИТИЧЕСКАЯ ВЕТКА А: ДЕМОКРАТИЯ — АНАТОЛИЙСКАЯ РЕСПУБЛИКА
+ # ---------------------------------------------------------
+
+ focus = {
+  id = TUR_dem_anatolian_constitution
+  icon = GFX_SP40_goal_TUR_dem_anatolian_constitution
+  x = 30
+  y = 1
+  cost = 5
+  prerequisite = { focus = TUR_fate_of_the_nation }
+  mutually_exclusive = {
+   focus = TUR_neu_sultanate_restoration
+   focus = TUR_com_workers_revolution
+  }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   remove_ideas = SP26_TUR_crisis
+   set_politics = {
+    ruling_party = democratic
+    elections_allowed = yes
+   }
+   set_popularities = {
+    democratic = 55
+    neutrality = 25
+    communism = 10
+    fascism = 10
+   }
+   promote_character = SP26_TUR_republic_leader
+   set_cosmetic_tag = SP40_ANATOLIAN_REPUBLIC
+   add_stability = 0.08
+   country_event = { id = sp40_tur.1 }
+  }
+ }
+
+ focus = {
+  id = TUR_dem_parliamentary_sovereignty
+  icon = GFX_SP40_goal_TUR_dem_parliamentary_sovereignty
+  x = 28
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_dem_anatolian_constitution }
+  available = { has_government = democratic }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = TUR_dem_parliament_idea
+   add_popularity = { ideology = democratic popularity = 0.08 }
+  }
+ }
+
+ focus = {
+  id = TUR_dem_secular_civil_code
+  icon = GFX_SP40_goal_TUR_dem_secular_civil_code
+  x = 32
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_dem_anatolian_constitution }
+  available = { has_government = democratic }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_stability = 0.06
+   every_owned_state = {
+    limit = { OR = { state = 343 state = 346 state = 347 state = 348 state = 355 } }
+    add_compliance = 25
+    add_resistance = -15
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_dem_regional_development_bank
+  icon = GFX_SP40_goal_TUR_dem_regional_development_bank
+  x = 27
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_dem_parliamentary_sovereignty }
+  available = { has_government = democratic }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   remove_ideas = TUR_dem_parliament_idea
+   add_ideas = TUR_dem_prosperous_republic_idea
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_dem_anti_corruption_courts
+  icon = GFX_SP40_goal_TUR_dem_anti_corruption_courts
+  x = 29
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_dem_parliamentary_sovereignty }
+  prerequisite = { focus = TUR_dem_secular_civil_code }
+  available = { has_government = democratic }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_political_power = 100
+   add_stability = 0.08
+  }
+ }
+
+ focus = {
+  id = TUR_dem_civic_education_network
+  icon = GFX_SP40_goal_TUR_dem_civic_education_network
+  x = 32
+  y = 3
+  cost = 6
+  prerequisite = { focus = TUR_dem_secular_civil_code }
+  available = { has_government = democratic }
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   add_research_slot = 1
+   add_stability = 0.04
+  }
+ }
+
+ focus = {
+  id = TUR_dem_aegean_detente
+  icon = GFX_SP40_goal_TUR_dem_aegean_detente
+  x = 30
+  y = 4
+  cost = 5
+  prerequisite = { focus = TUR_dem_anti_corruption_courts }
+  prerequisite = { focus = TUR_dem_civic_education_network }
+  available = { has_government = democratic }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_political_power = 50
+   if = {
+    limit = { country_exists = ROM }
+    add_opinion_modifier = { target = ROM modifier = BFTB_balkan_pact_ally }
+    ROM = { add_opinion_modifier = { target = TUR modifier = BFTB_balkan_pact_ally } }
+   }
+   if = {
+    limit = { country_exists = GRE }
+    add_opinion_modifier = { target = GRE modifier = BFTB_balkan_pact_ally }
+    GRE = { add_opinion_modifier = { target = TUR modifier = BFTB_balkan_pact_ally } }
+   }
+   if = {
+    limit = { country_exists = YUG }
+    add_opinion_modifier = { target = YUG modifier = BFTB_balkan_pact_ally }
+    YUG = { add_opinion_modifier = { target = TUR modifier = BFTB_balkan_pact_ally } }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_dem_join_balkan_entente
+  icon = GFX_SP40_goal_TUR_dem_join_balkan_entente
+  x = 28
+  y = 5
+  cost = 5
+  prerequisite = { focus = TUR_dem_regional_development_bank }
+  prerequisite = { focus = TUR_dem_aegean_detente }
+  mutually_exclusive = { focus = TUR_dem_anatolian_neutrality_pact }
+  available = {
+   has_government = democratic
+   is_subject = no
+   ROM = {
+    exists = yes
+    is_faction_leader = yes
+    NOT = { has_war_with = TUR }
+   }
+  }
+  bypass = {
+   is_in_faction_with = ROM
+  }
+  ai_will_do = { factor = 50 }
+  completion_reward = {
+   ROM = {
+    country_event = { id = sp40_tur.2 days = 1 }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_dem_anatolian_neutrality_pact
+  icon = GFX_SP40_goal_TUR_dem_anatolian_neutrality_pact
+  x = 32
+  y = 5
+  cost = 5
+  prerequisite = { focus = TUR_dem_aegean_detente }
+  mutually_exclusive = { focus = TUR_dem_join_balkan_entente }
+  available = {
+   has_government = democratic
+   is_subject = no
+  }
+  ai_will_do = { factor = 25 }
+  completion_reward = {
+   if = {
+    limit = { is_in_faction = no }
+    create_faction = "Mediterranean Entente"
+   }
+   every_country = {
+    limit = {
+     OR = { tag = GRE tag = YUG tag = SER tag = BUL tag = IRQ }
+     exists = yes
+     is_subject = no
+     is_in_faction = no
+     NOT = { has_war_with = TUR }
+     NOT = { has_government = fascism }
+    }
+    country_event = { id = sp40_tur.4 days = 1 }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_dem_joint_balkan_industrial_fund
+  icon = GFX_SP40_goal_TUR_dem_joint_balkan_industrial_fund
+  x = 28
+  y = 6
+  cost = 6
+  prerequisite = {
+   focus = TUR_dem_join_balkan_entente
+   focus = TUR_dem_anatolian_neutrality_pact
+  }
+  available = { has_government = democratic }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+   }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_dem_bastion_of_democracy
+  icon = GFX_SP40_goal_TUR_dem_bastion_of_democracy
+  x = 31
+  y = 6
+  cost = 6
+  prerequisite = {
+   focus = TUR_dem_join_balkan_entente
+   focus = TUR_dem_anatolian_neutrality_pact
+  }
+  available = { has_government = democratic }
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   remove_ideas = TUR_dem_prosperous_republic_idea
+   add_ideas = TUR_dem_beacon_of_liberty_idea
+   add_stability = 0.08
+   add_war_support = 0.08
+  }
+ }
+
+ # ---------------------------------------------------------
+ # ПОЛИТИЧЕСКАЯ ВЕТКА Б: НЕЙТРАЛИТЕТ — ОСМАНСКАЯ ИМПЕРИЯ
+ # ---------------------------------------------------------
+
+ focus = {
+  id = TUR_neu_sultanate_restoration
+  icon = GFX_SP40_goal_TUR_neu_sultanate_restoration
+  x = 38
+  y = 1
+  cost = 5
+  prerequisite = { focus = TUR_fate_of_the_nation }
+  mutually_exclusive = {
+   focus = TUR_dem_anatolian_constitution
+   focus = TUR_com_workers_revolution
+  }
+  ai_will_do = { factor = 45 }
+  completion_reward = {
+   remove_ideas = SP26_TUR_crisis
+   set_politics = {
+    ruling_party = neutrality
+    elections_allowed = no
+   }
+   set_popularities = {
+    neutrality = 65
+    democratic = 15
+    fascism = 15
+    communism = 5
+   }
+   promote_character = SP26_TUR_sultan_leader
+   set_cosmetic_tag = SP40_OTTOMAN_EMPIRE
+   add_stability = 0.08
+   country_event = { id = sp40_tur.10 }
+  }
+ }
+
+ focus = {
+  id = TUR_neu_imperial_divan
+  icon = GFX_SP40_goal_TUR_neu_imperial_divan
+  x = 36
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_neu_sultanate_restoration }
+  available = { has_government = neutrality }
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   add_ideas = TUR_neu_sublime_porte_idea
+   add_political_power = 75
+  }
+ }
+
+ focus = {
+  id = TUR_neu_janissary_imperial_guard
+  icon = GFX_SP40_goal_TUR_neu_janissary_imperial_guard
+  x = 40
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_neu_sultanate_restoration }
+  available = { has_government = neutrality }
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   add_ideas = TUR_neu_imperial_guard_idea
+   add_manpower = 25000
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_neu_millet_and_vilayet_system
+  icon = GFX_SP40_goal_TUR_neu_millet_and_vilayet_system
+  x = 35
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_neu_imperial_divan }
+  available = { has_government = neutrality }
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   add_ideas = TUR_neu_vilayet_admin_idea
+   add_stability = 0.06
+  }
+ }
+
+ focus = {
+  id = TUR_neu_caliphate_legitimacy
+  icon = GFX_SP40_goal_TUR_neu_caliphate_legitimacy
+  x = 38
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_neu_imperial_divan }
+  prerequisite = { focus = TUR_neu_janissary_imperial_guard }
+  available = { has_government = neutrality }
+  ai_will_do = { factor = 45 }
+  completion_reward = {
+   add_stability = 0.08
+   add_war_support = 0.08
+   add_political_power = 75
+  }
+ }
+
+ focus = {
+  id = TUR_neu_imperial_war_college
+  icon = GFX_SP40_goal_TUR_neu_imperial_war_college
+  x = 41
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_neu_janissary_imperial_guard }
+  available = { has_government = neutrality }
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   army_experience = 30
+   add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 producer = TUR }
+   add_war_support = 0.05
+  }
+ }
+
+ focus = {
+  id = TUR_neu_balkan_imperial_return
+  icon = GFX_SP40_goal_TUR_neu_balkan_imperial_return
+  x = 36
+  y = 4
+  cost = 5
+  prerequisite = { focus = TUR_neu_millet_and_vilayet_system }
+  prerequisite = { focus = TUR_neu_caliphate_legitimacy }
+  available = { has_government = neutrality }
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   add_war_support = 0.06
+   add_state_claim = 731
+   add_state_claim = 212
+   add_state_claim = 184
+   add_state_claim = 187
+  }
+ }
+
+ focus = {
+  id = TUR_neu_eastern_mediterranean_dominance
+  icon = GFX_goal_generic_build_navy
+  x = 40
+  y = 4
+  cost = 5
+  prerequisite = { focus = TUR_neu_caliphate_legitimacy }
+  prerequisite = { focus = TUR_neu_imperial_war_college }
+  available = { has_government = neutrality }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   navy_experience = 25
+   add_state_claim = 183
+   add_state_claim = 164
+   random_owned_controlled_state = {
+    limit = { is_coastal = yes is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = dockyard level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_neu_balkan_vassal_diplomacy
+  icon = GFX_SP40_goal_TUR_neu_balkan_vassal_diplomacy
+  x = 36
+  y = 5
+  cost = 5
+  prerequisite = { focus = TUR_neu_balkan_imperial_return }
+  available = { has_government = neutrality is_subject = no }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   if = {
+    limit = { is_in_faction = no }
+    create_faction = "Sublime Porte Pact"
+   }
+   every_country = {
+    limit = {
+     OR = { tag = ALB tag = BUL tag = BOS }
+     exists = yes
+     is_subject = no
+     NOT = { has_war_with = TUR }
+    }
+    country_event = { id = sp40_tur.11 days = 1 }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_neu_baghdad_hejaz_railway
+  icon = GFX_SP40_goal_TUR_neu_baghdad_hejaz_railway
+  x = 40
+  y = 5
+  cost = 5
+  prerequisite = { focus = TUR_neu_eastern_mediterranean_dominance }
+  available = { has_government = neutrality }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_equipment_to_stockpile = { type = train_equipment amount = 50 producer = TUR }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+   }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_neu_pax_ottomana
+  icon = GFX_SP40_goal_TUR_neu_pax_ottomana
+  x = 38
+  y = 6
+  cost = 7
+  prerequisite = { focus = TUR_neu_balkan_vassal_diplomacy }
+  prerequisite = { focus = TUR_neu_baghdad_hejaz_railway }
+  available = { has_government = neutrality }
+  ai_will_do = { factor = 50 }
+  completion_reward = {
+   remove_ideas = TUR_neu_sublime_porte_idea
+   add_ideas = TUR_neu_pax_ottomana_idea
+   add_research_slot = 1
+   add_stability = 0.10
+  }
+ }
+
+ # ---------------------------------------------------------
+ # ПОЛИТИЧЕСКАЯ ВЕТКА В: КОММУНИЗМ — ТЮРКСКАЯ ССР
+ # ---------------------------------------------------------
+
+ focus = {
+  id = TUR_com_workers_revolution
+  icon = GFX_SP40_goal_TUR_com_workers_revolution
+  x = 46
+  y = 1
+  cost = 5
+  prerequisite = { focus = TUR_fate_of_the_nation }
+  mutually_exclusive = {
+   focus = TUR_dem_anatolian_constitution
+   focus = TUR_neu_sultanate_restoration
+  }
+  ai_will_do = { factor = 30 }
+  completion_reward = {
+   remove_ideas = SP26_TUR_crisis
+   set_politics = {
+    ruling_party = communism
+    elections_allowed = no
+   }
+   set_popularities = {
+    communism = 60
+    democratic = 15
+    neutrality = 20
+    fascism = 5
+   }
+   promote_character = SP26_TUR_communist_leader
+   set_cosmetic_tag = SP40_TURKIC_SSR
+   add_war_support = 0.08
+   country_event = { id = sp40_tur.20 }
+  }
+ }
+
+ focus = {
+  id = TUR_com_peoples_commissariats
+  icon = GFX_SP40_goal_TUR_com_peoples_commissariats
+  x = 44
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_com_workers_revolution }
+  available = { has_government = communism }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = TUR_com_revolutionary_state_idea
+   add_manpower = 20000
+  }
+ }
+
+ focus = {
+  id = TUR_com_brotherhood_of_peoples
+  icon = GFX_SP40_goal_TUR_com_brotherhood_of_peoples
+  x = 48
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_com_workers_revolution }
+  available = { has_government = communism }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_stability = 0.08
+   every_owned_state = {
+    limit = { OR = { state = 350 state = 352 state = 353 state = 800 } }
+    add_compliance = 35
+    add_resistance = -25
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_com_collectivized_industry
+  icon = GFX_SP40_goal_TUR_com_collectivized_industry
+  x = 43
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_com_peoples_commissariats }
+  available = { has_government = communism }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   remove_ideas = TUR_com_revolutionary_state_idea
+   add_ideas = TUR_com_planned_economy_idea
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+   }
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_com_middle_eastern_comintern
+  icon = GFX_SP40_goal_TUR_com_middle_eastern_comintern
+  x = 46
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_com_peoples_commissariats }
+  prerequisite = { focus = TUR_com_brotherhood_of_peoples }
+  available = { has_government = communism is_subject = no }
+  ai_will_do = { factor = 45 }
+  completion_reward = {
+   set_country_flag = TUR_com_revolution_network_open
+   if = {
+    limit = { is_in_faction = no }
+    create_faction = "Middle Eastern Socialist Union"
+   }
+   add_political_power = 75
+  }
+ }
+
+ focus = {
+  id = TUR_com_red_army_commissars
+  icon = GFX_SP40_goal_TUR_com_red_army_commissars
+  x = 49
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_com_brotherhood_of_peoples }
+  available = { has_government = communism }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   army_experience = 25
+   add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 producer = TUR }
+   add_war_support = 0.05
+  }
+ }
+
+ focus = {
+  id = TUR_com_levant_uprisings
+  icon = GFX_SP40_goal_TUR_com_levant_uprisings
+  x = 45
+  y = 4
+  cost = 5
+  prerequisite = { focus = TUR_com_middle_eastern_comintern }
+  available = { has_government = communism is_subject = no }
+  ai_will_do = { factor = 45 }
+  completion_reward = {
+   custom_effect_tooltip = TUR_com_levant_uprisings_tt
+   hidden_effect = {
+    TUR_trigger_syr_revolution = yes
+    TUR_trigger_leb_revolution = yes
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_com_mesopotamian_gulf_revolt
+  icon = GFX_SP40_goal_TUR_com_mesopotamian_gulf_revolt
+  x = 47
+  y = 4
+  cost = 5
+  prerequisite = { focus = TUR_com_middle_eastern_comintern }
+  available = { has_government = communism is_subject = no }
+  ai_will_do = { factor = 45 }
+  completion_reward = {
+   custom_effect_tooltip = TUR_com_mesopotamia_kuwait_tt
+   hidden_effect = {
+    TUR_trigger_irq_revolution = yes
+    TUR_trigger_kuw_revolution = yes
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_com_economic_mutual_aid
+  icon = GFX_SP40_goal_TUR_com_economic_mutual_aid
+  x = 43
+  y = 5
+  cost = 6
+  prerequisite = { focus = TUR_com_collectivized_industry }
+  prerequisite = { focus = TUR_com_levant_uprisings }
+  available = { has_government = communism }
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   add_research_slot = 1
+   random_owned_controlled_state = {
+    limit = { is_core_of = TUR }
+    add_extra_state_shared_building_slots = 2
+    add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_com_palestine_jordan_front
+  icon = GFX_goal_generic_major_war
+  x = 46
+  y = 5
+  cost = 5
+  prerequisite = { focus = TUR_com_levant_uprisings }
+  prerequisite = { focus = TUR_com_mesopotamian_gulf_revolt }
+  available = { has_government = communism is_subject = no }
+  ai_will_do = { factor = 45 }
+  completion_reward = {
+   custom_effect_tooltip = TUR_com_palestine_jordan_tt
+   hidden_effect = {
+    TUR_trigger_pal_revolution = yes
+    TUR_trigger_jor_revolution = yes
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_com_union_of_socialist_republics
+  icon = GFX_goal_support_communism
+  x = 46
+  y = 6
+  cost = 7
+  prerequisite = { focus = TUR_com_economic_mutual_aid }
+  prerequisite = { focus = TUR_com_palestine_jordan_front }
+  prerequisite = { focus = TUR_com_red_army_commissars }
+  available = { has_government = communism is_subject = no }
+  ai_will_do = { factor = 50 }
+  completion_reward = {
+   remove_ideas = TUR_com_planned_economy_idea
+   add_ideas = TUR_com_socialist_union_hegemon_idea
+   set_country_flag = TUR_com_fast_puppet_integration
+   add_political_power = 120
+   add_stability = 0.08
+  }
+ }
+
+ # =========================================================
+ # ВЕТКА 4: ТЕРРИТОРИАЛЬНЫЕ ПРЕТЕНЗИИ (11 ФОКУСОВ)
+ # Земли Турции — всем 3 веткам; земли Осман — только Нейтралам
+ # =========================================================
+
+ focus = {
+  id = TUR_claims_national_pact
+  icon = GFX_SP40_goal_TUR_claims_national_pact
+  x = 58
+  y = 0
+  cost = 5
+  available = {
+   OR = {
+    has_completed_focus = TUR_dem_anatolian_constitution
+    has_completed_focus = TUR_neu_sultanate_restoration
+    has_completed_focus = TUR_com_workers_revolution
+   }
+  }
+  ai_will_do = { factor = 80 }
+  completion_reward = {
+   add_political_power = 50
+   set_country_flag = TUR_national_pact_unlocked
+   every_state = {
+    limit = {
+     OR = {
+      state = 49 state = 339 state = 340 state = 341 state = 342 state = 343
+      state = 344 state = 345 state = 346 state = 347 state = 348 state = 349
+      state = 350 state = 352 state = 353 state = 354 state = 355 state = 356
+      state = 797 state = 798 state = 799 state = 800 state = 1082 state = 1084
+     }
+    }
+    add_core_of = TUR
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_claims_straits_and_aegean_coast
+  icon = GFX_goal_generic_major_war
+  x = 55
+  y = 1
+  cost = 5
+  prerequisite = { focus = TUR_claims_national_pact }
+  ai_will_do = { factor = 60 }
+  completion_reward = {
+   add_war_support = 0.04
+   every_state = {
+    limit = {
+     OR = { state = 797 state = 341 state = 340 state = 339 state = 342 state = 347 }
+     NOT = { is_owned_by = TUR }
+     owner = { NOT = { has_war_with = TUR } NOT = { has_country_flag = TUR_ultimatum_sent_tmp } }
+    }
+    owner = {
+     set_country_flag = TUR_ultimatum_sent_tmp
+     country_event = { id = sp40.99 days = 1 }
+    }
+   }
+   every_country = {
+    limit = { has_country_flag = TUR_ultimatum_sent_tmp }
+    clr_country_flag = TUR_ultimatum_sent_tmp
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_claims_anatolian_heartland
+  icon = GFX_goal_generic_major_war
+  x = 58
+  y = 1
+  cost = 5
+  prerequisite = { focus = TUR_claims_national_pact }
+  ai_will_do = { factor = 60 }
+  completion_reward = {
+   add_political_power = 40
+   every_state = {
+    limit = {
+     OR = { state = 49 state = 343 state = 344 state = 345 state = 346 state = 348 state = 349 state = 355 state = 356 state = 798 state = 799 }
+     NOT = { is_owned_by = TUR }
+     owner = { NOT = { has_war_with = TUR } NOT = { has_country_flag = TUR_ultimatum_sent_tmp } }
+    }
+    owner = {
+     set_country_flag = TUR_ultimatum_sent_tmp
+     country_event = { id = sp40.100 days = 1 }
+    }
+   }
+   every_country = {
+    limit = { has_country_flag = TUR_ultimatum_sent_tmp }
+    clr_country_flag = TUR_ultimatum_sent_tmp
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_claims_eastern_provinces
+  icon = GFX_SP40_goal_TUR_claims_eastern_provinces
+  x = 61
+  y = 1
+  cost = 5
+  prerequisite = { focus = TUR_claims_national_pact }
+  ai_will_do = { factor = 60 }
+  completion_reward = {
+   add_war_support = 0.04
+   every_state = {
+    limit = {
+     OR = { state = 350 state = 352 state = 353 state = 354 state = 800 state = 1082 state = 1084 }
+     NOT = { is_owned_by = TUR }
+     owner = { NOT = { has_war_with = TUR } NOT = { has_country_flag = TUR_ultimatum_sent_tmp } }
+    }
+    owner = {
+     set_country_flag = TUR_ultimatum_sent_tmp
+     country_event = { id = sp40.101 days = 1 }
+    }
+   }
+   every_country = {
+    limit = { has_country_flag = TUR_ultimatum_sent_tmp }
+    clr_country_flag = TUR_ultimatum_sent_tmp
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_claims_united_turkey
+  icon = GFX_SP36_goal_904ed3ec663c00
+  x = 58
+  y = 2
+  cost = 5
+  prerequisite = { focus = TUR_claims_straits_and_aegean_coast }
+  prerequisite = { focus = TUR_claims_anatolian_heartland }
+  prerequisite = { focus = TUR_claims_eastern_provinces }
+  available = {
+   owns_state = 49 controls_state = 49
+   owns_state = 339 controls_state = 339
+   owns_state = 340 controls_state = 340
+   owns_state = 341 controls_state = 341
+   owns_state = 344 controls_state = 344
+   owns_state = 346 controls_state = 346
+   owns_state = 353 controls_state = 353
+   owns_state = 354 controls_state = 354
+   owns_state = 797 controls_state = 797
+  }
+  ai_will_do = { factor = 75 }
+  completion_reward = {
+   remove_ideas = GM_partitioned_turkey
+   add_ideas = TUR_reunified_homeland_idea
+   add_stability = 0.10
+   add_political_power = 100
+  }
+ }
+
+ # ТОЛЬКО ДЛЯ НЕЙТРАЛОВ (ОСМАНСКАЯ ИМПЕРИЯ)
+ focus = {
+  id = TUR_claims_ottoman_heritage
+  icon = GFX_SP36_goal_904ed3ec663c00
+  x = 58
+  y = 3
+  cost = 5
+  prerequisite = { focus = TUR_claims_united_turkey }
+  available = {
+   has_government = neutrality
+   has_completed_focus = TUR_neu_caliphate_legitimacy
+  }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 55 }
+  completion_reward = {
+   set_country_flag = TUR_ottoman_claims_unlocked
+   add_political_power = 75
+   add_war_support = 0.05
+  }
+ }
+
+ focus = {
+   id = TUR_claims_levant_and_islands
+   icon = GFX_goal_generic_major_war
+   x = 55
+   y = 4
+  cost = 5
+  prerequisite = { focus = TUR_claims_ottoman_heritage }
+  available = { has_government = neutrality }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = {
+   add_state_claim = 554
+   add_state_claim = 677
+   add_state_claim = 680
+   add_state_claim = 553
+   add_state_claim = 1083
+   add_state_claim = 454
+   add_state_claim = 455
+   add_state_claim = 183
+   add_state_claim = 164
+   add_state_claim = 184
+   add_state_claim = 187
+   every_state = {
+    limit = {
+     OR = { state = 554 state = 677 state = 680 state = 553 state = 1083 }
+     NOT = { is_owned_by = TUR }
+     owner = { NOT = { has_war_with = TUR } NOT = { has_country_flag = TUR_ultimatum_sent_tmp } }
+    }
+    owner = {
+     set_country_flag = TUR_ultimatum_sent_tmp
+     country_event = { id = sp40.65 days = 1 }
+    }
+   }
+   every_country = {
+    limit = { has_country_flag = TUR_ultimatum_sent_tmp }
+    clr_country_flag = TUR_ultimatum_sent_tmp
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_claims_mesopotamia_and_arabia
+  icon = GFX_SP40_goal_TUR_claims_mesopotamia_and_arabia
+  x = 58
+  y = 4
+  cost = 5
+  prerequisite = { focus = TUR_claims_ottoman_heritage }
+  available = { has_government = neutrality }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 45 }
+  completion_reward = {
+   add_state_claim = 291
+   add_state_claim = 675
+   add_state_claim = 676
+   add_state_claim = 1010
+   add_state_claim = 1011
+   add_state_claim = 656
+   add_state_claim = 679
+   add_state_claim = 855
+   add_state_claim = 856
+   add_state_claim = 293
+   every_state = {
+    limit = {
+     OR = { state = 291 state = 675 state = 676 state = 1010 state = 1011 }
+     NOT = { is_owned_by = TUR }
+     owner = { NOT = { has_war_with = TUR } NOT = { has_country_flag = TUR_ultimatum_sent_tmp } }
+    }
+    owner = {
+     set_country_flag = TUR_ultimatum_sent_tmp
+     country_event = { id = sp40.58 days = 1 }
+    }
+   }
+   every_country = {
+    limit = { has_country_flag = TUR_ultimatum_sent_tmp }
+    clr_country_flag = TUR_ultimatum_sent_tmp
+   }
+  }
+ }
+
+ focus = {
+   id = TUR_claims_egypt_and_libya
+   icon = GFX_SP40_goal_TUR_claims_egypt_and_libya
+   x = 61
+   y = 4
+  cost = 5
+  prerequisite = { focus = TUR_claims_ottoman_heritage }
+  available = { has_government = neutrality }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   add_state_claim = 453
+   add_state_claim = 446
+   add_state_claim = 447
+   add_state_claim = 448
+   add_state_claim = 450
+   add_state_claim = 451
+   every_state = {
+    limit = {
+     OR = { state = 453 state = 446 state = 447 }
+     NOT = { is_owned_by = TUR }
+     owner = { NOT = { has_war_with = TUR } NOT = { has_country_flag = TUR_ultimatum_sent_tmp } }
+    }
+    owner = {
+     set_country_flag = TUR_ultimatum_sent_tmp
+     country_event = { id = sp40.62 days = 1 }
+    }
+   }
+   every_country = {
+    limit = { has_country_flag = TUR_ultimatum_sent_tmp }
+    clr_country_flag = TUR_ultimatum_sent_tmp
+   }
+  }
+ }
+
+ focus = {
+  id = TUR_claims_balkan_rumelia
+  icon = GFX_goal_generic_major_war
+  x = 58
+  y = 5
+  cost = 5
+  prerequisite = { focus = TUR_claims_levant_and_islands }
+  available = { has_government = neutrality }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 40 }
+  completion_reward = {
+   add_state_claim = 731
+   add_state_claim = 212
+   add_state_claim = 184
+   every_state = {
+    limit = {
+     OR = { state = 731 state = 212 state = 184 }
+     NOT = { is_owned_by = TUR }
+     owner = { NOT = { has_war_with = TUR } NOT = { has_country_flag = TUR_ultimatum_sent_tmp } }
+    }
+    owner = {
+     set_country_flag = TUR_ultimatum_sent_tmp
+     country_event = { id = sp40.64 days = 1 }
+    }
+   }
+   every_country = {
+    limit = { has_country_flag = TUR_ultimatum_sent_tmp }
+    clr_country_flag = TUR_ultimatum_sent_tmp
+   }
+  }
+ }
+
+ focus = {
+   id = TUR_claims_restored_empire
+   icon = GFX_SP36_goal_904ed3ec663c00
+   x = 58
+   y = 6
+  cost = 7
+   prerequisite = { focus = TUR_claims_levant_and_islands }
+   prerequisite = { focus = TUR_claims_mesopotamia_and_arabia }
+   prerequisite = { focus = TUR_claims_egypt_and_libya }
+   prerequisite = { focus = TUR_claims_balkan_rumelia }
+  available = {
+   has_government = neutrality
+   owns_state = 291 controls_state = 291
+   owns_state = 554 controls_state = 554
+   owns_state = 454 controls_state = 454
+  }
+  cancel_if_invalid = yes
+  ai_will_do = { factor = 60 }
+  completion_reward = {
+   add_ideas = TUR_restored_ottoman_empire_idea
+   add_political_power = 150
+   add_stability = 0.10
+   add_war_support = 0.10
+   set_country_flag = TUR_ottoman_empire_restored
+  }
+ }
+}

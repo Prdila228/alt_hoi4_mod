@@ -1,0 +1,1470 @@
+russian_civilwar = {
+	#########################################
+	#######  ПОДГОТОВКА К ГРАЖДАНКЕ  ########
+	#########################################
+	
+	SOV = {
+		# Начальная подготовка
+		#Освобождение марионеток
+		if = { limit = { GGG = { is_subject_of = SOV } } set_autonomy = { target = GGG autonomy_state = autonomy_free end_wars = no } }
+		if = { limit = { UKR = { is_subject_of = SOV } } set_autonomy = { target = UKR autonomy_state = autonomy_free end_wars = no } }
+		if = { limit = { FIN = { is_subject_of = SOV } } set_autonomy = { target = FIN autonomy_state = autonomy_free end_wars = no } }
+		UKR = { drop_cosmetic_tag = yes }
+		FIN = { drop_cosmetic_tag = yes }
+		
+		#Удаление юнитов
+		delete_unit = {
+			disband = no
+		}
+		
+		#Удаление всех корок для оригинальной России и выдача странам гражданки
+		SOV = {
+			every_core_state = {
+				add_core_of = RSF
+				add_core_of = WHT
+				remove_core_of = SOV
+			}
+		}
+	}
+	
+	#########################################
+	####### ОСНОВНЫЕ СТРАНЫ ГРАЖДАНКИ #######
+	#########################################
+	
+	RSF = {
+		#Передача регионов для РСФСР
+		transfer_state = 213
+		transfer_state = 215
+		transfer_state = 216
+		transfer_state = 351
+		transfer_state = 400
+		transfer_state = 398
+		transfer_state = 399
+		transfer_state = 651
+		transfer_state = 249
+		transfer_state = 251
+		transfer_state = 250
+		transfer_state = 256
+		transfer_state = 833
+		transfer_state = 252
+		transfer_state = 253
+		transfer_state = 248
+		transfer_state = 219
+		transfer_state = 246
+		transfer_state = 247
+		transfer_state = 263
+		transfer_state = 264
+		transfer_state = 244
+		transfer_state = 208
+		transfer_state = 195
+		transfer_state = 209
+		transfer_state = 210
+		transfer_state = 242
+		transfer_state = 243
+		transfer_state = 205
+		transfer_state = 222
+		transfer_state = 224
+		transfer_state = 220
+		transfer_state = 223
+		transfer_state = 254
+		transfer_state = 255
+		transfer_state = 257
+		transfer_state = 258
+		transfer_state = 240
+		transfer_state = 260
+		transfer_state = 239
+		transfer_state = 401
+		transfer_state = 829
+		transfer_state = 217
+		transfer_state = 237
+		transfer_state = 236
+		transfer_state = 407
+		transfer_state = 406
+	}
+	WHT = {
+		#Передача регионов для Временного Правительства
+		transfer_state = 408
+		transfer_state = 409
+		transfer_state = 655
+		transfer_state = 657
+		transfer_state = 560
+		transfer_state = 561
+		transfer_state = 562
+		transfer_state = 874
+		transfer_state = 637
+		transfer_state = 822
+		transfer_state = 644
+		transfer_state = 877
+		transfer_state = 876
+		transfer_state = 878
+		transfer_state = 516
+		transfer_state = 824
+		transfer_state = 579
+		transfer_state = 580
+		transfer_state = 825
+		transfer_state = 262
+		transfer_state = 397
+		transfer_state = 214
+		transfer_state = 880
+		transfer_state = 879
+		transfer_state = 653
+		transfer_state = 573
+		transfer_state = 582
+		transfer_state = 652
+		transfer_state = 572
+		transfer_state = 403
+		transfer_state = 571
+		transfer_state = 570
+		transfer_state = 40
+		transfer_state = 654
+		transfer_state = 569
+		transfer_state = 568
+		transfer_state = 567
+		transfer_state = 581
+		transfer_state = 577
+		transfer_state = 578
+		transfer_state = 576
+		transfer_state = 575
+		transfer_state = 574
+		transfer_state = 565
+		transfer_state = 566
+		transfer_state = 564
+		transfer_state = 563
+		transfer_state = 875
+	}
+	
+	# Смена страны игрока до полного исчезновения SOV
+	SP94_switch_player = yes
+
+	#Передача флота коммунистам
+	SOV = {
+		transfer_navy = {
+			target = RSF
+		}
+	}
+	
+	#########################################
+	#######   ОСВОБОЖДЕННЫЕ СТРАНЫ  #########
+	#########################################
+	
+	SOV = {
+		release_on_controlled = MOL
+		release_on_controlled = UKR
+		release_on_controlled = BLR
+		release_on_controlled = EST
+		release_on_controlled = LAT
+		release_on_controlled = LIT
+		release_on_controlled = ARM
+		release_on_controlled = AZR
+		release_on_controlled = GEO
+		release_on_controlled = CRI
+		release_on_controlled = KUB
+		release_on_controlled = DON
+		release_on_controlled = KAZ
+		release_on_controlled = UZB
+		release_on_controlled = KYR
+		release_on_controlled = DAG
+	}
+	
+	#Формирование Горской республики
+	if = { 
+		limit = {
+			821 = {
+				is_owned_by = SOV
+			}
+		}
+		DAG = {
+			transfer_state = 821
+			add_state_core = 821
+		}
+	}
+	if = { 
+		limit = {
+			828 = {
+				is_owned_by = SOV
+			}
+		}
+		DAG = {
+			transfer_state = 828
+			add_state_core = 828
+		}
+	}
+	if = { 
+		limit = {
+			827 = {
+				is_owned_by = SOV
+			}
+		}
+		DAG = {
+			transfer_state = 827
+			add_state_core = 827
+		}
+	}
+	#Формирование Туркестана
+	TMS = { set_cosmetic_tag = TMS_Turkestan }
+	if = { 
+		limit = {
+			584 = {
+				is_owned_by = SOV
+			}
+		}
+		TMS = {
+			transfer_state = 584
+			add_state_core = 584
+		}
+	}
+	if = { 
+		limit = {
+			832 = {
+				is_owned_by = SOV
+			}
+		}
+		TMS = {
+			transfer_state = 832
+			add_state_core = 832
+		}
+	}
+	if = { 
+		limit = {
+			830 = {
+				is_owned_by = UZB
+			}
+		}
+		TMS = {
+			transfer_state = 830
+			add_state_core = 830
+		}
+	}
+	TMS = {
+		add_state_core = 1088
+		add_state_core = 823
+		add_state_core = 742
+		add_state_core = 732
+		add_state_core = 405
+		add_state_core = 585
+		add_state_core = 828
+		add_state_core = 831
+	}
+	
+	#Формирование Советского Туркестана
+	TSR = { set_cosmetic_tag = SP94_TSR_warlord }
+	if = { 
+		limit = {
+			742 = {
+				is_owned_by = SOV
+			}
+		}
+		TSR = {
+			transfer_state = 742
+			add_state_core = 742
+		}
+	}
+	TSR = {
+		add_state_core = 1088
+		add_state_core = 823
+		add_state_core = 584
+		add_state_core = 732
+		add_state_core = 405
+		add_state_core = 585
+		add_state_core = 828
+		add_state_core = 830
+		add_state_core = 831
+		add_state_core = 832
+	}
+	
+	#Формирование закаспийского правительства
+	ZKS = { set_cosmetic_tag = SP94_ZKS_warlord }
+	if = { 
+		limit = {
+			1088 = {
+				is_owned_by = SOV
+			}
+		}
+		ZKS = {
+			transfer_state = 1088
+			add_state_core = 1088
+		}
+	}
+	ZKS = {
+		add_state_core = 584
+		add_state_core = 832
+		add_state_core = 587
+	}
+	
+	#Выдача варлордам косметик тега
+	DON = { set_cosmetic_tag = SP96_DON_white }
+	KUB = { set_cosmetic_tag = SP96_KUB_white }
+	DAG = { set_cosmetic_tag = DAG_warlord_white }
+	CRI = { set_cosmetic_tag = CRI_warlord_white }
+	
+	#Ивент на создание ЗУНР
+	GGG = {
+		country_event = {
+			id = wupr.1
+			days = 6
+		}
+	}
+	
+	#Украина
+	UKR = {
+		remove_ideas = { SP66_UKR_administration }
+		198 = {
+			create_unit = {
+				division = "name = \"Ukrainian Infantry Division\" division_template = \"Ukrainian Infantry Division\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				owner = UKR
+				count = 2
+			}
+		}
+		203 = {
+			create_unit = {
+				division = "name = \"Ukrainian Infantry Division\" division_template = \"Ukrainian Infantry Division\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				owner = UKR
+				count = 2
+			}
+		}
+		259 = {
+			create_unit = {
+				division = "name = \"Ukrainian Infantry Division\" division_template = \"Ukrainian Infantry Division\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				owner = UKR
+				count = 2
+			}
+		}
+		225 = {
+			create_unit = {
+				division = "name = \"Ukrainian Infantry Division\" division_template = \"Ukrainian Infantry Division\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				owner = UKR
+				count = 2
+			}
+		}
+		199 = {
+			create_unit = {
+				division = "name = \"Ukrainian Infantry Division\" division_template = \"Ukrainian Infantry Division\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				owner = UKR
+				count = 2
+			}
+		}
+		country_event = {
+			id = ukr.1
+			days = 4
+		}
+		country_event = {
+			id = ukr.2
+			days = 10
+		}
+		country_event = {
+			id = ukr.3
+			days = 12
+		}
+	}
+	
+	#Беларусь
+	BLR = {
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+			last_election = "1935.12.17"
+		}
+		add_popularity = {
+			ideology = communism
+			popularity = -0.5
+		}
+		division_template = {
+			name = "Nacionalna Gvardiya"
+			division_names_group = BLR_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		206 = {
+			create_unit = {
+				division = "name = \"Nacionalna Gvardiya\" division_template = \"Nacionalna Gvardiya\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = BLR
+				count = 6
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	
+	#Страны Балтии
+	LIT = {
+		division_template = {
+			name = "Eilinis"
+			division_names_group = LIT_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+				infantry = { x = 2 y = 1 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		11 = {
+			create_unit = {
+				division = "name = \"Eilinis\" division_template = \"Eilinis\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = LIT
+				count = 3
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		784 = {
+			create_unit = {
+				division = "name = \"Eilinis\" division_template = \"Eilinis\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = LIT
+				count = 2
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	LAT = {
+		division_template = {
+			name = "Kareivis"
+			division_names_group = LAT_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+				infantry = { x = 2 y = 1 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		808 = {
+			create_unit = {
+				division = "name = \"Kareivis\" division_template = \"Kareivis\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = LAT
+				count = 6
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	EST = {
+		division_template = {
+			name = "Sodur"
+			division_names_group = EST_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		812 = {
+			create_unit = {
+				division = "name = \"Sodur\" division_template = \"Sodur\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = EST
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	
+	#Страны Кавказа
+	GEO = {
+		set_politics = {
+			ruling_party = democratic
+			elections_allowed = no
+			last_election = "1935.12.17"
+		}
+		add_popularity = {
+			ideology = communism
+			popularity = -0.2
+		}
+		division_template = {
+			name = "Jhariskatsi"
+			division_names_group = GEO_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		231 = {
+			create_unit = {
+				division = "name = \"Jhariskatsi\" division_template = \"Jhariskatsi\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = GEO
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	AZR = {
+		set_politics = {
+			ruling_party = democratic
+			elections_allowed = no
+			last_election = "1935.12.17"
+		}
+		add_popularity = {
+			ideology = communism
+			popularity = -0.2
+		}
+		division_template = {
+			name = "Asker"
+			division_names_group = AZR_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		229 = {
+			create_unit = {
+				division = "name = \"Asker\" division_template = \"Asker\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = AZR
+				count = 3
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	ARM = {
+		division_template = {
+			name = "Zinvor"
+			division_names_group = ARM_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		230 = {
+			create_unit = {
+				division = "name = \"Zinvor\" division_template = \"Zinvor\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = ARM
+				count = 2
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	
+	#Казахстан
+	
+	KAZ = {
+		division_template = {
+			name = "Sarbaz"
+			division_names_group = KAZ_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		division_template = {
+			name = "Kavaleriya"
+			division_names_group = SOV_CAV_01
+			regiments = {
+				cavalry = { x = 0 y = 0 }
+				cavalry = { x = 0 y = 1 }
+				cavalry = { x = 0 y = 2 }
+				cavalry = { x = 1 y = 0 }
+				cavalry = { x = 1 y = 1 }
+				cavalry = { x = 1 y = 2 }
+				cavalry = { x = 2 y = 0 }
+				cavalry = { x = 2 y = 1 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		583 = {
+			create_unit = {
+				division = "name = \"Sarbaz\" division_template = \"Sarbaz\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = KAZ
+				count = 6
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		583 = {
+			create_unit = {
+				division = "name = \"Kavaleriya\" division_template = \"Kavaleriya\" start_manpower_factor = 0.7 start_experience_factor = 0.2 start_equipment_factor = 0.8"
+				owner = KAZ
+				count = 3
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	
+	
+	#Туркестанский фронт
+	ZKS = {
+		if = { limit = { country_exists = TMS NOT = { has_war_with = TMS } } declare_war_on = { target = TMS type = SP102_turkestan_annex } }
+		if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } } declare_war_on = { target = UZB type = SP102_turkestan_annex } }
+		if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } } declare_war_on = { target = KYR type = SP102_turkestan_annex } }
+		if = { limit = { country_exists = TSR NOT = { has_war_with = TSR } } declare_war_on = { target = TSR type = SP102_turkestan_annex } }
+		division_template = {
+			name = "Officery"
+			division_names_group = SOV_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		division_template = {
+			name = "Kavaleriya"
+			division_names_group = SOV_CAV_01
+			regiments = {
+				cavalry = { x = 0 y = 0 }
+				cavalry = { x = 0 y = 1 }
+				cavalry = { x = 0 y = 2 }
+				cavalry = { x = 1 y = 0 }
+				cavalry = { x = 1 y = 1 }
+				cavalry = { x = 1 y = 2 }
+				cavalry = { x = 2 y = 0 }
+				cavalry = { x = 2 y = 1 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		1088 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = ZKS
+				count = 6
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		1088 = {
+			create_unit = {
+				division = "name = \"Kavaleriya\" division_template = \"Kavaleriya\" start_manpower_factor = 0.7 start_experience_factor = 0.2 start_equipment_factor = 0.8"
+				owner = ZKS
+				count = 2
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	TMS = {
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+			last_election = "1935.12.17"
+		}
+		add_popularity = {
+			ideology = communism
+			popularity = -0.3
+		}
+		if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } } declare_war_on = { target = UZB type = SP102_turkestan_annex } }
+		if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } } declare_war_on = { target = KYR type = SP102_turkestan_annex } }
+		if = { limit = { country_exists = TSR NOT = { has_war_with = TSR } } declare_war_on = { target = TSR type = SP102_turkestan_annex } }
+		division_template = {
+			name = "Asker"
+			division_names_group = SOV_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		584 = {
+			create_unit = {
+				division = "name = \"Asker\" division_template = \"Asker\" start_manpower_factor = 0.6 start_experience_factor = 0.13 start_equipment_factor = 0.7"
+				owner = TMS
+				count = 10
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		830 = {
+			create_unit = {
+				division = "name = \"Asker\" division_template = \"Asker\" start_manpower_factor = 0.6 start_experience_factor = 0.13 start_equipment_factor = 0.7"
+				owner = TMS
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	TSR = {
+		set_politics = {
+			ruling_party = communism
+			elections_allowed = no
+			last_election = "1935.12.17"
+		}
+		add_popularity = {
+			ideology = communism
+			popularity = 0.1
+		}
+		if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } } declare_war_on = { target = UZB type = SP102_turkestan_annex } }
+		if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } } declare_war_on = { target = KYR type = SP102_turkestan_annex } }
+		division_template = {
+			name = "Krestiyanske Opolchenya"
+			division_names_group = SOV_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		742 = {
+			create_unit = {
+				division = "name = \"Krestiyanske Opolchenya\" division_template = \"Krestiyanske Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.55"
+				owner = TSR
+				count = 16
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	
+	UZB = {
+		division_template = {
+			name = "Asker"
+			division_names_group = SOV_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		585 = {
+			create_unit = {
+				division = "name = \"Asker\" division_template = \"Asker\" start_manpower_factor = 0.6 start_experience_factor = 0.1 start_equipment_factor = 0.45"
+				owner = UZB
+				count = 3
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		831 = {
+			create_unit = {
+				division = "name = \"Asker\" division_template = \"Asker\" start_manpower_factor = 0.6 start_experience_factor = 0.1 start_equipment_factor = 0.45"
+				owner = UZB
+				count = 2
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	KYR = {
+		division_template = {
+			name = "Asker"
+			division_names_group = SOV_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		732 = {
+			create_unit = {
+				division = "name = \"Asker\" division_template = \"Asker\" start_manpower_factor = 0.6 start_experience_factor = 0.1 start_equipment_factor = 0.45"
+				owner = KYR
+				count = 3
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	
+	##########################################
+	# ОСНОВНАЯ ВОЙНА МЕЖДУ БЕЛЫМИ И КРАСНЫМИ #
+	##########################################
+	WHT = { 
+		create_faction_from_template = faction_template_white_faction
+		if = { limit = { is_in_faction = no } create_faction = SP94_white_alliance }
+		if = { limit = { country_exists = DON } puppet = DON set_autonomy = { target = DON autonomy_state = autonomy_integrated_puppet } if = { limit = { is_in_faction = yes DON = { is_in_faction = no } } add_to_faction = DON } }
+		if = { limit = { country_exists = DAG } puppet = DAG set_autonomy = { target = DAG autonomy_state = autonomy_integrated_puppet } if = { limit = { is_in_faction = yes DAG = { is_in_faction = no } } add_to_faction = DAG } }
+		if = { limit = { country_exists = KUB } puppet = KUB set_autonomy = { target = KUB autonomy_state = autonomy_integrated_puppet } if = { limit = { is_in_faction = yes KUB = { is_in_faction = no } } add_to_faction = KUB } }
+		if = { limit = { country_exists = CRI } puppet = CRI set_autonomy = { target = CRI autonomy_state = autonomy_integrated_puppet } if = { limit = { is_in_faction = yes CRI = { is_in_faction = no } } add_to_faction = CRI } }
+		division_template = {
+			name = "Strelkovaya Diviziya"
+			division_names_group = SOV_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		division_template = {
+			name = "Officery"
+			division_names_group = SOV_INF_02
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+			regimental_support = {
+			}
+			support = {
+			}
+		}
+		division_template = {
+			name = "Kavaleriyskaya Diviziya"
+			division_names_group = SOV_CAV_01
+			regiments = {
+				cavalry = { x = 0 y = 0 }
+				cavalry = { x = 0 y = 1 }
+				cavalry = { x = 0 y = 2 }
+				cavalry = { x = 1 y = 0 }
+				cavalry = { x = 1 y = 1 }
+				cavalry = { x = 1 y = 2 }
+				cavalry = { x = 2 y = 0 }
+				cavalry = { x = 2 y = 1 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		652 = {
+			create_unit = {
+				division = "name = \"Strelkovaya Diviziya\" division_template = \"Strelkovaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.7"
+				owner = WHT
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		572 = {
+			create_unit = {
+				division = "name = \"Strelkovaya Diviziya\" division_template = \"Strelkovaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.7"
+				owner = WHT
+				count = 3
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		879 = {
+			create_unit = {
+				division = "name = \"Strelkovaya Diviziya\" division_template = \"Strelkovaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.7"
+				owner = WHT
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		582 = {
+			create_unit = {
+				division = "name = \"Strelkovaya Diviziya\" division_template = \"Strelkovaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.7"
+				owner = WHT
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		397 = {
+			create_unit = {
+				division = "name = \"Strelkovaya Diviziya\" division_template = \"Strelkovaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.7"
+				owner = WHT
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		
+		582 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.5 start_experience_factor = 0.1 start_equipment_factor = 0.6"
+				owner = WHT
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		570 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.5 start_experience_factor = 0.1 start_equipment_factor = 0.6"
+				owner = WHT
+				count = 3
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		581 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.5 start_experience_factor = 0.1 start_equipment_factor = 0.6"
+				owner = WHT
+				count = 2
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		214 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.5 start_experience_factor = 0.1 start_equipment_factor = 0.6"
+				owner = WHT
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		880 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.5 start_experience_factor = 0.1 start_equipment_factor = 0.6"
+				owner = WHT
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		397 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.5 start_experience_factor = 0.1 start_equipment_factor = 0.6"
+				owner = WHT
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		580 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.5 start_experience_factor = 0.1 start_equipment_factor = 0.6"
+				owner = WHT
+				count = 3
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		653 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.5 start_experience_factor = 0.1 start_equipment_factor = 0.6"
+				owner = WHT
+				count = 5
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		573 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.5 start_experience_factor = 0.1 start_equipment_factor = 0.6"
+				owner = WHT
+				count = 3
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		582 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.5 start_experience_factor = 0.1 start_equipment_factor = 0.6"
+				owner = WHT
+				count = 3
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		
+		
+		652 = {
+			create_unit = {
+				division = "name = \"Kavaleriyskaya Diviziya\" division_template = \"Kavaleriyskaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.25 start_equipment_factor = 0.8"
+				owner = WHT
+				count = 6
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	RSF = {
+		if = { limit = { country_exists = WHT NOT = { has_war_with = WHT } } declare_war_on = { target = WHT type = annex_everything } }
+		if = { limit = { country_exists = DON NOT = { has_war_with = DON } } declare_war_on = { target = DON type = annex_everything } }
+		if = { limit = { country_exists = DAG NOT = { has_war_with = DAG } } declare_war_on = { target = DAG type = annex_everything } }
+		if = { limit = { country_exists = KUB NOT = { has_war_with = KUB } } declare_war_on = { target = KUB type = annex_everything } }
+		if = { limit = { country_exists = CRI NOT = { has_war_with = CRI } } declare_war_on = { target = CRI type = annex_everything } }
+		division_template = {
+			name = "Strelkovaya Diviziya"
+			division_names_group = SOV_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		division_template = {
+			name = "Opolchenya"
+			division_names_group = SOV_INF_02
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+			}
+			regimental_support = {
+			}
+			support = {
+			}
+		}
+		division_template = {
+			name = "Kavaleriyskaya Diviziya"
+			division_names_group = SOV_CAV_01
+			regiments = {
+				cavalry = { x = 0 y = 0 }
+				cavalry = { x = 0 y = 1 }
+				cavalry = { x = 0 y = 2 }
+				cavalry = { x = 1 y = 0 }
+				cavalry = { x = 1 y = 1 }
+				cavalry = { x = 1 y = 2 }
+				cavalry = { x = 2 y = 0 }
+				cavalry = { x = 2 y = 1 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		217 = {
+			create_unit = {
+				division = "name = \"Strelkovaya Diviziya\" division_template = \"Strelkovaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				owner = RSF
+				count = 6
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		219 = {
+			create_unit = {
+				division = "name = \"Strelkovaya Diviziya\" division_template = \"Strelkovaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				owner = RSF
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		398 = {
+			create_unit = {
+				division = "name = \"Strelkovaya Diviziya\" division_template = \"Strelkovaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				owner = RSF
+				count = 5
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		195 = {
+			create_unit = {
+				division = "name = \"Strelkovaya Diviziya\" division_template = \"Strelkovaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				owner = RSF
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		
+		237 = {
+			create_unit = {
+				division = "name = \"Kavaleriyskaya Diviziya\" division_template = \"Kavaleriyskaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.25 start_equipment_factor = 0.8"
+				owner = RSF
+				count = 5
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		251 = {
+			create_unit = {
+				division = "name = \"Kavaleriyskaya Diviziya\" division_template = \"Kavaleriyskaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.25 start_equipment_factor = 0.8"
+				owner = RSF
+				count = 3
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		249 = {
+			create_unit = {
+				division = "name = \"Kavaleriyskaya Diviziya\" division_template = \"Kavaleriyskaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.25 start_equipment_factor = 0.8"
+				owner = RSF
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		260 = {
+			create_unit = {
+				division = "name = \"Kavaleriyskaya Diviziya\" division_template = \"Kavaleriyskaya Diviziya\" start_manpower_factor = 0.6 start_experience_factor = 0.25 start_equipment_factor = 0.8"
+				owner = RSF
+				count = 3
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		
+		257 = {
+			create_unit = {
+				division = "name = \"Opolchenya\" division_template = \"Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.65"
+				owner = RSF
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		239 = {
+			create_unit = {
+				division = "name = \"Opolchenya\" division_template = \"Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.65"
+				owner = RSF
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		829 = {
+			create_unit = {
+				division = "name = \"Opolchenya\" division_template = \"Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.65"
+				owner = RSF
+				count = 5
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		237 = {
+			create_unit = {
+				division = "name = \"Opolchenya\" division_template = \"Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.65"
+				owner = RSF
+				count = 6
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		
+		407 = {
+			create_unit = {
+				division = "name = \"Opolchenya\" division_template = \"Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.65"
+				owner = RSF
+				count = 6
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		251 = {
+			create_unit = {
+				division = "name = \"Opolchenya\" division_template = \"Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.65"
+				owner = RSF
+				count = 5
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		651 = {
+			create_unit = {
+				division = "name = \"Opolchenya\" division_template = \"Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.65"
+				owner = RSF
+				count = 7
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		398 = {
+			create_unit = {
+				division = "name = \"Opolchenya\" division_template = \"Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.65"
+				owner = RSF
+				count = 6
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		400 = {
+			create_unit = {
+				division = "name = \"Opolchenya\" division_template = \"Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.65"
+				owner = RSF
+				count = 6
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		351 = {
+			create_unit = {
+				division = "name = \"Opolchenya\" division_template = \"Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.65"
+				owner = RSF
+				count = 7
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		215 = {
+			create_unit = {
+				division = "name = \"Opolchenya\" division_template = \"Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.65"
+				owner = RSF
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		216 = {
+			create_unit = {
+				division = "name = \"Opolchenya\" division_template = \"Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.65"
+				owner = RSF
+				count = 3
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		210 = {
+			create_unit = {
+				division = "name = \"Opolchenya\" division_template = \"Opolchenya\" start_manpower_factor = 0.55 start_experience_factor = 0.05 start_equipment_factor = 0.65"
+				owner = RSF
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	
+	#Армии Юга России
+	
+	CRI = {
+		division_template = {
+			name = "Officery"
+			division_names_group = SOV_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		137 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = CRI
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	
+	DAG = {
+		division_template = {
+			name = "Asker"
+			division_names_group = SOV_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		232 = {
+			create_unit = {
+				division = "name = \"Asker\" division_template = \"Asker\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = DAG
+				count = 6
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	
+	KUB = {
+		division_template = {
+			name = "Officery"
+			division_names_group = SOV_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		division_template = {
+			name = "Kazaki"
+			division_names_group = SOV_CAV_01
+			regiments = {
+				cavalry = { x = 0 y = 0 }
+				cavalry = { x = 0 y = 1 }
+				cavalry = { x = 0 y = 2 }
+				cavalry = { x = 1 y = 0 }
+				cavalry = { x = 1 y = 1 }
+				cavalry = { x = 1 y = 2 }
+				cavalry = { x = 2 y = 0 }
+				cavalry = { x = 2 y = 1 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		234 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = KUB
+				count = 4
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		235 = {
+			create_unit = {
+				division = "name = \"Kazaki\" division_template = \"Kazaki\" start_manpower_factor = 0.75 start_experience_factor = 0.25 start_equipment_factor = 0.85"
+				owner = KUB
+				count = 7
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	DON = {
+		division_template = {
+			name = "Officery"
+			division_names_group = SOV_INF_01
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		division_template = {
+			name = "Kazaki"
+			division_names_group = SOV_CAV_01
+			regiments = {
+				cavalry = { x = 0 y = 0 }
+				cavalry = { x = 0 y = 1 }
+				cavalry = { x = 0 y = 2 }
+				cavalry = { x = 1 y = 0 }
+				cavalry = { x = 1 y = 1 }
+				cavalry = { x = 1 y = 2 }
+				cavalry = { x = 2 y = 0 }
+				cavalry = { x = 2 y = 1 }
+				cavalry = { x = 2 y = 2 }
+			}
+			regimental_support = {
+				field_guns = { x = 0 y = 0 }
+			}
+			support = {
+			}
+		}
+		265 = {
+			create_unit = {
+				division = "name = \"Officery\" division_template = \"Officery\" start_manpower_factor = 0.6 start_experience_factor = 0.15 start_equipment_factor = 0.75"
+				owner = DON
+				count = 8
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		245 = {
+			create_unit = {
+				division = "name = \"Kazaki\" division_template = \"Kazaki\" start_manpower_factor = 0.75 start_experience_factor = 0.3 start_equipment_factor = 0.85"
+				owner = DON
+				count = 5
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		238 = {
+			create_unit = {
+				division = "name = \"Kazaki\" division_template = \"Kazaki\" start_manpower_factor = 0.75 start_experience_factor = 0.3 start_equipment_factor = 0.85"
+				owner = DON
+				count = 5
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	# Снижение напряжённости после обработки объявления войн движком
+	RSF = { country_event = { id = sp97.1 days = 1 } }
+	set_global_flag = { flag = SP97_regional_wait days = 15 }
+}

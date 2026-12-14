@@ -1,0 +1,8 @@
+add_namespace = sp41
+country_event = {
+ id = sp41.1
+ title = sp41.1.t
+ desc = sp41.1.d
+ is_triggered_only = yes
+ option = { name = SP39_ack add_political_power = 50 }
+}

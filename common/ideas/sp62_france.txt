@@ -5,8 +5,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				industrial_capacity_factory = 0.025
-				production_speed_buildings_factor = 0.025
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.05
 			}
 		}
 
@@ -25,8 +25,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				political_power_gain = 0.04
-				stability_factor = 0.015
+				political_power_gain = 0.08
+				stability_factor = 0.03
 			}
 		}
 
@@ -35,8 +35,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				stability_factor = 0.025
-				war_support_factor = 0.015
+				stability_factor = 0.05
+				war_support_factor = 0.03
 			}
 		}
 
@@ -45,8 +45,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				industrial_capacity_factory = 0.025
-				production_speed_buildings_factor = 0.025
+				industrial_capacity_factory = 0.05
+				production_speed_buildings_factor = 0.05
 			}
 		}
 
@@ -55,8 +55,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				opinion_gain_monthly_factor = 0.05
-				justify_war_goal_time = -0.025
+				opinion_gain_monthly_factor = 0.1
+				justify_war_goal_time = -0.05
 			}
 		}
 
@@ -65,8 +65,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				army_defence_factor = 0.035
-				army_core_defence_factor = 0.025
+				army_defence_factor = 0.07
+				army_core_defence_factor = 0.05
 			}
 		}
 
@@ -75,12 +75,12 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				guarantee_tension = -0.25
-				send_volunteer_tension = -0.25
-				generate_wargoal_tension = -0.5
-				stability_factor = 0.015
-				war_support_factor = 0.025
-				political_power_gain = 0.025
+				guarantee_tension = -1.0
+				send_volunteer_tension = -1.0
+				generate_wargoal_tension = -1.0
+				stability_factor = 0.03
+				war_support_factor = 0.05
+				political_power_gain = 0.05
 			}
 		}
 
@@ -89,9 +89,9 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				stability_factor = 0.025
+				stability_factor = 0.05
 				consumer_goods_factor = 0.05
-				production_factory_max_efficiency_factor = 0.05
+				production_factory_max_efficiency_factor = 0.10
 			}
 		}
 
@@ -100,8 +100,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				stability_factor = 0.075
-				industrial_capacity_factory = 0.05
+				stability_factor = 0.15
+				industrial_capacity_factory = 0.10
 			}
 		}
 
@@ -110,7 +110,7 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				industrial_capacity_factory = 0.04
+				industrial_capacity_factory = 0.08
 				consumer_goods_factor = 0.02
 			}
 		}
@@ -120,9 +120,9 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				construction_speed = 0.05
-				production_speed_buildings_factor = 0.04
-				industrial_capacity_factory = 0.015
+				construction_speed = 0.10
+				production_speed_buildings_factor = 0.08
+				industrial_capacity_factory = 0.03
 			}
 		}
 
@@ -131,8 +131,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				production_speed_buildings_factor = 0.05
-				stability_factor = 0.01
+				production_speed_buildings_factor = 0.1
+				stability_factor = 0.02
 			}
 		}
 
@@ -141,8 +141,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				opinion_gain_monthly_factor = 0.05
-				political_power_gain = 0.025
+				opinion_gain_monthly_factor = 0.1
+				political_power_gain = 0.05
 			}
 		}
 
@@ -151,9 +151,9 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				stability_factor = 0.025
+				stability_factor = 0.05
 				war_support_factor = -0.05
-				consumer_goods_factor = -0.005
+				consumer_goods_factor = -0.01
 			}
 		}
 
@@ -162,8 +162,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				opinion_gain_monthly_factor = 0.06
-				stability_factor = 0.015
+				opinion_gain_monthly_factor = 0.12
+				stability_factor = 0.03
 			}
 		}
 
@@ -172,8 +172,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				stability_factor = 0.025
-				war_support_factor = 0.025
+				stability_factor = 0.05
+				war_support_factor = 0.05
 			}
 		}
 
@@ -182,8 +182,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				army_org_factor = 0.025
-				army_morale_factor = 0.025
+				army_org_factor = 0.05
+				army_morale_factor = 0.05
 			}
 		}
 
@@ -192,8 +192,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				industrial_capacity_military = 0.025
-				production_speed_military_factory_factor = 0.025
+				industrial_capacity_military = 0.05
+				production_speed_military_factory_factor = 0.05
 			}
 		}
 
@@ -202,8 +202,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				stability_factor = 0.015
-				political_power_gain = 0.04
+				stability_factor = 0.03
+				political_power_gain = 0.08
 			}
 		}
 
@@ -212,8 +212,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				stability_factor = 0.025
-				political_power_gain = 0.025
+				stability_factor = 0.05
+				political_power_gain = 0.05
 			}
 		}
 
@@ -222,8 +222,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				political_power_gain = 0.04
-				stability_factor = 0.01
+				political_power_gain = 0.08
+				stability_factor = 0.02
 			}
 		}
 
@@ -232,9 +232,9 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				opinion_gain_monthly_factor = 0.05
-				army_org_factor = 0.05
-				war_support_factor = 0.025
+				opinion_gain_monthly_factor = 0.1
+				army_org_factor = 0.10
+				war_support_factor = 0.05
 			}
 		}
 
@@ -243,9 +243,9 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				opinion_gain_monthly_factor = 0.06
-				stability_factor = 0.015
-				army_defence_factor = 0.015
+				opinion_gain_monthly_factor = 0.12
+				stability_factor = 0.03
+				army_defence_factor = 0.03
 			}
 		}
 
@@ -277,8 +277,8 @@ ideas = {
 				original_tag = FRA
 			}
 			modifier = {
-				production_speed_bunker_factor = 0.05
-				defense = 0.025
+				production_speed_bunker_factor = 0.10
+				defense = 0.05
 			}
 		}
 
@@ -288,7 +288,7 @@ ideas = {
 				original_tag = FRA
 			}
 			modifier = {
-				army_defence_factor = 0.025
+				army_defence_factor = 0.05
 				land_doctrine_research_speed_factor = -0.05
 			}
 		}
@@ -299,7 +299,7 @@ ideas = {
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
 			modifier = {
-				army_morale_factor = 0.05
+				army_morale_factor = 0.10
 			}
 		}
 
@@ -309,7 +309,7 @@ ideas = {
 			allowed_civil_war = { always = yes }
 			removal_cost = -1
 			modifier = {
-				army_defence_factor = 0.05
+				army_defence_factor = 0.10
 			}
 		}
 
@@ -319,9 +319,9 @@ ideas = {
 			picture = SP36_idea_777bf35b66d9f7
 			allowed = { original_tag = FRA }
 			modifier = {
-				political_power_factor = 0.05
-				stability_factor = 0.05
-				research_speed_factor = 0.05
+				political_power_factor = 0.10
+				stability_factor = 0.10
+				research_speed_factor = 0.10
 			}
 		}
 
@@ -329,9 +329,9 @@ ideas = {
 			picture = SP36_idea_4ccd6002b36a79
 			allowed = { original_tag = FRA }
 			modifier = {
-				industrial_capacity_factory = 0.075
-				research_speed_factor = 0.05
-				production_speed_buildings_factor = 0.05
+				industrial_capacity_factory = 0.15
+				research_speed_factor = 0.10
+				production_speed_buildings_factor = 0.10
 			}
 		}
 
@@ -341,9 +341,9 @@ ideas = {
 			picture = SP36_idea_660a53f83b2b19
 			allowed = { original_tag = FRA }
 			modifier = {
-				war_support_factor = 0.05
-				army_org_factor = 0.05
-				political_power_factor = 0.05
+				war_support_factor = 0.10
+				army_org_factor = 0.10
+				political_power_factor = 0.10
 			}
 		}
 
@@ -351,9 +351,9 @@ ideas = {
 			picture = SP36_idea_b6e5156cdb7484
 			allowed = { original_tag = FRA }
 			modifier = {
-				army_attack_factor = 0.075
-				recruitable_population_factor = 0.05
-				industrial_capacity_factory = 0.05
+				army_attack_factor = 0.15
+				recruitable_population_factor = 0.10
+				industrial_capacity_factory = 0.10
 			}
 		}
 
@@ -363,9 +363,9 @@ ideas = {
 			picture = SP36_idea_efd8479506e234
 			allowed = { original_tag = FRA }
 			modifier = {
-				political_power_factor = 0.05
-				army_attack_factor = 0.05
-				army_defence_factor = 0.05
+				political_power_factor = 0.10
+				army_attack_factor = 0.10
+				army_defence_factor = 0.10
 			}
 		}
 
@@ -373,9 +373,9 @@ ideas = {
 			picture = SP36_idea_3877287aeb4a80
 			allowed = { original_tag = FRA }
 			modifier = {
-				army_attack_factor = 0.075
-				army_org_factor = 0.05
-				planning_speed = 0.05
+				army_attack_factor = 0.15
+				army_org_factor = 0.10
+				planning_speed = 0.10
 			}
 		}
 
@@ -383,9 +383,9 @@ ideas = {
 			picture = SP36_idea_4b2043dcc38bf9
 			allowed = { original_tag = FRA }
 			modifier = {
-				army_defence_factor = 0.075
-				army_morale_factor = 0.05
-				command_power_gain = 0.05
+				army_defence_factor = 0.15
+				army_morale_factor = 0.10
+				command_power_gain = 0.10
 			}
 		}
 
@@ -393,9 +393,9 @@ ideas = {
 			picture = SP36_idea_c73c0b5a1399f4
 			allowed = { original_tag = FRA }
 			modifier = {
-				industrial_capacity_factory = 0.075
-				research_speed_factor = 0.05
-				political_power_factor = 0.05
+				industrial_capacity_factory = 0.15
+				research_speed_factor = 0.10
+				political_power_factor = 0.10
 			}
 		}
 
@@ -407,9 +407,9 @@ ideas = {
 			picture = SP36_idea_d62342cec0eaa5
 			allowed = { original_tag = FRA }
 			modifier = {
-				stability_factor = 0.075
-				political_power_factor = 0.05
-				army_defence_factor = 0.05
+				stability_factor = 0.15
+				political_power_factor = 0.10
+				army_defence_factor = 0.10
 			}
 		}
 
@@ -417,9 +417,9 @@ ideas = {
 			picture = SP36_idea_a8e98dcff862cf
 			allowed = { original_tag = FRA }
 			modifier = {
-				army_attack_factor = 0.05
-				army_org_factor = 0.075
-				industrial_capacity_factory = 0.05
+				army_attack_factor = 0.10
+				army_org_factor = 0.15
+				industrial_capacity_factory = 0.10
 			}
 		}
 
@@ -505,7 +505,7 @@ ideas = {
 			picture = SP36_idea_c27efa1f4c2c2a
 			allowed = { original_tag = FRA }
 			modifier = {
-				army_org_factor = 0.05
+				army_org_factor = 0.10
 				army_attack_factor = 0.05
 			}
 		}
@@ -533,9 +533,9 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				army_attack_factor = 0.075
-				army_defence_factor = 0.1
-				army_morale_factor = 0.05
+				army_attack_factor = 0.15
+				army_defence_factor = 0.20
+				army_morale_factor = 0.10
 			}
 		}
 
@@ -544,9 +544,9 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				army_attack_factor = 0.075
-				army_defence_factor = 0.1
-				army_morale_factor = 0.05
+				army_attack_factor = 0.15
+				army_defence_factor = 0.20
+				army_morale_factor = 0.10
 			}
 		}
 

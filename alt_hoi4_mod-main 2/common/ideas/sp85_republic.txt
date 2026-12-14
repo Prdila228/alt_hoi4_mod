@@ -1,0 +1,13 @@
+ideas = { country = {
+ SP85_FER_zemstvo_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.05 recruitable_population_factor = 0.05 } }
+ SP85_FER_rail_guard_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = -0.07 } }
+ SP85_FER_civil_command_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.04 } }
+ SP85_FER_federalism_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = yes } removal_cost = -1 modifier = { political_power_factor = 0.08 stability_factor = 0.05 } }
+ SP85_FER_rule_law_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.08 } }
+ SP85_FER_commonwealth_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = yes } removal_cost = -1 modifier = { political_power_factor = 0.10 } }
+ SP85_FER_union_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.07 } }
+ SP85_FER_land_reform_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = yes } removal_cost = -1 modifier = { consumer_goods_factor = -0.05 } }
+ SP85_FER_rebuild_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.08 } }
+ SP85_FER_professional_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.08 } }
+ SP85_FER_service_idea = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = yes } removal_cost = -1 modifier = { political_power_factor = 0.08 } }
+} }

@@ -1,0 +1,11 @@
+SP84_white_crisis = {
+ SP84_hold_perm = {
+  icon = generic_political_discourse allowed = { original_tag = WHT } activation = { always = no } available = { always = no }
+  days_mission_timeout = 120 fire_only_once = yes selectable_mission = no
+  complete_trigger = { controls_state = 398 }
+  cancel_trigger = { OR = { NOT = { country_exists = RSF } NOT = { has_war_with = RSF } } }
+  cancel_effect = { set_country_flag = SP94_perm_resolved if = { limit = { controls_state = 398 NOT = { has_country_flag = SP94_perm_failed } } set_country_flag = SP96_perm_success } }
+  complete_effect = { set_country_flag = SP96_perm_success set_country_flag = SP94_perm_resolved add_stability = 0.05 }
+  timeout_effect = { set_country_flag = SP94_perm_resolved if = { limit = { NOT = { controls_state = 398 } has_war_with = RSF } SP94_white_crisis_effect = yes country_event = { id = sp94_civil.1 } } }
+ }
+}

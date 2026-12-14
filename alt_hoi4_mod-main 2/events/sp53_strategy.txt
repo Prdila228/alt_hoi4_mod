@@ -1,0 +1,9 @@
+add_namespace = sp53
+country_event = { id = sp53.1 title = sp53.1.t desc = sp53.1.d is_triggered_only = yes
+ option = { name = sp53.1.a ai_chance = { factor = 75 modifier = { factor = 3 has_government = neutrality GER = { has_government = neutrality } } } trigger = { is_subject = no NOT = { has_war_with = GER } OR = { is_in_faction_with = GER is_in_faction = no } } GER = { if = { limit = { is_in_faction = no } create_faction = SP39_berlin_rome } if = { limit = { is_faction_leader = yes HUN = { is_in_faction = no } } add_to_faction = HUN } } }
+ option = { name = sp53.1.b ai_chance = { factor = 25 } add_political_power = 25 }
+}
+country_event = { id = sp53.2 title = sp53.2.t desc = sp53.2.d is_triggered_only = yes
+ option = { name = sp53.2.a ai_chance = { factor = 80 modifier = { factor = 3 strength_ratio = { tag = ITA ratio < 0.5 } } } ITA = { annex_country = { target = AFA transfer_troops = yes } } }
+ option = { name = sp53.2.b ai_chance = { factor = 20 } ITA = { create_wargoal = { type = annex_everything target = AFA  expiry = 3650} } }
+}

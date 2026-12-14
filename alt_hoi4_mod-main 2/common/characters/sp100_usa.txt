@@ -1,0 +1,1 @@
+characters = { SP100_USA_landon = { name = SP100_USA_landon portraits = { civilian = { large = "GFX_SP100_alf_landon" } } country_leader = { ideology = conservatism expire = "1965.1.1" } } }

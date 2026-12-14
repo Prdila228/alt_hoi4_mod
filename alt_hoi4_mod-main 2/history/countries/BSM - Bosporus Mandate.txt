@@ -1,0 +1,10 @@
+capital = 797
+set_research_slots = 2
+set_stability = 0.55
+set_war_support = 0.15
+set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 }
+set_politics = { ruling_party = neutrality elections_allowed = no }
+set_popularities = { neutrality = 70 democratic = 20 communism = 5 fascism = 5 }
+recruit_character = SP38_BSM_administrator
+promote_character = SP38_BSM_administrator
+set_oob = "SP38_BSM_1936"

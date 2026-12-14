@@ -1,0 +1,12 @@
+SP47_WGR_reunification = {
+ SP47_WGR_force_federation = {
+  icon = generic_political_discourse
+  cost = 50
+  fire_only_once = no
+  days_re_enable = 120
+  visible = { country_exists = GER OR = { has_country_flag = SP29_rhine_offer_refused has_completed_focus = SP29_WGR_confront } }
+  available = { country_exists = GER has_war = no NOT = { has_truce_with = GER } NOT = { is_in_faction_with = GER } }
+  complete_effect = { declare_war_on = { target = GER type = annex_everything } }
+  ai_will_do = { factor = 100 }
+ }
+}

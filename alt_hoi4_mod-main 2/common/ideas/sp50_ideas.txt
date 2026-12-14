@@ -1,0 +1,18 @@
+ideas = { country = {
+SP50_FRA_dem_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { political_power_gain = 0.05 stability_factor = 0.05 } }
+SP50_FRA_mon_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { political_power_gain = 0.08 stability_factor = 0.04 } }
+SP50_FRA_fas_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { war_support_factor = 0.08 army_org_factor = 0.03 } }
+SP50_FRA_com_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.05 recruitable_population_factor = 0.03 } }
+SP50_FRA_market_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.05 } }
+SP50_FRA_machine_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.06 production_factory_efficiency_gain_factor = 0.05 } }
+SP50_FRA_command_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.05 planning_speed = 0.10 } }
+SP50_FRA_logistics_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = -0.07 } }
+SP50_ITA_dem_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { political_power_gain = 0.05 stability_factor = 0.05 } }
+SP50_ITA_mon_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { political_power_gain = 0.08 stability_factor = 0.04 } }
+SP50_ITA_fas_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { war_support_factor = 0.08 army_org_factor = 0.03 } }
+SP50_ITA_com_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.05 recruitable_population_factor = 0.03 } }
+SP50_ITA_market_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.05 } }
+SP50_ITA_machine_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.06 production_factory_efficiency_gain_factor = 0.05 } }
+SP50_ITA_command_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.05 planning_speed = 0.10 } }
+SP50_ITA_logistics_spirit = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = -0.07 } }
+} }

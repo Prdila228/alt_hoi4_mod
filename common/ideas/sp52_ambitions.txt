@@ -3,10 +3,10 @@ SP52_congo_payment = { picture = generic_political_reform allowed = { always = y
 SP52_congo_income = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { consumer_goods_factor = -0.10 } }
 SP52_austrian_gold_cost = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { consumer_goods_factor = 0.05 } }
 SP52_french_gold = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { consumer_goods_factor = -0.15 } }
-SP52_FRA_security = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { political_power_gain = 0.025 stability_factor = 0.015 } }
-SP52_FRA_imperial = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { war_support_factor = 0.025 army_org_factor = 0.015 } }
-SP52_FRA_continent = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.04 political_power_gain = 0.025 } }
-SP52_FRA_joint_staff = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { planning_speed = 0.05 army_org_factor = 0.015 } }
+SP52_FRA_security = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { political_power_gain = 0.05 stability_factor = 0.03 } }
+SP52_FRA_imperial = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { war_support_factor = 0.05 army_org_factor = 0.03 } }
+SP52_FRA_continent = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.08 political_power_gain = 0.05 } }
+SP52_FRA_joint_staff = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { planning_speed = 0.10 army_org_factor = 0.03 } }
 SP52_socialist_cooperation = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { political_power_gain = 0.05 stability_factor = 0.03 } }
 SP52_socialist_industry = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.06 } }
 SP52_socialist_defence = { picture = generic_political_reform allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.04 supply_consumption_factor = -0.04 } }

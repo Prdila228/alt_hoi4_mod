@@ -1,0 +1,47 @@
+SP91_GER_send_next_offer = {
+ if = {
+  limit = { SP91_GER_peaceful_reunification = yes NOT = { has_country_flag = SP91_GER_offer_cooldown } }
+  if = {
+   limit = { SP91_GER_can_offer_BAY = yes }
+   set_country_flag = SP91_GER_offered_BAY
+   set_country_flag = { flag = SP91_GER_offer_cooldown days = 7 }
+   log = "SP91: Prussia offers peaceful reunification to BAY"
+   BAY = { country_event = { id = sp29.40 days = 1 } }
+  }
+  else_if = {
+   limit = { SP91_GER_can_offer_WUR = yes }
+   set_country_flag = SP91_GER_offered_WUR
+   set_country_flag = { flag = SP91_GER_offer_cooldown days = 7 }
+   log = "SP91: Prussia offers peaceful reunification to WUR"
+   WUR = { country_event = { id = sp29.41 days = 1 } }
+  }
+  else_if = {
+   limit = { SP91_GER_can_offer_HES = yes }
+   set_country_flag = SP91_GER_offered_HES
+   set_country_flag = { flag = SP91_GER_offer_cooldown days = 7 }
+   log = "SP91: Prussia offers peaceful reunification to HES"
+   HES = { country_event = { id = sp29.42 days = 1 } }
+  }
+  else_if = {
+   limit = { SP91_GER_can_offer_HAN = yes }
+   set_country_flag = SP91_GER_offered_HAN
+   set_country_flag = { flag = SP91_GER_offer_cooldown days = 7 }
+   log = "SP91: Prussia offers peaceful reunification to HAN"
+   HAN = { country_event = { id = sp29.43 days = 1 } }
+  }
+  else_if = {
+   limit = { SP91_GER_can_offer_RHI = yes }
+   set_country_flag = SP91_GER_offered_RHI
+   set_country_flag = { flag = SP91_GER_offer_cooldown days = 7 }
+   log = "SP91: Prussia offers peaceful reunification to RHI"
+   RHI = { country_event = { id = sp29.44 days = 1 } }
+  }
+  else_if = {
+   limit = { SP91_GER_can_offer_THU = yes }
+   set_country_flag = SP91_GER_offered_THU
+   set_country_flag = { flag = SP91_GER_offer_cooldown days = 7 }
+   log = "SP91: Prussia offers peaceful reunification to THU"
+   THU = { country_event = { id = sp29.45 days = 1 } }
+  }
+ }
+}

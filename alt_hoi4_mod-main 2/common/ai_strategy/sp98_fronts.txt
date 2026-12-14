@@ -1,0 +1,20 @@
+SP98_RSF_offensive = {
+ enable = { original_tag = RSF SP97_main_war = yes }
+ abort = { NOT = { SP97_main_war = yes } }
+ ai_strategy = { type = front_control tag = WHT tag = DON tag = KUB tag = DAG tag = CRI ratio = 0.0 priority = 100 ordertype = front execution_type = rush_weak execute_order = yes manual_attack = yes }
+}
+SP98_ZKS_offensive = {
+ enable = { original_tag = ZKS SP98_turkestan_duel = yes }
+ abort = { NOT = { SP98_turkestan_duel = yes } }
+ ai_strategy = { type = front_control tag = TSR ratio = 0.0 priority = 100 ordertype = front execution_type = rush_weak execute_order = yes manual_attack = yes }
+}
+SP98_TSR_offensive = {
+ enable = { original_tag = TSR SP98_turkestan_duel = yes }
+ abort = { NOT = { SP98_turkestan_duel = yes } }
+ ai_strategy = { type = front_control tag = ZKS ratio = 0.0 priority = 100 ordertype = front execution_type = rush_weak execute_order = yes manual_attack = yes }
+}
+SP98_RSF_decisive_offensive = {
+ enable = { original_tag = RSF SP97_main_war = yes has_idea = SP98_red_aggression }
+ abort = { OR = { NOT = { SP97_main_war = yes } NOT = { has_idea = SP98_red_aggression } } }
+ ai_strategy = { type = front_control tag = WHT tag = DON tag = KUB tag = DAG tag = CRI ratio = 0.0 priority = 200 ordertype = front execution_type = rush execute_order = yes manual_attack = yes }
+}

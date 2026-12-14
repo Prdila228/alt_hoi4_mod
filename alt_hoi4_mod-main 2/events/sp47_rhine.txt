@@ -1,0 +1,8 @@
+add_namespace = sp47
+country_event = {
+ id = sp47.1
+ title = sp47.1.t
+ desc = sp47.1.d
+ is_triggered_only = yes
+ option = { name = sp47.1.a ai_chance = { factor = 100 } }
+}

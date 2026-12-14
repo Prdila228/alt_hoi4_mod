@@ -1,0 +1,332 @@
+add_namespace = RHI_start_event
+add_namespace = rhein_lux
+add_namespace = rhein_fra
+add_namespace = RHI_leader
+ 
+# ============================================================
+# 1. Старт президентской кампании (вызывается из фокуса)
+# ============================================================
+country_event = {
+    id = RHI_leader.1
+    title = RHI_leader.1.t
+    desc = RHI_leader.1.d
+    picture = GFX_report_event_generic_read_write
+ 
+    is_triggered_only = yes
+ 
+    option = {
+        name = RHI_leader.1.a
+        set_country_flag = RHI_election_campaign
+        country_event = { id = RHI_leader.2 days = 5 }
+    }
+}
+ 
+# ============================================================
+# 2. Опросы: Рейнхардт лидирует
+# ============================================================
+country_event = {
+    id = RHI_leader.2
+    title = RHI_leader.2.t
+    desc = RHI_leader.2.d
+    picture = GFX_report_event_generic_read_write
+ 
+    is_triggered_only = yes
+ 
+    # Брюнинг делает ставку на честный разговор с избирателями
+    option = {
+        name = RHI_leader.2.a
+        ai_chance = { factor = 60 }
+        add_political_power = 25
+        set_country_flag = RHI_campaign_honest
+        country_event = { id = RHI_leader.3 days = 7 }
+    }
+ 
+    # Брюнинг ищет поддержки у заводчиков и профсоюзов
+    option = {
+        name = RHI_leader.2.b
+        ai_chance = { factor = 40 }
+        add_stability = 0.02
+        set_country_flag = RHI_campaign_industrial
+        country_event = { id = RHI_leader.3 days = 7 }
+    }
+}
+ 
+# ============================================================
+# 3. Скандал вокруг Рейнхардта и дебаты в Кёльне
+# ============================================================
+country_event = {
+    id = RHI_leader.3
+    title = RHI_leader.3.t
+    desc = RHI_leader.3.d
+    picture = GFX_report_event_generic_sign_treaty2
+ 
+    is_triggered_only = yes
+ 
+    option = {
+        name = RHI_leader.3.a
+        add_political_power = 25
+        country_event = { id = RHI_leader.4 days = 5 }
+    }
+}
+ 
+# ============================================================
+# 4. Итоги выборов: побеждает Генрих Брюнинг
+# ============================================================
+country_event = {
+    id = RHI_leader.4
+    title = RHI_leader.4.t
+    desc = RHI_leader.4.d
+    picture = GFX_report_event_generic_read_write
+ 
+    is_triggered_only = yes
+ 
+    option = {
+        name = RHI_leader.4.a
+ 
+        clr_country_flag = RHI_election_campaign
+        clr_country_flag = RHI_campaign_honest
+        clr_country_flag = RHI_campaign_industrial
+ 
+        # Прежний лидер уходит на пенсию
+        retire_country_leader = yes
+ 
+        # Правящая партия - демократы
+        set_politics = {
+            ruling_party = democratic
+            elections_allowed = yes
+        }
+ 
+        # Брюнинг (персонаж SP26_RHI_wilhelm_marx) становится лидером
+        promote_character = SP26_RHI_wilhelm_marx
+ 
+        add_popularity = {
+            ideology = democratic
+            popularity = 0.05
+        }
+        add_stability = 0.05
+    }
+}
+ 
+# Событие 1: Ультиматум Франции об Эльзасе и Лотарингии
+country_event = {
+    id = rhein_fra.1
+    title = rhein_fra.1.t
+    desc = rhein_fra.1.d
+    picture = GFX_report_event_generic_sign_treaty2
+
+    is_triggered_only = yes
+
+    # Вариант А: Франция соглашается уступить регион
+    option = {
+        name = rhein_fra.1.a
+        ai_chance = {
+            factor = 40 # Франция по умолчанию неохотно отдаёт земли (20%)
+            modifier = {
+                factor = 3 # Если Франция уже проигрывает или в тяжёлой войне, шанс выше
+                surrender_progress > 0.2
+            }
+            modifier = {
+                factor = 2 # Если армия Рейна значительно сильнее
+                strength_ratio = { tag = RHI ratio < 0.5 }
+            }
+        }
+        # Уведомляем Рейн о согласии
+        RHI = {
+            country_event = { id = rhein_fra.2 days = 1 }
+        }
+    }
+
+    # Вариант Б: Франция отказывается
+    option = {
+        name = rhein_fra.1.b
+        ai_chance = {
+            factor = 20
+        }
+        # Уведомляем Рейн об отказе
+        RHI = {
+            country_event = { id = rhein_fra.3 days = 1 }
+        }
+    }
+}
+
+# Событие 2: Ответ для Рейна — Франция уступает Эльзас и Лотарингию
+country_event = {
+    id = rhein_fra.2
+    title = rhein_fra.2.t
+    desc = rhein_fra.2.d
+    picture = GFX_report_event_german_troops
+
+    is_triggered_only = yes
+
+    option = {
+        name = rhein_fra.2.a
+        
+        # Делаем регион 28 (Эльзас-Лотарингия) национальным для Рейна
+        28 = {
+            add_core_of = RHI
+        }
+        
+        # Передаём регион 28 под контроль и владение Рейна
+        if = { limit = { 28 = { is_owned_by = FRA } } RHI = { transfer_state = 28 } }
+        
+        # Повышаем мировую напряжённость
+        add_named_threat = {
+            threat = 3
+            name = rhein_fra.2.t
+        }
+    }
+}
+
+# Событие 3: Ответ для Рейна — Франция отказалась
+country_event = {
+    id = rhein_fra.3
+    title = rhein_fra.3.t
+    desc = rhein_fra.3.d
+    picture = GFX_report_event_generic_read_write
+
+    is_triggered_only = yes
+
+    # Вариант А: Получить цель войны на возврат региона
+    option = {
+        name = rhein_fra.3.a
+        ai_chance = { factor = 90 }
+        
+        # Всё равно даём Рейну корку, чтобы за неё можно было воевать
+        28 = {
+            add_core_of = RHI
+        }
+        
+        create_wargoal = {
+            type = take_state_focus
+            target = FRA
+            generator = { 28 }
+        }
+    }
+
+    # Вариант Б: Отступить
+    option = {
+        name = rhein_fra.3.b
+        ai_chance = { factor = 10 }
+        add_political_power = -50
+    }
+}
+
+country_event = {
+    id = RHI_start_event.1
+	picture = GFX_report_event_generic_read_write
+    title = RHI_start_event_tiitle
+    desc = RHI_start_event_desc
+    is_triggered_only = yes
+    option = {
+		
+		name = RHI_start_event_democratic
+        ai_chance = { factor = 65 }
+		set_country_flag = RHI_democratic
+        set_politics = { ruling_party = democratic elections_allowed = yes }
+        promote_character = SP26_RHI_landtag
+    }
+    option = {
+		name = RHI_start_event_communism
+        ai_chance = { factor = 35 }
+		set_country_flag = RHI_Communism
+        
+        remove_ideas = RHI_power_strugle
+        promote_character = SP26_RHI_ernst_telman
+        set_politics = {
+            ruling_party = communism
+            elections_allowed = no
+        }
+    }
+}
+add_namespace = rhein_lux
+
+# Событие 1: Предложение для Люксембурга
+country_event = {
+    id = rhein_lux.1
+    title = rhein_lux.1.t
+    desc = rhein_lux.1.d
+    picture = GFX_report_event_generic_sign_treaty1
+
+    is_triggered_only = yes
+
+    # Вариант А: Люксембург соглашается
+    option = {
+        name = rhein_lux.1.a
+        ai_chance = {
+            factor = 70 # Базовый шанс согласия 70%
+            modifier = {
+                factor = 2 # Если у них хорошие отношения с Рейном, шанс удваивается
+                has_opinion = { target = RHI value > 50 }
+            }
+        }
+        # Уведомляем Рейн о согласии
+        RHI = {
+            country_event = { id = rhein_lux.2 days = 1 }
+        }
+    }
+
+    # Вариант Б: Люксембург отказывается
+    option = {
+        name = rhein_lux.1.b
+        ai_chance = {
+            factor = 30
+        }
+        # Уведомляем Рейн об отказе
+        RHI = {
+            country_event = { id = rhein_lux.3 days = 1 }
+        }
+    }
+}
+
+# Событие 2: Ответ для Рейна — Люксембург согласился
+country_event = {
+    id = rhein_lux.2
+    title = rhein_lux.2.t
+    desc = rhein_lux.2.d
+    picture = GFX_report_event_german_troops
+
+    is_triggered_only = yes
+
+    option = {
+        name = rhein_lux.2.a
+        
+        # Рейн аннексирует Люксембург вместе с его армией
+        annex_country = {
+            target = LUX
+            transfer_troops = yes
+        }
+        
+        # Делаем регионы Люксембурга национальными (корками) для Рейна
+        every_state = {
+            limit = { is_core_of = LUX }
+            add_core_of = RHI
+        }
+    }
+}
+
+# Событие 3: Ответ для Рейна — Люксембург отказался
+country_event = {
+    id = rhein_lux.3
+    title = rhein_lux.3.t
+    desc = rhein_lux.3.d
+    picture = GFX_report_event_generic_read_write
+
+    is_triggered_only = yes
+
+    # Вариант А: Объявить войну / получить цель войны
+    option = {
+        name = rhein_lux.3.a
+        ai_chance = { factor = 80 }
+        create_wargoal = {
+            type = annex_everything
+            target = LUX
+        }
+    }
+
+    # Вариант Б: Отступить
+    option = {
+        name = rhein_lux.3.b
+        ai_chance = { factor = 20 }
+        add_political_power = -25
+    }
+}

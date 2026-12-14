@@ -1,0 +1,13 @@
+Sixtus Peace v0.95 - Civil War Artwork and RSFSR
+Based on v0.94.
+- All existing flags and all state histories are byte-identical to v0.94.
+- All existing civil-war country-name localisation values are preserved.
+- common/scripted_effects/russian_civilwar.txt is byte-identical to v0.94.
+- Added supplied portraits, national spirit icons and focus artwork. Generic supplied art is used for characters lacking a readable exact portrait. The Provisional Council uses a supplied collective portrait as a placeholder, not a historically verified image of that council.
+- Added a leader definition for Moldova (Ion Inculet, generic portrait fallback).
+- Added Eastern Staff as a strict prerequisite for Poland's ZUNR attack; the existing 30-day delay remains.
+- Rebuilt RSFSR tree: 22 wartime focuses and 17 postwar focuses. Wartime focuses depend on the current ordinary wars, not vanilla civil-war mechanics.
+- Added English and Russian focus, event, idea and decision localisation supplements. Existing names remain unchanged.
+- Restored the missing custom DON country definition.
+- Some supplied ZIPs are truncated in the current runtime; the readable supplied assets and previously extracted supplied assets are used. No new images are drawn or generated.
+- Static checks only; in-game test required.

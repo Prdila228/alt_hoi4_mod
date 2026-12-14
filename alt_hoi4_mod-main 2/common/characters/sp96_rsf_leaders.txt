@@ -1,0 +1,4 @@
+characters = {
+ SP96_RSF_stalin = { name = SP96_RSF_stalin portraits = { civilian = { large = "GFX_SP101_stalin" } } country_leader = { ideology = stalinism expire = "1965.1.1" } }
+ SP96_RSF_trotsky = { name = SP96_RSF_trotsky portraits = { civilian = { large = "GFX_portrait_SOV_old_leon_trotsky" } } country_leader = { ideology = trotskyism expire = "1965.1.1" } }
+}

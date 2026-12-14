@@ -1,0 +1,5 @@
+form_austria_hungary_category = {
+ allowed = { NOT = { original_tag = AUS } }
+ visible = { NOT = { original_tag = AUS } }
+}
+

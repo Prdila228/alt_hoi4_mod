@@ -1,0 +1,1 @@
+SP85_republic_restoration = { icon = generic_political_discourse allowed = { original_tag = FER } visible = { SP83_has_won_russia = yes } }

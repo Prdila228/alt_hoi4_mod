@@ -1,0 +1,42 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_political_instability"
+        texturefile = "gfx/texticons/political_instability.dds"
+        legacy_lazy_load = no
+    }
+}
+spriteTypes = {
+    spriteType = {
+        name = "GFX_war_legacy"
+        texturefile = "gfx/texticons/war_legacy.dds"
+        legacy_lazy_load = no
+    }
+}
+spriteTypes = {
+    spriteType = {
+        name = "GFX_legacy_war"
+        texturefile = "gfx/texticons/legacy_war.dds"
+        legacy_lazy_load = no
+    }
+}
+spriteTypes = {
+    spriteType = {
+        name = "GFX_rhine_defense"
+        texturefile = "gfx/texticons/rhine_defense.dds"
+        legacy_lazy_load = no
+    }
+}
+spriteTypes = {
+    spriteType = {
+        name = "GFX_social_economy"
+        texturefile = "gfx/texticons/social_economy.dds"
+        legacy_lazy_load = no
+    }
+}
+spriteTypes = {
+    spriteType = {
+        name = "GFX_market_economy"
+        texturefile = "gfx/texticons/market_economy.dds"
+        legacy_lazy_load = no
+    }
+}

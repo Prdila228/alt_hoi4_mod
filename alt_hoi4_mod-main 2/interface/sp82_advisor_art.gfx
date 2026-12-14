@@ -1,0 +1,24 @@
+spriteTypes = {
+ spriteType = { name = "GFX_SP82_advisor_RSF_rykov" texturefile = "gfx/interface/sp36/SP36_idea_81d274720c46b2.dds" }
+ spriteType = { name = "GFX_SP82_advisor_RSF_tomsky" texturefile = "gfx/interface/sp36/SP36_idea_729d0033dae28b.dds" }
+ spriteType = { name = "GFX_SP82_advisor_RSF_sokolnikov" texturefile = "gfx/interface/sp36/SP36_idea_277245a7efa711.dds" }
+ spriteType = { name = "GFX_SP82_advisor_RSF_kollontai" texturefile = "gfx/interface/sp36/SP36_idea_6b97e402502486.dds" }
+ spriteType = { name = "GFX_SP82_advisor_RSF_tupolev" texturefile = "gfx/interface/sp36/SP36_idea_81d274720c46b2.dds" }
+ spriteType = { name = "GFX_SP82_advisor_RSF_tukhachevsky" texturefile = "gfx/interface/sp36/SP36_idea_3877287aeb4a80.dds" }
+ spriteType = { name = "GFX_SP82_advisor_RSF_shaposhnikov" texturefile = "gfx/interface/sp36/SP36_idea_7f0a0e1b40cf4a.dds" }
+ spriteType = { name = "GFX_SP82_advisor_RSF_zhukov" texturefile = "gfx/interface/sp36/SP36_idea_3877287aeb4a80.dds" }
+ spriteType = { name = "GFX_SP82_advisor_RSF_rokossovsky" texturefile = "gfx/interface/sp36/SP36_idea_3877287aeb4a80.dds" }
+ spriteType = { name = "GFX_SP82_advisor_RSF_konev" texturefile = "gfx/interface/sp36/SP36_idea_3877287aeb4a80.dds" }
+ spriteType = { name = "GFX_SP82_advisor_RSF_vasilevsky" texturefile = "gfx/interface/sp36/SP36_idea_4b2043dcc38bf9.dds" }
+ spriteType = { name = "GFX_SP82_advisor_WHT_struve" texturefile = "gfx/interface/sp36/SP36_idea_81d274720c46b2.dds" }
+ spriteType = { name = "GFX_SP82_advisor_WHT_maklakov" texturefile = "gfx/interface/sp36/SP36_idea_efd8479506e234.dds" }
+ spriteType = { name = "GFX_SP82_advisor_WHT_prokopovich" texturefile = "gfx/interface/sp36/SP36_idea_277245a7efa711.dds" }
+ spriteType = { name = "GFX_SP82_advisor_WHT_sikorsky" texturefile = "gfx/interface/sp36/SP36_idea_81d274720c46b2.dds" }
+ spriteType = { name = "GFX_SP82_advisor_WHT_avksentiev" texturefile = "gfx/interface/sp36/SP36_idea_6b97e402502486.dds" }
+ spriteType = { name = "GFX_SP82_advisor_WHT_miller" texturefile = "gfx/interface/sp36/SP36_idea_7f0a0e1b40cf4a.dds" }
+ spriteType = { name = "GFX_SP82_advisor_WHT_lukomsky" texturefile = "gfx/interface/sp36/SP36_idea_3877287aeb4a80.dds" }
+ spriteType = { name = "GFX_SP82_advisor_WHT_voitsehovsky" texturefile = "gfx/interface/sp36/SP36_idea_3877287aeb4a80.dds" }
+ spriteType = { name = "GFX_SP82_advisor_WHT_molchanov" texturefile = "gfx/interface/sp36/SP36_idea_4b2043dcc38bf9.dds" }
+ spriteType = { name = "GFX_SP82_advisor_WHT_kislitsin" texturefile = "gfx/interface/sp36/SP36_idea_3877287aeb4a80.dds" }
+ spriteType = { name = "GFX_SP82_advisor_WHT_sakharov" texturefile = "gfx/interface/sp36/SP36_idea_3877287aeb4a80.dds" }
+}

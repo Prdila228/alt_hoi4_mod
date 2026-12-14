@@ -1,0 +1,12 @@
+division_template = { name = "Украинская стрелковая дивизия" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } infantry = { x = 2 y = 0 } infantry = { x = 2 y = 1 } infantry = { x = 2 y = 2 } } }
+division_template = { name = "Украинская кавалерийская бригада" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } cavalry = { x = 1 y = 0 } cavalry = { x = 1 y = 1 } cavalry = { x = 1 y = 2 } } }
+division_template = { name = "Украинская горная дивизия" regiments = { mountaineers = { x = 0 y = 0 } mountaineers = { x = 0 y = 1 } mountaineers = { x = 0 y = 2 } mountaineers = { x = 1 y = 0 } mountaineers = { x = 1 y = 1 } mountaineers = { x = 1 y = 2 } } }
+division_template = { name = "Ukrainian Infantry Division" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } } }
+units = {
+division = { name = "1. Ukrainian Infantry Division" location = 525 division_template = "Ukrainian Infantry Division" start_experience_factor = 0.2 start_equipment_factor = 0.75 }
+division = { name = "2. Ukrainian Infantry Division" location = 3568 division_template = "Ukrainian Infantry Division" start_experience_factor = 0.2 start_equipment_factor = 0.75 }
+division = { name = "3. Ukrainian Infantry Division" location = 6497 division_template = "Ukrainian Infantry Division" start_experience_factor = 0.2 start_equipment_factor = 0.75 }
+division = { name = "4. Ukrainian Infantry Division" location = 9543 division_template = "Ukrainian Infantry Division" start_experience_factor = 0.2 start_equipment_factor = 0.75 }
+division = { name = "5. Ukrainian Infantry Division" location = 9437 division_template = "Ukrainian Infantry Division" start_experience_factor = 0.2 start_equipment_factor = 0.75 }
+division = { name = "6. Ukrainian Infantry Division" location = 11425 division_template = "Ukrainian Infantry Division" start_experience_factor = 0.2 start_equipment_factor = 0.75 }
+}

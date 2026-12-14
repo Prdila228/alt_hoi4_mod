@@ -1,0 +1,28 @@
+state={
+	id=1087
+	name="STATE_1087"
+	resources={
+	}
+
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = UKR
+		add_core_of = DON
+		victory_points = {
+			9461 1
+		}
+		buildings = {
+			infrastructure = 3
+		}
+	}
+
+	provinces={
+		6474 9461 6493 9446 3421 9476 9430 6445
+	}
+	manpower=416810
+	buildings_max_level_factor=1.000
+	state_category=rural
+
+	local_supplies=0.0 
+}

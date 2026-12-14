@@ -1,0 +1,120 @@
+characters = {
+	SP26_FRA_nationists_leader = {
+		name = SP26_FRA_nationists_leader
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_FRA_nationists_leader"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1965.1.1"
+		}
+	}
+
+	SP26_FRA_start_leader = {
+		name = SP26_FRA_start_leader
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_FRA_start_leader"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1"
+		}
+	}
+	SP26_FRA_communist_leader = {
+		name = SP26_FRA_communist_leader
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_FRA_communist_leader"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "1965.1.1"
+		}
+	}
+	SP26_FRA_royalist_leader = {
+		name = SP26_FRA_royalist_leader
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_FRA_royalist_leader"
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+		}
+	}
+SP26_JAP_diet_leader = { name = SP26_JAP_diet_leader portraits = { civilian = { large = "GFX_portrait_JAP_kijuro_shidehara" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
+SP26_JAP_army_leader = { name = SP26_JAP_army_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_JAP_army_leader" } }  country_leader = { ideology = fascism_ideology expire = "1965.1.1" } }
+SP26_JAP_workers_leader = { name = SP26_JAP_workers_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_JAP_workers_leader" } }  country_leader = { ideology = marxism expire = "1965.1.1" } }
+SP26_USA_deal_leader = { name = SP26_USA_deal_leader portraits = { civilian = { large = "GFX_portrait_USA_franklin_delano_roosevelt" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
+SP26_USA_fortress_leader = { name = SP26_USA_fortress_leader portraits = { civilian = { large = "GFX_portrait_USA_douglas_macarthur" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+SP26_USA_labour_leader = { name = SP26_USA_labour_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_USA_labour_leader" } }  country_leader = { ideology = marxism expire = "1965.1.1" } }
+SP26_FRA_front_leader = { name = SP26_FRA_front_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_FRA_front_leader" } }  country_leader = { ideology = socialism expire = "1965.1.1" } }
+SP26_FRA_order_leader = { name = SP26_FRA_order_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_FRA_order_leader" } }  country_leader = { ideology = despotism expire = "1965.1.1" } }
+SP26_FRA_commune_leader = { name = SP26_FRA_commune_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_FRA_commune_leader" } }  country_leader = { ideology = marxism expire = "1965.1.1" } }
+SP26_ENG_balance_leader = { name = SP26_ENG_balance_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_ENG_balance_leader" } }  country_leader = { ideology = conservatism expire = "1965.1.1" } }
+SP26_ENG_labour_leader = { name = SP26_ENG_labour_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_ENG_labour_leader" } }  country_leader = { ideology = socialism expire = "1965.1.1" } }
+SP26_ENG_emergency_leader = { name = SP26_ENG_emergency_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_ENG_emergency_leader" } }  country_leader = { ideology = fascism_ideology expire = "1965.1.1" } }
+SP26_ITA_revision_leader = { name = SP26_ITA_revision_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_ITA_revision_leader" } }  country_leader = { ideology = fascism_ideology expire = "1965.1.1" } }
+SP26_ITA_crown_leader = { name = SP26_ITA_crown_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_ITA_crown_leader" } }  country_leader = { ideology = liberalism expire = "1965.1.1" } }
+SP26_ITA_social_leader = { name = SP26_ITA_social_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_ITA_social_leader" } }  country_leader = { ideology = marxism expire = "1965.1.1" } }
+SP26_POL_federal_leader = { name = SP26_POL_federal_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_POL_federal_leader" } }  country_leader = { ideology = liberalism expire = "1965.1.1" } }
+SP26_POL_marshal_leader = { name = SP26_POL_marshal_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_POL_marshal_leader" } }  country_leader = { ideology = despotism expire = "1965.1.1" } }
+SP26_POL_social_leader = { name = SP26_POL_social_leader portraits = { civilian = { large = "GFX_portrait_POL_maria_koszutska" } } country_leader = { ideology = marxism expire = "1965.1.1" } }
+SP26_TUR_sultan_leader = { name = SP26_TUR_sultan_leader portraits = { civilian = { large = "GFX_SP40_portrait_TUR_abdulmecid_ii" } }  country_leader = { ideology = despotism expire = "1965.1.1" } }
+SP26_TUR_republic_leader = { name = SP26_TUR_republic_leader portraits = { civilian = { large = "GFX_SP40_portrait_TUR_mustafa_kemal" } }  country_leader = { ideology = conservatism expire = "1965.1.1" } }
+SP26_TUR_revenge_leader = { name = SP26_TUR_revenge_leader portraits = { civilian = { large = "GFX_SP40_portrait_TUR_fevzi_cakmak" } }  country_leader = { ideology = fascism_ideology expire = "1965.1.1" } }
+SP26_AUS_federal_leader = { name = SP26_AUS_federal_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_AUS_federal_leader" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
+SP26_AUS_councils_leader = { name = SP26_AUS_councils_leader country_leader = { ideology = marxism expire = "1965.1.1" } }
+SP26_GER_reconcile_leader = { name = SP26_GER_reconcile_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_GER_reconcile_leader" } } country_leader = { ideology = socialism expire = "1965.1.1" } }
+SP26_GER_crown_leader = { name = SP26_GER_crown_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_GER_crown_leader" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+SP26_GER_workers_leader = { name = SP26_GER_workers_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_GER_workers_leader" } }  country_leader = { ideology = marxism expire = "1965.1.1" } }
+SP26_WGR_labour_leader = { name = SP26_WGR_labour_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_WGR_labour_leader" } } country_leader = { ideology = marxism expire = "1965.1.1" } }
+SP26_WGR_directorate_leader = { name = SP26_WGR_directorate_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_WGR_directorate_leader" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+SP26_SOV_directorate_leader = { name = SP26_SOV_directorate_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_SOV_directorate_leader" } }  country_leader = { ideology = despotism expire = "1965.1.1" } }
+SP26_SOV_romanov_leader = { name = SP26_SOV_romanov_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_SOV_romanov_leader" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+SP26_SOV_revolution_leader = { name = SP26_SOV_revolution_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_SOV_revolution_leader" } }  country_leader = { ideology = marxism expire = "1965.1.1" } }
+SP26_POL_founder_leader = { name = SP26_POL_founder_leader portraits = { civilian = { large = "GFX_portrait_POL_ignacy_moscicki" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+SP26_TUR_communist_leader = { name = SP26_TUR_communist_leader portraits = { civilian = { large = "GFX_SP40_portrait_TUR_sefik_husnu" } } country_leader = { ideology = marxism expire = "1965.1.1" } }
+	SP26_RHI_wilhelm_marx = {
+		name = SP26_RHI_wilhelm_marx
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_RHI_wilhelm_marx"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1"
+		}
+	}
+	SP26_RHI_landtag = {
+		name = SP26_RHI_landtag
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_RHI_landtag"
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1"
+		}
+	}
+	SP26_RHI_ernst_telman = {
+		name = SP26_RHI_ernst_telman
+		portraits = {
+			civilian = {
+				large = "GFX_SP55_portrait_SP26_RHI_ernst_telman"
+			}
+		}
+		country_leader = {
+			ideology = marxism
+			expire = "1965.1.1"
+		}
+	}
+}

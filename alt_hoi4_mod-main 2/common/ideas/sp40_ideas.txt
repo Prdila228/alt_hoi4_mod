@@ -1,0 +1,300 @@
+ideas = {
+ country = {
+  # Армия
+  TUR_anatolian_rangers_idea = {
+   picture = generic_infantry_bonus
+   removal_cost = -1
+   modifier = {
+    attrition = -0.10
+    acclimatization_hot_climate_gain_factor = 0.20
+    acclimatization_cold_climate_gain_factor = 0.20
+   }
+  }
+
+  TUR_firepower_doctrine_idea = {
+   picture = generic_artillery_regiments
+   removal_cost = -1
+   modifier = {
+    army_artillery_attack_factor = 0.10
+    army_artillery_defence_factor = 0.10
+    army_infantry_defence_factor = 0.05
+   }
+  }
+
+  TUR_mobile_corps_idea = {
+   picture = generic_acquire_tanks
+   removal_cost = -1
+   modifier = {
+    army_armor_attack_factor = 0.10
+    army_armor_speed_factor = 0.08
+    motorized_attack_factor = 0.08
+   }
+  }
+
+  TUR_straits_bastion_idea = {
+   picture = generic_navy_bonus
+   removal_cost = -1
+   modifier = {
+    navy_submarine_attack_factor = 0.12
+    convoy_raiding_efficiency_factor = 0.15
+    naval_defense_factor = 0.10
+   }
+  }
+
+  TUR_modern_general_staff_idea = {
+   picture = generic_army_war_college
+   removal_cost = -1
+   modifier = {
+    army_org_factor = 0.06
+    planning_speed = 0.10
+    max_planning = 0.10
+   }
+  }
+
+  TUR_reborn_turkish_army_idea = {
+   picture = generic_army_war_college
+   removal_cost = -1
+   modifier = {
+    army_org_factor = 0.10
+    army_attack_factor = 0.06
+    army_defence_factor = 0.06
+    planning_speed = 0.15
+    supply_consumption_factor = -0.08
+   }
+  }
+
+  # Экономика
+  TUR_fragile_recovery_idea = {
+   picture = generic_goods_red_bonus
+   removal_cost = -1
+   modifier = {
+    consumer_goods_factor = -0.03
+    production_speed_buildings_factor = 0.05
+   }
+  }
+
+  TUR_etatism_economy_1 = {
+   picture = generic_production_bonus
+   removal_cost = -1
+   modifier = {
+    consumer_goods_factor = -0.05
+    production_speed_industrial_complex_factor = 0.08
+    production_speed_arms_factory_factor = 0.08
+   }
+  }
+
+  TUR_etatism_economy_2 = {
+   picture = generic_production_bonus
+   removal_cost = -1
+   modifier = {
+    consumer_goods_factor = -0.07
+    production_speed_industrial_complex_factor = 0.12
+    production_speed_arms_factory_factor = 0.12
+    local_resources_factor = 0.10
+   }
+  }
+
+  TUR_etatism_economy_3 = {
+   picture = generic_production_bonus
+   removal_cost = -1
+   modifier = {
+    consumer_goods_factor = -0.10
+    production_speed_industrial_complex_factor = 0.15
+    production_speed_arms_factory_factor = 0.15
+    local_resources_factor = 0.15
+    industrial_capacity_factory = 0.08
+   }
+  }
+
+  TUR_free_market_economy_1 = {
+   picture = generic_foreign_capital
+   removal_cost = -1
+   modifier = {
+    industrial_capacity_factory = 0.06
+    production_factory_max_efficiency_factor = 0.05
+    trade_opinion_factor = 0.15
+   }
+  }
+
+  TUR_free_market_economy_2 = {
+   picture = generic_foreign_capital
+   removal_cost = -1
+   modifier = {
+    industrial_capacity_factory = 0.10
+    production_factory_max_efficiency_factor = 0.08
+    production_speed_buildings_factor = 0.08
+    trade_opinion_factor = 0.25
+   }
+  }
+
+  TUR_free_market_economy_3 = {
+   picture = generic_foreign_capital
+   removal_cost = -1
+   modifier = {
+    industrial_capacity_factory = 0.14
+    production_factory_max_efficiency_factor = 0.12
+    production_speed_buildings_factor = 0.12
+    local_resources_factor = 0.10
+    trade_opinion_factor = 0.35
+   }
+  }
+
+  TUR_economic_miracle_idea = {
+   picture = generic_economic_increase
+   removal_cost = -1
+   modifier = {
+    production_speed_buildings_factor = 0.10
+    industrial_capacity_factory = 0.10
+    industrial_capacity_dockyard = 0.10
+    research_speed_factor = 0.05
+   }
+  }
+
+  TUR_liberal_miracle_idea = {
+   picture = generic_foreign_capital
+   removal_cost = -1
+   modifier = {
+    consumer_goods_factor = 0.08
+    industrial_capacity_factory = 0.08
+    production_factory_max_efficiency_factor = 0.10
+    production_speed_buildings_factor = 0.08
+    trade_opinion_factor = 0.40
+   }
+  }
+
+  # Политика и дипломатия
+  TUR_dem_parliament_idea = {
+   picture = generic_democratic_drift_bonus
+   removal_cost = -1
+   modifier = {
+    stability_factor = 0.06
+    political_power_gain = 0.15
+    democratic_drift = 0.05
+   }
+  }
+
+  TUR_dem_prosperous_republic_idea = {
+   picture = generic_democratic_drift_bonus
+   removal_cost = -1
+   modifier = {
+    stability_factor = 0.10
+    political_power_gain = 0.20
+    consumer_goods_factor = -0.05
+    production_speed_buildings_factor = 0.10
+    democratic_drift = 0.05
+   }
+  }
+
+  TUR_dem_beacon_of_liberty_idea = {
+   picture = generic_democratic_drift_bonus
+   removal_cost = -1
+   modifier = {
+    stability_factor = 0.15
+    war_support_factor = 0.08
+    political_power_gain = 0.25
+    industrial_capacity_factory = 0.12
+    army_core_defence_factor = 0.15
+  }
+  }
+
+  TUR_neu_sublime_porte_idea = {
+   picture = SP31_TUR_crown_idea
+   removal_cost = -1
+   modifier = {
+    stability_factor = 0.10
+    political_power_gain = 0.20
+    political_advisor_cost_factor = -0.20
+    neutrality_drift = 0.05
+   }
+  }
+
+  TUR_neu_imperial_guard_idea = {
+   picture = generic_manpower_bonus
+   removal_cost = -1
+   modifier = {
+    army_attack_factor = 0.08
+    army_defence_factor = 0.08
+    army_org_factor = 0.08
+    conscription = 0.015
+   }
+  }
+
+  TUR_neu_vilayet_admin_idea = {
+   picture = generic_oppression
+   removal_cost = -1
+   modifier = {
+    resistance_target = -0.25
+    compliance_gain = 0.25
+    non_core_manpower = 0.15
+   }
+  }
+
+  TUR_neu_pax_ottomana_idea = {
+   picture = SP40_quran
+   removal_cost = -1
+   modifier = {
+    stability_factor = 0.15
+    war_support_factor = 0.12
+    political_power_gain = 0.25
+    army_core_attack_factor = 0.10
+    army_core_defence_factor = 0.10
+    justify_war_goal_time = -0.20
+   }
+  }
+
+  TUR_com_revolutionary_state_idea = {
+   picture = generic_communism_drift_bonus
+   removal_cost = -1
+   modifier = {
+    communism_drift = 0.08
+    political_power_gain = 0.15
+    stability_factor = 0.05
+   }
+  }
+
+  TUR_com_planned_economy_idea = {
+   picture = generic_communism_drift_bonus
+   removal_cost = -1
+   modifier = {
+    communism_drift = 0.08
+    political_power_gain = 0.20
+    production_speed_buildings_factor = 0.10
+    industrial_capacity_factory = 0.08
+   }
+  }
+
+  TUR_com_socialist_union_hegemon_idea = {
+   picture = generic_communism_drift_bonus
+   removal_cost = -1
+   modifier = {
+    political_power_gain = 0.25
+    industrial_capacity_factory = 0.12
+    army_attack_factor = 0.08
+    army_defence_factor = 0.08
+    subjects_autonomy_gain = -0.5
+   }
+  }
+
+  # Территориальные нацдухи
+  TUR_reunified_homeland_idea = {
+   picture = generic_morale_bonus
+   removal_cost = -1
+   modifier = {
+    stability_factor = 0.10
+    war_support_factor = 0.08
+    army_core_defence_factor = 0.10
+   }
+  }
+
+  TUR_restored_ottoman_empire_idea = {
+   picture = SP31_TUR_crown_idea
+   removal_cost = -1
+   modifier = {
+    stability_factor = 0.15
+    war_support_factor = 0.12
+    conscription = 0.02
+    industrial_capacity_factory = 0.10
+   }
+  }
+ }
+}

@@ -1,0 +1,1 @@
+characters = { SP29_prussian_commander = { name = SP29_prussian_commander portraits = { civilian = { large = "GFX_SP55_portrait_SP29_prussian_commander" } } country_leader = { ideology = despotism expire = "1965.1.1" } } }

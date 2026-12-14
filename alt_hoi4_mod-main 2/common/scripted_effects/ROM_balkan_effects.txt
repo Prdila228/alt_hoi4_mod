@@ -1,0 +1,52 @@
+# Все эффекты вызываются из фокусов Румынии (ROOT = ROM).
+ROM_balkan_give_civilian_factory = {
+    capital_scope = {
+        add_extra_state_shared_building_slots = 1
+        add_building_construction = {
+            type = industrial_complex
+            level = 1
+            instant_build = yes
+        }
+    }
+    every_country = {
+        limit = {
+            is_in_faction_with = ROM
+            ROM = { is_faction_leader = yes }
+            NOT = { tag = ROM }
+        }
+        capital_scope = {
+        add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = industrial_complex
+                level = 1
+                instant_build = yes
+            }
+        }
+    }
+}
+
+ROM_balkan_give_military_factory = {
+    capital_scope = {
+        add_extra_state_shared_building_slots = 1
+        add_building_construction = {
+            type = arms_factory
+            level = 1
+            instant_build = yes
+        }
+    }
+    every_country = {
+        limit = {
+            is_in_faction_with = ROM
+            ROM = { is_faction_leader = yes }
+            NOT = { tag = ROM }
+        }
+        capital_scope = {
+        add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = arms_factory
+                level = 1
+                instant_build = yes
+            }
+        }
+    }
+}

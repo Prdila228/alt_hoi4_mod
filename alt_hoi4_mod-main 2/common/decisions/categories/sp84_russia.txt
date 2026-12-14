@@ -1,0 +1,1 @@
+SP84_white_crisis = { icon = generic_political_discourse allowed = { original_tag = WHT } visible = { has_country_flag = SP94_perm_timer NOT = { has_country_flag = SP94_perm_resolved } } }

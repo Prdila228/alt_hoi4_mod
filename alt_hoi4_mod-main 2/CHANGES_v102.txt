@@ -1,0 +1,5 @@
+v1.02 - Alsace and Russian Focus Art
+- Treaty of Paris: transfer and German core now target state 28 (Alsace-Lorraine), not state 17.
+- Reassigned 55 Russian State focus icons (military government, Romanovs, directorate, reunification, economy and armed forces) and 13 Denikin post-civil-war focus icons. Existing sprite and shine definitions retained. Communist underground icons unchanged.
+- No focus effects, prerequisites or other game mechanics changed.
+- Existing mod folder and launcher descriptor path retained for replacement.

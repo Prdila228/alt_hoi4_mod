@@ -1,0 +1,14 @@
+SP99_paris_treaty_effect = {
+ if = { limit = { original_tag = GER country_exists = FRA has_war_with = FRA controls_province = 11506 NOT = { has_country_flag = SP99_paris_treaty } }
+  set_country_flag = SP99_paris_treaty
+  FRA = { white_peace = { tag = GER } }
+  if = { limit = { NOT = { has_war_with = FRA } }
+   if = { limit = { 28 = { is_owned_by = FRA } } transfer_state = 28 add_state_core = 28 }
+   set_country_flag = SP53_france_defeated
+   add_timed_idea = { idea = SP99_GER_reparations days = 730 }
+   FRA = { set_country_flag = { flag = SP99_reparations_due days = 730 } add_timed_idea = { idea = SP99_FRA_reparations days = 730 } country_event = { id = sp99.1 } }
+   country_event = { id = sp99.2 }
+  }
+  else = { clr_country_flag = SP99_paris_treaty }
+ }
+}

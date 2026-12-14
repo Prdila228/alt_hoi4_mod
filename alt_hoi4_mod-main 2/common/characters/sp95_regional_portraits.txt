@@ -1,0 +1,3 @@
+characters = {
+ SP95_MOL_inculet = { name = SP95_MOL_inculet portraits = { civilian = { large = "GFX_SP95_portrait_98e17c036edf" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
+}

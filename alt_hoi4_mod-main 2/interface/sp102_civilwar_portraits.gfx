@@ -1,0 +1,23 @@
+spriteTypes = {
+ # https://commons.wikimedia.org/wiki/File:Andrej_Tupolev_(Letectv%C3%AD,_November_1937).jpg
+ spriteType = { name = "GFX_SP102_tupolev" texturefile = "gfx/leaders/SP102/tupolev.png" }
+ spriteType = { name = "GFX_SP102_tupolev_small" texturefile = "gfx/leaders/SP102/tupolev_small.png" }
+ # https://commons.wikimedia.org/wiki/File:Piotr_Struve_1912cr.jpg
+ spriteType = { name = "GFX_SP102_struve" texturefile = "gfx/leaders/SP102/struve.png" }
+ spriteType = { name = "GFX_SP102_struve_small" texturefile = "gfx/leaders/SP102/struve_small.png" }
+ # https://commons.wikimedia.org/wiki/Category:Sergei_Prokopovich
+ spriteType = { name = "GFX_SP102_prokopovich" texturefile = "gfx/leaders/SP102/prokopovich.png" }
+ spriteType = { name = "GFX_SP102_prokopovich_small" texturefile = "gfx/leaders/SP102/prokopovich_small.png" }
+ # https://soroka1736.ru/boris_bekkar (1919 group photo, standing at left)
+ spriteType = { name = "GFX_SP102_gins" texturefile = "gfx/leaders/SP102/gins.png" }
+ spriteType = { name = "GFX_SP102_gins_small" texturefile = "gfx/leaders/SP102/gins_small.png" }
+ # https://ru.wikipedia.org/wiki/Файл:Sakharov.jpg
+ spriteType = { name = "GFX_SP102_sakharov" texturefile = "gfx/leaders/SP102/sakharov.png" }
+ spriteType = { name = "GFX_SP102_sakharov_small" texturefile = "gfx/leaders/SP102/sakharov_small.png" }
+ # https://commons.wikimedia.org/wiki/File:Vladimir_Ilyich_Sidorin.jpg
+ spriteType = { name = "GFX_SP102_sidorin" texturefile = "gfx/leaders/SP102/sidorin.png" }
+ # https://1914ww.ru/biograf/bio_d/denisov_sv.php (Novocherkassk, 1918)
+ spriteType = { name = "GFX_SP102_denisov" texturefile = "gfx/leaders/SP102/denisov.png" }
+ # https://commons.wikimedia.org/wiki/File:SultanKilicGirey.jpg
+ spriteType = { name = "GFX_SP102_klych" texturefile = "gfx/leaders/SP102/klych.png" }
+}

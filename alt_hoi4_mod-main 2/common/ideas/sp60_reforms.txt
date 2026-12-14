@@ -1,0 +1,14 @@
+ideas = { country = {
+SP60_ROM_constitution = { picture = SP36_idea_7bb51abf95869f allowed = { original_tag = ROM } modifier = { political_power_gain = 0.05 consumer_goods_factor = -0.03 } }
+SP60_ROM_civic_service = { picture = SP36_idea_7bb51abf95869f allowed = { original_tag = ROM } modifier = { recruitable_population_factor = 0.03 training_time_army_factor = -0.05 } }
+SP60_ROM_free_press = { picture = SP36_idea_7bb51abf95869f allowed = { original_tag = ROM } modifier = { democratic_drift = 0.03 } }
+SP60_ROM_social_market = { picture = SP36_idea_7bb51abf95869f allowed = { original_tag = ROM } modifier = { production_speed_buildings_factor = 0.05 consumer_goods_factor = -0.05 } }
+SP60_ROM_clean_administration = { picture = SP36_idea_7bb51abf95869f allowed = { original_tag = ROM } modifier = { production_factory_max_efficiency_factor = 0.05 consumer_goods_factor = -0.03 } }
+SP60_ROM_balkan_staff = { picture = SP36_idea_7bb51abf95869f allowed = { original_tag = ROM } modifier = { planning_speed = 0.08 } }
+SP60_ROM_guardist_network = { picture = SP36_idea_7bb51abf95869f allowed = { original_tag = ROM } modifier = { recruitable_population_factor = 0.04 stability_factor = -0.02 } }
+SP60_ROM_technical_schools = { picture = SP36_idea_7bb51abf95869f allowed = { original_tag = ROM } modifier = { research_speed_factor = 0.03 } }
+SP60_ROM_logistics = { picture = SP36_idea_7bb51abf95869f allowed = { original_tag = ROM } modifier = { supply_consumption_factor = -0.05 } }
+SP60_WGR_regional_order = { picture = SP36_idea_7bb51abf95869f allowed = { original_tag = WGR } modifier = { political_power_gain = 0.05 stability_factor = 0.03 } }
+SP60_WGR_subject_market = { picture = SP36_idea_7bb51abf95869f allowed = { original_tag = WGR } modifier = { consumer_goods_factor = -0.05 industrial_capacity_factory = 0.05 } }
+SP60_WGR_subject_defence = { picture = SP36_idea_7bb51abf95869f allowed = { original_tag = WGR } modifier = { army_org_factor = 0.05 supply_consumption_factor = -0.05 } }
+} }

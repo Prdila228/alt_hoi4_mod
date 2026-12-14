@@ -1,0 +1,10 @@
+Sixtus Peace v0.98 — War and Mobilisation
+- Vynnychenko becomes the initial Directory leader; Skoropadsky remains the pre-independence Hetman.
+- Neutral Don is led by Pyotr Krasnov with his supplied historical portrait.
+- GGG: 300-day survival mission, Polish annexation on capitulation, white peace if Poland capitulates.
+- WHT: post-victory name, 730-day collapse timer and monthly desertion; RSF: 365-day offensive mission.
+- TSR/ZKS: final duel supply and offensive bonuses, and front-control AI.
+- German Polish subject decisions after annexation; new cosmetic tags reuse existing flags.
+- Five one-off Cossack mobilisations per country, five officer batches (10 units), five militia batches (10 units), four reserve depots.
+- USR: six-focus aid tree with four requests to RSF.
+- Original civil war effect and starting states unchanged; static checks only.

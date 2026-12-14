@@ -1,0 +1,5 @@
+RSF = {
+ male = { names = { Aleksandr Aleksey Anatoly Andrey Anton Arkady Boris Daniil Dmitriy Eduard Evgeniy Fedor Georgiy Grigoriy Igor Ilya Ivan Kirill Konstantin Leonid Lev Maksim Mikhail Nikolay Oleg Pavel Petr Roman Sergey Stepan Timofey Vasiliy Viktor Vladimir Vyacheslav Yakov Yuri } }
+ female = { names = { Aleksandra Anastasia Anna Daria Elena Elizaveta Evgeniya Galina Irina Katerina Klavdiya Larisa Lidia Lyubov Maria Marina Nadezhda Natalya Nina Olga Polina Sofia Tatiana Valentina Vera Zoya } }
+ surnames = { Abramov Alexandrov Alekseev Andreev Antonov Belov Bogdanov Borisov Denisov Dmitriev Egorov Fedorov Filippov Frolov Golubev Gromov Ivanov Karpov Kazakov Kiselev Kozlov Krasnov Kuznetsov Lebedev Makarov Markov Matveev Mikhailov Morozov Nikitin Novikov Orlov Pavlov Petrov Popov Prokhorov Romanov Semyonov Sergeev Smirnov Sokolov Sorokin Tarasov Tikhonov Titov Vasilyev Vinogradov Volkov Vorobyev Yakovlev Zaitsev Zakharov }
+}

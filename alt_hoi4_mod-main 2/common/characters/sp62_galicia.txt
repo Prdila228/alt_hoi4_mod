@@ -1,0 +1,12 @@
+characters = {
+ SP62_GGG_markov = {
+  name = SP62_GGG_markov
+  portraits = {
+   civilian = { large = "GFX_SP62_GGG_markov" }
+  }
+  country_leader = {
+   ideology = despotism
+   expire = "1965.1.1"
+  }
+ }
+}

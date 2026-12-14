@@ -1,0 +1,2 @@
+v1.07 - Prussian frontier
+Poznan (86) and Gdynia (807) are Prussian cores from the 1936 start. Starting ownership and Polish cores are unchanged. Both scripted Polish puppet decisions protect Poznan and, for Prussia, Gdynia, in addition to the existing Danzig safeguard. Protected Polish cores are temporarily masked during release and restored afterward. Prussian peace AI prioritizes Gdynia and discourages returning Poznan/Gdynia in puppet/liberation actions. The standard occupation-menu release was not modified.

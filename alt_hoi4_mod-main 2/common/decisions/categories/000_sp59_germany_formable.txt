@@ -1,0 +1,6 @@
+# Load before the vanilla category definition where first-entry precedence applies.
+germany_formable_category = {
+    icon = generic_formable_nations
+    allowed = { NOT = { original_tag = WGR } }
+    visible = { NOT = { original_tag = WGR } }
+}

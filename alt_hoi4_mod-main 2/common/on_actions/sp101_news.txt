@@ -1,0 +1,7 @@
+on_actions = {
+on_daily_RSF = { effect = { if = { limit = { has_war_with = WHT NOT = { has_global_flag = SP101_news_22 } } set_global_flag = SP101_news_22 news_event = { id = sp101_news.21 hours = 2 } } if = { limit = { SP83_has_won_russia = yes NOT = { has_global_flag = SP101_news_24 } } set_global_flag = SP101_news_24 news_event = { id = sp101_news.23 hours = 2 } } } }
+on_daily_WHT = { effect = { if = { limit = { has_country_flag = SP94_perm_failed NOT = { has_global_flag = SP101_news_23 } } set_global_flag = SP101_news_23 news_event = { id = sp101_news.22 hours = 2 } } if = { limit = { SP83_has_won_russia = yes NOT = { has_global_flag = SP101_news_25 } } set_global_flag = SP101_news_25 news_event = { id = sp101_news.24 hours = 2 } } } }
+on_daily_GGG = { effect = { if = { limit = { has_global_flag = SP94_wupr_created has_war_with = POL NOT = { has_global_flag = SP101_news_26 } } set_global_flag = SP101_news_26 news_event = { id = sp101_news.25 hours = 2 } } } }
+on_daily_USR = { effect = { if = { limit = { has_war_with = UKR NOT = { has_global_flag = SP101_news_27 } } set_global_flag = SP101_news_27 news_event = { id = sp101_news.26 hours = 2 } } } }
+on_daily_ZKS = { effect = { if = { limit = { has_war_with = TSR NOT = { has_global_flag = SP101_news_28 } } set_global_flag = SP101_news_28 news_event = { id = sp101_news.27 hours = 2 } } } }
+}

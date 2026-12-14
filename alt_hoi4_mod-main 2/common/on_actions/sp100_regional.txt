@@ -1,0 +1,677 @@
+on_actions = {
+ on_daily_RSF = { effect = {
+if = { limit = { has_country_flag = SP101_accepted_RSF_ARM country_exists = ARM }
+   if = { limit = { ARM = { is_subject_of = RSF } } set_autonomy = { target = ARM autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_ARM clr_country_flag = SP83_RSF_pending_ARM country_event = { id = sp83.900 } }
+   else_if = { limit = { ARM = { is_subject = no has_war = no } NOT = { has_war_with = ARM } } puppet = ARM set_autonomy = { target = ARM autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = ARM ARM = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = ARM } }
+   if = { limit = { is_in_faction_with = ARM is_faction_leader = yes } remove_from_faction = ARM }
+   else_if = { limit = { is_in_faction_with = ARM ARM = { is_faction_leader = no has_war = no } } ARM = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = ARM } } declare_war_on = { target = ARM type = annex_everything } if = { limit = { has_war_with = ARM } ARM = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_AZR country_exists = AZR }
+   if = { limit = { AZR = { is_subject_of = RSF } } set_autonomy = { target = AZR autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_AZR clr_country_flag = SP83_RSF_pending_AZR country_event = { id = sp83.900 } }
+   else_if = { limit = { AZR = { is_subject = no has_war = no } NOT = { has_war_with = AZR } } puppet = AZR set_autonomy = { target = AZR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = AZR AZR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = AZR } }
+   if = { limit = { is_in_faction_with = AZR is_faction_leader = yes } remove_from_faction = AZR }
+   else_if = { limit = { is_in_faction_with = AZR AZR = { is_faction_leader = no has_war = no } } AZR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = AZR } } declare_war_on = { target = AZR type = annex_everything } if = { limit = { has_war_with = AZR } AZR = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_BLR country_exists = BLR }
+   if = { limit = { BLR = { is_subject_of = RSF } } set_autonomy = { target = BLR autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_BLR clr_country_flag = SP83_RSF_pending_BLR country_event = { id = sp83.900 } }
+   else_if = { limit = { BLR = { is_subject = no has_war = no } NOT = { has_war_with = BLR } } puppet = BLR set_autonomy = { target = BLR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = BLR BLR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = BLR } }
+   if = { limit = { is_in_faction_with = BLR is_faction_leader = yes } remove_from_faction = BLR }
+   else_if = { limit = { is_in_faction_with = BLR BLR = { is_faction_leader = no has_war = no } } BLR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = BLR } } declare_war_on = { target = BLR type = annex_everything } if = { limit = { has_war_with = BLR } BLR = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_BSK country_exists = BSK }
+   if = { limit = { BSK = { is_subject_of = RSF } } set_autonomy = { target = BSK autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_BSK clr_country_flag = SP83_RSF_pending_BSK country_event = { id = sp83.900 } }
+   else_if = { limit = { BSK = { is_subject = no has_war = no } NOT = { has_war_with = BSK } } puppet = BSK set_autonomy = { target = BSK autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = BSK BSK = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = BSK } }
+   if = { limit = { is_in_faction_with = BSK is_faction_leader = yes } remove_from_faction = BSK }
+   else_if = { limit = { is_in_faction_with = BSK BSK = { is_faction_leader = no has_war = no } } BSK = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = BSK } } declare_war_on = { target = BSK type = annex_everything } if = { limit = { has_war_with = BSK } BSK = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_CHU country_exists = CHU }
+   if = { limit = { CHU = { is_subject_of = RSF } } set_autonomy = { target = CHU autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_CHU clr_country_flag = SP83_RSF_pending_CHU country_event = { id = sp83.900 } }
+   else_if = { limit = { CHU = { is_subject = no has_war = no } NOT = { has_war_with = CHU } } puppet = CHU set_autonomy = { target = CHU autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = CHU CHU = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = CHU } }
+   if = { limit = { is_in_faction_with = CHU is_faction_leader = yes } remove_from_faction = CHU }
+   else_if = { limit = { is_in_faction_with = CHU CHU = { is_faction_leader = no has_war = no } } CHU = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = CHU } } declare_war_on = { target = CHU type = annex_everything } if = { limit = { has_war_with = CHU } CHU = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_CIN country_exists = CIN }
+   if = { limit = { CIN = { is_subject_of = RSF } } set_autonomy = { target = CIN autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_CIN clr_country_flag = SP83_RSF_pending_CIN country_event = { id = sp83.900 } }
+   else_if = { limit = { CIN = { is_subject = no has_war = no } NOT = { has_war_with = CIN } } puppet = CIN set_autonomy = { target = CIN autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = CIN CIN = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = CIN } }
+   if = { limit = { is_in_faction_with = CIN is_faction_leader = yes } remove_from_faction = CIN }
+   else_if = { limit = { is_in_faction_with = CIN CIN = { is_faction_leader = no has_war = no } } CIN = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = CIN } } declare_war_on = { target = CIN type = annex_everything } if = { limit = { has_war_with = CIN } CIN = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_CRI country_exists = CRI }
+   if = { limit = { CRI = { is_subject_of = RSF } } set_autonomy = { target = CRI autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_CRI clr_country_flag = SP83_RSF_pending_CRI country_event = { id = sp83.900 } }
+   else_if = { limit = { CRI = { is_subject = no has_war = no } NOT = { has_war_with = CRI } } puppet = CRI set_autonomy = { target = CRI autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = CRI CRI = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = CRI } }
+   if = { limit = { is_in_faction_with = CRI is_faction_leader = yes } remove_from_faction = CRI }
+   else_if = { limit = { is_in_faction_with = CRI CRI = { is_faction_leader = no has_war = no } } CRI = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = CRI } } declare_war_on = { target = CRI type = annex_everything } if = { limit = { has_war_with = CRI } CRI = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_DAG country_exists = DAG }
+   if = { limit = { DAG = { is_subject_of = RSF } } set_autonomy = { target = DAG autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_DAG clr_country_flag = SP83_RSF_pending_DAG country_event = { id = sp83.900 } }
+   else_if = { limit = { DAG = { is_subject = no has_war = no } NOT = { has_war_with = DAG } } puppet = DAG set_autonomy = { target = DAG autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = DAG DAG = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = DAG } }
+   if = { limit = { is_in_faction_with = DAG is_faction_leader = yes } remove_from_faction = DAG }
+   else_if = { limit = { is_in_faction_with = DAG DAG = { is_faction_leader = no has_war = no } } DAG = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = DAG } } declare_war_on = { target = DAG type = annex_everything } if = { limit = { has_war_with = DAG } DAG = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_EST country_exists = EST }
+   if = { limit = { EST = { is_subject_of = RSF } } set_autonomy = { target = EST autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_EST clr_country_flag = SP83_RSF_pending_EST country_event = { id = sp83.900 } }
+   else_if = { limit = { EST = { is_subject = no has_war = no } NOT = { has_war_with = EST } } puppet = EST set_autonomy = { target = EST autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = EST EST = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = EST } }
+   if = { limit = { is_in_faction_with = EST is_faction_leader = yes } remove_from_faction = EST }
+   else_if = { limit = { is_in_faction_with = EST EST = { is_faction_leader = no has_war = no } } EST = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = EST } } declare_war_on = { target = EST type = annex_everything } if = { limit = { has_war_with = EST } EST = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_FIN country_exists = FIN }
+   if = { limit = { FIN = { is_subject_of = RSF } } set_autonomy = { target = FIN autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_FIN clr_country_flag = SP83_RSF_pending_FIN country_event = { id = sp83.900 } }
+   else_if = { limit = { FIN = { is_subject = no has_war = no } NOT = { has_war_with = FIN } } puppet = FIN set_autonomy = { target = FIN autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = FIN FIN = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = FIN } }
+   if = { limit = { is_in_faction_with = FIN is_faction_leader = yes } remove_from_faction = FIN }
+   else_if = { limit = { is_in_faction_with = FIN FIN = { is_faction_leader = no has_war = no } } FIN = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = FIN } } declare_war_on = { target = FIN type = annex_everything } if = { limit = { has_war_with = FIN } FIN = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_GEO country_exists = GEO }
+   if = { limit = { GEO = { is_subject_of = RSF } } set_autonomy = { target = GEO autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_GEO clr_country_flag = SP83_RSF_pending_GEO country_event = { id = sp83.900 } }
+   else_if = { limit = { GEO = { is_subject = no has_war = no } NOT = { has_war_with = GEO } } puppet = GEO set_autonomy = { target = GEO autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = GEO GEO = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = GEO } }
+   if = { limit = { is_in_faction_with = GEO is_faction_leader = yes } remove_from_faction = GEO }
+   else_if = { limit = { is_in_faction_with = GEO GEO = { is_faction_leader = no has_war = no } } GEO = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = GEO } } declare_war_on = { target = GEO type = annex_everything } if = { limit = { has_war_with = GEO } GEO = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_GGG country_exists = GGG }
+   if = { limit = { GGG = { is_subject_of = RSF } } set_autonomy = { target = GGG autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_GGG clr_country_flag = SP83_RSF_pending_GGG country_event = { id = sp83.900 } }
+   else_if = { limit = { GGG = { is_subject = no has_war = no } NOT = { has_war_with = GGG } } puppet = GGG set_autonomy = { target = GGG autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = GGG GGG = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = GGG } }
+   if = { limit = { is_in_faction_with = GGG is_faction_leader = yes } remove_from_faction = GGG }
+   else_if = { limit = { is_in_faction_with = GGG GGG = { is_faction_leader = no has_war = no } } GGG = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = GGG } } declare_war_on = { target = GGG type = annex_everything } if = { limit = { has_war_with = GGG } GGG = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_KAL country_exists = KAL }
+   if = { limit = { KAL = { is_subject_of = RSF } } set_autonomy = { target = KAL autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_KAL clr_country_flag = SP83_RSF_pending_KAL country_event = { id = sp83.900 } }
+   else_if = { limit = { KAL = { is_subject = no has_war = no } NOT = { has_war_with = KAL } } puppet = KAL set_autonomy = { target = KAL autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KAL KAL = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KAL } }
+   if = { limit = { is_in_faction_with = KAL is_faction_leader = yes } remove_from_faction = KAL }
+   else_if = { limit = { is_in_faction_with = KAL KAL = { is_faction_leader = no has_war = no } } KAL = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KAL } } declare_war_on = { target = KAL type = annex_everything } if = { limit = { has_war_with = KAL } KAL = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_KAR country_exists = KAR }
+   if = { limit = { KAR = { is_subject_of = RSF } } set_autonomy = { target = KAR autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_KAR clr_country_flag = SP83_RSF_pending_KAR country_event = { id = sp83.900 } }
+   else_if = { limit = { KAR = { is_subject = no has_war = no } NOT = { has_war_with = KAR } } puppet = KAR set_autonomy = { target = KAR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KAR KAR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KAR } }
+   if = { limit = { is_in_faction_with = KAR is_faction_leader = yes } remove_from_faction = KAR }
+   else_if = { limit = { is_in_faction_with = KAR KAR = { is_faction_leader = no has_war = no } } KAR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KAR } } declare_war_on = { target = KAR type = annex_everything } if = { limit = { has_war_with = KAR } KAR = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_KAZ country_exists = KAZ }
+   if = { limit = { KAZ = { is_subject_of = RSF } } set_autonomy = { target = KAZ autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_KAZ clr_country_flag = SP83_RSF_pending_KAZ country_event = { id = sp83.900 } }
+   else_if = { limit = { KAZ = { is_subject = no has_war = no } NOT = { has_war_with = KAZ } } puppet = KAZ set_autonomy = { target = KAZ autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KAZ KAZ = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KAZ } }
+   if = { limit = { is_in_faction_with = KAZ is_faction_leader = yes } remove_from_faction = KAZ }
+   else_if = { limit = { is_in_faction_with = KAZ KAZ = { is_faction_leader = no has_war = no } } KAZ = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KAZ } } declare_war_on = { target = KAZ type = annex_everything } if = { limit = { has_war_with = KAZ } KAZ = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_KBK country_exists = KBK }
+   if = { limit = { KBK = { is_subject_of = RSF } } set_autonomy = { target = KBK autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_KBK clr_country_flag = SP83_RSF_pending_KBK country_event = { id = sp83.900 } }
+   else_if = { limit = { KBK = { is_subject = no has_war = no } NOT = { has_war_with = KBK } } puppet = KBK set_autonomy = { target = KBK autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KBK KBK = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KBK } }
+   if = { limit = { is_in_faction_with = KBK is_faction_leader = yes } remove_from_faction = KBK }
+   else_if = { limit = { is_in_faction_with = KBK KBK = { is_faction_leader = no has_war = no } } KBK = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KBK } } declare_war_on = { target = KBK type = annex_everything } if = { limit = { has_war_with = KBK } KBK = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_KOM country_exists = KOM }
+   if = { limit = { KOM = { is_subject_of = RSF } } set_autonomy = { target = KOM autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_KOM clr_country_flag = SP83_RSF_pending_KOM country_event = { id = sp83.900 } }
+   else_if = { limit = { KOM = { is_subject = no has_war = no } NOT = { has_war_with = KOM } } puppet = KOM set_autonomy = { target = KOM autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KOM KOM = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KOM } }
+   if = { limit = { is_in_faction_with = KOM is_faction_leader = yes } remove_from_faction = KOM }
+   else_if = { limit = { is_in_faction_with = KOM KOM = { is_faction_leader = no has_war = no } } KOM = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KOM } } declare_war_on = { target = KOM type = annex_everything } if = { limit = { has_war_with = KOM } KOM = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_KYR country_exists = KYR }
+   if = { limit = { KYR = { is_subject_of = RSF } } set_autonomy = { target = KYR autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_KYR clr_country_flag = SP83_RSF_pending_KYR country_event = { id = sp83.900 } }
+   else_if = { limit = { KYR = { is_subject = no has_war = no } NOT = { has_war_with = KYR } } puppet = KYR set_autonomy = { target = KYR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KYR KYR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KYR } }
+   if = { limit = { is_in_faction_with = KYR is_faction_leader = yes } remove_from_faction = KYR }
+   else_if = { limit = { is_in_faction_with = KYR KYR = { is_faction_leader = no has_war = no } } KYR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KYR } } declare_war_on = { target = KYR type = annex_everything } if = { limit = { has_war_with = KYR } KYR = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_LAT country_exists = LAT }
+   if = { limit = { LAT = { is_subject_of = RSF } } set_autonomy = { target = LAT autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_LAT clr_country_flag = SP83_RSF_pending_LAT country_event = { id = sp83.900 } }
+   else_if = { limit = { LAT = { is_subject = no has_war = no } NOT = { has_war_with = LAT } } puppet = LAT set_autonomy = { target = LAT autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = LAT LAT = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = LAT } }
+   if = { limit = { is_in_faction_with = LAT is_faction_leader = yes } remove_from_faction = LAT }
+   else_if = { limit = { is_in_faction_with = LAT LAT = { is_faction_leader = no has_war = no } } LAT = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = LAT } } declare_war_on = { target = LAT type = annex_everything } if = { limit = { has_war_with = LAT } LAT = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_LIT country_exists = LIT }
+   if = { limit = { LIT = { is_subject_of = RSF } } set_autonomy = { target = LIT autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_LIT clr_country_flag = SP83_RSF_pending_LIT country_event = { id = sp83.900 } }
+   else_if = { limit = { LIT = { is_subject = no has_war = no } NOT = { has_war_with = LIT } } puppet = LIT set_autonomy = { target = LIT autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = LIT LIT = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = LIT } }
+   if = { limit = { is_in_faction_with = LIT is_faction_leader = yes } remove_from_faction = LIT }
+   else_if = { limit = { is_in_faction_with = LIT LIT = { is_faction_leader = no has_war = no } } LIT = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = LIT } } declare_war_on = { target = LIT type = annex_everything } if = { limit = { has_war_with = LIT } LIT = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_MEL country_exists = MEL }
+   if = { limit = { MEL = { is_subject_of = RSF } } set_autonomy = { target = MEL autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_MEL clr_country_flag = SP83_RSF_pending_MEL country_event = { id = sp83.900 } }
+   else_if = { limit = { MEL = { is_subject = no has_war = no } NOT = { has_war_with = MEL } } puppet = MEL set_autonomy = { target = MEL autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = MEL MEL = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = MEL } }
+   if = { limit = { is_in_faction_with = MEL is_faction_leader = yes } remove_from_faction = MEL }
+   else_if = { limit = { is_in_faction_with = MEL MEL = { is_faction_leader = no has_war = no } } MEL = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = MEL } } declare_war_on = { target = MEL type = annex_everything } if = { limit = { has_war_with = MEL } MEL = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_MOL country_exists = MOL }
+   if = { limit = { MOL = { is_subject_of = RSF } } set_autonomy = { target = MOL autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_MOL clr_country_flag = SP83_RSF_pending_MOL country_event = { id = sp83.900 } }
+   else_if = { limit = { MOL = { is_subject = no has_war = no } NOT = { has_war_with = MOL } } puppet = MOL set_autonomy = { target = MOL autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = MOL MOL = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = MOL } }
+   if = { limit = { is_in_faction_with = MOL is_faction_leader = yes } remove_from_faction = MOL }
+   else_if = { limit = { is_in_faction_with = MOL MOL = { is_faction_leader = no has_war = no } } MOL = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = MOL } } declare_war_on = { target = MOL type = annex_everything } if = { limit = { has_war_with = MOL } MOL = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_NEN country_exists = NEN }
+   if = { limit = { NEN = { is_subject_of = RSF } } set_autonomy = { target = NEN autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_NEN clr_country_flag = SP83_RSF_pending_NEN country_event = { id = sp83.900 } }
+   else_if = { limit = { NEN = { is_subject = no has_war = no } NOT = { has_war_with = NEN } } puppet = NEN set_autonomy = { target = NEN autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = NEN NEN = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = NEN } }
+   if = { limit = { is_in_faction_with = NEN is_faction_leader = yes } remove_from_faction = NEN }
+   else_if = { limit = { is_in_faction_with = NEN NEN = { is_faction_leader = no has_war = no } } NEN = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = NEN } } declare_war_on = { target = NEN type = annex_everything } if = { limit = { has_war_with = NEN } NEN = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_NOA country_exists = NOA }
+   if = { limit = { NOA = { is_subject_of = RSF } } set_autonomy = { target = NOA autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_NOA clr_country_flag = SP83_RSF_pending_NOA country_event = { id = sp83.900 } }
+   else_if = { limit = { NOA = { is_subject = no has_war = no } NOT = { has_war_with = NOA } } puppet = NOA set_autonomy = { target = NOA autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = NOA NOA = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = NOA } }
+   if = { limit = { is_in_faction_with = NOA is_faction_leader = yes } remove_from_faction = NOA }
+   else_if = { limit = { is_in_faction_with = NOA NOA = { is_faction_leader = no has_war = no } } NOA = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = NOA } } declare_war_on = { target = NOA type = annex_everything } if = { limit = { has_war_with = NOA } NOA = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_TAJ country_exists = TAJ }
+   if = { limit = { TAJ = { is_subject_of = RSF } } set_autonomy = { target = TAJ autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_TAJ clr_country_flag = SP83_RSF_pending_TAJ country_event = { id = sp83.900 } }
+   else_if = { limit = { TAJ = { is_subject = no has_war = no } NOT = { has_war_with = TAJ } } puppet = TAJ set_autonomy = { target = TAJ autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = TAJ TAJ = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TAJ } }
+   if = { limit = { is_in_faction_with = TAJ is_faction_leader = yes } remove_from_faction = TAJ }
+   else_if = { limit = { is_in_faction_with = TAJ TAJ = { is_faction_leader = no has_war = no } } TAJ = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = TAJ } } declare_war_on = { target = TAJ type = annex_everything } if = { limit = { has_war_with = TAJ } TAJ = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_TAT country_exists = TAT }
+   if = { limit = { TAT = { is_subject_of = RSF } } set_autonomy = { target = TAT autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_TAT clr_country_flag = SP83_RSF_pending_TAT country_event = { id = sp83.900 } }
+   else_if = { limit = { TAT = { is_subject = no has_war = no } NOT = { has_war_with = TAT } } puppet = TAT set_autonomy = { target = TAT autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = TAT TAT = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TAT } }
+   if = { limit = { is_in_faction_with = TAT is_faction_leader = yes } remove_from_faction = TAT }
+   else_if = { limit = { is_in_faction_with = TAT TAT = { is_faction_leader = no has_war = no } } TAT = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = TAT } } declare_war_on = { target = TAT type = annex_everything } if = { limit = { has_war_with = TAT } TAT = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_TMS country_exists = TMS }
+   if = { limit = { TMS = { is_subject_of = RSF } } set_autonomy = { target = TMS autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_TMS clr_country_flag = SP83_RSF_pending_TMS country_event = { id = sp83.900 } }
+   else_if = { limit = { TMS = { is_subject = no has_war = no } NOT = { has_war_with = TMS } } puppet = TMS set_autonomy = { target = TMS autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = TMS TMS = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TMS } }
+   if = { limit = { is_in_faction_with = TMS is_faction_leader = yes } remove_from_faction = TMS }
+   else_if = { limit = { is_in_faction_with = TMS TMS = { is_faction_leader = no has_war = no } } TMS = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = TMS } } declare_war_on = { target = TMS type = annex_everything } if = { limit = { has_war_with = TMS } TMS = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_UDM country_exists = UDM }
+   if = { limit = { UDM = { is_subject_of = RSF } } set_autonomy = { target = UDM autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_UDM clr_country_flag = SP83_RSF_pending_UDM country_event = { id = sp83.900 } }
+   else_if = { limit = { UDM = { is_subject = no has_war = no } NOT = { has_war_with = UDM } } puppet = UDM set_autonomy = { target = UDM autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = UDM UDM = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UDM } }
+   if = { limit = { is_in_faction_with = UDM is_faction_leader = yes } remove_from_faction = UDM }
+   else_if = { limit = { is_in_faction_with = UDM UDM = { is_faction_leader = no has_war = no } } UDM = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = UDM } } declare_war_on = { target = UDM type = annex_everything } if = { limit = { has_war_with = UDM } UDM = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_UKR country_exists = UKR }
+   if = { limit = { UKR = { is_subject_of = RSF } } set_autonomy = { target = UKR autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_UKR clr_country_flag = SP83_RSF_pending_UKR country_event = { id = sp83.900 } }
+   else_if = { limit = { UKR = { is_subject = no has_war = no } NOT = { has_war_with = UKR } } puppet = UKR set_autonomy = { target = UKR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = UKR UKR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UKR } }
+   if = { limit = { is_in_faction_with = UKR is_faction_leader = yes } remove_from_faction = UKR }
+   else_if = { limit = { is_in_faction_with = UKR UKR = { is_faction_leader = no has_war = no } } UKR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = UKR } } declare_war_on = { target = UKR type = annex_everything } if = { limit = { has_war_with = UKR } UKR = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_UZB country_exists = UZB }
+   if = { limit = { UZB = { is_subject_of = RSF } } set_autonomy = { target = UZB autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_UZB clr_country_flag = SP83_RSF_pending_UZB country_event = { id = sp83.900 } }
+   else_if = { limit = { UZB = { is_subject = no has_war = no } NOT = { has_war_with = UZB } } puppet = UZB set_autonomy = { target = UZB autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = UZB UZB = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UZB } }
+   if = { limit = { is_in_faction_with = UZB is_faction_leader = yes } remove_from_faction = UZB }
+   else_if = { limit = { is_in_faction_with = UZB UZB = { is_faction_leader = no has_war = no } } UZB = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = UZB } } declare_war_on = { target = UZB type = annex_everything } if = { limit = { has_war_with = UZB } UZB = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_VGE country_exists = VGE }
+   if = { limit = { VGE = { is_subject_of = RSF } } set_autonomy = { target = VGE autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_VGE clr_country_flag = SP83_RSF_pending_VGE country_event = { id = sp83.900 } }
+   else_if = { limit = { VGE = { is_subject = no has_war = no } NOT = { has_war_with = VGE } } puppet = VGE set_autonomy = { target = VGE autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = VGE VGE = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = VGE } }
+   if = { limit = { is_in_faction_with = VGE is_faction_leader = yes } remove_from_faction = VGE }
+   else_if = { limit = { is_in_faction_with = VGE VGE = { is_faction_leader = no has_war = no } } VGE = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = VGE } } declare_war_on = { target = VGE type = annex_everything } if = { limit = { has_war_with = VGE } VGE = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_DON country_exists = DON }
+   if = { limit = { DON = { is_subject_of = RSF } } set_autonomy = { target = DON autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_DON clr_country_flag = SP83_RSF_pending_DON country_event = { id = sp83.900 } }
+   else_if = { limit = { DON = { is_subject = no has_war = no } NOT = { has_war_with = DON } } puppet = DON set_autonomy = { target = DON autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = DON DON = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = DON } }
+   if = { limit = { is_in_faction_with = DON is_faction_leader = yes } remove_from_faction = DON }
+   else_if = { limit = { is_in_faction_with = DON DON = { is_faction_leader = no has_war = no } } DON = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = DON } } declare_war_on = { target = DON type = annex_everything } if = { limit = { has_war_with = DON } DON = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_KUB country_exists = KUB }
+   if = { limit = { KUB = { is_subject_of = RSF } } set_autonomy = { target = KUB autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_KUB clr_country_flag = SP83_RSF_pending_KUB country_event = { id = sp83.900 } }
+   else_if = { limit = { KUB = { is_subject = no has_war = no } NOT = { has_war_with = KUB } } puppet = KUB set_autonomy = { target = KUB autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KUB KUB = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KUB } }
+   if = { limit = { is_in_faction_with = KUB is_faction_leader = yes } remove_from_faction = KUB }
+   else_if = { limit = { is_in_faction_with = KUB KUB = { is_faction_leader = no has_war = no } } KUB = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KUB } } declare_war_on = { target = KUB type = annex_everything } if = { limit = { has_war_with = KUB } KUB = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_MLR country_exists = MLR }
+   if = { limit = { MLR = { is_subject_of = RSF } } set_autonomy = { target = MLR autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_MLR clr_country_flag = SP83_RSF_pending_MLR country_event = { id = sp83.900 } }
+   else_if = { limit = { MLR = { is_subject = no has_war = no } NOT = { has_war_with = MLR } } puppet = MLR set_autonomy = { target = MLR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = MLR MLR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = MLR } }
+   if = { limit = { is_in_faction_with = MLR is_faction_leader = yes } remove_from_faction = MLR }
+   else_if = { limit = { is_in_faction_with = MLR MLR = { is_faction_leader = no has_war = no } } MLR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = MLR } } declare_war_on = { target = MLR type = annex_everything } if = { limit = { has_war_with = MLR } MLR = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_USR country_exists = USR }
+   if = { limit = { USR = { is_subject_of = RSF } } set_autonomy = { target = USR autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_USR clr_country_flag = SP83_RSF_pending_USR country_event = { id = sp83.900 } }
+   else_if = { limit = { USR = { is_subject = no has_war = no } NOT = { has_war_with = USR } } puppet = USR set_autonomy = { target = USR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = USR USR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = USR } }
+   if = { limit = { is_in_faction_with = USR is_faction_leader = yes } remove_from_faction = USR }
+   else_if = { limit = { is_in_faction_with = USR USR = { is_faction_leader = no has_war = no } } USR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = USR } } declare_war_on = { target = USR type = annex_everything } if = { limit = { has_war_with = USR } USR = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_TSR country_exists = TSR }
+   if = { limit = { TSR = { is_subject_of = RSF } } set_autonomy = { target = TSR autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_TSR clr_country_flag = SP83_RSF_pending_TSR country_event = { id = sp83.900 } }
+   else_if = { limit = { TSR = { is_subject = no has_war = no } NOT = { has_war_with = TSR } } puppet = TSR set_autonomy = { target = TSR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = TSR TSR = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TSR } }
+   if = { limit = { is_in_faction_with = TSR is_faction_leader = yes } remove_from_faction = TSR }
+   else_if = { limit = { is_in_faction_with = TSR TSR = { is_faction_leader = no has_war = no } } TSR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = TSR } } declare_war_on = { target = TSR type = annex_everything } if = { limit = { has_war_with = TSR } TSR = { clr_country_flag = SP100_refused_RSF } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_RSF_ZKS country_exists = ZKS }
+   if = { limit = { ZKS = { is_subject_of = RSF } } set_autonomy = { target = ZKS autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_RSF_ZKS clr_country_flag = SP83_RSF_pending_ZKS country_event = { id = sp83.900 } }
+   else_if = { limit = { ZKS = { is_subject = no has_war = no } NOT = { has_war_with = ZKS } } puppet = ZKS set_autonomy = { target = ZKS autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = ZKS ZKS = { has_country_flag = SP100_refused_RSF is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = ZKS } }
+   if = { limit = { is_in_faction_with = ZKS is_faction_leader = yes } remove_from_faction = ZKS }
+   else_if = { limit = { is_in_faction_with = ZKS ZKS = { is_faction_leader = no has_war = no } } ZKS = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = ZKS } } declare_war_on = { target = ZKS type = annex_everything } if = { limit = { has_war_with = ZKS } ZKS = { clr_country_flag = SP100_refused_RSF } } }
+  }
+} }
+ on_daily_WHT = { effect = {
+if = { limit = { has_country_flag = SP101_accepted_WHT_ARM country_exists = ARM }
+   if = { limit = { ARM = { is_subject_of = WHT } } set_autonomy = { target = ARM autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_ARM clr_country_flag = SP83_WHT_pending_ARM country_event = { id = sp83.900 } }
+   else_if = { limit = { ARM = { is_subject = no has_war = no } NOT = { has_war_with = ARM } } puppet = ARM set_autonomy = { target = ARM autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = ARM ARM = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = ARM } }
+   if = { limit = { is_in_faction_with = ARM is_faction_leader = yes } remove_from_faction = ARM }
+   else_if = { limit = { is_in_faction_with = ARM ARM = { is_faction_leader = no has_war = no } } ARM = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = ARM } } declare_war_on = { target = ARM type = annex_everything } if = { limit = { has_war_with = ARM } ARM = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_AZR country_exists = AZR }
+   if = { limit = { AZR = { is_subject_of = WHT } } set_autonomy = { target = AZR autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_AZR clr_country_flag = SP83_WHT_pending_AZR country_event = { id = sp83.900 } }
+   else_if = { limit = { AZR = { is_subject = no has_war = no } NOT = { has_war_with = AZR } } puppet = AZR set_autonomy = { target = AZR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = AZR AZR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = AZR } }
+   if = { limit = { is_in_faction_with = AZR is_faction_leader = yes } remove_from_faction = AZR }
+   else_if = { limit = { is_in_faction_with = AZR AZR = { is_faction_leader = no has_war = no } } AZR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = AZR } } declare_war_on = { target = AZR type = annex_everything } if = { limit = { has_war_with = AZR } AZR = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_BLR country_exists = BLR }
+   if = { limit = { BLR = { is_subject_of = WHT } } set_autonomy = { target = BLR autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_BLR clr_country_flag = SP83_WHT_pending_BLR country_event = { id = sp83.900 } }
+   else_if = { limit = { BLR = { is_subject = no has_war = no } NOT = { has_war_with = BLR } } puppet = BLR set_autonomy = { target = BLR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = BLR BLR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = BLR } }
+   if = { limit = { is_in_faction_with = BLR is_faction_leader = yes } remove_from_faction = BLR }
+   else_if = { limit = { is_in_faction_with = BLR BLR = { is_faction_leader = no has_war = no } } BLR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = BLR } } declare_war_on = { target = BLR type = annex_everything } if = { limit = { has_war_with = BLR } BLR = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_BSK country_exists = BSK }
+   if = { limit = { BSK = { is_subject_of = WHT } } set_autonomy = { target = BSK autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_BSK clr_country_flag = SP83_WHT_pending_BSK country_event = { id = sp83.900 } }
+   else_if = { limit = { BSK = { is_subject = no has_war = no } NOT = { has_war_with = BSK } } puppet = BSK set_autonomy = { target = BSK autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = BSK BSK = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = BSK } }
+   if = { limit = { is_in_faction_with = BSK is_faction_leader = yes } remove_from_faction = BSK }
+   else_if = { limit = { is_in_faction_with = BSK BSK = { is_faction_leader = no has_war = no } } BSK = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = BSK } } declare_war_on = { target = BSK type = annex_everything } if = { limit = { has_war_with = BSK } BSK = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_CHU country_exists = CHU }
+   if = { limit = { CHU = { is_subject_of = WHT } } set_autonomy = { target = CHU autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_CHU clr_country_flag = SP83_WHT_pending_CHU country_event = { id = sp83.900 } }
+   else_if = { limit = { CHU = { is_subject = no has_war = no } NOT = { has_war_with = CHU } } puppet = CHU set_autonomy = { target = CHU autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = CHU CHU = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = CHU } }
+   if = { limit = { is_in_faction_with = CHU is_faction_leader = yes } remove_from_faction = CHU }
+   else_if = { limit = { is_in_faction_with = CHU CHU = { is_faction_leader = no has_war = no } } CHU = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = CHU } } declare_war_on = { target = CHU type = annex_everything } if = { limit = { has_war_with = CHU } CHU = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_CIN country_exists = CIN }
+   if = { limit = { CIN = { is_subject_of = WHT } } set_autonomy = { target = CIN autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_CIN clr_country_flag = SP83_WHT_pending_CIN country_event = { id = sp83.900 } }
+   else_if = { limit = { CIN = { is_subject = no has_war = no } NOT = { has_war_with = CIN } } puppet = CIN set_autonomy = { target = CIN autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = CIN CIN = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = CIN } }
+   if = { limit = { is_in_faction_with = CIN is_faction_leader = yes } remove_from_faction = CIN }
+   else_if = { limit = { is_in_faction_with = CIN CIN = { is_faction_leader = no has_war = no } } CIN = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = CIN } } declare_war_on = { target = CIN type = annex_everything } if = { limit = { has_war_with = CIN } CIN = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_CRI country_exists = CRI }
+   if = { limit = { CRI = { is_subject_of = WHT } } set_autonomy = { target = CRI autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_CRI clr_country_flag = SP83_WHT_pending_CRI country_event = { id = sp83.900 } }
+   else_if = { limit = { CRI = { is_subject = no has_war = no } NOT = { has_war_with = CRI } } puppet = CRI set_autonomy = { target = CRI autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = CRI CRI = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = CRI } }
+   if = { limit = { is_in_faction_with = CRI is_faction_leader = yes } remove_from_faction = CRI }
+   else_if = { limit = { is_in_faction_with = CRI CRI = { is_faction_leader = no has_war = no } } CRI = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = CRI } } declare_war_on = { target = CRI type = annex_everything } if = { limit = { has_war_with = CRI } CRI = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_DAG country_exists = DAG }
+   if = { limit = { DAG = { is_subject_of = WHT } } set_autonomy = { target = DAG autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_DAG clr_country_flag = SP83_WHT_pending_DAG country_event = { id = sp83.900 } }
+   else_if = { limit = { DAG = { is_subject = no has_war = no } NOT = { has_war_with = DAG } } puppet = DAG set_autonomy = { target = DAG autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = DAG DAG = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = DAG } }
+   if = { limit = { is_in_faction_with = DAG is_faction_leader = yes } remove_from_faction = DAG }
+   else_if = { limit = { is_in_faction_with = DAG DAG = { is_faction_leader = no has_war = no } } DAG = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = DAG } } declare_war_on = { target = DAG type = annex_everything } if = { limit = { has_war_with = DAG } DAG = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_EST country_exists = EST }
+   if = { limit = { EST = { is_subject_of = WHT } } set_autonomy = { target = EST autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_EST clr_country_flag = SP83_WHT_pending_EST country_event = { id = sp83.900 } }
+   else_if = { limit = { EST = { is_subject = no has_war = no } NOT = { has_war_with = EST } } puppet = EST set_autonomy = { target = EST autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = EST EST = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = EST } }
+   if = { limit = { is_in_faction_with = EST is_faction_leader = yes } remove_from_faction = EST }
+   else_if = { limit = { is_in_faction_with = EST EST = { is_faction_leader = no has_war = no } } EST = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = EST } } declare_war_on = { target = EST type = annex_everything } if = { limit = { has_war_with = EST } EST = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_FIN country_exists = FIN }
+   if = { limit = { FIN = { is_subject_of = WHT } } set_autonomy = { target = FIN autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_FIN clr_country_flag = SP83_WHT_pending_FIN country_event = { id = sp83.900 } }
+   else_if = { limit = { FIN = { is_subject = no has_war = no } NOT = { has_war_with = FIN } } puppet = FIN set_autonomy = { target = FIN autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = FIN FIN = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = FIN } }
+   if = { limit = { is_in_faction_with = FIN is_faction_leader = yes } remove_from_faction = FIN }
+   else_if = { limit = { is_in_faction_with = FIN FIN = { is_faction_leader = no has_war = no } } FIN = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = FIN } } declare_war_on = { target = FIN type = annex_everything } if = { limit = { has_war_with = FIN } FIN = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_GEO country_exists = GEO }
+   if = { limit = { GEO = { is_subject_of = WHT } } set_autonomy = { target = GEO autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_GEO clr_country_flag = SP83_WHT_pending_GEO country_event = { id = sp83.900 } }
+   else_if = { limit = { GEO = { is_subject = no has_war = no } NOT = { has_war_with = GEO } } puppet = GEO set_autonomy = { target = GEO autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = GEO GEO = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = GEO } }
+   if = { limit = { is_in_faction_with = GEO is_faction_leader = yes } remove_from_faction = GEO }
+   else_if = { limit = { is_in_faction_with = GEO GEO = { is_faction_leader = no has_war = no } } GEO = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = GEO } } declare_war_on = { target = GEO type = annex_everything } if = { limit = { has_war_with = GEO } GEO = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_GGG country_exists = GGG }
+   if = { limit = { GGG = { is_subject_of = WHT } } set_autonomy = { target = GGG autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_GGG clr_country_flag = SP83_WHT_pending_GGG country_event = { id = sp83.900 } }
+   else_if = { limit = { GGG = { is_subject = no has_war = no } NOT = { has_war_with = GGG } } puppet = GGG set_autonomy = { target = GGG autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = GGG GGG = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = GGG } }
+   if = { limit = { is_in_faction_with = GGG is_faction_leader = yes } remove_from_faction = GGG }
+   else_if = { limit = { is_in_faction_with = GGG GGG = { is_faction_leader = no has_war = no } } GGG = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = GGG } } declare_war_on = { target = GGG type = annex_everything } if = { limit = { has_war_with = GGG } GGG = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_KAL country_exists = KAL }
+   if = { limit = { KAL = { is_subject_of = WHT } } set_autonomy = { target = KAL autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_KAL clr_country_flag = SP83_WHT_pending_KAL country_event = { id = sp83.900 } }
+   else_if = { limit = { KAL = { is_subject = no has_war = no } NOT = { has_war_with = KAL } } puppet = KAL set_autonomy = { target = KAL autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KAL KAL = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KAL } }
+   if = { limit = { is_in_faction_with = KAL is_faction_leader = yes } remove_from_faction = KAL }
+   else_if = { limit = { is_in_faction_with = KAL KAL = { is_faction_leader = no has_war = no } } KAL = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KAL } } declare_war_on = { target = KAL type = annex_everything } if = { limit = { has_war_with = KAL } KAL = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_KAR country_exists = KAR }
+   if = { limit = { KAR = { is_subject_of = WHT } } set_autonomy = { target = KAR autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_KAR clr_country_flag = SP83_WHT_pending_KAR country_event = { id = sp83.900 } }
+   else_if = { limit = { KAR = { is_subject = no has_war = no } NOT = { has_war_with = KAR } } puppet = KAR set_autonomy = { target = KAR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KAR KAR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KAR } }
+   if = { limit = { is_in_faction_with = KAR is_faction_leader = yes } remove_from_faction = KAR }
+   else_if = { limit = { is_in_faction_with = KAR KAR = { is_faction_leader = no has_war = no } } KAR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KAR } } declare_war_on = { target = KAR type = annex_everything } if = { limit = { has_war_with = KAR } KAR = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_KAZ country_exists = KAZ }
+   if = { limit = { KAZ = { is_subject_of = WHT } } set_autonomy = { target = KAZ autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_KAZ clr_country_flag = SP83_WHT_pending_KAZ country_event = { id = sp83.900 } }
+   else_if = { limit = { KAZ = { is_subject = no has_war = no } NOT = { has_war_with = KAZ } } puppet = KAZ set_autonomy = { target = KAZ autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KAZ KAZ = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KAZ } }
+   if = { limit = { is_in_faction_with = KAZ is_faction_leader = yes } remove_from_faction = KAZ }
+   else_if = { limit = { is_in_faction_with = KAZ KAZ = { is_faction_leader = no has_war = no } } KAZ = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KAZ } } declare_war_on = { target = KAZ type = annex_everything } if = { limit = { has_war_with = KAZ } KAZ = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_KBK country_exists = KBK }
+   if = { limit = { KBK = { is_subject_of = WHT } } set_autonomy = { target = KBK autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_KBK clr_country_flag = SP83_WHT_pending_KBK country_event = { id = sp83.900 } }
+   else_if = { limit = { KBK = { is_subject = no has_war = no } NOT = { has_war_with = KBK } } puppet = KBK set_autonomy = { target = KBK autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KBK KBK = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KBK } }
+   if = { limit = { is_in_faction_with = KBK is_faction_leader = yes } remove_from_faction = KBK }
+   else_if = { limit = { is_in_faction_with = KBK KBK = { is_faction_leader = no has_war = no } } KBK = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KBK } } declare_war_on = { target = KBK type = annex_everything } if = { limit = { has_war_with = KBK } KBK = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_KOM country_exists = KOM }
+   if = { limit = { KOM = { is_subject_of = WHT } } set_autonomy = { target = KOM autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_KOM clr_country_flag = SP83_WHT_pending_KOM country_event = { id = sp83.900 } }
+   else_if = { limit = { KOM = { is_subject = no has_war = no } NOT = { has_war_with = KOM } } puppet = KOM set_autonomy = { target = KOM autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KOM KOM = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KOM } }
+   if = { limit = { is_in_faction_with = KOM is_faction_leader = yes } remove_from_faction = KOM }
+   else_if = { limit = { is_in_faction_with = KOM KOM = { is_faction_leader = no has_war = no } } KOM = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KOM } } declare_war_on = { target = KOM type = annex_everything } if = { limit = { has_war_with = KOM } KOM = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_KYR country_exists = KYR }
+   if = { limit = { KYR = { is_subject_of = WHT } } set_autonomy = { target = KYR autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_KYR clr_country_flag = SP83_WHT_pending_KYR country_event = { id = sp83.900 } }
+   else_if = { limit = { KYR = { is_subject = no has_war = no } NOT = { has_war_with = KYR } } puppet = KYR set_autonomy = { target = KYR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KYR KYR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KYR } }
+   if = { limit = { is_in_faction_with = KYR is_faction_leader = yes } remove_from_faction = KYR }
+   else_if = { limit = { is_in_faction_with = KYR KYR = { is_faction_leader = no has_war = no } } KYR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KYR } } declare_war_on = { target = KYR type = annex_everything } if = { limit = { has_war_with = KYR } KYR = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_LAT country_exists = LAT }
+   if = { limit = { LAT = { is_subject_of = WHT } } set_autonomy = { target = LAT autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_LAT clr_country_flag = SP83_WHT_pending_LAT country_event = { id = sp83.900 } }
+   else_if = { limit = { LAT = { is_subject = no has_war = no } NOT = { has_war_with = LAT } } puppet = LAT set_autonomy = { target = LAT autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = LAT LAT = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = LAT } }
+   if = { limit = { is_in_faction_with = LAT is_faction_leader = yes } remove_from_faction = LAT }
+   else_if = { limit = { is_in_faction_with = LAT LAT = { is_faction_leader = no has_war = no } } LAT = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = LAT } } declare_war_on = { target = LAT type = annex_everything } if = { limit = { has_war_with = LAT } LAT = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_LIT country_exists = LIT }
+   if = { limit = { LIT = { is_subject_of = WHT } } set_autonomy = { target = LIT autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_LIT clr_country_flag = SP83_WHT_pending_LIT country_event = { id = sp83.900 } }
+   else_if = { limit = { LIT = { is_subject = no has_war = no } NOT = { has_war_with = LIT } } puppet = LIT set_autonomy = { target = LIT autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = LIT LIT = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = LIT } }
+   if = { limit = { is_in_faction_with = LIT is_faction_leader = yes } remove_from_faction = LIT }
+   else_if = { limit = { is_in_faction_with = LIT LIT = { is_faction_leader = no has_war = no } } LIT = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = LIT } } declare_war_on = { target = LIT type = annex_everything } if = { limit = { has_war_with = LIT } LIT = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_MEL country_exists = MEL }
+   if = { limit = { MEL = { is_subject_of = WHT } } set_autonomy = { target = MEL autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_MEL clr_country_flag = SP83_WHT_pending_MEL country_event = { id = sp83.900 } }
+   else_if = { limit = { MEL = { is_subject = no has_war = no } NOT = { has_war_with = MEL } } puppet = MEL set_autonomy = { target = MEL autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = MEL MEL = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = MEL } }
+   if = { limit = { is_in_faction_with = MEL is_faction_leader = yes } remove_from_faction = MEL }
+   else_if = { limit = { is_in_faction_with = MEL MEL = { is_faction_leader = no has_war = no } } MEL = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = MEL } } declare_war_on = { target = MEL type = annex_everything } if = { limit = { has_war_with = MEL } MEL = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_MOL country_exists = MOL }
+   if = { limit = { MOL = { is_subject_of = WHT } } set_autonomy = { target = MOL autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_MOL clr_country_flag = SP83_WHT_pending_MOL country_event = { id = sp83.900 } }
+   else_if = { limit = { MOL = { is_subject = no has_war = no } NOT = { has_war_with = MOL } } puppet = MOL set_autonomy = { target = MOL autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = MOL MOL = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = MOL } }
+   if = { limit = { is_in_faction_with = MOL is_faction_leader = yes } remove_from_faction = MOL }
+   else_if = { limit = { is_in_faction_with = MOL MOL = { is_faction_leader = no has_war = no } } MOL = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = MOL } } declare_war_on = { target = MOL type = annex_everything } if = { limit = { has_war_with = MOL } MOL = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_NEN country_exists = NEN }
+   if = { limit = { NEN = { is_subject_of = WHT } } set_autonomy = { target = NEN autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_NEN clr_country_flag = SP83_WHT_pending_NEN country_event = { id = sp83.900 } }
+   else_if = { limit = { NEN = { is_subject = no has_war = no } NOT = { has_war_with = NEN } } puppet = NEN set_autonomy = { target = NEN autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = NEN NEN = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = NEN } }
+   if = { limit = { is_in_faction_with = NEN is_faction_leader = yes } remove_from_faction = NEN }
+   else_if = { limit = { is_in_faction_with = NEN NEN = { is_faction_leader = no has_war = no } } NEN = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = NEN } } declare_war_on = { target = NEN type = annex_everything } if = { limit = { has_war_with = NEN } NEN = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_NOA country_exists = NOA }
+   if = { limit = { NOA = { is_subject_of = WHT } } set_autonomy = { target = NOA autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_NOA clr_country_flag = SP83_WHT_pending_NOA country_event = { id = sp83.900 } }
+   else_if = { limit = { NOA = { is_subject = no has_war = no } NOT = { has_war_with = NOA } } puppet = NOA set_autonomy = { target = NOA autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = NOA NOA = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = NOA } }
+   if = { limit = { is_in_faction_with = NOA is_faction_leader = yes } remove_from_faction = NOA }
+   else_if = { limit = { is_in_faction_with = NOA NOA = { is_faction_leader = no has_war = no } } NOA = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = NOA } } declare_war_on = { target = NOA type = annex_everything } if = { limit = { has_war_with = NOA } NOA = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_TAJ country_exists = TAJ }
+   if = { limit = { TAJ = { is_subject_of = WHT } } set_autonomy = { target = TAJ autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_TAJ clr_country_flag = SP83_WHT_pending_TAJ country_event = { id = sp83.900 } }
+   else_if = { limit = { TAJ = { is_subject = no has_war = no } NOT = { has_war_with = TAJ } } puppet = TAJ set_autonomy = { target = TAJ autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = TAJ TAJ = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TAJ } }
+   if = { limit = { is_in_faction_with = TAJ is_faction_leader = yes } remove_from_faction = TAJ }
+   else_if = { limit = { is_in_faction_with = TAJ TAJ = { is_faction_leader = no has_war = no } } TAJ = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = TAJ } } declare_war_on = { target = TAJ type = annex_everything } if = { limit = { has_war_with = TAJ } TAJ = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_TAT country_exists = TAT }
+   if = { limit = { TAT = { is_subject_of = WHT } } set_autonomy = { target = TAT autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_TAT clr_country_flag = SP83_WHT_pending_TAT country_event = { id = sp83.900 } }
+   else_if = { limit = { TAT = { is_subject = no has_war = no } NOT = { has_war_with = TAT } } puppet = TAT set_autonomy = { target = TAT autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = TAT TAT = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TAT } }
+   if = { limit = { is_in_faction_with = TAT is_faction_leader = yes } remove_from_faction = TAT }
+   else_if = { limit = { is_in_faction_with = TAT TAT = { is_faction_leader = no has_war = no } } TAT = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = TAT } } declare_war_on = { target = TAT type = annex_everything } if = { limit = { has_war_with = TAT } TAT = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_TMS country_exists = TMS }
+   if = { limit = { TMS = { is_subject_of = WHT } } set_autonomy = { target = TMS autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_TMS clr_country_flag = SP83_WHT_pending_TMS country_event = { id = sp83.900 } }
+   else_if = { limit = { TMS = { is_subject = no has_war = no } NOT = { has_war_with = TMS } } puppet = TMS set_autonomy = { target = TMS autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = TMS TMS = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TMS } }
+   if = { limit = { is_in_faction_with = TMS is_faction_leader = yes } remove_from_faction = TMS }
+   else_if = { limit = { is_in_faction_with = TMS TMS = { is_faction_leader = no has_war = no } } TMS = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = TMS } } declare_war_on = { target = TMS type = annex_everything } if = { limit = { has_war_with = TMS } TMS = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_UDM country_exists = UDM }
+   if = { limit = { UDM = { is_subject_of = WHT } } set_autonomy = { target = UDM autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_UDM clr_country_flag = SP83_WHT_pending_UDM country_event = { id = sp83.900 } }
+   else_if = { limit = { UDM = { is_subject = no has_war = no } NOT = { has_war_with = UDM } } puppet = UDM set_autonomy = { target = UDM autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = UDM UDM = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UDM } }
+   if = { limit = { is_in_faction_with = UDM is_faction_leader = yes } remove_from_faction = UDM }
+   else_if = { limit = { is_in_faction_with = UDM UDM = { is_faction_leader = no has_war = no } } UDM = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = UDM } } declare_war_on = { target = UDM type = annex_everything } if = { limit = { has_war_with = UDM } UDM = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_UKR country_exists = UKR }
+   if = { limit = { UKR = { is_subject_of = WHT } } set_autonomy = { target = UKR autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_UKR clr_country_flag = SP83_WHT_pending_UKR country_event = { id = sp83.900 } }
+   else_if = { limit = { UKR = { is_subject = no has_war = no } NOT = { has_war_with = UKR } } puppet = UKR set_autonomy = { target = UKR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = UKR UKR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UKR } }
+   if = { limit = { is_in_faction_with = UKR is_faction_leader = yes } remove_from_faction = UKR }
+   else_if = { limit = { is_in_faction_with = UKR UKR = { is_faction_leader = no has_war = no } } UKR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = UKR } } declare_war_on = { target = UKR type = annex_everything } if = { limit = { has_war_with = UKR } UKR = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_UZB country_exists = UZB }
+   if = { limit = { UZB = { is_subject_of = WHT } } set_autonomy = { target = UZB autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_UZB clr_country_flag = SP83_WHT_pending_UZB country_event = { id = sp83.900 } }
+   else_if = { limit = { UZB = { is_subject = no has_war = no } NOT = { has_war_with = UZB } } puppet = UZB set_autonomy = { target = UZB autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = UZB UZB = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = UZB } }
+   if = { limit = { is_in_faction_with = UZB is_faction_leader = yes } remove_from_faction = UZB }
+   else_if = { limit = { is_in_faction_with = UZB UZB = { is_faction_leader = no has_war = no } } UZB = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = UZB } } declare_war_on = { target = UZB type = annex_everything } if = { limit = { has_war_with = UZB } UZB = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_VGE country_exists = VGE }
+   if = { limit = { VGE = { is_subject_of = WHT } } set_autonomy = { target = VGE autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_VGE clr_country_flag = SP83_WHT_pending_VGE country_event = { id = sp83.900 } }
+   else_if = { limit = { VGE = { is_subject = no has_war = no } NOT = { has_war_with = VGE } } puppet = VGE set_autonomy = { target = VGE autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = VGE VGE = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = VGE } }
+   if = { limit = { is_in_faction_with = VGE is_faction_leader = yes } remove_from_faction = VGE }
+   else_if = { limit = { is_in_faction_with = VGE VGE = { is_faction_leader = no has_war = no } } VGE = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = VGE } } declare_war_on = { target = VGE type = annex_everything } if = { limit = { has_war_with = VGE } VGE = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_DON country_exists = DON }
+   if = { limit = { DON = { is_subject_of = WHT } } set_autonomy = { target = DON autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_DON clr_country_flag = SP83_WHT_pending_DON country_event = { id = sp83.900 } }
+   else_if = { limit = { DON = { is_subject = no has_war = no } NOT = { has_war_with = DON } } puppet = DON set_autonomy = { target = DON autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = DON DON = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = DON } }
+   if = { limit = { is_in_faction_with = DON is_faction_leader = yes } remove_from_faction = DON }
+   else_if = { limit = { is_in_faction_with = DON DON = { is_faction_leader = no has_war = no } } DON = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = DON } } declare_war_on = { target = DON type = annex_everything } if = { limit = { has_war_with = DON } DON = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_KUB country_exists = KUB }
+   if = { limit = { KUB = { is_subject_of = WHT } } set_autonomy = { target = KUB autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_KUB clr_country_flag = SP83_WHT_pending_KUB country_event = { id = sp83.900 } }
+   else_if = { limit = { KUB = { is_subject = no has_war = no } NOT = { has_war_with = KUB } } puppet = KUB set_autonomy = { target = KUB autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = KUB KUB = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = KUB } }
+   if = { limit = { is_in_faction_with = KUB is_faction_leader = yes } remove_from_faction = KUB }
+   else_if = { limit = { is_in_faction_with = KUB KUB = { is_faction_leader = no has_war = no } } KUB = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = KUB } } declare_war_on = { target = KUB type = annex_everything } if = { limit = { has_war_with = KUB } KUB = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_MLR country_exists = MLR }
+   if = { limit = { MLR = { is_subject_of = WHT } } set_autonomy = { target = MLR autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_MLR clr_country_flag = SP83_WHT_pending_MLR country_event = { id = sp83.900 } }
+   else_if = { limit = { MLR = { is_subject = no has_war = no } NOT = { has_war_with = MLR } } puppet = MLR set_autonomy = { target = MLR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = MLR MLR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = MLR } }
+   if = { limit = { is_in_faction_with = MLR is_faction_leader = yes } remove_from_faction = MLR }
+   else_if = { limit = { is_in_faction_with = MLR MLR = { is_faction_leader = no has_war = no } } MLR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = MLR } } declare_war_on = { target = MLR type = annex_everything } if = { limit = { has_war_with = MLR } MLR = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_USR country_exists = USR }
+   if = { limit = { USR = { is_subject_of = WHT } } set_autonomy = { target = USR autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_USR clr_country_flag = SP83_WHT_pending_USR country_event = { id = sp83.900 } }
+   else_if = { limit = { USR = { is_subject = no has_war = no } NOT = { has_war_with = USR } } puppet = USR set_autonomy = { target = USR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = USR USR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = USR } }
+   if = { limit = { is_in_faction_with = USR is_faction_leader = yes } remove_from_faction = USR }
+   else_if = { limit = { is_in_faction_with = USR USR = { is_faction_leader = no has_war = no } } USR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = USR } } declare_war_on = { target = USR type = annex_everything } if = { limit = { has_war_with = USR } USR = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_TSR country_exists = TSR }
+   if = { limit = { TSR = { is_subject_of = WHT } } set_autonomy = { target = TSR autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_TSR clr_country_flag = SP83_WHT_pending_TSR country_event = { id = sp83.900 } }
+   else_if = { limit = { TSR = { is_subject = no has_war = no } NOT = { has_war_with = TSR } } puppet = TSR set_autonomy = { target = TSR autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = TSR TSR = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = TSR } }
+   if = { limit = { is_in_faction_with = TSR is_faction_leader = yes } remove_from_faction = TSR }
+   else_if = { limit = { is_in_faction_with = TSR TSR = { is_faction_leader = no has_war = no } } TSR = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = TSR } } declare_war_on = { target = TSR type = annex_everything } if = { limit = { has_war_with = TSR } TSR = { clr_country_flag = SP100_refused_WHT } } }
+  }
+if = { limit = { has_country_flag = SP101_accepted_WHT_ZKS country_exists = ZKS }
+   if = { limit = { ZKS = { is_subject_of = WHT } } set_autonomy = { target = ZKS autonomy_state = autonomy_sp83_governorate freedom_level = 0.5 end_wars = no } clr_country_flag = SP101_accepted_WHT_ZKS clr_country_flag = SP83_WHT_pending_ZKS country_event = { id = sp83.900 } }
+   else_if = { limit = { ZKS = { is_subject = no has_war = no } NOT = { has_war_with = ZKS } } puppet = ZKS set_autonomy = { target = ZKS autonomy_state = autonomy_puppet freedom_level = 0.5 end_wars = yes } }
+  }
+  if = { limit = { country_exists = ZKS ZKS = { has_country_flag = SP100_refused_WHT is_subject = no } SP83_has_won_russia = yes NOT = { has_war_with = ZKS } }
+   if = { limit = { is_in_faction_with = ZKS is_faction_leader = yes } remove_from_faction = ZKS }
+   else_if = { limit = { is_in_faction_with = ZKS ZKS = { is_faction_leader = no has_war = no } } ZKS = { leave_faction = yes } }
+   if = { limit = { NOT = { is_in_faction_with = ZKS } } declare_war_on = { target = ZKS type = annex_everything } if = { limit = { has_war_with = ZKS } ZKS = { clr_country_flag = SP100_refused_WHT } } }
+  }
+} }
+ on_daily_TSR = { effect = { SP100_turkestan_tick = yes } }
+ on_daily_ZKS = { effect = { SP100_turkestan_tick = yes } }
+ on_daily_TMS = { effect = { SP100_turkestan_tick = yes } }
+ on_daily_UZB = { effect = { SP100_turkestan_tick = yes } }
+ on_daily_KYR = { effect = { SP100_turkestan_tick = yes } }
+}

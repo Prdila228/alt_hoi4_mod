@@ -1,0 +1,12 @@
+ideas = { country = {
+ SP49_federal_reconstruction = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.05 } }
+ SP49_federal_logistics = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { supply_consumption_factor = -0.07 } }
+ SP49_common_market = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.08 production_speed_buildings_factor = 0.05 } }
+ SP49_federal_staff = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.05 } }
+ SP49_joint_command = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { planning_speed = 0.10 } }
+ SP49_federal_reserves = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.02 } }
+ SP49_parliamentary_union = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.05 political_power_gain = 0.05 } }
+ SP49_executive_union = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.10 } }
+ SP49_european_cooperation = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.05 } }
+ SP49_european_security = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.03 planning_speed = 0.05 } }
+} }

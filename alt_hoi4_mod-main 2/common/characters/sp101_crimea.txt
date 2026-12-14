@@ -1,0 +1,1 @@
+characters = { SP101_CRI_bela_kun = { name = SP101_CRI_bela_kun portraits = { civilian = { large = "GFX_SP101_bela_kun" } } country_leader = { ideology = marxism expire = "1965.1.1" } } }

@@ -1,0 +1,166 @@
+SP100_RSF_supply = {
+ SP100_RSF_emergency_rifles = { icon = generic_political_discourse allowed = { original_tag = RSF }
+  visible = { SP97_main_war = yes }
+  available = { SP100_RSF_rifle_shortage = yes }
+  cost = 0 fire_only_once = no days_re_enable = 30
+  complete_effect = { if = { limit = { SP100_RSF_rifle_shortage = yes } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 producer = RSF } } }
+  ai_will_do = { factor = 100 }
+ }
+ SP100_RSF_depot_265 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 265 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 265 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 265 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 265 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_245 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 245 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 245 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 245 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 245 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 600 producer = RSF } } }
+ }
+ SP100_RSF_depot_238 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 238 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 238 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 238 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 238 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_234 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 234 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 234 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 234 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 234 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 600 producer = RSF } } }
+ }
+ SP100_RSF_depot_235 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 235 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 235 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 235 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 235 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_652 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 652 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 652 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 652 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 652 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 750 producer = RSF } } }
+ }
+ SP100_RSF_depot_403 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 403 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 403 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 403 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 403 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_570 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 570 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 570 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 570 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 570 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 producer = RSF } } }
+ }
+ SP100_RSF_depot_571 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 571 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 571 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 571 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 571 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 producer = RSF } } }
+ }
+ SP100_RSF_depot_572 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 572 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 572 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 572 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 572 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 700 producer = RSF } } }
+ }
+ SP100_RSF_depot_573 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 573 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 573 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 573 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 573 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 600 producer = RSF } } }
+ }
+ SP100_RSF_depot_568 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 568 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 568 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 568 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 568 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_567 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 567 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 567 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 567 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 567 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 600 producer = RSF } } }
+ }
+ SP100_RSF_depot_569 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 569 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 569 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 569 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 569 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 600 producer = RSF } } }
+ }
+ SP100_RSF_depot_574 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 574 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 574 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 574 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 574 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 600 producer = RSF } } }
+ }
+ SP100_RSF_depot_575 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 575 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 575 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 575 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 575 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 600 producer = RSF } } }
+ }
+ SP100_RSF_depot_576 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 576 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 576 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 576 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 576 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_577 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 577 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 577 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 577 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 577 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_578 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 578 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 578 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 578 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 578 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_579 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 579 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 579 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 579 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 579 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_580 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 580 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 580 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 580 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 580 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_581 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 581 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 581 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 581 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 581 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_582 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 582 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 582 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 582 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 582 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_40 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 40 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 40 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 40 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 40 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 700 producer = RSF } } }
+ }
+ SP100_RSF_depot_653 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 653 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 653 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 653 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 653 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 600 producer = RSF } } }
+ }
+ SP100_RSF_depot_654 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 654 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 654 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 654 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 654 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 700 producer = RSF } } }
+ }
+ SP100_RSF_depot_262 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 262 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 262 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 262 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 262 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_397 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 397 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 397 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 397 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 397 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_214 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 214 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 214 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 214 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 214 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_825 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 825 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 825 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 825 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 825 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+ SP100_RSF_depot_236 = { icon = generic_political_discourse allowed = { original_tag = RSF }
+ visible = { SP97_main_war = yes 236 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } available = { SP97_main_war = yes 236 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } }
+ cost = 0 fire_only_once = yes ai_will_do = { factor = 100 }
+ complete_effect = { if = { limit = { SP97_main_war = yes 236 = { is_fully_controlled_by = RSF OR = { is_owned_by = WHT is_owned_by = DON is_owned_by = KUB is_owned_by = CRI is_owned_by = DAG } NOT = { has_state_flag = SP100_red_depot_taken } } } 236 = { set_state_flag = SP100_red_depot_taken } add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 500 producer = RSF } } }
+ }
+}
+
+SP100_turkestan_category = { SP100_turkestan_deadline_mission = { icon = generic_political_discourse allowed = { OR = { original_tag = TSR original_tag = ZKS original_tag = TMS original_tag = UZB original_tag = KYR } } activation = { SP100_turkestan_war = yes } available = { always = no } days_mission_timeout = 365 selectable_mission = no fire_only_once = yes cancel_trigger = { NOT = { SP100_turkestan_war = yes } } timeout_effect = { if = { limit = { SP100_turkestan_war = yes } SP100_turkestan_tick = yes } } } }

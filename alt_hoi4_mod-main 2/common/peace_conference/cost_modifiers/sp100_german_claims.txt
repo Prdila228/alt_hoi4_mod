@@ -1,0 +1,7 @@
+peace_action_modifiers = {
+ SP100_german_claim_discount = {
+  peace_action_type = take_states
+  enable = { ROOT = { OR = { original_tag = GER original_tag = PRE original_tag = WGR } } ROOT.FROM = { OR = { original_tag = GER original_tag = PRE original_tag = WGR } } ROOT.FROM.FROM.FROM = { OR = { state = 85 state = 86 } } }
+  cost_multiplier = 0.20
+ }
+}

@@ -1,0 +1,1977 @@
+
+focus_tree = {
+    id = ROM_tree
+
+    country = {
+        factor = 0
+        modifier = {
+            add = 1000000
+            original_tag = ROM
+        }
+    }
+
+    default = no
+    reset_on_civilwar = no
+    continuous_focus_position = { x = 0 y = 3000 }
+
+ 
+    focus = {
+        id = SP26_ROM_indusrty_question
+        icon = GFX_SP36_goal_7e0922d710563e
+        x = 24
+        y = 0
+        cost = 4
+
+        ai_will_do = { factor = 25 }
+completion_reward = {
+            add_tech_bonus = {
+                name = ROM_industrial_research_bonus
+                bonus = 0.5
+                uses = 2
+                category = industry
+            }
+        }
+    }
+    focus = {
+        id = SP26_ROM_agrarian_economy
+        icon = GFX_SP36_goal_64b8a97d22a8c5
+        x = 20
+        y = 1
+        cost = 5
+
+        prerequisite = {
+            focus = SP26_ROM_indusrty_question
+        }
+
+        mutually_exclusive = {
+            focus = SP26_ROM_industrialization
+        }
+
+        ai_will_do = { factor = 25 }
+completion_reward = {
+            remove_ideas = ROM_agrarian_economy
+            add_ideas = ROM_agrarian_economy_2
+        }
+    }
+
+    focus = {
+        ai_will_do = { factor = 25 }
+id = SP26_agrarian_reform
+        icon = GFX_SP36_goal_893598a73c96c9
+        x = 18
+        y = 2
+        cost = 5
+		  completion_reward = {
+            remove_ideas = ROM_agrarian_economy_2
+            add_ideas = ROM_agrarian_economy_7
+        }
+
+        prerequisite = {
+            focus = SP26_ROM_agrarian_economy
+        }
+    }
+
+	
+
+  
+    focus = {
+        id = SP26_ROM_industrialization
+        icon = GFX_SP36_goal_55136b9c6aeffa
+        x = 28
+        y = 1
+        cost = 5
+
+        prerequisite = {
+            focus = SP26_ROM_indusrty_question
+        }
+
+        mutually_exclusive = {
+            focus = SP26_ROM_agrarian_economy
+        }
+
+        ai_will_do = { factor = 25 }
+completion_reward = {
+            remove_ideas = ROM_agrarian_economy
+            add_ideas = ROM_agrarian_economy_3
+        }
+    }
+
+    focus = {
+        ai_will_do = { factor = 25 }
+id = SP26_ROM_factory
+        icon = GFX_SP36_goal_033ce3f1e1b4c7
+        x = 26
+        y = 2
+        cost = 5
+
+        prerequisite = {
+            focus = SP26_ROM_industrialization
+        }
+
+        completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    free_building_slots = {
+                        building = industrial_complex
+                        size > 0
+                        include_locked = yes
+                    }
+                    OR = {
+                        is_in_home_area = yes
+                        NOT = {
+                            owner = {
+                                any_owned_state = {
+                                    free_building_slots = {
+                                        building = industrial_complex
+                                        size > 0
+                                        include_locked = yes
+                                    }
+                                    is_in_home_area = yes
+                                }
+                            }
+                        }
+                    }
+                }
+
+                add_extra_state_shared_building_slots = 2
+
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+    }
+
+    focus = {
+        ai_will_do = { factor = 25 }
+id = SP26_ROM_mechanical_engineering
+        icon = GFX_SP36_goal_bdaddb4818fda8
+        x = 26
+        y = 3
+        cost = 5
+
+        prerequisite = {
+            focus = SP26_ROM_factory
+        }
+
+        completion_reward = {
+            add_tech_bonus = {
+                name = ROM_electronics_research_bonus
+                bonus = 1.0
+                uses = 1
+                category = electronics
+            }
+         add_research_slot = 1 }
+    }
+
+    focus = {
+        ai_will_do = { factor = 25 }
+id = SP26_ROM_factory_expansion
+        icon = GFX_SP36_goal_b10656762dd009
+        x = 26
+        y = 4
+        cost = 5
+
+        prerequisite = {
+            focus = SP26_ROM_mechanical_engineering
+        }
+
+        completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    free_building_slots = {
+                        building = industrial_complex
+                        size > 0
+                        include_locked = yes
+                    }
+                }
+
+                add_extra_state_shared_building_slots = 2
+
+                add_building_construction = {
+                    type = industrial_complex
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+    }
+
+    # ИНВЕСТИЦИИ
+    focus = {
+        ai_will_do = { factor = 25 }
+id = SP26_ROM_building
+        icon = GFX_SP36_goal_1c36d64b5be46e
+        x = 28
+        y = 2
+        cost = 5
+
+        prerequisite = {
+            focus = SP26_ROM_industrialization
+        }
+
+        completion_reward = {
+            remove_ideas = ROM_agrarian_economy_3
+            add_ideas = ROM_agrarian_economy_4
+        }
+    }
+
+    focus = {
+        ai_will_do = { factor = 25 }
+id = SP26_ROM_invest
+        icon = GFX_SP36_goal_987788b411c93b
+        x = 28
+        y = 3
+        cost = 5
+
+        prerequisite = {
+            focus = SP26_ROM_building
+        }
+
+        completion_reward = {
+            add_timed_idea = {
+                idea = ROM_building_effect
+                days = 180
+            }
+        }
+    }
+
+    focus = {
+        ai_will_do = { factor = 25 }
+id = SP26_ROM_military_industry
+        icon = GFX_SP36_goal_e406d44a4925f5
+        x = 28
+        y = 4
+        cost = 5
+
+        prerequisite = {
+            focus = SP26_ROM_invest
+        }
+
+        completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    free_building_slots = {
+                        building = arms_factory
+                        size > 0
+                        include_locked = yes
+                    }
+                }
+
+                add_extra_state_shared_building_slots = 2
+
+                add_building_construction = {
+                    type = arms_factory
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+    }
+
+    # ВОЕННАЯ ВЕТКА
+    focus = {
+        id = SP26_ROM_national_armament
+        icon = GFX_SP36_goal_775181c056ae8c
+        x = 30
+        y = 2
+        cost = 5
+
+        prerequisite = {
+            focus = SP26_ROM_industrialization
+        }
+
+        ai_will_do = { factor = 25 }
+completion_reward = {
+            add_tech_bonus = {
+                name = ROM_armament_bonus
+                bonus = 0.5
+                uses = 2
+                category = infantry_weapons
+            }
+        }
+    }
+
+    focus = {
+        id = SP26_ROM_military_development
+        icon = GFX_SP36_goal_66b6661e3d4456
+        x = 30
+        y = 3
+        cost = 5
+
+        prerequisite = {
+            focus = SP26_ROM_national_armament
+        }
+
+        ai_will_do = { factor = 25 }
+completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    free_building_slots = {
+                        building = arms_factory
+                        size > 0
+                        include_locked = yes
+                    }
+                }
+
+                add_extra_state_shared_building_slots = 2
+
+                add_building_construction = {
+                    type = arms_factory
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+    }
+
+    # НЕФТЯНАЯ ПРОМЫШЛЕННОСТЬ
+    focus = {
+        id = SP26_ROM_oil_extraction
+        icon = GFX_SP36_goal_40375ba785ddc4
+        x = 32
+        y = 2
+        cost = 5
+
+        prerequisite = {
+            focus = SP26_ROM_industrialization
+        }
+
+        available = {
+            owns_state = 46 controls_state = 46
+        }
+
+        ai_will_do = { factor = 25 }
+completion_reward = {
+            46 = {
+                add_resource = {
+                    type = oil
+                    amount = 10
+                }
+            }
+         add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } }
+    }
+
+    focus = {
+        id = SP26_ROM_infrastructure
+        icon = GFX_SP36_goal_4cb27574dc0d72
+        x = 28
+        y = 5
+        cost = 5
+
+        prerequisite = { focus = SP26_ROM_factory_expansion }
+        prerequisite = { focus = SP26_ROM_military_industry }
+
+        ai_will_do = { factor = 25 }
+completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    infrastructure < 4
+                }
+
+                add_building_construction = {
+                    type = infrastructure
+                    level = 2
+                    instant_build = yes
+                }
+            }
+         add_equipment_to_stockpile = { type = train_equipment amount = 40 producer = ROM } }
+    }
+    focus = {
+        ai_will_do = { factor = 25 }
+id = SP26_agrarian_cooperation
+        icon = GFX_SP36_goal_57aa7874940809
+        x = 20
+        y = 2
+        cost = 5
+        completion_reward = {
+            random_owned_controlled_state = {
+                limit = {
+                    infrastructure < 4
+                }
+
+                add_building_construction = {
+                    type = infrastructure
+                    level = 2
+                    instant_build = yes
+                }
+            }
+        }
+
+        prerequisite = {
+            focus = SP26_ROM_agrarian_economy
+        }
+	}
+    focus = {
+        ai_will_do = { factor = 25 }
+id = SP26_agrarian
+        icon = GFX_SP36_goal_64b8a97d22a8c5
+        x = 19
+        y = 3
+        cost = 4
+        prerequisite = { focus = SP26_agrarian_cooperation }
+        prerequisite = { focus = SP26_agrarian_reform }
+		completion_reward = {
+			random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = industrial_complex
+							size > 0
+							include_locked = yes
+						}
+						OR = {
+							is_in_home_area = yes
+							NOT = {
+								owner = {
+									any_owned_state = {
+										free_building_slots = {
+											building = industrial_complex
+											size > 0
+											include_locked = yes
+										}
+										is_in_home_area = yes
+									}
+								}
+							}
+						}
+					}
+					add_extra_state_shared_building_slots = 3
+					add_building_construction = {
+						type = industrial_complex
+						level = 3
+						instant_build = yes
+						}
+					}
+            }
+		}
+    focus = {
+        ai_will_do = { factor = 25 }
+id = SP26_military_subsudies
+        cost = 5
+        icon = GFX_SP36_goal_35a0c8e678516c
+        x = 24
+        y = 2
+		completion_reward = {
+				random_owned_controlled_state = {
+					limit = {
+						free_building_slots = {
+							building = arms_factory
+							size > 0
+							include_locked = yes
+						}
+					}
+
+					add_extra_state_shared_building_slots = 2
+
+					add_building_construction = {
+						type = arms_factory
+						level = 2
+						instant_build = yes
+					}
+				}
+			}
+
+        prerequisite = {
+            focus = SP26_ROM_agrarian_economy
+			focus = SP26_ROM_industrialization
+        }
+	}
+
+focus = {
+    ai_will_do = { factor = 25 }
+id = SP26_ROM_agrarian_industry
+    icon = GFX_SP36_goal_55136b9c6aeffa
+    x = 21
+    y = 4
+    cost = 5
+
+    prerequisite = {
+        focus = SP26_agrarian_cooperation
+    }
+
+    completion_reward = {
+        random_owned_controlled_state = {
+            limit = {
+                free_building_slots = {
+                    building = industrial_complex
+                    size > 0
+                    include_locked = yes
+                }
+            }
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = industrial_complex
+                level = 1
+                instant_build = yes
+            }
+        }
+    }
+}
+
+focus = {
+    ai_will_do = { factor = 25 }
+id = SP26_ROM_industrial_modernization
+    icon = GFX_SP36_goal_bdaddb4818fda8
+    x = 20
+    y = 5
+    cost = 5
+
+    prerequisite = {
+        focus = SP26_ROM_agrarian_industry
+    }
+
+    completion_reward = {
+        remove_ideas = ROM_agrarian_economy_2 add_ideas = ROM_agrarian_economy_7
+     add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } }
+}
+
+focus = {
+    ai_will_do = { factor = 25 }
+id = SP26_ROM_factory_development
+    icon = GFX_SP36_goal_b10656762dd009
+    x = 22
+    y = 5
+    cost = 5
+
+    prerequisite = {
+        focus = SP26_ROM_agrarian_industry
+    }
+
+    completion_reward = {
+        random_owned_controlled_state = {
+            limit = {
+                free_building_slots = {
+                    building = industrial_complex
+                    size > 0
+                    include_locked = yes
+                }
+            }
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = industrial_complex
+                level = 1
+                instant_build = yes
+            }
+        }
+    }
+}
+
+focus = {
+    ai_will_do = { factor = 25 }
+id = SP26_ROM_economic_efficiency
+    icon = GFX_SP36_goal_7e0922d710563e
+    x = 21
+    y = 6
+    cost = 5
+
+    prerequisite = { focus = SP26_ROM_industrial_modernization }
+        prerequisite = { focus = SP26_ROM_factory_development }
+
+    completion_reward = {
+        remove_ideas = ROM_agrarian_economy_2 remove_ideas = ROM_agrarian_economy_7 add_ideas = ROM_agrarian_economy_9
+    }
+}
+# ДОБАВИТЬ ЭТИ focus-БЛОКИ ВНУТРЬ СУЩЕСТВУЮЩЕГО focus_tree = { ... }
+# Ветка начинается от SP26_ROM_indusrty_question.
+# Координаты вынесены вправо, чтобы не пересекаться с уже существующей экономической веткой.
+
+focus = {
+        mutually_exclusive = { focus = ROM_legionary_movement }
+    id = ROM_democratic_choice
+    icon = GFX_SP36_goal_200cde94625eb8
+    x = 4
+    y = 0
+    cost = 4
+    ai_will_do = { factor = 80 }
+available = {
+        has_government = democratic
+    }
+
+    completion_reward = { add_popularity = { ideology = democratic popularity = 0.15 } 
+        add_political_power = 50
+        country_event = { id = rom_dem.1 }
+    }
+}
+
+
+focus = {
+    ai_will_do = { factor = 80 }
+id = ROM_restore_constitution
+    icon = GFX_SP36_goal_18343c93e4561b
+    x = 2
+    y = 1
+    cost = 5
+    prerequisite = { focus = ROM_democratic_choice }
+        available = {
+        has_government = democratic
+    }
+
+    completion_reward = { add_ideas = SP60_ROM_constitution add_stability = 0.03 }
+}
+
+focus = {
+    ai_will_do = { factor = 80 }
+id = ROM_public_elections
+    icon = GFX_SP36_goal_e8b1349dedf257
+    x = 6
+    y = 1
+    cost = 5
+    prerequisite = { focus = ROM_democratic_choice }
+        available = {
+        has_government = democratic
+    }
+
+    completion_reward = {
+        add_stability = 0.03
+        country_event = { id = rom_dem.2 }
+     add_popularity = { ideology = democratic popularity = 0.04 } }
+}
+
+focus = {
+    ai_will_do = { factor = 80 }
+id = ROM_civil_rights
+    icon = GFX_SP36_goal_4cb27574dc0d72
+    x = 0
+    y = 2
+    cost = 5
+    prerequisite = { focus = ROM_restore_constitution }
+        available = {
+        has_government = democratic
+    }
+
+    completion_reward = { add_ideas = SP60_ROM_civic_service add_popularity = { ideology = democratic popularity = 0.03 } }
+}
+
+focus = {
+    ai_will_do = { factor = 80 }
+id = ROM_free_press
+    icon = GFX_SP36_goal_987788b411c93b
+    x = 2
+    y = 2
+    cost = 5
+    prerequisite = { focus = ROM_restore_constitution }
+        available = {
+        has_government = democratic
+    }
+
+    completion_reward = { add_ideas = SP60_ROM_free_press add_popularity = { ideology = democratic popularity = 0.05 } }
+}
+
+focus = {
+    ai_will_do = { factor = 80 }
+id = ROM_election_campaign
+    icon = GFX_SP36_goal_893598a73c96c9
+    x = 6
+    y = 2
+    cost = 5
+    prerequisite = { focus = ROM_public_elections }
+        available = {
+        has_government = democratic
+    }
+
+    completion_reward = {
+        add_popularity = { ideology = democratic popularity = 0.05 }
+        country_event = { id = rom_dem.3 }
+     add_manpower = 5000 }
+}
+
+focus = {
+    ai_will_do = { factor = 80 }
+id = ROM_national_reconciliation
+    icon = GFX_SP36_goal_57714d8fda881e
+    x = 4
+    y = 3
+    cost = 5
+    prerequisite = { focus = ROM_civil_rights }
+        prerequisite = { focus = ROM_free_press }
+        prerequisite = { focus = ROM_election_campaign }
+        available = {
+        has_government = democratic
+    }
+
+    completion_reward = { remove_ideas = ROM_nd_peasant_opposition add_stability = 0.04 add_manpower = 15000 }
+}
+
+focus = {
+    ai_will_do = { factor = 80 }
+id = ROM_democratic_government
+    icon = GFX_SP36_goal_1c36d64b5be46e
+    x = 4
+    y = 4
+    cost = 5
+    prerequisite = { focus = ROM_national_reconciliation }
+        available = {
+        has_government = democratic
+    }
+
+    completion_reward = { set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 neutrality = 15 fascism = 10 communism = 5 } 
+        remove_ideas = ROM_nd_fragmented_parliament
+        add_stability = 0.10
+        add_popularity = { ideology = democratic popularity = 0.08 }
+        country_event = { id = rom_dem.4 }
+     SP61_news_rom_dem = yes }
+}
+
+# Левая ветвь — социальные и сельскохозяйственные реформы
+focus = {
+    ai_will_do = { factor = 80 }
+id = ROM_social_market_reform
+    icon = GFX_SP36_goal_4c7fe46b87f492
+    x = 0
+    y = 5
+    cost = 5
+    prerequisite = { focus = ROM_democratic_government }
+        available = {
+        has_government = democratic
+    }
+
+    completion_reward = { random_owned_controlled_state = { limit = { is_core_of = ROM } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } add_ideas = SP60_ROM_social_market }
+}
+
+focus = {
+    ai_will_do = { factor = 80 }
+id = ROM_rural_modernization
+    icon = GFX_SP36_goal_55136b9c6aeffa
+    x = 0
+    y = 6
+    cost = 5
+    prerequisite = { focus = ROM_social_market_reform }
+        available = {
+        has_government = democratic
+    }
+
+    completion_reward = {
+        random_owned_controlled_state = {
+            limit = {
+                is_in_home_area = yes
+                free_building_slots = {
+                    building = industrial_complex
+                    size > 0
+                    include_locked = yes
+                }
+            }
+            add_extra_state_shared_building_slots = 1
+            add_building_construction = {
+                type = industrial_complex
+                level = 1
+                instant_build = yes
+            }
+        }
+    }
+}
+
+# Центральная ветвь — правовое государство
+focus = {
+    ai_will_do = { factor = 80 }
+id = ROM_anti_corruption
+    icon = GFX_SP36_goal_987788b411c93b
+    x = 4
+    y = 5
+    cost = 5
+    prerequisite = { focus = ROM_democratic_government }
+        available = {
+        has_government = democratic
+    }
+
+    completion_reward = { remove_ideas = ROM_nd_old_bureaucracy add_ideas = SP60_ROM_clean_administration }
+}
+
+focus = {
+    ai_will_do = { factor = 80 }
+id = ROM_independent_judiciary
+    icon = GFX_SP36_goal_4cb27574dc0d72
+    x = 4
+    y = 6
+    cost = 5
+    prerequisite = { focus = ROM_anti_corruption }
+        available = {
+        has_government = democratic
+    }
+
+    completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 1 category = industry } add_stability = 0.03 }
+}
+
+# Правая ветвь — внешняя политика
+focus = {
+    ai_will_do = { factor = 80 }
+id = ROM_western_rapprochement
+    icon = GFX_SP36_goal_57aa7874940809
+    x = 6
+    y = 5
+    cost = 5
+    prerequisite = { focus = ROM_democratic_government }
+        available = {
+        has_government = democratic
+    }
+
+    completion_reward = { country_event = { id = rom_dem.5 } add_tech_bonus = { bonus = 0.5 uses = 1 category = electronics } add_command_power = 15 }
+}
+
+focus = {
+    ai_will_do = { factor = 80 }
+id = ROM_european_democracy
+    icon = GFX_SP36_goal_d7f64600014a50
+    x = 4
+    y = 7
+    cost = 5
+    prerequisite = { focus = ROM_rural_modernization }
+        prerequisite = { focus = ROM_independent_judiciary }
+        prerequisite = { focus = ROM_western_rapprochement }
+        available = {
+        has_government = democratic
+    }
+
+    completion_reward = { remove_ideas = ROM_nd_iron_guard_pressure add_research_slot = 1 add_stability = 0.05 }
+}
+
+
+
+focus = {
+    ai_will_do = { factor = 8 }
+id = ROM_prepare_for_war
+    icon = GFX_SP36_goal_66b6661e3d4456
+    x = 36
+    y = 0
+    cost = 7
+
+
+	available = {
+		OR = { has_war_support > 0.30 threat > 0.15 has_war = yes }
+	}
+
+    completion_reward = { add_war_support = 0.05 army_experience = 15 add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = ROM } }
+}
+
+
+
+focus = {
+    ai_will_do = { factor = 8 }
+id = ROM_rearm_the_army
+    icon = GFX_SP36_goal_775181c056ae8c
+    x = 36
+    y = 1
+    cost = 7
+
+    prerequisite = {
+        focus = ROM_prepare_for_war
+    }
+
+    completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 2 category = infantry_weapons } add_equipment_to_stockpile = { type = infantry_equipment amount = 2000 producer = ROM } add_equipment_to_stockpile = { type = support_equipment amount = 150 producer = ROM } }
+}
+
+focus = {
+    ai_will_do = { factor = 8 }
+id = ROM_expand_military_industry
+    icon = GFX_SP36_goal_e406d44a4925f5
+    x = 36
+    y = 2
+    cost = 7
+
+    prerequisite = {
+        focus = ROM_rearm_the_army
+    }
+
+    completion_reward = {
+        random_owned_controlled_state = {
+            limit = {
+                free_building_slots = {
+                    building = arms_factory
+                    size > 0
+                    include_locked = yes
+                }
+            }
+
+            add_extra_state_shared_building_slots = 2
+
+            add_building_construction = {
+                type = arms_factory
+                level = 2
+                instant_build = yes
+            }
+        }
+    }
+}
+
+focus = {
+    ai_will_do = { factor = 8 }
+id = ROM_approach_serbia
+    icon = GFX_SP36_goal_57aa7874940809
+    x = 36
+    y = 3
+    cost = 7
+
+    prerequisite = {
+        focus = ROM_expand_military_industry
+    }
+
+    completion_reward = { add_ideas = SP60_ROM_balkan_staff add_command_power = 15 add_tech_bonus = { bonus = 0.5 uses = 1 category = land_doctrine } }
+}
+
+focus = {
+    ai_will_do = { factor = 8 }
+id = ROM_serbian_alliance
+    icon = GFX_SP36_goal_d7f64600014a50
+    x = 36
+    y = 4
+    cost = 7
+
+    prerequisite = {
+        focus = ROM_approach_serbia
+    }
+
+
+
+	completion_reward = {
+        add_political_power = 75
+        add_stability = 0.03
+        if = { limit = { is_in_faction = no } create_faction = "Balkan Entente" }
+        if = { limit = { is_faction_leader = yes SER = { exists = yes is_in_faction = no is_subject = no } } add_to_faction = SER }
+        else_if = { limit = { is_faction_leader = yes YUG = { exists = yes is_in_faction = no is_subject = no } } add_to_faction = YUG }
+    }
+
+    }
+
+focus = {
+    ai_will_do = { factor = 8 }
+id = ROM_general_mobilization
+    icon = GFX_SP36_goal_35a0c8e678516c
+    x = 36
+    y = 5
+    cost = 7
+
+    prerequisite = {
+        focus = ROM_serbian_alliance
+    }
+
+    completion_reward = {
+        add_war_support = 0.10
+        add_command_power = 25
+        add_tech_bonus = {
+            name = ROM_mobilization_bonus
+            bonus = 0.5
+            uses = 1
+            category = land_doctrine
+        }
+     add_manpower = 25000 add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = ROM } }
+}
+
+focus = {
+    ai_will_do = { factor = 8 }
+id = ROM_war_with_austria_hungary
+    icon = GFX_SP36_goal_66b6661e3d4456
+    x = 36
+    y = 6
+    cost = 5
+
+    prerequisite = {
+        focus = ROM_general_mobilization
+    }
+
+	 will_lead_to_war_with = AUS
+    bypass = { owns_state = 76 }
+    available = { OR = { AND = { 76 = { is_owned_by = AUS } NOT = { is_in_faction_with = AUS has_war_with = AUS } } AND = { 76 = { is_owned_by = HUN } NOT = { is_in_faction_with = HUN has_war_with = HUN } } } }
+    completion_reward = {
+        add_war_support = 0.15
+        add_political_power = 100
+        if = { limit = { 76 = { is_owned_by = AUS } NOT = { has_war_with = AUS is_in_faction_with = AUS } }
+            create_wargoal = { type = take_state_focus target = AUS generator = { 76 }  expiry = 3650}
+        }
+        else_if = { limit = { 76 = { is_owned_by = HUN } NOT = { has_war_with = HUN is_in_faction_with = HUN } }
+            create_wargoal = { type = take_state_focus target = HUN generator = { 76 }  expiry = 3650}
+        }
+    }
+}
+
+
+    # ==========================================
+    # ЖЕЛЕЗНАЯ ГВАРДИЯ — АЛЬТЕРНАТИВНАЯ ВЕТКА
+    # ==========================================
+
+    focus = {
+        mutually_exclusive = { focus = ROM_democratic_choice }
+        ai_will_do = { factor = 45 }
+id = ROM_legionary_movement
+        icon = GFX_SP36_goal_200cde94625eb8
+        x = 12
+        y = 0
+        cost = 5
+
+        completion_reward = { add_popularity = { ideology = fascism popularity = 0.15 } 
+            add_political_power = 50
+            add_stability = -0.03
+            add_ideas = ROM_guardist_agitation
+            country_event = { id = rom_iron_guard.1 }
+        }
+    }
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_legionary_press
+        icon = GFX_SP36_goal_18343c93e4561b
+        x = 10
+        y = 1
+        cost = 5
+
+        prerequisite = {
+            focus = ROM_legionary_movement
+        }
+
+        completion_reward = {
+            add_political_power = 35
+            add_ideas = ROM_guardist_propaganda
+         add_popularity = { ideology = fascism popularity = 0.05 } }
+    }
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_church_understanding
+        icon = GFX_SP36_goal_57714d8fda881e
+        x = 12
+        y = 1
+        cost = 5
+
+        prerequisite = {
+            focus = ROM_legionary_movement
+        }
+
+        completion_reward = {
+            add_stability = 0.02
+            country_event = { id = rom_iron_guard.2 }
+         add_manpower = 8000 }
+    }
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_legionary_youth
+        icon = GFX_SP36_goal_893598a73c96c9
+        x = 16
+        y = 1
+        cost = 5
+
+        prerequisite = {
+            focus = ROM_legionary_movement
+        }
+
+        completion_reward = {
+            add_ideas = ROM_legionary_youth_spirit
+            add_war_support = 0.03
+         add_manpower = 15000 }
+    }
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_guardist_councils
+        icon = GFX_SP36_goal_4cb27574dc0d72
+        x = 10
+        y = 2
+        cost = 5
+
+        prerequisite = {
+            focus = ROM_legionary_press
+        }
+
+        completion_reward = { add_ideas = SP60_ROM_guardist_network add_manpower = 12000 }
+    }
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_national_economic_program
+        icon = GFX_SP36_goal_4c7fe46b87f492
+        x = 12
+        y = 2
+        cost = 5
+
+        prerequisite = {
+            focus = ROM_church_understanding
+        }
+
+        completion_reward = {
+            add_ideas = ROM_corporatist_economy
+            add_political_power = 25
+         random_owned_controlled_state = { limit = { is_core_of = ROM } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } }
+    }
+
+	focus = {
+		ai_will_do = { factor = 45 }
+id = ROM_legionary_government
+		icon = GFX_SP36_goal_1c36d64b5be46e
+		x = 12
+		y = 3
+		cost = 5
+
+		prerequisite = { focus = ROM_guardist_councils }
+        prerequisite = { focus = ROM_national_economic_program }
+        prerequisite = { focus = ROM_legionary_youth }
+
+		completion_reward = {
+        remove_ideas = ROM_nd_iron_guard_pressure
+			add_stability = -0.08
+			add_war_support = 0.05
+			add_ideas = ROM_legionary_rule
+			set_politics = {
+				ruling_party = fascism
+				elections_allowed = no
+			} set_popularities = { democratic = 10 fascism = 70 neutrality = 10 communism = 10 }
+			country_event = { id = rom_iron_guard.3 }
+		 SP61_news_rom_fas = yes }
+	}
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_corporatist_state
+        icon = GFX_SP36_goal_55136b9c6aeffa
+        x = 10
+        y = 4
+        cost = 5
+
+        prerequisite = {
+            focus = ROM_legionary_government
+        }
+
+        completion_reward = {
+        remove_ideas = ROM_nd_fragmented_parliament
+            add_ideas = ROM_corporatist_state_spirit
+            add_political_power = 50
+         random_owned_controlled_state = { limit = { is_core_of = ROM } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } }
+    }
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_rural_communes
+        icon = GFX_SP36_goal_64b8a97d22a8c5
+        x = 10
+        y = 5
+        cost = 5
+
+        prerequisite = {
+            focus = ROM_corporatist_state
+        }
+
+        completion_reward = {
+        remove_ideas = ROM_nd_peasant_opposition
+            add_ideas = ROM_rural_communes_spirit
+            add_stability = 0.02
+         random_owned_controlled_state = { limit = { infrastructure < 5 } add_building_construction = { type = infrastructure level = 1 instant_build = yes } } }
+    }
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_industrial_autarky
+        icon = GFX_SP36_goal_e406d44a4925f5
+        x = 12
+        y = 4
+        cost = 5
+
+        prerequisite = {
+            focus = ROM_legionary_government
+        }
+
+        completion_reward = { add_ideas = ROM_autarky_drive capital_scope = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } }
+    }
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_national_education
+        icon = GFX_SP36_goal_9023ebce0ffdb2
+        x = 16
+        y = 4
+        cost = 5
+
+        prerequisite = {
+            focus = ROM_legionary_government
+        }
+
+        completion_reward = { add_tech_bonus = { bonus = 0.5 uses = 2 category = electronics } add_ideas = SP60_ROM_technical_schools }
+    }
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_security_state
+        icon = GFX_SP36_goal_775181c056ae8c
+        x = 14
+        y = 5
+        cost = 5
+
+        prerequisite = { focus = ROM_industrial_autarky }
+        prerequisite = { focus = ROM_national_education }
+
+        completion_reward = { add_ideas = ROM_security_state_spirit army_experience = 15 add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = ROM } }
+    }
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_opposition_crisis
+        icon = GFX_SP36_goal_987788b411c93b
+        x = 11
+        y = 6
+        cost = 5
+
+        prerequisite = { focus = ROM_rural_communes }
+        prerequisite = { focus = ROM_security_state }
+
+        completion_reward = {
+            add_stability = -0.07
+            add_war_support = 0.03
+            country_event = { id = rom_iron_guard.4 }
+         army_experience = 10 }
+    }
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_foreign_isolation
+        icon = GFX_SP36_goal_57aa7874940809
+        x = 16
+        y = 6
+        cost = 5
+
+        prerequisite = {
+            focus = ROM_security_state
+        }
+
+        completion_reward = { add_ideas = ROM_international_isolation random_owned_controlled_state = { limit = { is_core_of = ROM } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } add_equipment_to_stockpile = { type = train_equipment amount = 25 producer = ROM } }
+    }
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_legionary_split
+        icon = GFX_SP36_goal_d7f64600014a50
+        x = 12
+        y = 7
+        cost = 5
+
+        prerequisite = { focus = ROM_opposition_crisis }
+        prerequisite = { focus = ROM_foreign_isolation }
+
+        completion_reward = {
+            add_stability = -0.05
+            add_political_power = 75
+            country_event = { id = rom_iron_guard.5 }
+         add_command_power = 20 }
+    }
+
+    focus = {
+        ai_will_do = { factor = 45 }
+id = ROM_authoritarian_consolidation
+        icon = GFX_SP36_goal_66b6661e3d4456
+        x = 12
+        y = 8
+        cost = 5
+
+        prerequisite = {
+            focus = ROM_legionary_split
+        }
+
+        completion_reward = { remove_ideas = ROM_nd_old_bureaucracy add_ideas = ROM_authoritarian_consolidation_spirit add_research_slot = 1 add_war_support = 0.05 }
+    }
+
+focus = {
+ai_will_do = { factor = 8 }
+    id = ROM_new_infantry_doctrine
+    icon = GFX_SP36_goal_033ce3f1e1b4c7
+    x = 40
+    y = 2
+    cost = 10
+
+    prerequisite = {
+        focus = ROM_rearm_the_army
+    }
+
+    completion_reward = {
+        add_ideas = ROM_infantry_doctrine_spirit
+    }
+}
+
+focus = {
+    id = SP60_ROM_artillery
+    icon = GFX_SP36_goal_775181c056ae8c
+    x = 42
+    y = 2
+    cost = 5
+
+    prerequisite = {
+        focus = ROM_rearm_the_army
+    }
+
+    ai_will_do = { factor = 8 }
+completion_reward = {
+        add_tech_bonus = {
+            bonus = 0.5
+            uses = 2
+            category = infantry_weapons
+        }
+        add_equipment_to_stockpile = {
+            type = artillery_equipment
+            amount = 180
+            producer = ROM
+        }
+    }
+}
+
+focus = {
+    id = SP60_ROM_motorisation
+    icon = GFX_SP36_goal_66b6661e3d4456
+    x = 44
+    y = 2
+    cost = 5
+
+    prerequisite = {
+        focus = ROM_rearm_the_army
+    }
+
+    ai_will_do = { factor = 8 }
+completion_reward = {
+        add_tech_bonus = {
+            bonus = 0.5
+            uses = 1
+            category = industry
+        }
+        add_equipment_to_stockpile = {
+            type = motorized_equipment
+            amount = 350
+            producer = ROM
+        }
+    }
+}
+
+
+focus = {
+ai_will_do = { factor = 2 }
+    id = ROM_navy_modernization
+    icon = GFX_SP55_goal_e363e9397c7cc5
+    x = 47
+    y = 2
+    cost = 10
+
+    prerequisite = {
+        focus = SP60_ROM_black_sea
+    }
+
+    completion_reward = {
+        navy_experience = 25
+        add_tech_bonus = {
+            name = ROM_navy_research_1
+            bonus = 0.5
+            uses = 1
+            category = naval_equipment
+        }
+    }
+}
+
+focus = {
+ai_will_do = { factor = 2 }
+    id = ROM_shipbuilding_expansion
+    icon = GFX_SP36_goal_169256ad8031d6
+    x = 49
+    y = 2
+    cost = 10
+
+    prerequisite = {
+        focus = SP60_ROM_black_sea
+    }
+
+    completion_reward = { random_owned_controlled_state = { limit = { is_coastal = yes } add_extra_state_shared_building_slots = 2 add_building_construction = { type = dockyard level = 2 instant_build = yes } } }
+}
+
+focus = {
+ai_will_do = { factor = 2 }
+    id = ROM_naval_doctrine
+    icon = GFX_SP36_goal_18343c93e4561b
+    x = 49
+    y = 3
+    cost = 10
+
+    prerequisite = {
+        focus = ROM_navy_modernization
+        focus = ROM_shipbuilding_expansion
+    }
+
+    completion_reward = {
+        navy_experience = 35
+        add_ideas = ROM_naval_doctrine_spirit
+    }
+}
+
+focus = {
+ai_will_do = { factor = 2 }
+    id = ROM_submarine_warfare
+    icon = GFX_SP36_goal_0bd0f50167e975
+    x = 47
+    y = 3
+    cost = 10
+
+    prerequisite = {
+        focus = ROM_navy_modernization
+        focus = ROM_shipbuilding_expansion
+    }
+
+    completion_reward = {
+        add_tech_bonus = {
+            name = ROM_submarine_research
+            bonus = 1.0
+            uses = 1
+            category = naval_equipment
+        }
+    }
+}
+focus = {
+ai_will_do = { factor = 8 }
+    id = ROM_weapon_standardization
+    icon = GFX_SP36_goal_0948b1aa2665ff
+    x = 40
+    y = 3
+    cost = 10
+
+    prerequisite = {
+        focus = ROM_new_infantry_doctrine
+    }
+    prerequisite = {
+        focus = SP60_ROM_artillery
+    }
+    prerequisite = {
+        focus = SP60_ROM_motorisation
+    }
+
+    completion_reward = {
+        army_experience = 75
+    }
+}
+
+focus = {
+ai_will_do = { factor = 8 }
+    id = ROM_reserve_training
+    icon = GFX_SP36_goal_09a2c5b9db37dc
+    x = 42
+    y = 3
+    cost = 10
+
+    prerequisite = {
+        focus = ROM_new_infantry_doctrine
+    }
+    prerequisite = {
+        focus = SP60_ROM_artillery
+    }
+    prerequisite = {
+        focus = SP60_ROM_motorisation
+    }
+
+    completion_reward = {
+        add_ideas = ROM_reserve_spirit
+    }
+}
+
+focus = {
+ai_will_do = { factor = 8 }
+    id = ROM_division_mechanization
+    icon = GFX_SP36_goal_0b7dd143b64955
+    x = 44
+    y = 3
+    cost = 10
+
+    prerequisite = {
+        focus = ROM_new_infantry_doctrine
+    }
+    prerequisite = {
+        focus = SP60_ROM_artillery
+    }
+    prerequisite = {
+        focus = SP60_ROM_motorisation
+    }
+
+    completion_reward = {
+        add_ideas = ROM_mechanization_spirit
+    }
+}
+
+
+# ==========================================
+# ROW 3 — ALL THREE REQUIRE ROW 2
+# ==========================================
+
+focus = {
+ai_will_do = { factor = 8 }
+    id = ROM_armored_modernization
+    icon = GFX_SP36_goal_0bd0f50167e975
+    x = 40
+    y = 4
+    cost = 5
+
+    prerequisite = {
+        focus = ROM_weapon_standardization
+    }
+    prerequisite = {
+        focus = ROM_reserve_training
+    }
+    prerequisite = {
+        focus = ROM_division_mechanization
+    }
+
+    completion_reward = {
+        add_tech_bonus = {
+            name = ROM_armor_research
+            bonus = 1.0
+            uses = 1
+            category = armor
+        }
+    }
+}
+
+focus = {
+ai_will_do = { factor = 8 }
+    id = ROM_romarm_revival
+    icon = GFX_SP36_goal_169256ad8031d6
+    x = 42
+    y = 4
+    cost = 5
+
+    prerequisite = {
+        focus = ROM_weapon_standardization
+    }
+    prerequisite = {
+        focus = ROM_reserve_training
+    }
+    prerequisite = {
+        focus = ROM_division_mechanization
+    }
+
+    completion_reward = {
+        add_offsite_building = {
+            type = arms_factory
+            level = 2
+        }
+    }
+}
+
+focus = {
+ai_will_do = { factor = 8 }
+    id = ROM_carpathian_defense
+    icon = GFX_SP36_goal_18343c93e4561b
+    x = 44
+    y = 4
+    cost = 10
+
+    prerequisite = {
+        focus = ROM_weapon_standardization
+    }
+    prerequisite = {
+        focus = ROM_reserve_training
+    }
+    prerequisite = {
+        focus = ROM_division_mechanization
+    }
+
+    completion_reward = {
+        add_ideas = ROM_carpathian_defense_spirit
+    }
+}
+
+
+# ==========================================
+# ROW 4 — ALL THREE REQUIRE ROW 3
+# ==========================================
+
+focus = {
+ai_will_do = { factor = 8 }
+    id = ROM_territorial_offensive
+    icon = GFX_SP36_goal_18b7e66bcb7ee2
+    x = 34
+    y = 2
+    cost = 5
+
+    prerequisite = {
+        focus = ROM_rearm_the_army
+    }
+
+    completion_reward = {
+        add_ideas = ROM_territorial_offensive_spirit
+    }
+}
+
+focus = {
+ai_will_do = { factor = 8 }
+    id = ROM_infantry_equipment_modernization
+    icon = GFX_SP36_goal_18fd942ede027f
+    x = 42
+    y = 5
+    cost = 5
+
+    prerequisite = {
+        focus = ROM_armored_modernization
+    }
+    prerequisite = {
+        focus = ROM_romarm_revival
+    }
+    prerequisite = {
+        focus = ROM_carpathian_defense
+    }
+
+    completion_reward = {
+        army_experience = 10
+    }
+}
+
+focus = {
+ai_will_do = { factor = 8 }
+    id = ROM_great_military_maneuvers
+    icon = GFX_SP36_goal_1aa3466352444c
+    x = 34
+    y = 3
+    cost = 5
+
+    prerequisite = {
+        focus = ROM_territorial_offensive
+    }
+
+
+    completion_reward = {
+        add_ideas = ROM_great_maneuvers_spirit
+    }
+}
+focus = {
+ai_will_do = { factor = 8 }
+    id = ROM_technology
+    icon = GFX_SP36_goal_0bd0f50167e975
+    x = 42
+    y = 6
+    cost = 5
+
+    prerequisite = {
+        focus = ROM_infantry_equipment_modernization
+    }
+
+
+	   completion_reward = {
+        add_research_slot = 1
+	}
+	}
+
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_expansionist_ambitions
+    icon = GFX_SP36_goal_200cde94625eb8
+    x = 23
+    y = 8
+    cost = 10
+    completion_reward = { add_political_power = 50 }
+}
+
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_democratic_alliance
+    icon = GFX_SP36_goal_cf270eea029109
+    x = 25
+    y = 9
+    cost = 5
+    prerequisite = { focus = ROM_expansionist_ambitions }
+	  mutually_exclusive = {
+        focus = ROM_balkan_patron
+    }
+
+    available = { has_government = democratic }
+    bypass = { is_in_faction = yes }
+    completion_reward = {
+        add_political_power = 100
+        add_stability = 0.05
+        if = {
+            limit = { NOT = { is_in_faction = yes } }
+            create_faction = "Balkan Entente"
+        }
+    }
+}
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_support_poland
+    icon = GFX_SP36_goal_cf270eea029109
+    x = 29
+    y = 9
+    cost = 5
+    prerequisite = { focus = ROM_expansionist_ambitions }
+    available = { has_government = democratic country_exists = POL NOT = { has_war_with = POL } }
+    bypass = { is_in_faction = yes }
+    completion_reward = {
+	POL = {
+		country_event = {
+        id = ROM_poland.1
+		days = 1
+    }
+}
+        }
+    }
+
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_balkan_patron
+    icon = GFX_SP36_goal_4cb27574dc0d72
+    x = 21
+    y = 9
+    cost = 10
+    prerequisite = { focus = ROM_expansionist_ambitions }
+	  mutually_exclusive = {
+        focus = ROM_democratic_alliance
+    }
+
+    available = { has_government = fascism }
+    completion_reward = {
+        add_political_power = 100
+        add_war_support = 0.05
+    }
+}
+
+# ДЕМОКРАТИЧЕСКАЯ ВЕТКА — создание/расширение Балканской Антанты.
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_invite_yugoslavia
+    icon = GFX_SP36_goal_0b7dd143b64955
+    x = 25
+    y = 10
+    cost = 5
+    prerequisite = { focus = ROM_democratic_alliance }
+    available = { has_government = democratic is_faction_leader = yes country_exists = YUG YUG = { is_subject = no is_in_faction = no } }
+ bypass = { OR = { NOT = { country_exists = YUG } is_in_faction_with = YUG } }
+    completion_reward = {
+		YUG = {
+			country_event = {
+			id = ROM_balkan.1
+			days = 1
+    }
+}
+    }
+}
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_invite_greece
+    icon = GFX_SP36_goal_36ef93470dbf1c
+    x = 27
+    y = 10
+    cost = 5
+    prerequisite = { focus = ROM_democratic_alliance }
+    available = { has_government = democratic is_faction_leader = yes country_exists = GRE GRE = { is_subject = no is_in_faction = no } }
+ bypass = { OR = { NOT = { country_exists = GRE } is_in_faction_with = GRE } }
+    completion_reward = {
+        GRE = { country_event = { id = ROM_balkan.1 days = 1 } }
+    }
+}
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_invite_bulgaria
+    icon = GFX_SP36_goal_987788b411c93b
+    x = 27
+    y = 11
+    cost = 5
+    prerequisite = { focus = ROM_invite_greece }
+    available = { has_government = democratic is_faction_leader = yes country_exists = BUL BUL = { is_subject = no is_in_faction = no } }
+ bypass = { OR = { NOT = { country_exists = BUL } is_in_faction_with = BUL } }
+    completion_reward = {
+        BUL = { country_event = { id = ROM_balkan.1 days = 1 } }
+    }
+}
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_balkan_entente_charter
+    icon = GFX_SP36_goal_55136b9c6aeffa
+    x = 25
+    y = 11
+    cost = 7
+    prerequisite = { focus = ROM_invite_yugoslavia }
+    available = { has_government = democratic }
+    completion_reward = {
+        add_political_power = 75
+        add_stability = 0.05
+    }
+}
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_balkan_industrial_program
+    icon = GFX_SP36_goal_36ef6a6e864984
+    x = 26
+    y = 12
+    cost = 10
+    prerequisite = { focus = ROM_balkan_entente_charter }
+ prerequisite = { focus = ROM_invite_bulgaria }
+    completion_reward = { ROM_balkan_give_civilian_factory = yes }
+}
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_balkan_infrastructure
+    icon = GFX_SP36_goal_033ce3f1e1b4c7
+    x = 26
+    y = 13
+    cost = 10
+    prerequisite = { focus = ROM_balkan_industrial_program }
+    completion_reward = { ROM_balkan_give_military_factory = yes }
+}
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_balkan_joint_armament
+    icon = GFX_SP36_goal_768ef9ce1cbd71
+    x = 26
+    y = 14
+    cost = 10
+    prerequisite = { focus = ROM_balkan_infrastructure }
+    available = { has_government = democratic }
+    completion_reward = {
+        ROM_balkan_give_civilian_factory = yes
+        ROM_balkan_give_military_factory = yes
+    }
+}
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_balkan_federation
+    icon = GFX_SP36_goal_4c7fe46b87f492
+    x = 26
+    y = 15
+    cost = 10
+    prerequisite = { focus = ROM_balkan_joint_armament }
+    available = { has_government = democratic is_faction_leader = yes has_war = no YUG = { exists = yes is_in_faction_with = ROM is_subject = no has_war = no } GRE = { exists = yes is_in_faction_with = ROM is_subject = no has_war = no } BUL = { exists = yes is_in_faction_with = ROM is_subject = no has_war = no } NOT = { has_country_flag = ROM_created_balkan_federation } }
+    completion_reward = {
+        YUG = { country_event = { id = ROM_balkan.10 days = 1 } }
+        GRE = { country_event = { id = ROM_balkan.10 days = 1 } }
+        BUL = { country_event = { id = ROM_balkan.10 days = 1 } }
+    }
+}
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_italy_ultimatum
+    icon = GFX_SP36_goal_c6cec52db79ced
+    x = 26
+    y = 16
+    cost = 10
+    prerequisite = { focus = ROM_balkan_federation }
+    available = { has_government = democratic has_country_flag = ROM_created_balkan_federation country_exists = ITA NOT = { has_war_with = ITA } NOT = { is_in_faction_with = ITA } ITA = { OR = { owns_state = 103 owns_state = 163 owns_state = 853 owns_state = 852 } } }
+
+    completion_reward = {
+        ITA = {
+            country_event = {
+                id = ROM_italy.1
+            }
+        }
+    }
+}
+# ФАШИСТСКАЯ ВЕТКА — последовательная экспансия на Балканах.
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_claim_bulgaria
+    icon = GFX_SP36_goal_36ef93470dbf1c
+    x = 21
+    y = 10
+    cost = 5
+    prerequisite = { focus = ROM_balkan_patron }
+    available = { has_government = fascism }
+    completion_reward = {
+            create_wargoal = { type = annex_everything target = BUL  expiry = 3650}
+        }
+    }
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_roman_spirit
+    icon = GFX_SP36_goal_e1e250ac7a1c1c
+    x = 19
+    y = 10
+    cost = 5
+    prerequisite = { focus = ROM_balkan_patron }
+    available = { has_government = fascism }
+    completion_reward = {
+            add_ideas = {
+				ROM_roman_spirit_idea
+				}
+        }
+    }
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_claim_greece
+    icon = GFX_SP36_goal_b10656762dd009
+    x = 21
+    y = 11
+    cost = 5
+    prerequisite = { focus = ROM_claim_bulgaria }
+    available = { has_government = fascism }
+    completion_reward = {
+            create_wargoal = { type = annex_everything target = GRE  expiry = 3650}
+        }
+    }
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_break_yugoslav_pact
+    icon = GFX_SP36_goal_d3ec50a725cbc9
+    x = 21
+    y = 12
+    cost = 7
+    prerequisite = { focus = ROM_claim_greece }
+    completion_reward = {
+                create_wargoal = { type = annex_everything target = YUG  expiry = 3650}
+            }
+        }
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_claim_italy
+    icon = GFX_SP36_goal_c6cec52db79ced
+    x = 21
+    y = 14
+    cost = 10
+    prerequisite = { focus = ROM_break_yugoslav_pact }
+    completion_reward = {
+        create_wargoal = { type = annex_everything target = ITA  expiry = 3650}
+        every_state = {
+            limit = { is_owned_by = ITA }
+            add_core_of = ROM
+        }
+    }
+}
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_moldovian_question
+    icon = GFX_SP36_goal_9f121fa9760b64
+    x = 23
+    y = 10
+    cost = 5
+	prerequisite = { 
+		focus = ROM_balkan_patron
+		focus = ROM_democratic_alliance
+	}
+    completion_reward = { if = { limit = { country_exists = SOV } SOV = { country_event = { id = ROM_russia.1 days = 1 } } } add_state_claim = 78 add_state_claim = 766 add_state_claim = 80 }
+}
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_claim_moldova
+    icon = GFX_SP36_goal_af75578ffde41b
+    x = 23
+    y = 11
+	available = { SOV = {
+    has_government = communism
+			}
+		}
+    cost = 5
+	prerequisite = { 
+		focus = ROM_moldovian_question
+	}
+    completion_reward = { 
+			country_event = {
+			id = ROM_bessarabia.1
+			days = 1
+		}
+	}	
+}
+focus = {
+ai_will_do = { factor = 45 }
+    id = ROM_integration_moldova
+    icon = GFX_SP36_goal_5d77a35159384e
+    x = 23
+    y = 12
+	available = { owns_state = 78 controls_state = 78 owns_state = 80 controls_state = 80 owns_state = 766 controls_state = 766 }
+    cost = 5
+	prerequisite = { 
+		focus = ROM_claim_moldova
+	}
+    completion_reward = { 
+		78 = { add_core_of = ROM }
+        80 = { add_core_of = ROM }
+        766 = { add_core_of = ROM }
+	}	
+}
+
+
+focus = { id = SP60_ROM_air icon = GFX_SP55_goal_f121201d6bca65 x = 38 y = 2 cost = 5 prerequisite = { focus = ROM_rearm_the_army } ai_will_do = { factor = 8 } completion_reward = { air_experience = 25 add_tech_bonus = { bonus = 0.5 uses = 1 category = electronics } } }
+focus = { id = SP60_ROM_airfields icon = GFX_SP55_goal_0ee47433eb05d6 x = 38 y = 3 cost = 5 prerequisite = { focus = SP60_ROM_air } ai_will_do = { factor = 8 } completion_reward = { random_owned_controlled_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } } } }
+focus = { id = SP60_ROM_black_sea icon = GFX_SP55_goal_e363e9397c7cc5 x = 48 y = 1 cost = 5 prerequisite = { focus = ROM_prepare_for_war } ai_will_do = { factor = 2 } completion_reward = { navy_experience = 25 if = { limit = { owns_state = 971 controls_state = 971 } 971 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = dockyard level = 1 instant_build = yes } } } } }
+}

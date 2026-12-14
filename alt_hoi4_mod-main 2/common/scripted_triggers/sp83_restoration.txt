@@ -1,0 +1,31 @@
+# Victory requires control and ownership of both capitals, and no independent Russian rival.
+SP83_has_won_russia = {
+ NOT = { country_exists = SOV }
+ is_subject = no
+ owns_state = 219 controls_state = 219
+ owns_state = 570 controls_state = 570
+ OR = {
+  AND = { original_tag = RSF OR = { NOT = { country_exists = WHT } WHT = { is_subject_of = RSF } } OR = { NOT = { country_exists = FER } FER = { is_subject_of = RSF } } }
+  AND = { original_tag = WHT OR = { NOT = { country_exists = RSF } RSF = { is_subject_of = WHT } } OR = { NOT = { country_exists = FER } FER = { is_subject_of = WHT } } }
+  AND = { original_tag = FER OR = { NOT = { country_exists = RSF } RSF = { is_subject_of = FER } } OR = { NOT = { country_exists = WHT } WHT = { is_subject_of = FER } } }
+ }
+}
+# Country scope: potential recipient of a RSF ultimatum.
+SP83_can_receive_RSF = {
+ is_subject = no
+ has_war = no
+ OR = { is_in_faction = no is_in_faction_with = RSF }
+}
+
+# State scope: land that belonged to the defeated rival or old Russian state.
+SP83_RSF_integrable_state = { OR = { is_core_of = WHT is_core_of = SOV } NOT = { is_core_of = RSF } is_controlled_by = RSF }
+
+# Country scope: potential recipient of a WHT ultimatum.
+SP83_can_receive_WHT = {
+ is_subject = no
+ has_war = no
+ OR = { is_in_faction = no is_in_faction_with = WHT }
+}
+
+# State scope: land that belonged to the defeated rival or old Russian state.
+SP83_WHT_integrable_state = { OR = { is_core_of = RSF is_core_of = SOV } NOT = { is_core_of = WHT } is_controlled_by = WHT }
