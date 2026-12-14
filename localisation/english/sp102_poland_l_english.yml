@@ -171,7 +171,7 @@
  SP102_POL_dissolve_union:0 "Dissolve the Federal Union"
  SP102_POL_dissolve_union_desc:0 "Formally end the Warsaw-Kaunas equality: Lithuania remains a neighbour but ceases to be a co-owner of the Polish state. An expensive and irreversible decision."
 # SP102 events
- sp26_story.1093.d:0 "Piasecki's National Unity"
+ sp26_story.1093.nationalist:0 "Piasecki's National Unity"
  sp102.1.t:0 "The Romanian Bridge"
  sp102.1.d:0 "Warsaw offers Bucharest mutual guarantees: Poland covers Romania against German revision and Russian chaos, Romania covers Poland. Bucharest understands this is a bargain not about friendship but about survival between empires."
  sp102.1.a:0 "Give guarantees"

@@ -13,8 +13,8 @@ focus_tree = {
     focus = {
         id = RHI_indenpient
         icon = GFX_SP36_goal_67136cb7d770d4
-        x = 13
-        y = 1
+        x = 21
+        y = 0
         cost = 1
         completion_reward = {
             add_ideas = RHI_indenpient
@@ -25,8 +25,8 @@ focus_tree = {
     focus = {
         id = RHI_remove_idled_production
         icon = GFX_SP51_goal_3a4b54cef8b941
-        x = 12
-        y = 2
+        x = 19
+        y = 1
         cost = 4
         prerequisite = { focus = RHI_indenpient }
         completion_reward = {
@@ -38,8 +38,8 @@ focus_tree = {
     focus = {
         id = RHI_mass_strikes_remove
         icon = GFX_SP53_goal_0b710c87fe2e75
-        x = 14
-        y = 2
+        x = 23
+        y = 1
         cost = 4
         prerequisite = { focus = RHI_indenpient }
         completion_reward = {
@@ -51,8 +51,8 @@ focus_tree = {
     focus = {
         id = RHI_stabilizing_situation
         icon = GFX_SP36_goal_18b7e66bcb7ee2
-        x = 15
-        y = 3
+        x = 23
+        y = 2
         cost = 4
         prerequisite = { focus = RHI_mass_strikes_remove }
         completion_reward = {
@@ -64,8 +64,8 @@ focus_tree = {
     focus = {
         id = RHI_france_presence
         icon = GFX_SP36_goal_18b7e66bcb7ee2
-        x = 11
-        y = 3
+        x = 19
+        y = 2
         cost = 4
         prerequisite = { focus = RHI_remove_idled_production }
         completion_reward = {
@@ -77,8 +77,8 @@ focus_tree = {
     focus = {
         id = RHI_future
         icon = GFX_SP36_goal_18b7e66bcb7ee2
-        x = 13
-        y = 4
+        x = 21
+        y = 3
         cost = 4
         cancelable = no
         cancel_if_invalid = no
@@ -95,8 +95,8 @@ focus_tree = {
         id = RHI_democratic_win
         prerequisite = { focus = RHI_future }
         icon = GFX_SP53_goal_0b710c87fe2e75
-        x = 22
-        y = 5
+        x = 14
+        y = 4
         cost = 4
 		available = { has_country_flag = RHI_democratic }
 		completion_reward = {
@@ -129,8 +129,7 @@ focus_tree = {
         id = RHI_coal_and_steel
         icon = GFX_SP51_goal_f24cb07a12fdd1
         prerequisite = { focus = RHI_ruhr_legacy }
-        relative_position_id = RHI_ruhr_legacy
-        x = -2
+        x = 2
         y = 1
         cost = 5
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -149,8 +148,7 @@ focus_tree = {
         id = RHI_rail_network
         icon = GFX_SP51_goal_2f4347695979ad
         prerequisite = { focus = RHI_ruhr_legacy }
-        relative_position_id = RHI_ruhr_legacy
-        x = 2
+        x = 6
         y = 1
         cost = 5
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -175,8 +173,7 @@ focus_tree = {
         icon = GFX_SP51_goal_5cf0b78f93ea45
         prerequisite = { focus = RHI_coal_and_steel }
         prerequisite = { focus = RHI_rail_network }
-        relative_position_id = RHI_ruhr_legacy
-        x = 0
+        x = 4
         y = 2
         cost = 5
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -188,8 +185,7 @@ focus_tree = {
         id = RHI_modern_factories
         icon = GFX_SP51_goal_7b11ae6e1e707a
         prerequisite = { focus = RHI_industrial_council }
-        relative_position_id = RHI_ruhr_legacy
-        x = -2
+        x = 2
         y = 3
         cost = 7
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -216,8 +212,7 @@ focus_tree = {
         id = RHI_war_industry
         icon = GFX_SP51_goal_197a6c3d70f9af
         prerequisite = { focus = RHI_industrial_council }
-        relative_position_id = RHI_ruhr_legacy
-        x = 2
+        x = 6
         y = 3
         cost = 7
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -236,8 +231,7 @@ focus_tree = {
         id = RHI_heavy_machinery
         icon = GFX_SP51_goal_597d5ee02dc1e6
         prerequisite = { focus = RHI_modern_factories }
-        relative_position_id = RHI_ruhr_legacy
-        x = -2
+        x = 2
         y = 4
         cost = 7
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -256,8 +250,7 @@ focus_tree = {
         id = RHI_steel_for_arms
         icon = GFX_SP55_goal_4b23b1d8751859
         prerequisite = { focus = RHI_war_industry }
-        relative_position_id = RHI_ruhr_legacy
-        x = 2
+        x = 6
         y = 4
         cost = 7
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -276,8 +269,7 @@ focus_tree = {
         id = RHI_rhine_arsenal
         icon = GFX_SP51_goal_8f02e18091ebc2
         prerequisite = { focus = RHI_steel_for_arms }
-        relative_position_id = RHI_ruhr_legacy
-        x = 2
+        x = 6
         y = 5
         cost = 7
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -297,8 +289,7 @@ focus_tree = {
         icon = GFX_SP51_goal_6a5d280233968b
         prerequisite = { focus = RHI_heavy_machinery }
         prerequisite = { focus = RHI_rhine_arsenal }
-        relative_position_id = RHI_ruhr_legacy
-        x = 0
+        x = 4
         y = 6
         cost = 5
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -312,8 +303,8 @@ focus_tree = {
         id = RHI_democratic_foundation
         icon = GFX_SP36_goal_e8b1349dedf257
         prerequisite = { focus = RHI_democratic_win }
-        x = 22
-        y = 6
+        x = 14
+        y = 5
         cost = 5
         available = {
             has_government = democratic
@@ -333,9 +324,8 @@ focus_tree = {
         id = RHI_constitutional_reform
         icon = GFX_SP51_goal_5ffa363463e215
         prerequisite = { focus = RHI_democratic_foundation }
-        relative_position_id = RHI_democratic_foundation
-        x = -2
-        y = 1
+        x = 11
+        y = 6
         cost = 5
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -347,9 +337,8 @@ focus_tree = {
         id = RHI_citizen_army
         icon = GFX_SP51_goal_2e60dd121995b2
         prerequisite = { focus = RHI_democratic_foundation }
-        relative_position_id = RHI_democratic_foundation
-        x = 2
-        y = 1
+        x = 17
+        y = 6
         cost = 5
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -360,9 +349,8 @@ focus_tree = {
         id = RHI_officer_corps
         icon = GFX_SP55_goal_c16092626692f3
         prerequisite = { focus = RHI_citizen_army }
-        relative_position_id = RHI_democratic_foundation
-        x = 3
-        y = 2
+        x = 19
+        y = 7
         cost = 7
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -373,9 +361,8 @@ focus_tree = {
         id = RHI_diplomatic_course
         icon = GFX_SP51_goal_d969866af3f645
         prerequisite = { focus = RHI_constitutional_reform }
-        relative_position_id = RHI_democratic_foundation
-        x = -3
-        y = 2
+        x = 9
+        y = 7
         cost = 5
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -400,9 +387,8 @@ focus_tree = {
         icon = GFX_SP51_goal_9809f698dae31b
         prerequisite = { focus = RHI_diplomatic_course }
         prerequisite = { focus = RHI_alsace_lorraine_request }
-        relative_position_id = RHI_democratic_foundation
-        x = -2
-        y = 3
+        x = 11
+        y = 8
         cost = 7
         available = {
             country_exists = LUX
@@ -421,9 +407,8 @@ focus_tree = {
         id = RHI_alsace_lorraine_request
         icon = GFX_SP51_goal_ce889628c68fc2
         prerequisite = { focus = RHI_constitutional_reform }
-        relative_position_id = RHI_democratic_foundation
-        x = -1
-        y = 2
+        x = 13
+        y = 7
         cost = 7
         available = {
             country_exists = FRA
@@ -442,9 +427,8 @@ focus_tree = {
         id = RHI_citizen_mobilization
         icon = GFX_SP55_goal_85bd50debb60f8
         prerequisite = { focus = RHI_citizen_army }
-        relative_position_id = RHI_democratic_foundation
-        x = 1
-        y = 2
+        x = 16
+        y = 7
         cost = 7
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -459,9 +443,8 @@ focus_tree = {
         icon = GFX_SP55_goal_070141b64583fc
         prerequisite = { focus = RHI_officer_corps }
         prerequisite = { focus = RHI_citizen_mobilization }
-        relative_position_id = RHI_democratic_foundation
-        x = 2
-        y = 3
+        x = 17
+        y = 8
         cost = 7
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -477,9 +460,8 @@ focus_tree = {
         icon = GFX_SP36_goal_fe9192e2651da3
         prerequisite = { focus = RHI_luxembourg_referendum }
         prerequisite = { focus = RHI_rhine_parliament }
-        relative_position_id = RHI_democratic_foundation
-        x = 0
-        y = 4
+        x = 14
+        y = 9
         cost = 5
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -493,8 +475,8 @@ focus_tree = {
         id = RHI_red_banner_over_rhine
         prerequisite = { focus = RHI_future }
         icon = GFX_SP36_goal_4606cae690e527
-        x = 32
-        y = 5
+        x = 28
+        y = 4
         cost = 5
 		available = { has_country_flag = RHI_Communism }
         ai_will_do = { factor = 150 }
@@ -510,9 +492,8 @@ focus_tree = {
         id = RHI_return_of_thalmann
         icon = GFX_SP51_goal_9bbaf18fd3a02a
         prerequisite = { focus = RHI_red_banner_over_rhine }
-        relative_position_id = RHI_red_banner_over_rhine
-        x = 0
-        y = 1
+        x = 28
+        y = 5
         cost = 5
         ai_will_do = { factor = 150 }
         completion_reward = {
@@ -533,9 +514,8 @@ focus_tree = {
         id = RHI_break_paris_chains
         icon = GFX_SP36_goal_ec4ef18e6fc422
         prerequisite = { focus = RHI_return_of_thalmann }
-        relative_position_id = RHI_red_banner_over_rhine
-        x = -3
-        y = 2
+        x = 24
+        y = 6
         cost = 7
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -562,9 +542,8 @@ focus_tree = {
         id = RHI_socialist_industrialization
         icon = GFX_SP36_goal_36ef6a6e864984
         prerequisite = { focus = RHI_return_of_thalmann }
-        relative_position_id = RHI_red_banner_over_rhine
-        x = 0
-        y = 2
+        x = 28
+        y = 6
         cost = 7
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -578,9 +557,8 @@ focus_tree = {
         id = RHI_rot_front_militia
         icon = GFX_SP36_goal_adb2a51a9fa5b9
         prerequisite = { focus = RHI_return_of_thalmann }
-        relative_position_id = RHI_red_banner_over_rhine
-        x = 3
-        y = 2
+        x = 33
+        y = 6
         cost = 7
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -591,9 +569,8 @@ focus_tree = {
         id = RHI_arsenal_of_revolution
         icon = GFX_SP51_goal_94bfbd34850a64
         prerequisite = { focus = RHI_socialist_industrialization }
-        relative_position_id = RHI_red_banner_over_rhine
-        x = -1
-        y = 3
+        x = 27
+        y = 7
         cost = 7
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -607,9 +584,8 @@ focus_tree = {
         id = RHI_ruhr_stakhanovites
         icon = GFX_SP36_goal_033ce3f1e1b4c7
         prerequisite = { focus = RHI_socialist_industrialization }
-        relative_position_id = RHI_red_banner_over_rhine
-        x = 1
-        y = 3
+        x = 30
+        y = 7
         cost = 7
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -620,9 +596,8 @@ focus_tree = {
         id = RHI_peoples_army_of_germany
         icon = GFX_SP36_goal_a99fec2b6b80c4
         prerequisite = { focus = RHI_rot_front_militia }
-        relative_position_id = RHI_red_banner_over_rhine
-        x = 3
-        y = 3
+        x = 33
+        y = 7
         cost = 7
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -637,9 +612,8 @@ focus_tree = {
         icon = GFX_SP51_goal_b12c6c79471e80
         prerequisite = { focus = RHI_arsenal_of_revolution }
         prerequisite = { focus = RHI_ruhr_stakhanovites }
-        relative_position_id = RHI_red_banner_over_rhine
-        x = 0
-        y = 4
+        x = 28
+        y = 8
         cost = 7
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -653,9 +627,8 @@ focus_tree = {
         id = RHI_prepare_liberation_march
         icon = GFX_SP51_goal_0562ff5b187528
         prerequisite = { focus = RHI_break_paris_chains }
-        relative_position_id = RHI_red_banner_over_rhine
-        x = -3
-        y = 3
+        x = 24
+        y = 7
         cost = 5
         ai_will_do = { factor = 60 }
         completion_reward = {
@@ -669,9 +642,8 @@ focus_tree = {
 		prerequisite = { focus = RHI_prepare_liberation_march }
 		prerequisite = { focus = RHI_proletarian_heavy_industry }
 		prerequisite = { focus = RHI_peoples_army_of_germany }
-		relative_position_id = RHI_red_banner_over_rhine
-		x = 0
-		y = 5
+		x = 28
+		y = 9
 		cost = 10
 		ai_will_do = { factor = 60 }
 		completion_reward = {
@@ -695,8 +667,8 @@ focus_tree = {
     focus = {
         id = RHI_army_reform
         icon = GFX_SP53_goal_7c3fca4ab93b0d
-        x = 42
-        y = 1
+        x = 40
+        y = 0
         cost = 5
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
         completion_reward = {
@@ -708,8 +680,7 @@ focus_tree = {
         id = RHI_conscription_expansion
         icon = GFX_SP55_goal_44b461dfabbdea
         prerequisite = { focus = RHI_army_reform }
-        relative_position_id = RHI_army_reform
-        x = -2
+        x = 37
         y = 1
         cost = 5
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -721,8 +692,7 @@ focus_tree = {
         id = RHI_cheap_arms
         icon = GFX_SP53_goal_197a6c3d70f9af
         prerequisite = { focus = RHI_army_reform }
-        relative_position_id = RHI_army_reform
-        x = 2
+        x = 43
         y = 1
         cost = 5
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -734,8 +704,7 @@ focus_tree = {
         id = RHI_doctrine_study
         icon = GFX_SP51_goal_0c7434444573c5
         prerequisite = { focus = RHI_conscription_expansion }
-        relative_position_id = RHI_army_reform
-        x = -2
+        x = 37
         y = 2
         cost = 7
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -763,8 +732,7 @@ focus_tree = {
         icon = GFX_SP51_goal_0562ff5b187528
         prerequisite = { focus = RHI_conscription_expansion }
         prerequisite = { focus = RHI_cheap_arms }
-        relative_position_id = RHI_army_reform
-        x = 0
+        x = 40
         y = 2
         cost = 7
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -791,8 +759,7 @@ focus_tree = {
         id = RHI_armor_program
         icon = GFX_SP51_goal_e074428bf846e7
         prerequisite = { focus = RHI_cheap_arms }
-        relative_position_id = RHI_army_reform
-        x = 2
+        x = 43
         y = 2
         cost = 7
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -819,8 +786,7 @@ focus_tree = {
         id = RHI_reserve_training
         icon = GFX_SP55_goal_7259cb6123a67c
         prerequisite = { focus = RHI_doctrine_study }
-        relative_position_id = RHI_army_reform
-        x = -2
+        x = 37
         y = 3
         cost = 7
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -832,8 +798,7 @@ focus_tree = {
         id = RHI_fortified_rhine
         icon = GFX_SP51_goal_686c4f5df66a91
         prerequisite = { focus = RHI_artillery_program }
-        relative_position_id = RHI_army_reform
-        x = 0
+        x = 40
         y = 3
         cost = 7
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -845,8 +810,7 @@ focus_tree = {
         id = RHI_tank_factories
         icon = GFX_SP51_goal_4bb51a1686240a
         prerequisite = { focus = RHI_armor_program }
-        relative_position_id = RHI_army_reform
-        x = 2
+        x = 43
         y = 3
         cost = 7
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -867,8 +831,7 @@ focus_tree = {
         prerequisite = { focus = RHI_reserve_training }
         prerequisite = { focus = RHI_fortified_rhine }
         prerequisite = { focus = RHI_tank_factories }
-        relative_position_id = RHI_army_reform
-        x = 0
+        x = 40
         y = 4
         cost = 5
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
@@ -881,8 +844,7 @@ focus_tree = {
         id = RHI_total_mobilization
         icon = GFX_SP55_goal_72d1a30d48dd18
         prerequisite = { focus = RHI_mobilization_plan }
-        relative_position_id = RHI_army_reform
-        x = 0
+        x = 40
         y = 5
         cost = 10
         ai_will_do = { factor = 10 modifier = { factor = 0.05 NOT = { OR = { has_completed_focus = RHI_democratic_foundation has_completed_focus = RHI_return_of_thalmann } } } }
