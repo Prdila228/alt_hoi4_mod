@@ -35,3 +35,8 @@ set_popularities = {
 }
 promote_character = SP94_TSR_rakhimbaev
 set_technology = { infantry_weapons1 = 1 basic_train = 1 tech_trucks = 1 basic_machine_tools = 1 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_TSR_turar_ryskulov
+recruit_character = SP1106_TSR_nazir_torekulov
+recruit_character = SP1106_TSR_sanjar_asfendiyarov

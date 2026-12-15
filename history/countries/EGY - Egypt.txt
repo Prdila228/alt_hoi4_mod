@@ -132,3 +132,8 @@ create_country_leader = {
 		#
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_EGY_talaat_harb
+recruit_character = SP1106_EGY_makram_ebeid
+recruit_character = SP1106_EGY_ahmad_mahir

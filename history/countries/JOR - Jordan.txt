@@ -121,3 +121,7 @@ create_country_leader = {
 		#
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_JOR_husain_sirhan
+recruit_character = SP1106_JOR_mohammed_bin_sharif_al_farouqi

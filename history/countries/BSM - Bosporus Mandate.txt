@@ -8,3 +8,8 @@ set_popularities = { neutrality = 70 democratic = 20 communism = 5 fascism = 5 }
 recruit_character = SP38_BSM_administrator
 promote_character = SP38_BSM_administrator
 set_oob = "SP38_BSM_1936"
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_BSM_george_lambert
+recruit_character = SP1106_BSM_john_reith
+recruit_character = SP1106_BSM_roger_keyes

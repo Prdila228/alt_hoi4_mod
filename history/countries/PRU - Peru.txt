@@ -227,3 +227,8 @@ if = {
 		}
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_PRU_adolfo_solf_y_muro
+recruit_character = SP1106_PRU_luis_antonio_eguiguren
+recruit_character = SP1106_PRU_ernesto_montagne_sanchez

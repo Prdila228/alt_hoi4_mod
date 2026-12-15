@@ -166,3 +166,8 @@ set_politics = {
 set_popularities = {
 	neutrality = 100
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_GXC_zhang_junmai
+recruit_character = SP1106_GXC_chen_bingkun
+recruit_character = SP1106_GXC_ma_xiaojun

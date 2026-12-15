@@ -100,3 +100,8 @@ set_politics = {
 set_popularities = {
 	neutrality = 100
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SAU_abdallah_bin_abdul_rahman_al_saud
+recruit_character = SP1106_SAU_faisal_bin_abdulaziz
+recruit_character = SP1106_SAU_eqab_bin_mohaya

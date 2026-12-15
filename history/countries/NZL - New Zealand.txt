@@ -366,3 +366,9 @@ if = {
 		}
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_NZL_william_l_martin
+recruit_character = SP1106_NZL_arthur_cook
+recruit_character = SP1106_NZL_frederick_jones
+recruit_character = SP1106_NZL_lindsay_m_inglis

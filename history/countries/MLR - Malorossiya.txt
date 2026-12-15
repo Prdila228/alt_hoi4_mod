@@ -34,3 +34,9 @@ set_popularities = {
 }
 promote_character = SP94_MLR_turkul
 set_technology = { infantry_weapons1 = 1 basic_train = 1 tech_trucks = 1 basic_machine_tools = 1 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_MLR_vasily_shulgin
+recruit_character = SP1106_MLR_ivan_ilyin
+recruit_character = SP1106_MLR_nikolay_markov
+recruit_character = SP1106_MLR_nikolay_bredov

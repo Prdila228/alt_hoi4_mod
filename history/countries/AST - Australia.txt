@@ -1030,4 +1030,7 @@ set_variable = { AST_ng_members_var = 5000 }
 set_variable = { AST_ng_daily_var = 20 }
 set_variable = { AST_ng_units_var = 0 }
 
-
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_AST_john_mcewen
+recruit_character = SP1106_AST_archie_cameron
+recruit_character = SP1106_AST_tom_dougherty

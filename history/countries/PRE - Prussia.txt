@@ -164,3 +164,6 @@ add_ideas = {
 
 recruit_character = PRE_eitel_friedrich
 
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_PRE_walter_von_keudell
+recruit_character = SP1106_PRE_august_von_mackensen

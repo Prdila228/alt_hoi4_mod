@@ -67,3 +67,8 @@ set_popularities = {
 #		#
 #	}
 #}
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SRL_solomon_bandaranaike
+recruit_character = SP1106_SRL_don_stephen_senanayake
+recruit_character = SP1106_SRL_n_m_perera

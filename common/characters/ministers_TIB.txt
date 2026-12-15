@@ -1,0 +1,4 @@
+characters = {
+ SP1106_TIB_thubten_kunphela = { name = SP1106_TIB_thubten_kunphela portraits = { civilian = { small = "GFX_idea_sp1106_tib_tib_thubten_kunphela_8b27b71" } } advisor = { slot = political_advisor idea_token = SP1106_TIB_thubten_kunphela_advisor allowed = { original_tag = TIB } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_TIB_sonam_wangfel_laden = { name = SP1106_TIB_sonam_wangfel_laden portraits = { civilian = { small = "GFX_idea_sp1106_tib_tib_sonam_wangfel_laden_4f1b928" } } advisor = { slot = political_advisor idea_token = SP1106_TIB_sonam_wangfel_laden_advisor allowed = { original_tag = TIB } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

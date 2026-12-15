@@ -1375,3 +1375,11 @@ recruit_character = SP26_FRA_nationists_leader
 recruit_character = SP26_FRA_communist_leader
 recruit_character = SP26_FRA_royalist_leader
 promote_character = SP26_FRA_start_leader
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_FRA_ernest_mercier
+recruit_character = SP1106_FRA_andre_tardieu
+recruit_character = SP1106_FRA_louis_marin
+recruit_character = SP1106_FRA_marie_eugene_debeney
+recruit_character = SP1106_FRA_marie_jean_lucien_lacaze
+recruit_character = SP1106_FRA_rene_paul_fonck

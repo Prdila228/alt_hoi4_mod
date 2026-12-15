@@ -777,3 +777,11 @@ set_politics = { ruling_party = neutrality elections_allowed = no }
 set_popularities = { democratic = 35 communism = 15 neutrality = 45 fascism = 5 }
 promote_character = SP26_POL_founder_leader
 set_stability = 0.48
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_POL_wladyslaw_grabski
+recruit_character = SP1106_POL_roman_rybarski
+recruit_character = SP1106_POL_stanislaw_august_thugutt
+recruit_character = SP1106_POL_aleksander_lednicki
+recruit_character = SP1106_POL_waclaw_stachiewicz
+recruit_character = SP1106_POL_adam_mohuczy

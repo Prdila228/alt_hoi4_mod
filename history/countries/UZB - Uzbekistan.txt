@@ -76,3 +76,7 @@ set_research_slots = 3
 recruit_character = SP65_UZB_leader
 set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
 promote_character = SP94_UZB_khodjaev
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_UZB_abdurauf_fitrat
+recruit_character = SP1106_UZB_usman_hodzha

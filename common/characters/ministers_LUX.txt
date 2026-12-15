@@ -1,0 +1,4 @@
+characters = {
+ SP1106_LUX_norbert_dumont = { name = SP1106_LUX_norbert_dumont portraits = { civilian = { small = "GFX_idea_sp1106_lux_lux_norbert_dumont_e064775" } } advisor = { slot = political_advisor idea_token = SP1106_LUX_norbert_dumont_advisor allowed = { original_tag = LUX } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_LUX_gaston_diderich = { name = SP1106_LUX_gaston_diderich portraits = { civilian = { small = "GFX_idea_sp1106_lux_lux_gaston_diderich_cc25a6a" } } advisor = { slot = political_advisor idea_token = SP1106_LUX_gaston_diderich_advisor allowed = { original_tag = LUX } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

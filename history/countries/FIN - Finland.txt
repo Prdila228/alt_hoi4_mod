@@ -776,3 +776,9 @@ set_cosmetic_tag = SP64_FIN_SUBJECT
 
 # Historical character available for this country, including manual release.
 recruit_character = SP65_FIN_leader
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_FIN_juho_sunila
+recruit_character = SP1106_FIN_juho_vennola
+recruit_character = SP1106_FIN_rafael_erich
+recruit_character = SP1106_FIN_hella_wuolijoki

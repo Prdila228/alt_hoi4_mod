@@ -485,3 +485,8 @@ if = {
 		}
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_YUG_drogoljub_jovanovic
+recruit_character = SP1106_YUG_momcilo_nincic
+recruit_character = SP1106_YUG_stanoje_simic

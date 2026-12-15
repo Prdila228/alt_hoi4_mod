@@ -1,0 +1,5 @@
+characters = {
+ SP1106_SIK_liu_wenlong = { name = SP1106_SIK_liu_wenlong portraits = { civilian = { small = "GFX_idea_sp1106_sik_sik_liu_wenlong_aa83868" } } advisor = { slot = political_advisor idea_token = SP1106_SIK_liu_wenlong_advisor allowed = { original_tag = SIK } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_SIK_li_rong = { name = SP1106_SIK_li_rong portraits = { civilian = { small = "GFX_idea_sp1106_sik_sik_li_rong_751a714" } } advisor = { slot = political_advisor idea_token = SP1106_SIK_li_rong_advisor allowed = { original_tag = SIK } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_SIK_ma_shaowu = { name = SP1106_SIK_ma_shaowu portraits = { civilian = { small = "GFX_idea_sp1106_sik_sik_ma_shaowu_0dbb019" } } advisor = { slot = high_command ledger = army idea_token = SP1106_SIK_ma_shaowu_advisor allowed = { original_tag = SIK } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

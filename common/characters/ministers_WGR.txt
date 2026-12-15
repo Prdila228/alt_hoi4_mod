@@ -1,0 +1,5 @@
+characters = {
+ SP1106_WGR_thomas_dehler = { name = SP1106_WGR_thomas_dehler portraits = { civilian = { small = "GFX_idea_sp1106_ger_ger_thomas_dehler_85e7a91" } } advisor = { slot = political_advisor idea_token = SP1106_WGR_thomas_dehler_advisor allowed = { original_tag = WGR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_WGR_heinrich_bruening = { name = SP1106_WGR_heinrich_bruening portraits = { civilian = { small = "GFX_idea_sp1106_ger_ger_heinrich_bruening_427c376" } } advisor = { slot = political_advisor idea_token = SP1106_WGR_heinrich_bruening_advisor allowed = { original_tag = WGR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_WGR_carl_friedrich_goerdeler = { name = SP1106_WGR_carl_friedrich_goerdeler portraits = { civilian = { small = "GFX_idea_sp1106_ger_ger_carl_friedrich_goerdeler_73a4599" } } advisor = { slot = political_advisor idea_token = SP1106_WGR_carl_friedrich_goerdeler_advisor allowed = { original_tag = WGR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

@@ -520,3 +520,8 @@ set_grand_doctrine = new_operational_integrity
 
 	
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_BUL_atanas_burov
+recruit_character = SP1106_BUL_konstantin_mouraviev
+recruit_character = SP1106_BUL_damyan_velchev

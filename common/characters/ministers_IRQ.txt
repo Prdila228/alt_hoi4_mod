@@ -1,0 +1,5 @@
+characters = {
+ SP1106_IRQ_naji_al_suwaydi = { name = SP1106_IRQ_naji_al_suwaydi portraits = { civilian = { small = "GFX_idea_sp1106_irq_irq_naji_al_suwaydi_660d8a4" } } advisor = { slot = political_advisor idea_token = SP1106_IRQ_naji_al_suwaydi_advisor allowed = { original_tag = IRQ } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_IRQ_rustam_haidar = { name = SP1106_IRQ_rustam_haidar portraits = { civilian = { small = "GFX_idea_sp1106_irq_irq_rustam_haidar_67a6d86" } } advisor = { slot = political_advisor idea_token = SP1106_IRQ_rustam_haidar_advisor allowed = { original_tag = IRQ } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_IRQ_taha_al_hashimi = { name = SP1106_IRQ_taha_al_hashimi portraits = { civilian = { small = "GFX_idea_sp1106_irq_irq_taha_al_hashimi_a53e989" } } advisor = { slot = army_chief idea_token = SP1106_IRQ_taha_al_hashimi_advisor allowed = { original_tag = IRQ } available = { always = yes } traits = { army_chief_defensive_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

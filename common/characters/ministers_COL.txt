@@ -1,0 +1,5 @@
+characters = {
+ SP1106_COL_esteban_jaramillo = { name = SP1106_COL_esteban_jaramillo portraits = { civilian = { small = "GFX_idea_sp1106_col_col_esteban_jaramillo_d8c0fc7" } } advisor = { slot = political_advisor idea_token = SP1106_COL_esteban_jaramillo_advisor allowed = { original_tag = COL } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_COL_carlos_arango_velez = { name = SP1106_COL_carlos_arango_velez portraits = { civilian = { small = "GFX_idea_sp1106_col_col_carlos_arango_velez_79546f1" } } advisor = { slot = political_advisor idea_token = SP1106_COL_carlos_arango_velez_advisor allowed = { original_tag = COL } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_COL_jose_umana_bernal = { name = SP1106_COL_jose_umana_bernal portraits = { civilian = { small = "GFX_idea_sp1106_col_col_jose_umana_bernal_1e9fb82" } } advisor = { slot = political_advisor idea_token = SP1106_COL_jose_umana_bernal_advisor allowed = { original_tag = COL } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

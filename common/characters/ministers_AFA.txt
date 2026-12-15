@@ -1,0 +1,4 @@
+characters = {
+ SP1106_AFA_mohamed_ibrahim_liqliqato = { name = SP1106_AFA_mohamed_ibrahim_liqliqato portraits = { civilian = { small = "GFX_idea_sp1106_eth_eth_mohamed_ibrahim_liqliqato_ad8948e" } } advisor = { slot = political_advisor idea_token = SP1106_AFA_mohamed_ibrahim_liqliqato_advisor allowed = { original_tag = AFA } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_AFA_abdullah_al_harari = { name = SP1106_AFA_abdullah_al_harari portraits = { civilian = { small = "GFX_idea_sp1106_eth_eth_abdullah_al_harari_f8d30e0" } } advisor = { slot = political_advisor idea_token = SP1106_AFA_abdullah_al_harari_advisor allowed = { original_tag = AFA } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

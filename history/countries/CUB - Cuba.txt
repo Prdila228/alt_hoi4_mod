@@ -111,3 +111,8 @@ set_popularities = {
 	promote_character = CUB_federico_laredo_bru
 	retire_character = CUB_josé_agripino_barnet
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_CUB_carlos_mendieta
+recruit_character = SP1106_CUB_roberto_agramonte
+recruit_character = SP1106_CUB_salvador_menendez_villoch

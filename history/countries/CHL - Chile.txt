@@ -605,3 +605,8 @@ IF = {
 		}
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_CHL_juan_esteban_montero
+recruit_character = SP1106_CHL_abraham_oyanedel_urrutia
+recruit_character = SP1106_CHL_luis_altamirano_talavera

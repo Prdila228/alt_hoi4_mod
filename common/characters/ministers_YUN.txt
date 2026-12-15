@@ -1,0 +1,4 @@
+characters = {
+ SP1106_YUN_miao_yuntai = { name = SP1106_YUN_miao_yuntai portraits = { civilian = { small = "GFX_idea_sp1106_yun_yun_miao_yuntai_e94b35a" } } advisor = { slot = political_advisor idea_token = SP1106_YUN_miao_yuntai_advisor allowed = { original_tag = YUN } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_YUN_ren_kecheng = { name = SP1106_YUN_ren_kecheng portraits = { civilian = { small = "GFX_idea_sp1106_yun_yun_ren_kecheng_518cd7f" } } advisor = { slot = political_advisor idea_token = SP1106_YUN_ren_kecheng_advisor allowed = { original_tag = YUN } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

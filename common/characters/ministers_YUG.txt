@@ -1,0 +1,5 @@
+characters = {
+ SP1106_YUG_drogoljub_jovanovic = { name = SP1106_YUG_drogoljub_jovanovic portraits = { civilian = { small = "GFX_idea_sp1106_yug_yug_drogoljub_jovanovic_db35aa3" } } advisor = { slot = political_advisor idea_token = SP1106_YUG_drogoljub_jovanovic_advisor allowed = { original_tag = YUG } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_YUG_momcilo_nincic = { name = SP1106_YUG_momcilo_nincic portraits = { civilian = { small = "GFX_idea_sp1106_yug_yug_momcilo_nincic_f5070ed" } } advisor = { slot = political_advisor idea_token = SP1106_YUG_momcilo_nincic_advisor allowed = { original_tag = YUG } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_YUG_stanoje_simic = { name = SP1106_YUG_stanoje_simic portraits = { civilian = { small = "GFX_idea_sp1106_yug_yug_stanoje_simic_17b3097" } } advisor = { slot = political_advisor idea_token = SP1106_YUG_stanoje_simic_advisor allowed = { original_tag = YUG } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

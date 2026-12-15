@@ -1,0 +1,5 @@
+characters = {
+ SP1106_EGY_talaat_harb = { name = SP1106_EGY_talaat_harb portraits = { civilian = { small = "GFX_idea_sp1106_egy_egy_talaat_harb_dbd486e" } } advisor = { slot = political_advisor idea_token = SP1106_EGY_talaat_harb_advisor allowed = { original_tag = EGY } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_EGY_makram_ebeid = { name = SP1106_EGY_makram_ebeid portraits = { civilian = { small = "GFX_idea_sp1106_egy_egy_makram_ebeid_a9cda18" } } advisor = { slot = political_advisor idea_token = SP1106_EGY_makram_ebeid_advisor allowed = { original_tag = EGY } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_EGY_ahmad_mahir = { name = SP1106_EGY_ahmad_mahir portraits = { civilian = { small = "GFX_idea_sp1106_egy_egy_ahmad_mahir_45ded4e" } } advisor = { slot = political_advisor idea_token = SP1106_EGY_ahmad_mahir_advisor allowed = { original_tag = EGY } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

@@ -1,0 +1,5 @@
+characters = {
+ SP1106_BHU_zamadar_chencho = { name = SP1106_BHU_zamadar_chencho portraits = { civilian = { small = "GFX_idea_sp1106_bhu_bhu_zamadar_chencho_00cf443" } } advisor = { slot = high_command ledger = army idea_token = SP1106_BHU_zamadar_chencho_advisor allowed = { original_tag = BHU } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_BHU_dorji_rabden = { name = SP1106_BHU_dorji_rabden portraits = { civilian = { small = "GFX_idea_sp1106_bhu_bhu_dorji_rabden_55ab4c1" } } advisor = { slot = political_advisor idea_token = SP1106_BHU_dorji_rabden_advisor allowed = { original_tag = BHU } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_BHU_samten_jamtsho = { name = SP1106_BHU_samten_jamtsho portraits = { civilian = { small = "GFX_idea_sp1106_bhu_bhu_samten_jamtsho_20c0397" } } advisor = { slot = political_advisor idea_token = SP1106_BHU_samten_jamtsho_advisor allowed = { original_tag = BHU } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

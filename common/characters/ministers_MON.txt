@@ -1,0 +1,5 @@
+characters = {
+ SP1106_MON_anujiin_goroncho = { name = SP1106_MON_anujiin_goroncho portraits = { civilian = { small = "GFX_idea_sp1106_mon_mon_anujiin_goroncho_a8b2734" } } advisor = { slot = political_advisor idea_token = SP1106_MON_anujiin_goroncho_advisor allowed = { original_tag = MON } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_MON_peljidiyn_genden = { name = SP1106_MON_peljidiyn_genden portraits = { civilian = { small = "GFX_idea_sp1106_mon_mon_peljidiyn_genden_ffff404" } } advisor = { slot = political_advisor idea_token = SP1106_MON_peljidiyn_genden_advisor allowed = { original_tag = MON } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_MON_gelegdorjiin_demid = { name = SP1106_MON_gelegdorjiin_demid portraits = { civilian = { small = "GFX_idea_sp1106_mon_mon_gelegdorjiin_demid_80279cf" } } advisor = { slot = high_command ledger = army idea_token = SP1106_MON_gelegdorjiin_demid_advisor allowed = { original_tag = MON } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

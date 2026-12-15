@@ -212,3 +212,8 @@ promote_character = SP38_SIK_administrator
 
 set_politics = { ruling_party = neutrality elections_allowed = no }
 set_popularities = { neutrality = 75 democratic = 10 communism = 10 fascism = 5 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SIK_liu_wenlong
+recruit_character = SP1106_SIK_li_rong
+recruit_character = SP1106_SIK_ma_shaowu

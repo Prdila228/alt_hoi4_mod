@@ -1,0 +1,4 @@
+characters = {
+ SP1106_JOR_husain_sirhan = { name = SP1106_JOR_husain_sirhan portraits = { civilian = { small = "GFX_idea_sp1106_irq_irq_husain_sirhan_12eedac" } } advisor = { slot = political_advisor idea_token = SP1106_JOR_husain_sirhan_advisor allowed = { original_tag = JOR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_JOR_mohammed_bin_sharif_al_farouqi = { name = SP1106_JOR_mohammed_bin_sharif_al_farouqi portraits = { civilian = { small = "GFX_idea_sp1106_irq_irq_mohammed_bin_sharif_al_farouqi_a21b990" } } advisor = { slot = political_advisor idea_token = SP1106_JOR_mohammed_bin_sharif_al_farouqi_advisor allowed = { original_tag = JOR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

@@ -365,6 +365,8 @@ IF = {
 	}
 }
 
-
-
-
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_MEX_alberto_j_pani
+recruit_character = SP1106_MEX_antonio_diaz_soto_y_gama
+recruit_character = SP1106_MEX_tomas_garrido_canabal
+recruit_character = SP1106_MEX_jacinto_b_trevino

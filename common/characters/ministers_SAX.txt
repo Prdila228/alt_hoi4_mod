@@ -1,0 +1,4 @@
+characters = {
+ SP1106_SAX_johann_plenge = { name = SP1106_SAX_johann_plenge portraits = { civilian = { small = "GFX_idea_sp1106_ger_ger_johann_plenge_05d0636" } } advisor = { slot = political_advisor idea_token = SP1106_SAX_johann_plenge_advisor allowed = { original_tag = SAX } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_SAX_otto_gessler = { name = SP1106_SAX_otto_gessler portraits = { civilian = { small = "GFX_idea_sp1106_ger_ger_otto_gessler_76a44a7" } } advisor = { slot = political_advisor idea_token = SP1106_SAX_otto_gessler_advisor allowed = { original_tag = SAX } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

@@ -98,3 +98,9 @@ set_popularities = {
 	promote_character = DOM_jacinto_peynado
 	retire_character = DOM_rafael_trujillo
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_DOM_fabio_fiallo_cabral
+recruit_character = SP1106_DOM_jose_eugenio_kunhardt
+recruit_character = SP1106_DOM_pedro_henriquez_urena
+recruit_character = SP1106_DOM_arturo_despradel

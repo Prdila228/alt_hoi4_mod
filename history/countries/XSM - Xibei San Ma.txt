@@ -230,3 +230,7 @@ set_politics = {
 set_popularities = {
 	neutrality = 100
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_XSM_ma_biao
+recruit_character = SP1106_XSM_ma_fuxiang

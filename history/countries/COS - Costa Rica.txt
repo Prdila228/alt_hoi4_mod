@@ -113,3 +113,8 @@ set_popularities = {
 	retire_character = COS_ricardo_jiménez_oreamuno
 
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_COS_otilio_ulate_blanco
+recruit_character = SP1106_COS_alberto_echandi_montero
+recruit_character = SP1106_COS_ricardo_castro_beeche

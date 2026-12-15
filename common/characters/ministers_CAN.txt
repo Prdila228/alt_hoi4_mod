@@ -1,0 +1,4 @@
+characters = {
+ SP1106_CAN_agnes_macphail = { name = SP1106_CAN_agnes_macphail gender = female portraits = { civilian = { small = "GFX_idea_sp1106_can_can_agnes_macphail_2bfb8a4" } } advisor = { slot = political_advisor idea_token = SP1106_CAN_agnes_macphail_advisor allowed = { original_tag = CAN } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_CAN_humphrey_mitchell = { name = SP1106_CAN_humphrey_mitchell portraits = { civilian = { small = "GFX_idea_sp1106_can_can_humphrey_mitchell_84f37bf" } } advisor = { slot = political_advisor idea_token = SP1106_CAN_humphrey_mitchell_advisor allowed = { original_tag = CAN } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

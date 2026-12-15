@@ -77,3 +77,7 @@ set_research_slots = 3
 # Historical character available for this country, including manual release.
 recruit_character = SP65_TMS_leader
 set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_TMS_seraly_lapin
+recruit_character = SP1106_TMS_abdurakhman_urazayev

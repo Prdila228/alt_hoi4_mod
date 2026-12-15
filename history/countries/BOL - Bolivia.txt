@@ -192,3 +192,7 @@ set_grand_doctrine = new_strategic_destruction
 		neutrality = 100
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_BOL_luis_guachalla_solares
+recruit_character = SP1106_BOL_moritz_hochschild

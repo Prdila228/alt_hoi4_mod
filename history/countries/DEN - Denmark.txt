@@ -682,3 +682,8 @@ add_equipment_to_stockpile = {
 		}
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_DEN_cv_bramsnaes
+recruit_character = SP1106_DEN_joergen_joergensen
+recruit_character = SP1106_DEN_cp_kryssing

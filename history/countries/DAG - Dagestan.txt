@@ -105,4 +105,7 @@ set_popularities = {
 recruit_character = DAG_khair_hajji_uzunsky
 recruit_character = DAG_adil_girey_takhtarov
 
-
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_DAG_portrait_mnt_kaplanov
+recruit_character = SP1106_DAG_portrait_mnt_korkmasov
+recruit_character = SP1106_DAG_portrait_mnt_takhogodi

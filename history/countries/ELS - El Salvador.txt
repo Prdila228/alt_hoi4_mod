@@ -108,3 +108,7 @@ set_popularities = {
 		elections_allowed = yes
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_ELS_jose_ascencio_menendez
+recruit_character = SP1106_ELS_victor_m_angulo

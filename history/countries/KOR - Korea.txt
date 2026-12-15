@@ -33,3 +33,8 @@ recruit_character = KOR_kim_il_sung
 recruit_character = KOR_yi_un
 recruit_character = KOR_choe_hyon
 recruit_character = KOR_pak_hon_yong
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_KOR_kim_gyu_sik
+recruit_character = SP1106_KOR_yuh_woon_hyung
+recruit_character = SP1106_KOR_kim_won_bong

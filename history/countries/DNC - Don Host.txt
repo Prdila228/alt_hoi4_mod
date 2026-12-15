@@ -7,3 +7,8 @@ set_popularities = { neutrality = 80 democratic = 15 communism = 5 fascism = 0 }
 # Historical character available for this country, including manual release.
 recruit_character = SP65_DNC_leader
 promote_character = SP65_DNC_leader
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_DNC_afrikan_bogaevsky
+recruit_character = SP1106_DNC_mikhail_n_grabbe
+recruit_character = SP1106_DNC_ivan_a_polyakov

@@ -1,0 +1,5 @@
+characters = {
+ SP1106_EST_oskar_sepre = { name = SP1106_EST_oskar_sepre portraits = { civilian = { small = "GFX_idea_sp1106_est_est_oskar_sepre_27541f1" } } advisor = { slot = political_advisor idea_token = SP1106_EST_oskar_sepre_advisor allowed = { original_tag = EST } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_EST_ants_piip = { name = SP1106_EST_ants_piip portraits = { civilian = { small = "GFX_idea_sp1106_est_est_ants_piip_29ba5bd" } } advisor = { slot = political_advisor idea_token = SP1106_EST_ants_piip_advisor allowed = { original_tag = EST } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_EST_nikolai_reek = { name = SP1106_EST_nikolai_reek portraits = { civilian = { small = "GFX_idea_sp1106_est_est_nikolai_reek_05a854f" } } advisor = { slot = high_command ledger = army idea_token = SP1106_EST_nikolai_reek_advisor allowed = { original_tag = EST } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

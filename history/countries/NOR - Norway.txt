@@ -445,3 +445,8 @@ if = {
 		}
 }
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_NOR_ragnar_frisch
+recruit_character = SP1106_NOR_nicolai_rygg
+recruit_character = SP1106_NOR_odd_klingenberg

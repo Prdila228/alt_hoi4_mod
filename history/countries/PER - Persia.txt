@@ -351,3 +351,8 @@ set_popularities = {
 	communism = PER_communism_popularity
 	neutrality = PER_neutrality_popularity
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_PER_sayyed_hasan_taqizadeh
+recruit_character = SP1106_PER_ali_soheili
+recruit_character = SP1106_PER_allah_yar_saleh

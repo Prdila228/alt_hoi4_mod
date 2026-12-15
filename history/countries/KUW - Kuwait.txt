@@ -89,4 +89,8 @@ set_popularities = {
 	neutrality = 58
 }
 
-
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_KUW_abdullah_al_ahmad_al_jaber_al_sabah
+recruit_character = SP1106_KUW_abdullah_iii_al_salim_al_sabah
+recruit_character = SP1106_KUW_sheikh_sabah_al_nasser_al_sabah
+recruit_character = SP1106_KUW_abdullah_al_mubarak_al_sabah

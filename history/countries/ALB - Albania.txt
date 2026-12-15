@@ -48,3 +48,7 @@ set_popularities = {
 
 set_convoys = 5
 
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_ALB_idhomene_kosturi
+recruit_character = SP1106_ALB_fan_noli
+recruit_character = SP1106_ALB_maliq_bushati

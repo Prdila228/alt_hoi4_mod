@@ -995,3 +995,8 @@ if = {
 		obsolete = yes
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_CHI_he_xiangning
+recruit_character = SP1106_CHI_gu_mengyu
+recruit_character = SP1106_CHI_li_jishen

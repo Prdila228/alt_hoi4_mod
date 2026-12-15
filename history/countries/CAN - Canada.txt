@@ -400,3 +400,7 @@ if = {
 		}
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_CAN_agnes_macphail
+recruit_character = SP1106_CAN_humphrey_mitchell

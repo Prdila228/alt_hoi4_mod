@@ -1,0 +1,5 @@
+characters = {
+ SP1106_BSM_george_lambert = { name = SP1106_BSM_george_lambert portraits = { civilian = { small = "GFX_idea_sp1106_gbr_gbr_george_lambert_95b3f05" } } advisor = { slot = political_advisor idea_token = SP1106_BSM_george_lambert_advisor allowed = { original_tag = BSM } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_BSM_john_reith = { name = SP1106_BSM_john_reith portraits = { civilian = { small = "GFX_idea_sp1106_gbr_gbr_john_reith_fb62ccc" } } advisor = { slot = political_advisor idea_token = SP1106_BSM_john_reith_advisor allowed = { original_tag = BSM } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_BSM_roger_keyes = { name = SP1106_BSM_roger_keyes portraits = { civilian = { small = "GFX_idea_sp1106_gbr_gbr_roger_keyes_9a35793" } } advisor = { slot = navy_chief idea_token = SP1106_BSM_roger_keyes_advisor allowed = { original_tag = BSM } available = { always = yes } traits = { navy_chief_maneuver_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

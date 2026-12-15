@@ -105,6 +105,6 @@ set_popularities = {
 	communism = 40
 }
 
-
-
-
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_FER_pyetr_savitskiy
+recruit_character = SP1106_FER_nikolay_nekrasov

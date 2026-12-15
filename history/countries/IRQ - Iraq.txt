@@ -396,3 +396,8 @@ set_popularities = {
 		retire_character = IRQ_ghazi_i
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_IRQ_naji_al_suwaydi
+recruit_character = SP1106_IRQ_rustam_haidar
+recruit_character = SP1106_IRQ_taha_al_hashimi

@@ -1,0 +1,5 @@
+characters = {
+ SP1106_DNC_afrikan_bogaevsky = { name = SP1106_DNC_afrikan_bogaevsky portraits = { civilian = { small = "GFX_idea_sp1106_dkb_dkb_afrikan_bogaevsky_5bc88f8" } } advisor = { slot = political_advisor idea_token = SP1106_DNC_afrikan_bogaevsky_advisor allowed = { original_tag = DNC } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_DNC_mikhail_n_grabbe = { name = SP1106_DNC_mikhail_n_grabbe portraits = { civilian = { small = "GFX_idea_sp1106_dkb_dkb_mikhail_n_grabbe_4b6ff45" } } advisor = { slot = political_advisor idea_token = SP1106_DNC_mikhail_n_grabbe_advisor allowed = { original_tag = DNC } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_DNC_ivan_a_polyakov = { name = SP1106_DNC_ivan_a_polyakov portraits = { civilian = { small = "GFX_idea_sp1106_dkb_dkb_ivan_a_polyakov_bcc5472" } } advisor = { slot = army_chief idea_token = SP1106_DNC_ivan_a_polyakov_advisor allowed = { original_tag = DNC } available = { always = yes } traits = { army_chief_defensive_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

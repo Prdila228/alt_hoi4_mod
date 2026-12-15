@@ -87,3 +87,8 @@ set_popularities = {
 	communism = 5
 	neutrality = 50
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SUD_sayed_abd_el_rahman_el_mahdi
+recruit_character = SP1106_SUD_ismael_alazhari
+recruit_character = SP1106_SUD_farik_ibrahim_abboud

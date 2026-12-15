@@ -81,3 +81,7 @@ set_popularities = {
 	communism = 5
 	neutrality = 75
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_AFA_mohamed_ibrahim_liqliqato
+recruit_character = SP1106_AFA_abdullah_al_harari

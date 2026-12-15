@@ -26,3 +26,10 @@ promote_character = SP65_WHT_leader
 set_popularities = { neutrality = 80 democratic = 15 communism = 5 fascism = 0 }
 set_party_name = { ideology = neutrality name = SP74_WHT_party long_name = SP74_WHT_party_long }
 oob = "SP74_WHT_templates"
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_WHT_vladimir_burtsev
+recruit_character = SP1106_WHT_ariadna_tyrkova_williams
+recruit_character = SP1106_WHT_ivan_erdeli
+recruit_character = SP1106_WHT_dmitry_verderevsky
+recruit_character = SP1106_WHT_aleksandr_kazakov

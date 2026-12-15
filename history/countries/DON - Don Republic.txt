@@ -87,3 +87,9 @@ set_popularities = {
 set_politics = { ruling_party = neutrality elections_allowed = no }
 set_popularities = { neutrality = 70 democratic = 15 communism = 10 fascism = 5 }
 promote_character = { character = SP94_DON_krasnov ideology = despotism }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_DON_nikolay_paramonov
+recruit_character = SP1106_DON_sergey_paleolog
+recruit_character = SP1106_DON_pyetr_k_popov
+recruit_character = SP1106_DON_aleksandr_cheryachukin

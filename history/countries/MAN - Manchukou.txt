@@ -232,3 +232,7 @@ set_popularities = {
 
 1939.1.1 = {
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_MAN_wang_yitang
+recruit_character = SP1106_MAN_wan_fulin

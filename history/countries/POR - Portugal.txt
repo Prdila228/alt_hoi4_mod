@@ -359,3 +359,8 @@ if = {
 		}
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_POR_francisco_cunha_leal
+recruit_character = SP1106_POR_pedro_teotonio_pereira
+recruit_character = SP1106_POR_julio_dantas

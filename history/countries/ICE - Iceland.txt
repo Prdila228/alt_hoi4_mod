@@ -329,3 +329,8 @@ IF = {
 		}
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_ICE_hedinn_valdimarsson
+recruit_character = SP1106_ICE_gisli_sveinsson
+recruit_character = SP1106_ICE_jonas_jonsson

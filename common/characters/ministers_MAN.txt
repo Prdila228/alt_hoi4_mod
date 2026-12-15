@@ -1,0 +1,4 @@
+characters = {
+ SP1106_MAN_wang_yitang = { name = SP1106_MAN_wang_yitang portraits = { civilian = { small = "GFX_idea_sp1106_man_man_wang_yitang_047dec2" } } advisor = { slot = political_advisor idea_token = SP1106_MAN_wang_yitang_advisor allowed = { original_tag = MAN } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_MAN_wan_fulin = { name = SP1106_MAN_wan_fulin portraits = { civilian = { small = "GFX_idea_sp1106_man_man_wan_fulin_62dc03e" } } advisor = { slot = high_command ledger = army idea_token = SP1106_MAN_wan_fulin_advisor allowed = { original_tag = MAN } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

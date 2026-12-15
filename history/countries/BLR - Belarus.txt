@@ -112,3 +112,8 @@ recruit_character = BLR_radislau_astrouski
 # Historical character available for this country, including manual release.
 recruit_character = SP65_BLR_leader
 set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_BLR_raman_skirmunt
+recruit_character = SP1106_BLR_vaclau_ivanouski
+recruit_character = SP1106_BLR_vasil_zacharka

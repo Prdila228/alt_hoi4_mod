@@ -1,0 +1,5 @@
+characters = {
+ SP1106_GGG_wladyslaw_leopold_jaworski = { name = SP1106_GGG_wladyslaw_leopold_jaworski portraits = { civilian = { small = "GFX_idea_sp1106_gal_gal_wladyslaw_leopold_jaworski_e7e5ecf" } } advisor = { slot = political_advisor idea_token = SP1106_GGG_wladyslaw_leopold_jaworski_advisor allowed = { original_tag = GGG } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_GGG_herman_lieberman = { name = SP1106_GGG_herman_lieberman portraits = { civilian = { small = "GFX_idea_sp1106_gal_gal_herman_lieberman_f08b210" } } advisor = { slot = political_advisor idea_token = SP1106_GGG_herman_lieberman_advisor allowed = { original_tag = GGG } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_GGG_adam_heydel = { name = SP1106_GGG_adam_heydel portraits = { civilian = { small = "GFX_idea_sp1106_gal_gal_adam_heydel_e3b4ef1" } } advisor = { slot = political_advisor idea_token = SP1106_GGG_adam_heydel_advisor allowed = { original_tag = GGG } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
+}

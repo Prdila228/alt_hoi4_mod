@@ -98,3 +98,8 @@ set_oob = "SP23_ARM_1936"
 
 # Historical character available for this country, including manual release.
 recruit_character = SP65_ARM_leader
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_ARM_simon_vratsian
+recruit_character = SP1106_ARM_hovhannes_kajaznuni
+recruit_character = SP1106_ARM_grigor_jaghetyan

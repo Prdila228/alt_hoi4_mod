@@ -1433,3 +1433,11 @@ set_war_support = 0.60
 recruit_character = SP26_GER_reconcile_leader
 recruit_character = SP26_GER_crown_leader
 recruit_character = SP26_GER_workers_leader
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_GER_heinrich_class
+recruit_character = SP1106_GER_hermann_warmbold
+recruit_character = SP1106_GER_kuno_von_westarp
+recruit_character = SP1106_GER_bernhard_dernburg
+recruit_character = SP1106_GER_kurt_von_hammerstein_equord
+recruit_character = SP1106_GER_ludwig_von_reuter

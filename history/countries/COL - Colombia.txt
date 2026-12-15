@@ -201,3 +201,8 @@ if = {
 		}
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_COL_esteban_jaramillo
+recruit_character = SP1106_COL_carlos_arango_velez
+recruit_character = SP1106_COL_jose_umana_bernal

@@ -240,3 +240,7 @@ if = {
 # Historical character available for this country, including manual release.
 recruit_character = SP65_LAT_leader
 set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_LAT_alfreds_valdmanis
+recruit_character = SP1106_LAT_karlis_goppers

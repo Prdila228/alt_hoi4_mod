@@ -1,0 +1,5 @@
+characters = {
+ SP1106_URG_jose_serrato = { name = SP1106_URG_jose_serrato portraits = { civilian = { small = "GFX_idea_sp1106_urg_urg_jose_serrato_b80c2ce" } } advisor = { slot = political_advisor idea_token = SP1106_URG_jose_serrato_advisor allowed = { original_tag = URG } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_URG_carlos_quijano = { name = SP1106_URG_carlos_quijano portraits = { civilian = { small = "GFX_idea_sp1106_urg_urg_carlos_quijano_1849170" } } advisor = { slot = political_advisor idea_token = SP1106_URG_carlos_quijano_advisor allowed = { original_tag = URG } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_URG_hipolito_gallinal_carbajal = { name = SP1106_URG_hipolito_gallinal_carbajal portraits = { civilian = { small = "GFX_idea_sp1106_urg_urg_hipolito_gallinal_carbajal_3f316df" } } advisor = { slot = political_advisor idea_token = SP1106_URG_hipolito_gallinal_carbajal_advisor allowed = { original_tag = URG } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

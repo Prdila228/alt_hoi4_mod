@@ -1,0 +1,5 @@
+characters = {
+ SP1106_ICE_hedinn_valdimarsson = { name = SP1106_ICE_hedinn_valdimarsson portraits = { civilian = { small = "GFX_idea_sp1106_ice_ice_hedinn_valdimarsson_aed83f1" } } advisor = { slot = political_advisor idea_token = SP1106_ICE_hedinn_valdimarsson_advisor allowed = { original_tag = ICE } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_ICE_gisli_sveinsson = { name = SP1106_ICE_gisli_sveinsson portraits = { civilian = { small = "GFX_idea_sp1106_ice_ice_gisli_sveinsson_ac4dd05" } } advisor = { slot = political_advisor idea_token = SP1106_ICE_gisli_sveinsson_advisor allowed = { original_tag = ICE } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_ICE_jonas_jonsson = { name = SP1106_ICE_jonas_jonsson portraits = { civilian = { small = "GFX_idea_sp1106_ice_ice_jonas_jonsson_8f54465" } } advisor = { slot = political_advisor idea_token = SP1106_ICE_jonas_jonsson_advisor allowed = { original_tag = ICE } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

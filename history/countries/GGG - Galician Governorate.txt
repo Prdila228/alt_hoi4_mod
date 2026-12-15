@@ -29,3 +29,8 @@ set_cosmetic_tag = SP64_GGG_SUBJECT
 add_manpower = 15000
 add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 producer = GGG }
 add_ideas = SP66_GGG_government
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_GGG_wladyslaw_leopold_jaworski
+recruit_character = SP1106_GGG_herman_lieberman
+recruit_character = SP1106_GGG_adam_heydel

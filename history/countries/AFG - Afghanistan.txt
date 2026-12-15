@@ -432,3 +432,6 @@ IF = {
 	}
 }
 
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_AFG_muhammad_aziz_khan
+recruit_character = SP1106_AFG_mohammed_kabir_ludin

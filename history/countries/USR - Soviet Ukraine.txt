@@ -35,3 +35,10 @@ set_popularities = {
 }
 promote_character = SP94_USR_petrovsky
 set_technology = { infantry_weapons1 = 1 basic_train = 1 tech_trucks = 1 basic_machine_tools = 1 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_USR_mykola_skrypnyk
+recruit_character = SP1106_USR_oleksander_shumsky
+recruit_character = SP1106_USR_vlas_chubar
+recruit_character = SP1106_USR_hryhorii_hrynko
+recruit_character = SP1106_USR_emelian_volokh

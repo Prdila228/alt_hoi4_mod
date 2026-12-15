@@ -1,0 +1,4 @@
+characters = {
+ SP1106_MEK_hans_schlange_schoningen = { name = SP1106_MEK_hans_schlange_schoningen portraits = { civilian = { small = "GFX_idea_sp1106_ger_ger_hans_schlange_schoningen_bc6262c" } } advisor = { slot = political_advisor idea_token = SP1106_MEK_hans_schlange_schoningen_advisor allowed = { original_tag = MEK } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_MEK_kurt_von_hammerstein_equord = { name = SP1106_MEK_kurt_von_hammerstein_equord portraits = { civilian = { small = "GFX_idea_sp1106_ger_ger_kurt_von_hammerstein_equord_550f11e" } } advisor = { slot = high_command ledger = army idea_token = SP1106_MEK_kurt_von_hammerstein_equord_advisor allowed = { original_tag = MEK } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

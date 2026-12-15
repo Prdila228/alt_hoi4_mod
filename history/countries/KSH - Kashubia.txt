@@ -248,3 +248,7 @@ create_country_leader = {
 		
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_KSH_stanislaw_stronski
+recruit_character = SP1106_KSH_janusz_franciszek_radziwill

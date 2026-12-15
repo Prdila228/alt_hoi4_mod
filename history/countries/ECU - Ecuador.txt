@@ -114,3 +114,8 @@ set_popularities = {
 	promote_character = ECU_aurelio_mosquera
 	retire_character = ECU_federico_páez
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_ECU_jose_maria_velasco_ibarra
+recruit_character = SP1106_ECU_julio_moreno_penaherrera
+recruit_character = SP1106_ECU_neptali_bonifaz_ascasubi

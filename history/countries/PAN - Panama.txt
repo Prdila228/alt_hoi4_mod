@@ -107,3 +107,7 @@ set_popularities = {
 	retire_character = PAN_harmodio_arias_madrid
 	retire_character = PAN_bartolomé_sinibaldi
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_PAN_horacio_alfaro_diaz
+recruit_character = SP1106_PAN_augusto_boyd_briceno

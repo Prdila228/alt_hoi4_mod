@@ -107,3 +107,9 @@ set_popularities = {
 		elections_allowed = yes
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_IRE_ernest_blythe
+recruit_character = SP1106_IRE_alfie_byrne
+recruit_character = SP1106_IRE_joseph_walshe
+recruit_character = SP1106_IRE_thomas_derrig

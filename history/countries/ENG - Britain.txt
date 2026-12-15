@@ -2136,3 +2136,11 @@ add_ideas = SP26_ENG_crisis
 recruit_character = SP26_ENG_balance_leader
 recruit_character = SP26_ENG_labour_leader
 recruit_character = SP26_ENG_emergency_leader
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_ENG_montagu_norman
+recruit_character = SP1106_ENG_walter_runciman
+recruit_character = SP1106_ENG_harold_nicolson
+recruit_character = SP1106_ENG_oliver_stanley
+recruit_character = SP1106_ENG_john_anderson
+recruit_character = SP1106_ENG_hugh_trenchard

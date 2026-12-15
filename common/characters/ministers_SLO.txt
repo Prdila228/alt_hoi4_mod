@@ -1,0 +1,4 @@
+characters = {
+ SP1106_SLO_martin_razus = { name = SP1106_SLO_martin_razus portraits = { civilian = { small = "GFX_idea_sp1106_svk_svk_martin_razus_3514a90" } } advisor = { slot = political_advisor idea_token = SP1106_SLO_martin_razus_advisor allowed = { original_tag = SLO } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_SLO_imrich_karvas = { name = SP1106_SLO_imrich_karvas portraits = { civilian = { small = "GFX_idea_sp1106_svk_svk_imrich_karvas_3dabcbe" } } advisor = { slot = political_advisor idea_token = SP1106_SLO_imrich_karvas_advisor allowed = { original_tag = SLO } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
+}

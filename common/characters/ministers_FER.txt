@@ -1,0 +1,4 @@
+characters = {
+ SP1106_FER_pyetr_savitskiy = { name = SP1106_FER_pyetr_savitskiy portraits = { civilian = { small = "GFX_idea_sp1106_rus_rus_pyetr_savitskiy_4c51607" } } advisor = { slot = political_advisor idea_token = SP1106_FER_pyetr_savitskiy_advisor allowed = { original_tag = FER } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_FER_nikolay_nekrasov = { name = SP1106_FER_nikolay_nekrasov portraits = { civilian = { small = "GFX_idea_sp1106_rus_rus_nikolay_nekrasov_8619527" } } advisor = { slot = political_advisor idea_token = SP1106_FER_nikolay_nekrasov_advisor allowed = { original_tag = FER } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
+}

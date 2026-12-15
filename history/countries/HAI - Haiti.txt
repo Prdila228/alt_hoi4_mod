@@ -90,3 +90,9 @@ set_politics = {
 set_popularities = {
 	democratic = 100
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_HAI_louis_dantes_bellegarde
+recruit_character = SP1106_HAI_jules_faine
+recruit_character = SP1106_HAI_jean_price_mars
+recruit_character = SP1106_HAI_leon_laleau

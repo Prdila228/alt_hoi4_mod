@@ -176,3 +176,7 @@ set_popularities = {
 	fascism = 20
 	neutrality = 80
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_YUN_miao_yuntai
+recruit_character = SP1106_YUN_ren_kecheng

@@ -202,3 +202,7 @@ set_popularities = {
 	fascism = 90
 	communism = 4
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SLO_martin_razus
+recruit_character = SP1106_SLO_imrich_karvas

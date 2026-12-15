@@ -1,0 +1,5 @@
+characters = {
+ SP1106_TSR_turar_ryskulov = { name = SP1106_TSR_turar_ryskulov portraits = { civilian = { small = "GFX_idea_sp1106_trk_trk_turar_ryskulov_07db05a" } } advisor = { slot = political_advisor idea_token = SP1106_TSR_turar_ryskulov_advisor allowed = { original_tag = TSR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_TSR_nazir_torekulov = { name = SP1106_TSR_nazir_torekulov portraits = { civilian = { small = "GFX_idea_sp1106_trk_trk_nazir_torekulov_2d4b9a3" } } advisor = { slot = political_advisor idea_token = SP1106_TSR_nazir_torekulov_advisor allowed = { original_tag = TSR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_TSR_sanjar_asfendiyarov = { name = SP1106_TSR_sanjar_asfendiyarov portraits = { civilian = { small = "GFX_idea_sp1106_trk_trk_sanjar_asfendiyarov_f2e91dc" } } advisor = { slot = political_advisor idea_token = SP1106_TSR_sanjar_asfendiyarov_advisor allowed = { original_tag = TSR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

@@ -117,3 +117,8 @@ promote_character = SP38_MON_administrator
 
 set_politics = { ruling_party = neutrality elections_allowed = no }
 set_popularities = { neutrality = 75 democratic = 10 communism = 10 fascism = 5 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_MON_anujiin_goroncho
+recruit_character = SP1106_MON_peljidiyn_genden
+recruit_character = SP1106_MON_gelegdorjiin_demid

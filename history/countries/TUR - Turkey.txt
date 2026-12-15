@@ -459,3 +459,10 @@ set_politics = { ruling_party = neutrality elections_allowed = no }
 set_popularities = { democratic = 20 communism = 5 neutrality = 65 fascism = 10 }
 promote_character = SP26_TUR_sultan_leader
 set_stability = 0.38
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_TUR_mustafa_abduelhalik_pasa
+recruit_character = SP1106_TUR_hueseyin_rauf_pasa
+recruit_character = SP1106_TUR_ali_fethi_pasa
+recruit_character = SP1106_TUR_musa_kazim_karabekir_pasa
+recruit_character = SP1106_TUR_mehmed_vehip_pasa

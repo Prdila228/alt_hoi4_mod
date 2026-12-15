@@ -1755,3 +1755,8 @@ set_politics = { ruling_party = neutrality elections_allowed = no }
 set_popularities = { democratic = 25 fascism = 18 communism = 12 neutrality = 45 }
 promote_character = ITA_vittorio_emanuele_iii
 add_ideas = SP31_ITA_adriatic_settlement
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_ITA_giuseppe_volpi
+recruit_character = SP1106_ITA_marcello_soleri
+recruit_character = SP1106_ITA_mario_stoppani

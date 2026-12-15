@@ -132,3 +132,8 @@ create_country_leader = {
 		#
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_PAL_ragheed_nashasbibi
+recruit_character = SP1106_PAL_hafiz_pasha_abdul_hadi
+recruit_character = SP1106_PAL_majid_abd_el_haqq

@@ -69,3 +69,6 @@ set_popularities = {
 #	}
 #}
 
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_MOL_pantelimon_halippa
+recruit_character = SP1106_MOL_mihail_manoilescu

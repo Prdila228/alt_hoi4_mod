@@ -1,0 +1,4 @@
+characters = {
+ SP1106_SHL_kai_uwe_von_hassel = { name = SP1106_SHL_kai_uwe_von_hassel portraits = { civilian = { small = "GFX_idea_sp1106_ger_ger_kai_uwe_von_hassel_bfe2024" } } advisor = { slot = political_advisor idea_token = SP1106_SHL_kai_uwe_von_hassel_advisor allowed = { original_tag = SHL } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_SHL_wilhelm_souchon = { name = SP1106_SHL_wilhelm_souchon portraits = { civilian = { small = "GFX_idea_sp1106_ger_ger_wilhelm_souchon_66b7617" } } advisor = { slot = navy_chief idea_token = SP1106_SHL_wilhelm_souchon_advisor allowed = { original_tag = SHL } available = { always = yes } traits = { navy_chief_maneuver_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

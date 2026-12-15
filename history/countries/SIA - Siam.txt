@@ -566,3 +566,8 @@ set_variable = { idea_SIA_printing_money_monthly_change_max = 0.45 }
 set_variable = { SIA_army_of_siam_production_speed_arms_factory_factor = 0.1 }
 set_variable = { SIA_army_of_siam_supply_consumption_factor = -0.1 }
 set_variable = { SIA_army_of_siam_supply_node_range = 0.15 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SIA_krachang_tularak
+recruit_character = SP1106_SIA_phra_prasartpitthayayut
+recruit_character = SP1106_SIA_chao_phraya_srithammathibet

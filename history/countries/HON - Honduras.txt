@@ -102,3 +102,8 @@ set_popularities = {
 		elections_allowed = yes
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_HON_miguel_angel_oqueli_bustillo
+recruit_character = SP1106_HON_miguel_paz_barahona
+recruit_character = SP1106_HON_antonio_bermudez_meza

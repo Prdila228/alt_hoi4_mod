@@ -179,3 +179,8 @@ set_politics = {
 set_popularities = {
 	neutrality = 100
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SHX_li_shengda
+recruit_character = SP1106_SHX_sun_liangcheng
+recruit_character = SP1106_SHX_ge_jinzhang

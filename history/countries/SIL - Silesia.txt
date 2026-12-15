@@ -213,3 +213,7 @@ set_popularities = {
 
 recruit_character = SIL_jozsef_kozdon
 recruit_character = SIL_alexander_hochberg
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SIL_wladyslaw_folkierski
+recruit_character = SP1106_SIL_wladyslaw_studnicki

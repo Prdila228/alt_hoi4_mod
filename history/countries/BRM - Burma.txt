@@ -92,4 +92,7 @@ recruit_character = BRM_ba_maw
 recruit_character = BRM_u_nu
 recruit_character = BRM_myat_phaya_lat
 
-
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_BRM_u_chit_hlaing
+recruit_character = SP1106_BRM_u_saw
+recruit_character = SP1106_BRM_san_c_po

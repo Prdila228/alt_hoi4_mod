@@ -289,3 +289,9 @@ IF = {
 		neutrality = 100
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_ETH_herouy_wolde_selassie
+recruit_character = SP1106_ETH_imru_haile_selassie
+recruit_character = SP1106_ETH_lorenzo_taezaz
+recruit_character = SP1106_ETH_tessema_eshete

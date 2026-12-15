@@ -1547,3 +1547,11 @@ add_ideas = SP26_USA_crisis
 recruit_character = SP26_USA_deal_leader
 recruit_character = SP26_USA_fortress_leader
 recruit_character = SP26_USA_labour_leader
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_USA_jesse_holman_jones
+recruit_character = SP1106_USA_daniel_calhoun_roper
+recruit_character = SP1106_USA_fannie_coralie_perkins
+recruit_character = SP1106_USA_robert_ferdinand_wagner_i
+recruit_character = SP1106_USA_malin_craig
+recruit_character = SP1106_USA_william_daniel_leahy

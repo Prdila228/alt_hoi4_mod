@@ -87,3 +87,8 @@ promote_character = SP38_TAN_administrator
 
 set_politics = { ruling_party = neutrality elections_allowed = no }
 set_popularities = { neutrality = 75 democratic = 10 communism = 10 fascism = 5 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_TAN_khertek_anchimaa_toka
+recruit_character = SP1106_TAN_salchak_gyrmittai
+recruit_character = SP1106_TAN_belek_ondar

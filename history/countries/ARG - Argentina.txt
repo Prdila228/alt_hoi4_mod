@@ -593,3 +593,7 @@ IF = {
 		}
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_ARG_lisandro_de_la_torre
+recruit_character = SP1106_ARG_elpidio_gonzalez

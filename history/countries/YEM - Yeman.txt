@@ -90,3 +90,7 @@ set_popularities = {
 	neutrality = 100
 }
 
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_YEM_sheikh_abdullah_al_hakimi
+recruit_character = SP1106_YEM_abdullah_al_wazir
+recruit_character = SP1106_YEM_carl_rathjens

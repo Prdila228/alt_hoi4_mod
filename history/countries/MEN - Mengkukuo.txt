@@ -179,3 +179,8 @@ set_popularities = {
 	fascism = 50
 	neutrality = 50
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_MEN_serengdongrub
+recruit_character = SP1106_MEN_uenenbayan
+recruit_character = SP1106_MEN_songjin_wangchucg

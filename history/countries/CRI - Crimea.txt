@@ -111,3 +111,8 @@ recruit_character = SP65_CRI_leader
 set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
 
 recruit_character = SP101_CRI_bela_kun
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_CRI_jafer_seidamet
+recruit_character = SP1106_CRI_asan_sabri_ayvazov
+recruit_character = SP1106_CRI_ablyakim_ilmiy

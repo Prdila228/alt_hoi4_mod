@@ -1,0 +1,5 @@
+characters = {
+ SP1106_ROM_florea_tenescu = { name = SP1106_ROM_florea_tenescu portraits = { civilian = { small = "GFX_idea_sp1106_rom_rom_florea_tenescu_9fa1647" } } advisor = { slot = high_command ledger = army idea_token = SP1106_ROM_florea_tenescu_advisor allowed = { original_tag = ROM } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_ROM_constantin_angelescu = { name = SP1106_ROM_constantin_angelescu portraits = { civilian = { small = "GFX_idea_sp1106_rom_rom_constantin_angelescu_a10d2bc" } } advisor = { slot = political_advisor idea_token = SP1106_ROM_constantin_angelescu_advisor allowed = { original_tag = ROM } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_ROM_victor_iamandi = { name = SP1106_ROM_victor_iamandi portraits = { civilian = { small = "GFX_idea_sp1106_rom_rom_victor_iamandi_f28a9e6" } } advisor = { slot = political_advisor idea_token = SP1106_ROM_victor_iamandi_advisor allowed = { original_tag = ROM } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

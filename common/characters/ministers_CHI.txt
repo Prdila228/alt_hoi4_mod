@@ -1,0 +1,5 @@
+characters = {
+ SP1106_CHI_he_xiangning = { name = SP1106_CHI_he_xiangning gender = female portraits = { civilian = { small = "GFX_idea_sp1106_chi_chi_he_xiangning_d63c482" } } advisor = { slot = political_advisor idea_token = SP1106_CHI_he_xiangning_advisor allowed = { original_tag = CHI } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_CHI_gu_mengyu = { name = SP1106_CHI_gu_mengyu portraits = { civilian = { small = "GFX_idea_sp1106_chi_chi_gu_mengyu_3896cc0" } } advisor = { slot = political_advisor idea_token = SP1106_CHI_gu_mengyu_advisor allowed = { original_tag = CHI } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_CHI_li_jishen = { name = SP1106_CHI_li_jishen portraits = { civilian = { small = "GFX_idea_sp1106_chi_chi_li_jishen_958814c" } } advisor = { slot = high_command ledger = army idea_token = SP1106_CHI_li_jishen_advisor allowed = { original_tag = CHI } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

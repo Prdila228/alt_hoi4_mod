@@ -167,6 +167,6 @@ add_ideas = {
 
 recruit_character = SHL_hermann_ludemann
 
-
-
-
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SHL_kai_uwe_von_hassel
+recruit_character = SP1106_SHL_wilhelm_souchon

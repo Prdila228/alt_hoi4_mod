@@ -87,3 +87,8 @@ set_popularities = {
 
 recruit_character = KUB_ivanis_vasily_nikolaevich
 promote_character = { character = SP94_KUB_ivanys ideology = despotism }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_KUB_luka_bych
+recruit_character = SP1106_KUB_kuzma_bezkrovnyi
+recruit_character = SP1106_KUB_daniil_skobtsov

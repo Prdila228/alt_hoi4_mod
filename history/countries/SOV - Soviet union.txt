@@ -1314,3 +1314,12 @@ clr_country_flag = SOV_paranoia_system_active_flag
 clr_country_flag = SOV_debug_show_paranoia_system_flag
 clr_country_flag = SOV_paranoia_conducting_inspection_flag
 set_country_flag = SP68_no_vanilla_paranoia
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SOV_aleksey_putilov
+recruit_character = SP1106_SOV_mikhail_tereshchenko
+recruit_character = SP1106_SOV_pavel_buryshkin
+recruit_character = SP1106_SOV_sergey_tretyakov
+recruit_character = SP1106_SOV_mikhail_kedrov
+recruit_character = SP1106_SOV_vyacheslav_tkachev
+recruit_character = SP1106_SOV_aleksandr_konovalov

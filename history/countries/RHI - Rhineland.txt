@@ -164,4 +164,13 @@ add_ideas = {
 recruit_character = SP26_RHI_landtag
 recruit_character = SP26_RHI_wilhelm_marx
 recruit_character = SP26_RHI_ernst_telman
-recruit_character = RHI_josef_friedrich_matthes 
+recruit_character = RHI_josef_friedrich_matthes
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_RHI_adam_stegerwald
+recruit_character = SP1106_RHI_joseph_wirth
+recruit_character = SP1106_RHI_heinrich_brauns
+recruit_character = SP1106_RHI_kurt_schumacher
+recruit_character = SP1106_RHI_hans_von_seeckt
+recruit_character = SP1106_RHI_otto_wels
+recruit_character = SP1106_RHI_konrad_haenisch

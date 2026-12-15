@@ -1,0 +1,5 @@
+characters = {
+ SP1106_NIC_leon_cabrales = { name = SP1106_NIC_leon_cabrales portraits = { civilian = { small = "GFX_idea_sp1106_nic_nic_leon_cabrales_fce14d2" } } advisor = { slot = political_advisor idea_token = SP1106_NIC_leon_cabrales_advisor allowed = { original_tag = NIC } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_NIC_francisco_mendieta = { name = SP1106_NIC_francisco_mendieta portraits = { civilian = { small = "GFX_idea_sp1106_nic_nic_francisco_mendieta_7bafac6" } } advisor = { slot = political_advisor idea_token = SP1106_NIC_francisco_mendieta_advisor allowed = { original_tag = NIC } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_NIC_pedro_altamirano = { name = SP1106_NIC_pedro_altamirano portraits = { civilian = { small = "GFX_idea_sp1106_nic_nic_pedro_altamirano_fa334ed" } } advisor = { slot = high_command ledger = army idea_token = SP1106_NIC_pedro_altamirano_advisor allowed = { original_tag = NIC } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

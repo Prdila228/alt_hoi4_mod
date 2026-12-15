@@ -1,0 +1,5 @@
+characters = {
+ SP1106_AST_john_mcewen = { name = SP1106_AST_john_mcewen portraits = { civilian = { small = "GFX_idea_sp1106_ast_ast_john_mcewen_51b93af" } } advisor = { slot = political_advisor idea_token = SP1106_AST_john_mcewen_advisor allowed = { original_tag = AST } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_AST_archie_cameron = { name = SP1106_AST_archie_cameron portraits = { civilian = { small = "GFX_idea_sp1106_ast_ast_archie_cameron_6fe9ad6" } } advisor = { slot = political_advisor idea_token = SP1106_AST_archie_cameron_advisor allowed = { original_tag = AST } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_AST_tom_dougherty = { name = SP1106_AST_tom_dougherty portraits = { civilian = { small = "GFX_idea_sp1106_ast_ast_tom_dougherty_eb4decc" } } advisor = { slot = political_advisor idea_token = SP1106_AST_tom_dougherty_advisor allowed = { original_tag = AST } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

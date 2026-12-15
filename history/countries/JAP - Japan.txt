@@ -2431,3 +2431,11 @@ add_ideas = SP26_JAP_crisis
 recruit_character = SP26_JAP_diet_leader
 recruit_character = SP26_JAP_army_leader
 recruit_character = SP26_JAP_workers_leader
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_JAP_machida_chuji
+recruit_character = SP1106_JAP_ikeda_shigeaki
+recruit_character = SP1106_JAP_shidehara_kijuro
+recruit_character = SP1106_JAP_yoshida_shigeru
+recruit_character = SP1106_JAP_ugaki_kazushige
+recruit_character = SP1106_JAP_suetsugu_nobumasa

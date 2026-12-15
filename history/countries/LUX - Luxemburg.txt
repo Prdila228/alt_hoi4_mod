@@ -135,3 +135,7 @@ set_popularities = {
 	retire_character = LUX_joseph_bech
 
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_LUX_norbert_dumont
+recruit_character = SP1106_LUX_gaston_diderich

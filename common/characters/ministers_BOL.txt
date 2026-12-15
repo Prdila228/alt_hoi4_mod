@@ -1,0 +1,4 @@
+characters = {
+ SP1106_BOL_luis_guachalla_solares = { name = SP1106_BOL_luis_guachalla_solares portraits = { civilian = { small = "GFX_idea_sp1106_bol_bol_luis_guachalla_solares_210eb41" } } advisor = { slot = political_advisor idea_token = SP1106_BOL_luis_guachalla_solares_advisor allowed = { original_tag = BOL } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_BOL_moritz_hochschild = { name = SP1106_BOL_moritz_hochschild portraits = { civilian = { small = "GFX_idea_sp1106_bol_bol_moritz_hochschild_ad56952" } } advisor = { slot = political_advisor idea_token = SP1106_BOL_moritz_hochschild_advisor allowed = { original_tag = BOL } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
+}

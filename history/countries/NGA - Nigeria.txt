@@ -87,3 +87,8 @@ set_popularities = {
 	communism = 5
 	neutrality = 50
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_NGA_herbert_macaulay
+recruit_character = SP1106_NGA_kofo_abayomi
+recruit_character = SP1106_NGA_h_o_davies

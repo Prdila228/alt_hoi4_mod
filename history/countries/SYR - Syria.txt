@@ -112,3 +112,8 @@ create_country_leader = {
 		#
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SYR_faris_al_khoury
+recruit_character = SP1106_SYR_muhammad_kurd_ali
+recruit_character = SP1106_SYR_ibrahim_hananu

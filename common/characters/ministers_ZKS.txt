@@ -1,0 +1,5 @@
+characters = {
+ SP1106_ZKS_pavel_nazarov = { name = SP1106_ZKS_pavel_nazarov portraits = { civilian = { small = "GFX_idea_sp1106_trk_trk_pavel_nazarov_8d23891" } } advisor = { slot = political_advisor idea_token = SP1106_ZKS_pavel_nazarov_advisor allowed = { original_tag = ZKS } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_ZKS_ivan_zaitsev = { name = SP1106_ZKS_ivan_zaitsev portraits = { civilian = { small = "GFX_idea_sp1106_trk_trk_ivan_zaitsev_c4245c6" } } advisor = { slot = army_chief idea_token = SP1106_ZKS_ivan_zaitsev_advisor allowed = { original_tag = ZKS } available = { always = yes } traits = { army_chief_defensive_2 } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_ZKS_konstantin_osipov = { name = SP1106_ZKS_konstantin_osipov portraits = { civilian = { small = "GFX_idea_sp1106_trk_trk_konstantin_osipov_b63e1c1" } } advisor = { slot = high_command ledger = army idea_token = SP1106_ZKS_konstantin_osipov_advisor allowed = { original_tag = ZKS } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

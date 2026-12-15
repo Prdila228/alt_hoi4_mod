@@ -132,3 +132,8 @@ create_country_leader = {
 # Historical character available for this country, including manual release.
 recruit_character = SP65_AZR_leader
 set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_AZR_mammad_yusif_jafarov
+recruit_character = SP1106_AZR_samed_bey_mehmandarov
+recruit_character = SP1106_AZR_ali_agha_shikhlinski

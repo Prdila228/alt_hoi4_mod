@@ -101,3 +101,8 @@ set_politics = {
 set_popularities = {
 	neutrality = 100
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_NEP_padma_shumsher_rana
+recruit_character = SP1106_NEP_kaiser_shumsher_jung_bahadur_rana
+recruit_character = SP1106_NEP_mohan_shumsher_rana

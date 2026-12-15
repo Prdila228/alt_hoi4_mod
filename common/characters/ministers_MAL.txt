@@ -1,0 +1,4 @@
+characters = {
+ SP1106_MAL_ishak_haji_muhammad = { name = SP1106_MAL_ishak_haji_muhammad portraits = { civilian = { small = "GFX_idea_sp1106_mal_mal_ishak_haji_muhammad_dff9df5" } } advisor = { slot = political_advisor idea_token = SP1106_MAL_ishak_haji_muhammad_advisor allowed = { original_tag = MAL } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_MAL_henry_lee_hau_shik = { name = SP1106_MAL_henry_lee_hau_shik portraits = { civilian = { small = "GFX_idea_sp1106_mal_mal_henry_lee_hau_shik_ae122e8" } } advisor = { slot = political_advisor idea_token = SP1106_MAL_henry_lee_hau_shik_advisor allowed = { original_tag = MAL } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

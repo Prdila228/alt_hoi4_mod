@@ -116,3 +116,8 @@ set_popularities = {
 	fascism = 80
 	communism = 15
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_VEN_esteban_gil_borges
+recruit_character = SP1106_VEN_santiago_key_ayala
+recruit_character = SP1106_VEN_juan_bautista_perez

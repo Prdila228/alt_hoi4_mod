@@ -34,3 +34,11 @@ recruit_character = SP97_RSF_timoshenko
 recruit_character = SP97_RSF_meretskov
 recruit_character = SP97_RSF_malinovsky
 recruit_character = SP97_RSF_vatutin
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_RSF_anatoly_lunacharsky
+recruit_character = SP1106_RSF_valerian_kuybyshev
+recruit_character = SP1106_RSF_ivan_isakov
+recruit_character = SP1106_RSF_vasily_khripin
+recruit_character = SP1106_RSF_karl_radek
+recruit_character = SP1106_RSF_aleksandr_shlyapnikov

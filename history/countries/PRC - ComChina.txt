@@ -552,3 +552,7 @@ add_mastery = {
 
 
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_PRC_he_xiangning
+recruit_character = SP1106_PRC_zhang_zhizhong

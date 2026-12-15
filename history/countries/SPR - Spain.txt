@@ -496,3 +496,8 @@ set_global_flag = scw_over
 set_popularities = { democratic = 60 fascism = 15 communism = 15 neutrality = 10 }
 set_stability = 0.60
 set_war_support = 0.25
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SPR_jose_giral_pereira
+recruit_character = SP1106_SPR_manuel_portela_valladares
+recruit_character = SP1106_SPR_domingo_batet_mestre

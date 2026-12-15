@@ -266,3 +266,7 @@ set_grand_doctrine = new_strategic_destruction
 	}
 	
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_PAR_justo_pastor_prieto
+recruit_character = SP1106_PAR_cecilio_baez_gonzalez

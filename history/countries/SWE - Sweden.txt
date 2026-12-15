@@ -810,3 +810,8 @@ if = {
 		nationalities = { SWE HUN }
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SWE_gustav_cassel
+recruit_character = SP1106_SWE_richard_j_sandler
+recruit_character = SP1106_SWE_axel_gyllenkrok

@@ -1,0 +1,5 @@
+characters = {
+ SP1106_PER_sayyed_hasan_taqizadeh = { name = SP1106_PER_sayyed_hasan_taqizadeh portraits = { civilian = { small = "GFX_idea_sp1106_per_per_sayyed_hasan_taqizadeh_7084319" } } advisor = { slot = political_advisor idea_token = SP1106_PER_sayyed_hasan_taqizadeh_advisor allowed = { original_tag = PER } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_PER_ali_soheili = { name = SP1106_PER_ali_soheili portraits = { civilian = { small = "GFX_idea_sp1106_per_per_ali_soheili_3f37777" } } advisor = { slot = political_advisor idea_token = SP1106_PER_ali_soheili_advisor allowed = { original_tag = PER } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_PER_allah_yar_saleh = { name = SP1106_PER_allah_yar_saleh portraits = { civilian = { small = "GFX_idea_sp1106_per_per_allah_yar_saleh_28511a2" } } advisor = { slot = political_advisor idea_token = SP1106_PER_allah_yar_saleh_advisor allowed = { original_tag = PER } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

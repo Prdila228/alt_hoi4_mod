@@ -1,0 +1,5 @@
+characters = {
+ SP1106_HUN_karoly_peyer = { name = SP1106_HUN_karoly_peyer portraits = { civilian = { small = "GFX_idea_sp1106_hun_hun_karoly_peyer_7f6e273" } } advisor = { slot = political_advisor idea_token = SP1106_HUN_karoly_peyer_advisor allowed = { original_tag = HUN } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_HUN_tibor_scitovszky = { name = SP1106_HUN_tibor_scitovszky portraits = { civilian = { small = "GFX_idea_sp1106_hun_hun_tibor_scitovszky_1382422" } } advisor = { slot = political_advisor idea_token = SP1106_HUN_tibor_scitovszky_advisor allowed = { original_tag = HUN } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_HUN_pal_teleki_de_szek = { name = SP1106_HUN_pal_teleki_de_szek portraits = { civilian = { small = "GFX_idea_sp1106_hun_hun_pal_teleki_de_szek_68c52f8" } } advisor = { slot = political_advisor idea_token = SP1106_HUN_pal_teleki_de_szek_advisor allowed = { original_tag = HUN } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

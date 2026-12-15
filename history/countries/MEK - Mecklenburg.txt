@@ -170,3 +170,7 @@ add_ideas = {
 }
 
 recruit_character = MEK_christian_louis
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_MEK_hans_schlange_schoningen
+recruit_character = SP1106_MEK_kurt_von_hammerstein_equord

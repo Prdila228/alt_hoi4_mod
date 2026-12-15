@@ -90,3 +90,8 @@ set_popularities = {
 #		#
 #	}
 #}
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_PUE_antonio_rafael_barcelo
+recruit_character = SP1106_PUE_santiago_iglesias_pantin
+recruit_character = SP1106_PUE_luis_munoz_marin

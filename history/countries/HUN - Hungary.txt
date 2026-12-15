@@ -808,6 +808,7 @@ set_grand_doctrine = new_strategic_destruction
 	
 }
 
-
-
-
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_HUN_karoly_peyer
+recruit_character = SP1106_HUN_tibor_scitovszky
+recruit_character = SP1106_HUN_pal_teleki_de_szek

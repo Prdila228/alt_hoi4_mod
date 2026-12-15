@@ -1,0 +1,5 @@
+characters = {
+ SP1106_DEN_cv_bramsnaes = { name = SP1106_DEN_cv_bramsnaes portraits = { civilian = { small = "GFX_idea_sp1106_den_den_cv_bramsnaes_d1818b2" } } advisor = { slot = political_advisor idea_token = SP1106_DEN_cv_bramsnaes_advisor allowed = { original_tag = DEN } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_DEN_joergen_joergensen = { name = SP1106_DEN_joergen_joergensen portraits = { civilian = { small = "GFX_idea_sp1106_den_den_joergen_joergensen_d07a02c" } } advisor = { slot = political_advisor idea_token = SP1106_DEN_joergen_joergensen_advisor allowed = { original_tag = DEN } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_DEN_cp_kryssing = { name = SP1106_DEN_cp_kryssing portraits = { civilian = { small = "GFX_idea_sp1106_den_den_cp_kryssing_cf13202" } } advisor = { slot = high_command ledger = army idea_token = SP1106_DEN_cp_kryssing_advisor allowed = { original_tag = DEN } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

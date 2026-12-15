@@ -1,0 +1,5 @@
+characters = {
+ SP1106_BUL_atanas_burov = { name = SP1106_BUL_atanas_burov portraits = { civilian = { small = "GFX_idea_sp1106_bul_bul_atanas_burov_46d45f8" } } advisor = { slot = political_advisor idea_token = SP1106_BUL_atanas_burov_advisor allowed = { original_tag = BUL } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_BUL_konstantin_mouraviev = { name = SP1106_BUL_konstantin_mouraviev portraits = { civilian = { small = "GFX_idea_sp1106_bul_bul_konstantin_mouraviev_8a89806" } } advisor = { slot = political_advisor idea_token = SP1106_BUL_konstantin_mouraviev_advisor allowed = { original_tag = BUL } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_BUL_damyan_velchev = { name = SP1106_BUL_damyan_velchev portraits = { civilian = { small = "GFX_idea_sp1106_bul_bul_damyan_velchev_b475f99" } } advisor = { slot = high_command ledger = army idea_token = SP1106_BUL_damyan_velchev_advisor allowed = { original_tag = BUL } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } } }
+}

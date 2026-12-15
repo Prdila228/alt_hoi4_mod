@@ -631,3 +631,6 @@ set_grand_doctrine = new_strategic_destruction
 	}
 }
 
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_INS_soepomo
+recruit_character = SP1106_INS_ki_bagus_hadikusumo

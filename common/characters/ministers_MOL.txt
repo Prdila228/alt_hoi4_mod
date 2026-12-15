@@ -1,0 +1,4 @@
+characters = {
+ SP1106_MOL_pantelimon_halippa = { name = SP1106_MOL_pantelimon_halippa portraits = { civilian = { small = "GFX_idea_sp1106_rom_rom_pantelimon_halippa_0c88cbc" } } advisor = { slot = political_advisor idea_token = SP1106_MOL_pantelimon_halippa_advisor allowed = { original_tag = MOL } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_MOL_mihail_manoilescu = { name = SP1106_MOL_mihail_manoilescu portraits = { civilian = { small = "GFX_idea_sp1106_rom_rom_mihail_manoilescu_1651e2f" } } advisor = { slot = political_advisor idea_token = SP1106_MOL_mihail_manoilescu_advisor allowed = { original_tag = MOL } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
+}

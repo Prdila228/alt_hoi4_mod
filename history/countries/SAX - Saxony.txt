@@ -165,6 +165,6 @@ add_ideas = {
 
 recruit_character = SAX_george_of_saxony
 
-
-
-
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_SAX_johann_plenge
+recruit_character = SP1106_SAX_otto_gessler

@@ -666,3 +666,9 @@ if = {
 		}
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_HOL_charles_guillaume_cramer
+recruit_character = SP1106_HOL_emanuel_boekman
+recruit_character = SP1106_HOL_jacob_van_gelderen
+recruit_character = SP1106_HOL_herman_van_voorst_tot_voorst

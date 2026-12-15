@@ -1,0 +1,4 @@
+characters = {
+ SP1106_XSM_ma_biao = { name = SP1106_XSM_ma_biao portraits = { civilian = { small = "GFX_idea_sp1106_xsm_xsm_ma_biao_a9ce41e" } } advisor = { slot = high_command ledger = army idea_token = SP1106_XSM_ma_biao_advisor allowed = { original_tag = XSM } available = { always = yes } traits = { army_infantry_2 } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_XSM_ma_fuxiang = { name = SP1106_XSM_ma_fuxiang portraits = { civilian = { small = "GFX_idea_sp1106_xsm_xsm_ma_fuxiang_4ed326d" } } advisor = { slot = political_advisor idea_token = SP1106_XSM_ma_fuxiang_advisor allowed = { original_tag = XSM } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

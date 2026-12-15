@@ -543,3 +543,9 @@ IF = {
 		}
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_BRA_flores_da_cunha
+recruit_character = SP1106_BRA_ernani_do_amaral_peixoto
+recruit_character = SP1106_BRA_luis_da_camara_cascudo
+recruit_character = SP1106_BRA_candido_rondon

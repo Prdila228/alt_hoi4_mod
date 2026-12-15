@@ -123,3 +123,13 @@ add_ideas = SP66_UKR_administration
 promote_character = SP94_UKR_skoropadsky
 recruit_character = SP97_UKR_vynnychenko
 recruit_character = SP97_UKR_shulhyn
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_UKR_dmitri_doroshenko
+recruit_character = SP1106_UKR_isaak_mazepa
+recruit_character = SP1106_UKR_volodymyr_starosolskyi
+recruit_character = SP1106_UKR_mykhailo_tymofiiv
+recruit_character = SP1106_UKR_oleksander_hrekiv
+recruit_character = SP1106_UKR_mykola_kapustianskyi
+recruit_character = SP1106_UKR_mykhailo_bilynskyi
+recruit_character = SP1106_UKR_viktor_pavlenko

@@ -589,3 +589,9 @@ if = {
 		}
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_GRE_ioannis_sofianopoulos
+recruit_character = SP1106_GRE_periklis_rallis
+recruit_character = SP1106_GRE_alexandros_papanastasiou
+recruit_character = SP1106_GRE_evripidis_bakirtzis

@@ -657,3 +657,8 @@ if = {
 	set_variable = { RAJ_congress_decision_cost_increment = 25 }
 
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_RAJ_rajkumari_amrit_kaur
+recruit_character = SP1106_RAJ_mahadev_desai
+recruit_character = SP1106_RAJ_sarat_chandra_bose

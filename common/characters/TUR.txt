@@ -497,11 +497,11 @@ characters={
 	TUR_fakhri_pasha={
 		name=TUR_fakhri_pasha
 		portraits={
-			army={
-				small=GFX_portrait_TUR_fakhri_pasha_small
+			army = {
+				small = "GFX_idea_sp1106_ott_ott_ahmet_tevfik_pasha_adebf71"
 				large = GFX_portrait_TUR_fakhri_pasha
 			}
-		}
+		 civilian = { small = "GFX_idea_sp1106_ott_ott_ahmet_tevfik_pasha_adebf71" } }
 		advisor={
 			slot = army_chief
 			idea_token = TUR_fakhri_pasha
@@ -2223,12 +2223,12 @@ characters={
 	TUR_sevket_sureyya_aydemir={
 		name=TUR_sevket_sureyya_aydemir
 		portraits={
-			civilian={
-				small="GFX_idea_tur_sevket_sureyya_aydemir"
+			civilian = {
+				small = "GFX_idea_sp1106_ott_ott_sevket_sureyya_aydemir_123100e"
 				large="GFX_portrait_tur_sevket_sureyya_aydemir"
 			}
-			army={
-				small="GFX_idea_tur_sevket_sureyya_aydemir"
+			army = {
+				small = "GFX_idea_sp1106_ott_ott_sevket_sureyya_aydemir_123100e"
 				large="GFX_portrait_tur_sevket_sureyya_aydemir"
 			}
 		}

@@ -686,3 +686,8 @@ IF = {
 	}
 }
 
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_BEL_francois_bovesse
+recruit_character = SP1106_BEL_herman_vos
+recruit_character = SP1106_BEL_maurice_lippens
+recruit_character = SP1106_BEL_octave_dierckx

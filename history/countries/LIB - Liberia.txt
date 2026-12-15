@@ -99,3 +99,8 @@ create_country_leader = {
 		elections_allowed = yes
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_LIB_james_skivring_smith_jr
+recruit_character = SP1106_LIB_gabriel_johnson
+recruit_character = SP1106_LIB_james_dennis_sr

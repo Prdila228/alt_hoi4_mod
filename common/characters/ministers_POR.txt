@@ -1,0 +1,5 @@
+characters = {
+ SP1106_POR_francisco_cunha_leal = { name = SP1106_POR_francisco_cunha_leal portraits = { civilian = { small = "GFX_idea_sp1106_por_por_francisco_cunha_leal_7fbb497" } } advisor = { slot = political_advisor idea_token = SP1106_POR_francisco_cunha_leal_advisor allowed = { original_tag = POR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_POR_pedro_teotonio_pereira = { name = SP1106_POR_pedro_teotonio_pereira portraits = { civilian = { small = "GFX_idea_sp1106_por_por_pedro_teotonio_pereira_dc072e6" } } advisor = { slot = political_advisor idea_token = SP1106_POR_pedro_teotonio_pereira_advisor allowed = { original_tag = POR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_POR_julio_dantas = { name = SP1106_POR_julio_dantas portraits = { civilian = { small = "GFX_idea_sp1106_por_por_julio_dantas_298ac1f" } } advisor = { slot = political_advisor idea_token = SP1106_POR_julio_dantas_advisor allowed = { original_tag = POR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

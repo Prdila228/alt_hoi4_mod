@@ -1,0 +1,566 @@
+﻿tag,character,source_archive_path,integration
+AUS,SP110_AUS_jansa,ministers/AUS/AUS_Alfred_Jansa_von_Tannenau.png,existing advisor portrait
+AUS,SP110_AUS_rendulic,ministers/AUS/AUS_Lothar_Rendulic.png,existing advisor portrait
+AUS,SP110_AUS_zehner,ministers/AUS/AUS_Wilhelm_Zehner.png,existing advisor portrait
+AUS,SP110_AUS_hubicki,ministers/AUS/AUS_Alfred_von_Hubicki.png,existing advisor portrait
+AUS,SP110_AUS_lohr,ministers/AUS/AUS_Alexander_Loehr.png,existing advisor portrait
+AUS,SP110_AUS_brumowski,ministers/AUS/AUS_Godwin_von_Brumowski.png,existing advisor portrait
+AUS,SP110_AUS_keil,ministers/AUS/AUS_Franz_von_Keil.png,existing advisor portrait
+AUS,SP110_AUS_raab,ministers/AUS/AUS_Julius_Raab.png,existing advisor portrait
+FER,SP84_FER_milyukov,ministers/RUS/RUS_Pavel_Milyukov.png,existing advisor portrait
+RSF,SP74_RSF_rykov,ministers/RUS/RUS_Aleksey_Rykov.png,existing advisor portrait
+RSF,SP74_RSF_tomsky,ministers/RUS/RUS_Mikhail_Tomsky.png,existing advisor portrait
+RSF,SP74_RSF_sokolnikov,ministers/RUS/RUS_Grigory_Sokolnikov.png,existing advisor portrait
+RSF,SP74_RSF_kollontai,ministers/RUS/RUS_Aleksandra_Kollontai.png,existing advisor portrait
+RSF,SP74_RSF_tukhachevsky,ministers/RUS/RUS_Mikhail_Tukhachevsky.png,existing advisor portrait
+RSF,SP74_RSF_shaposhnikov,ministers/RUS/RUS_Boris_Shaposhnikov.png,existing advisor portrait
+RSF,SP74_RSF_zhukov,ministers/RUS/RUS_Georgy_Zhukov.png,existing advisor portrait
+RSF,SP74_RSF_rokossovsky,ministers/RUS/RUS_Konstantin_Rokossovsky.png,existing advisor portrait
+RSF,SP74_RSF_vasilevsky,ministers/RUS/RUS_Aleksandr_Vasilevsky.png,existing advisor portrait
+SOV,SP109_SOV_struve,ministers/RUS/RUS_Pyetr_Struve.png,existing advisor portrait
+SOV,SP109_SOV_maklakov,ministers/RUS/RUS_Vasiliy_Maklakov.png,existing advisor portrait
+SOV,SP109_SOV_sikorsky,ministers/RUS/RUS_Igor_Sikorsky.png,existing advisor portrait
+SOV,SP109_SOV_miller,ministers/RUS/RUS_Yevgeny_Miller.png,existing advisor portrait
+SOV,SP109_SOV_lukomsky,ministers/RUS/RUS_Aleksandr_Lukomskiy.png,existing advisor portrait
+SOV,SP109_SOV_voitsehovsky,ministers/TRM/TRM_Sergey_Voytsekhovskiy.png,existing advisor portrait
+SOV,SP109_SOV_molchanov,ministers/TRM/TRM_Viktorin_Molchanov.png,existing advisor portrait
+TUR,TUR_fakhri_pasha,ministers/OTT/OTT_Ahmet_Tevfik_Pasha.png,existing advisor portrait
+TUR,TUR_sevket_sureyya_aydemir,ministers/OTT/OTT_Sevket_Sureyya_Aydemir.png,existing advisor portrait
+WHT,SP74_WHT_struve,ministers/RUS/RUS_Pyetr_Struve.png,existing advisor portrait
+WHT,SP74_WHT_maklakov,ministers/RUS/RUS_Vasiliy_Maklakov.png,existing advisor portrait
+WHT,SP74_WHT_sikorsky,ministers/RUS/RUS_Igor_Sikorsky.png,existing advisor portrait
+WHT,SP74_WHT_miller,ministers/RUS/RUS_Yevgeny_Miller.png,existing advisor portrait
+WHT,SP74_WHT_lukomsky,ministers/RUS/RUS_Aleksandr_Lukomskiy.png,existing advisor portrait
+WHT,SP74_WHT_voitsehovsky,ministers/TRM/TRM_Sergey_Voytsekhovskiy.png,existing advisor portrait
+WHT,SP74_WHT_molchanov,ministers/TRM/TRM_Viktorin_Molchanov.png,existing advisor portrait
+AFA,SP1106_AFA_mohamed_ibrahim_liqliqato,ministers/ETH/ETH_Mohamed_Ibrahim_Liqliqato.png,new advisor political_advisor
+AFA,SP1106_AFA_abdullah_al_harari,ministers/ETH/ETH_Abdullah_al_Harari.png,new advisor political_advisor
+AFG,AFG_abdul_majid_zabuli,ministers/AFG/AFG_Abdul_Majid_Zabuli.png,skipped: existing vanilla recruit
+AFG,AFG_shah_mahmud_khan,ministers/AFG/AFG_Shah_Mahmud_Khan.png,skipped: existing vanilla recruit
+AFG,SP1106_AFG_muhammad_aziz_khan,ministers/AFG/AFG_Muhammad_Aziz_Khan.png,new advisor political_advisor
+AFG,AFG_abdul_hadi_dawi,ministers/AFG/AFG_Abdul_Hadi_Dawi.png,skipped: existing vanilla recruit
+AFG,SP1106_AFG_mohammed_kabir_ludin,ministers/AFG/AFG_Mohammed_Kabir_Ludin.png,new advisor political_advisor
+ALB,SP1106_ALB_idhomene_kosturi,ministers/ALB/ALB_Idhomene_Kosturi.png,new advisor political_advisor
+ALB,SP1106_ALB_fan_noli,ministers/ALB/ALB_Fan_Noli.png,new advisor political_advisor
+ALB,SP1106_ALB_maliq_bushati,ministers/ALB/ALB_Maliq_Bushati.png,new advisor political_advisor
+ARG,SP1106_ARG_lisandro_de_la_torre,ministers/ARG/ARG_Lisandro_de_la_Torre.png,new advisor political_advisor
+ARG,ARG_roberto_maria_ortiz,ministers/ARG/ARG_Roberto_M_Ortiz.png,skipped: existing vanilla recruit
+ARG,SP1106_ARG_elpidio_gonzalez,ministers/ARG/ARG_Elpidio_Gonzalez.png,new advisor political_advisor
+ARG,ARG_eduardo_avalos,ministers/ARG/ARG_Eduardo_Avalos.png,skipped: existing vanilla recruit
+ARM,SP1106_ARM_simon_vratsian,ministers/ARM/ARM_Simon_Vratsian.png,new advisor political_advisor
+ARM,SP1106_ARM_hovhannes_kajaznuni,ministers/ARM/ARM_Hovhannes_Kajaznuni.png,new advisor political_advisor
+ARM,SP1106_ARM_grigor_jaghetyan,ministers/ARM/ARM_Grigor_Jaghetyan.png,new advisor political_advisor
+AST,SP1106_AST_john_mcewen,ministers/AST/AST_John_McEwen.png,new advisor political_advisor
+AST,SP1106_AST_archie_cameron,ministers/AST/AST_Archie_Cameron.png,new advisor political_advisor
+AST,SP1106_AST_tom_dougherty,ministers/AST/AST_Tom_Dougherty.png,new advisor political_advisor
+AST,AST_victor_crutchley,ministers/AST/AST_Victor_Crutchley.png,skipped: existing vanilla recruit
+AUS,SP1106_AUS_eduard_heinl,ministers/AUS/AUS_Eduard_Heinl.png,new advisor political_advisor
+AUS,SP1106_AUS_ernst_streeruwitz,ministers/AUS/AUS_Ernst_Streeruwitz.png,new advisor political_advisor
+AUS,SP1106_AUS_karl_renner,ministers/AUS/AUS_Karl_Renner.png,new advisor political_advisor
+AUS,SP1106_AUS_otto_ender,ministers/AUS/AUS_Otto_Ender.png,new advisor political_advisor
+AUS,SP26_AUS_councils_leader,ministers/AUS/AUS_Otto_Bauer.png,existing character / new advisor
+AZR,SP1106_AZR_mammad_yusif_jafarov,ministers/AZR/AZR_Mammad_Yusif_Jafarov.png,new advisor political_advisor
+AZR,SP65_AZR_leader,ministers/AZR/AZR_Mammad_Amin_Rasulzade.png,existing character / new advisor
+AZR,SP1106_AZR_samed_bey_mehmandarov,ministers/AZR/AZR_Samed_Bey_Mehmandarov.png,new advisor army_chief
+AZR,SP1106_AZR_ali_agha_shikhlinski,ministers/AZR/AZR_Ali_Agha_Shikhlinski.png,new advisor high_command
+BEL,SP1106_BEL_francois_bovesse,ministers/BEL/BEL_Francois_Bovesse.png,new advisor political_advisor
+BEL,SP1106_BEL_herman_vos,ministers/BEL/BEL_Herman_Vos.png,new advisor political_advisor
+BEL,SP1106_BEL_maurice_lippens,ministers/BEL/BEL_Maurice_Lippens.png,new advisor political_advisor
+BEL,SP1106_BEL_octave_dierckx,ministers/BEL/BEL_Octave_Dierckx.png,new advisor political_advisor
+BHU,BHU_sonam_tobgay_dorji,ministers/BHU/BHU_Sonam_Tobgay_Dorji.png,skipped: existing vanilla recruit
+BHU,BHU_namgyal_bahadur,ministers/BHU/BHU_Namgyal_Bahadur.png,skipped: existing vanilla recruit
+BHU,SP1106_BHU_zamadar_chencho,ministers/BHU/BHU_Zamadar_Chencho.png,new advisor high_command
+BHU,SP1106_BHU_dorji_rabden,ministers/BHU/BHU_Dorji_Rabden.png,new advisor political_advisor
+BHU,SP1106_BHU_samten_jamtsho,ministers/BHU/BHU_Samten_Jamtsho.png,new advisor political_advisor
+BLR,SP1106_BLR_raman_skirmunt,ministers/WHR/WHR_Raman_Skirmunt.png,new advisor political_advisor
+BLR,SP1106_BLR_vaclau_ivanouski,ministers/WHR/WHR_Vaclau_Ivanouski.png,new advisor political_advisor
+BLR,SP1106_BLR_vasil_zacharka,ministers/WHR/WHR_Vasil_Zacharka.png,new advisor political_advisor
+BLR,SP94_BLR_bulak,ministers/WHR/WHR_Stanislav_Bulak_Balakhovich.png,existing character / new advisor
+BOL,BOL_enrique_finot,ministers/BOL/BOL_Enrique_Finot.png,skipped: existing vanilla recruit
+BOL,BOL_jose_luis_tejada_sorzano,ministers/BOL/BOL_Jose_Tejada_Sorzano.png,skipped: existing vanilla recruit
+BOL,SP1106_BOL_luis_guachalla_solares,ministers/BOL/BOL_Luis_Guachalla_Solares.png,new advisor political_advisor
+BOL,SP1106_BOL_moritz_hochschild,ministers/BOL/BOL_Moritz_Hochschild.png,new advisor political_advisor
+BOL,BOL_alberto_ostria_gutierrez,ministers/BOL/BOL_Alberto_Ostria_Gutierrez.png,skipped: existing vanilla recruit
+BRA,SP1106_BRA_flores_da_cunha,ministers/BRA/BRA_Flores_da_Cunha.png,new advisor political_advisor
+BRA,SP1106_BRA_ernani_do_amaral_peixoto,ministers/BRA/BRA_Ernani_do_Amaral_Peixoto.png,new advisor political_advisor
+BRA,SP1106_BRA_luis_da_camara_cascudo,ministers/BRA/BRA_Luis_da_Camara_Cascudo.png,new advisor political_advisor
+BRA,SP1106_BRA_candido_rondon,ministers/BRA/BRA_Candido_Rondon.png,new advisor high_command
+BRM,SP1106_BRM_u_chit_hlaing,ministers/BRM/BRM_U_Chit_Hlaing.png,new advisor political_advisor
+BRM,SP1106_BRM_u_saw,ministers/BRM/BRM_U_Saw.png,new advisor political_advisor
+BRM,SP1106_BRM_san_c_po,ministers/BRM/BRM_San_C_Po.png,new advisor political_advisor
+BSM,SP1106_BSM_george_lambert,ministers/GBR/GBR_George_Lambert.png,new advisor political_advisor
+BSM,SP1106_BSM_john_reith,ministers/GBR/GBR_John_Reith.png,new advisor political_advisor
+BSM,SP1106_BSM_roger_keyes,ministers/GBR/GBR_Roger_Keyes.png,new advisor navy_chief
+BUL,SP1106_BUL_atanas_burov,ministers/BUL/BUL_Atanas_Burov.png,new advisor political_advisor
+BUL,BUL_nikola_mushanov,ministers/BUL/BUL_Nikola_Mushanov.png,skipped: existing vanilla recruit
+BUL,SP1106_BUL_konstantin_mouraviev,ministers/BUL/BUL_Konstantin_Mouraviev.png,new advisor political_advisor
+BUL,SP1106_BUL_damyan_velchev,ministers/BUL/BUL_Damyan_Velchev.png,new advisor high_command
+CAN,SP1106_CAN_agnes_macphail,ministers/CAN/CAN_Agnes_Macphail.png,new advisor political_advisor
+CAN,SP1106_CAN_humphrey_mitchell,ministers/CAN/CAN_Humphrey_Mitchell.png,new advisor political_advisor
+CAN,CAN_louis_st_laurent,ministers/CAN/CAN_Louis_St_Laurent.png,skipped: existing vanilla recruit
+CAN,CAN_thomas_victor_anderson,ministers/CAN/CAN_Thomas_Victor_Anderson.png,skipped: existing vanilla recruit
+CAN,CAN_lloyd_samuel_breadner,ministers/CAN/CAN_Lloyd_Samuel_Breadner.png,skipped: existing vanilla recruit
+CHI,CHI_sun_fo,ministers/CHI/CHI_Sun_Fo.png,skipped: existing vanilla recruit
+CHI,SP1106_CHI_he_xiangning,ministers/CHI/CHI_He_Xiangning.png,new advisor political_advisor
+CHI,SP1106_CHI_gu_mengyu,ministers/CHI/CHI_Gu_Mengyu.png,new advisor political_advisor
+CHI,SP1106_CHI_li_jishen,ministers/CHI/CHI_Li_Jishen.png,new advisor high_command
+CHL,SP1106_CHL_juan_esteban_montero,ministers/CHL/CHL_Juan_Esteban_Montero.png,new advisor political_advisor
+CHL,CHL_jose_morales,ministers/CHL/CHL_Jose_Santos_Salas_Morales.png,skipped: existing vanilla recruit
+CHL,SP1106_CHL_abraham_oyanedel_urrutia,ministers/CHL/CHL_Abraham_Oyanedel_Urrutia.png,new advisor political_advisor
+CHL,SP1106_CHL_luis_altamirano_talavera,ministers/CHL/CHL_Luis_Altamirano_Talavera.png,new advisor army_chief
+COL,SP1106_COL_esteban_jaramillo,ministers/COL/COL_Esteban_Jaramillo.png,new advisor political_advisor
+COL,SP1106_COL_carlos_arango_velez,ministers/COL/COL_Carlos_Arango_Velez.png,new advisor political_advisor
+COL,SP1106_COL_jose_umana_bernal,ministers/COL/COL_Jose_Umana_Bernal.png,new advisor political_advisor
+COS,COS_ricardo_jiménez_oreamuno,ministers/COS/COS_Ricardo_Jimenez_Oreamuno.png,skipped: existing vanilla recruit
+COS,COS_julio_acosta_garcia,ministers/COS/COS_Julio_Acosta_Garcia.png,skipped: existing vanilla recruit
+COS,COS_jorge_volio_jimenez,ministers/COS/COS_Jorge_Volio_Jimenez.png,skipped: existing vanilla recruit
+COS,SP1106_COS_otilio_ulate_blanco,ministers/COS/COS_Otilio_Ulate_Blanco.png,new advisor political_advisor
+COS,SP1106_COS_alberto_echandi_montero,ministers/COS/COS_Alberto_Echandi_Montero.png,new advisor political_advisor
+COS,SP1106_COS_ricardo_castro_beeche,ministers/COS/COS_Ricardo_Castro_Beeche.png,new advisor political_advisor
+CRI,SP1106_CRI_jafer_seidamet,ministers/CRM/CRM_Jafer_Seidamet.png,new advisor political_advisor
+CRI,SP1106_CRI_asan_sabri_ayvazov,ministers/CRM/CRM_Asan_Sabri_Ayvazov.png,new advisor political_advisor
+CRI,SP1106_CRI_ablyakim_ilmiy,ministers/CRM/CRM_Ablyakim_Ilmiy.png,new advisor political_advisor
+CRI,SP65_CRI_leader,ministers/CRM/CRM_Solomon_Krym.png,existing character / new advisor
+CUB,SP1106_CUB_carlos_mendieta,ministers/CUB/CUB_Carlos_Mendieta.png,new advisor political_advisor
+CUB,SP1106_CUB_roberto_agramonte,ministers/CUB/CUB_Roberto_Agramonte.png,new advisor political_advisor
+CUB,SP1106_CUB_salvador_menendez_villoch,ministers/CUB/CUB_Salvador_Menendez_Villoch.png,new advisor political_advisor
+DAG,SP1106_DAG_portrait_mnt_kaplanov,ministers/MTR/Portrait_MNT_Kaplanov.png,new advisor political_advisor
+DAG,SP1106_DAG_portrait_mnt_korkmasov,ministers/MTR/Portrait_MNT_Korkmasov.png,new advisor political_advisor
+DAG,SP1106_DAG_portrait_mnt_takhogodi,ministers/MTR/Portrait_MNT_Takhogodi.png,new advisor political_advisor
+DEN,SP1106_DEN_cv_bramsnaes,ministers/DEN/DEN_CV_Bramsnaes.png,new advisor political_advisor
+DEN,SP1106_DEN_joergen_joergensen,ministers/DEN/DEN_Joergen_Joergensen.png,new advisor political_advisor
+DEN,DEN_hjalmar_rechnitzer,ministers/DEN/DEN_Hjalmar_Rechnitzer.png,skipped: existing vanilla recruit
+DEN,SP1106_DEN_cp_kryssing,ministers/DEN/DEN_CP_Kryssing.png,new advisor high_command
+DNC,SP1106_DNC_afrikan_bogaevsky,ministers/DKB/DKB_Afrikan_Bogaevsky.png,new advisor political_advisor
+DNC,SP1106_DNC_mikhail_n_grabbe,ministers/DKB/DKB_Mikhail_N_Grabbe.png,new advisor political_advisor
+DNC,SP1106_DNC_ivan_a_polyakov,ministers/DKB/DKB_Ivan_A_Polyakov.png,new advisor army_chief
+DOM,SP1106_DOM_fabio_fiallo_cabral,ministers/DOM/DOM_Fabio_Fiallo_Cabral.png,new advisor political_advisor
+DOM,SP1106_DOM_jose_eugenio_kunhardt,ministers/DOM/DOM_Jose_Eugenio_Kunhardt.png,new advisor political_advisor
+DOM,DOM_frank_feliz_miranda,ministers/DOM/DOM_Frank_Felix_Miranda.png,skipped: existing vanilla recruit
+DOM,SP1106_DOM_pedro_henriquez_urena,ministers/DOM/DOM_Pedro_Henriquez_Urena.png,new advisor political_advisor
+DOM,SP1106_DOM_arturo_despradel,ministers/DOM/DOM_Arturo_Despradel.png,new advisor political_advisor
+DON,SP1106_DON_nikolay_paramonov,ministers/DKB/DKB_Nikolay_Paramonov.png,new advisor political_advisor
+DON,SP1106_DON_sergey_paleolog,ministers/DKB/DKB_Sergey_Paleolog.png,new advisor political_advisor
+DON,SP1106_DON_pyetr_k_popov,ministers/DKB/DKB_Pyetr_K_Popov.png,new advisor army_chief
+DON,SP1106_DON_aleksandr_cheryachukin,ministers/DKB/DKB_Aleksandr_Cheryachukin.png,new advisor high_command
+ECU,SP1106_ECU_jose_maria_velasco_ibarra,ministers/ECU/ECU_Jose_Maria_Velasco_Ibarra.png,new advisor political_advisor
+ECU,SP1106_ECU_julio_moreno_penaherrera,ministers/ECU/ECU_Julio_Moreno_Penaherrera.png,new advisor political_advisor
+ECU,SP1106_ECU_neptali_bonifaz_ascasubi,ministers/ECU/ECU_Neptali_Bonifaz_Ascasubi.png,new advisor political_advisor
+EGY,SP1106_EGY_talaat_harb,ministers/EGY/EGY_Talaat_Harb.png,new advisor political_advisor
+EGY,SP1106_EGY_makram_ebeid,ministers/EGY/EGY_Makram_Ebeid.png,new advisor political_advisor
+EGY,SP1106_EGY_ahmad_mahir,ministers/EGY/EGY_Ahmad_Mahir.png,new advisor political_advisor
+ELS,SP1106_ELS_jose_ascencio_menendez,ministers/ELS/ELS_Jose_Ascencio_Menendez.png,new advisor political_advisor
+ELS,SP1106_ELS_victor_m_angulo,ministers/ELS/ELS_Victor_M_Angulo.png,new advisor political_advisor
+ELS,ELS_osmin_aguirre_y_salinas,ministers/ELS/ELS_Osmin_Aguirre_y_Salinas.png,skipped: existing vanilla recruit
+ENG,SP1106_ENG_montagu_norman,ministers/GBR/GBR_Montagu_Norman.png,new advisor political_advisor
+ENG,SP1106_ENG_walter_runciman,ministers/GBR/GBR_Walter_Runciman.png,new advisor political_advisor
+ENG,SP1106_ENG_harold_nicolson,ministers/GBR/GBR_Harold_Nicolson.png,new advisor political_advisor
+ENG,SP1106_ENG_oliver_stanley,ministers/GBR/GBR_Oliver_Stanley.png,new advisor political_advisor
+ENG,SP1106_ENG_john_anderson,ministers/GBR/GBR_John_Anderson.png,new advisor political_advisor
+ENG,ENG_ernle_chatfield,ministers/GBR/GBR_Ernle_Chatfield.png,skipped: existing vanilla recruit
+ENG,SP1106_ENG_hugh_trenchard,ministers/GBR/GBR_Hugh_Trenchard.png,new advisor air_chief
+EST,EST_leo_sepp,ministers/EST/EST_Leo_Sepp.png,skipped: existing vanilla recruit
+EST,SP1106_EST_oskar_sepre,ministers/EST/EST_Oskar_Sepre.png,new advisor political_advisor
+EST,SP1106_EST_ants_piip,ministers/EST/EST_Ants_Piip.png,new advisor political_advisor
+EST,EST_august_rei,ministers/EST/EST_August_Rei.png,skipped: existing vanilla recruit
+EST,EST_johan_laidoner,ministers/EST/EST_Johan_Laidoner.png,skipped: existing vanilla recruit
+EST,SP1106_EST_nikolai_reek,ministers/EST/EST_Nikolai_Reek.png,new advisor high_command
+EST,EST_richard_tomberg,ministers/EST/EST_Richard_Tomberg.png,skipped: existing vanilla recruit
+ETH,ETH_tekle_hawariat_tekle_mariyam,ministers/ETH/ETH_Tekle_Hawariat_Tekle_Mariyam.png,skipped: existing vanilla recruit
+ETH,SP1106_ETH_herouy_wolde_selassie,ministers/ETH/ETH_Herouy_Wolde_Selassie.png,new advisor political_advisor
+ETH,SP1106_ETH_imru_haile_selassie,ministers/ETH/ETH_Imru_Haile_Selassie.png,new advisor army_chief
+ETH,SP1106_ETH_lorenzo_taezaz,ministers/ETH/ETH_Lorenzo_Taezaz.png,new advisor political_advisor
+ETH,SP1106_ETH_tessema_eshete,ministers/ETH/ETH_Tessema_Eshete.png,new advisor political_advisor
+ETH,ETH_makonnen_endelkatchew,ministers/ETH/ETH_Makonnen_Endelkatchew.png,skipped: existing vanilla recruit
+FER,SP1106_FER_pyetr_savitskiy,ministers/RUS/RUS_Pyetr_Savitskiy.png,new advisor political_advisor
+FER,SP1106_FER_nikolay_nekrasov,ministers/RUS/RUS_Nikolay_Nekrasov.png,new advisor political_advisor
+FER,SP84_FER_shatilov,ministers/RUS/RUS_Pavel_Shatilov.png,existing character / new advisor
+FER,SP84_FER_lampe,ministers/RUS/RUS_Aleksey_von_Lampe.png,existing character / new advisor
+FIN,FIN_risto_ryti,ministers/FIN/FIN_Risto_Ryti.png,skipped: existing vanilla recruit
+FIN,SP1106_FIN_juho_sunila,ministers/FIN/FIN_Juho_Sunila.png,new advisor political_advisor
+FIN,FIN_juho_kusti_paasikivi,ministers/FIN/FIN_Juho_Kusti_Paasikivi.png,skipped: existing vanilla recruit
+FIN,FIN_vaino_tanner,ministers/FIN/FIN_Vaino_Tanner.png,skipped: existing vanilla recruit
+FIN,FIN_aksel_airo,ministers/FIN/FIN_Aksel_Airo.png,skipped: existing vanilla recruit
+FIN,FIN_eero_rahola,ministers/FIN/FIN_Eero_Rahola.png,skipped: existing vanilla recruit
+FIN,FIN_jarl_lundqvist,ministers/FIN/FIN_Jarl_Lundqvist.png,skipped: existing vanilla recruit
+FIN,SP1106_FIN_juho_vennola,ministers/FIN/FIN_Juho_Vennola.png,new advisor political_advisor
+FIN,SP1106_FIN_rafael_erich,ministers/FIN/FIN_Rafael_Erich.png,new advisor political_advisor
+FIN,SP1106_FIN_hella_wuolijoki,ministers/FIN/FIN_Hella_Wuolijoki.png,new advisor political_advisor
+FOZ,SP1106_FOZ_gabriel_puaux,ministers/NFA/NFA_Gabriel_Puaux.png,new advisor political_advisor
+FOZ,SP1106_FOZ_jean_fabry,ministers/NFA/NFA_Jean_Fabry.png,new advisor political_advisor
+FOZ,SP1106_FOZ_henri_dentz,ministers/NFA/NFA_Henri_Dentz.png,new advisor high_command
+FRA,SP1106_FRA_ernest_mercier,ministers/NFA/NFA_Ernest_Mercier.png,new advisor political_advisor
+FRA,FRA_louis_renault,ministers/NFA/NFA_Louis_Renault.png,skipped: existing vanilla recruit
+FRA,SP1106_FRA_andre_tardieu,ministers/NFA/NFA_Andre_Tardieu.png,new advisor political_advisor
+FRA,SP1106_FRA_louis_marin,ministers/NFA/NFA_Louis_Marin.png,new advisor political_advisor
+FRA,SP1106_FRA_marie_eugene_debeney,ministers/NFA/NFA_Marie_Eugene_Debeney.png,new advisor high_command
+FRA,SP1106_FRA_marie_jean_lucien_lacaze,ministers/NFA/NFA_Marie_Jean_Lucien_Lacaze.png,new advisor navy_chief
+FRA,SP1106_FRA_rene_paul_fonck,ministers/NFA/NFA_Rene_Paul_Fonck.png,new advisor air_chief
+GEO,SP1106_GEO_konstantine_kandelaki,ministers/GEO/GEO_Konstantine_Kandelaki.png,new advisor political_advisor
+GEO,SP1106_GEO_akaki_chkhenkeli,ministers/GEO/GEO_Akaki_Chkhenkeli.png,new advisor political_advisor
+GEO,GEO_giorgi_kvinitadze,ministers/GEO/GEO_Giorgi_Kvinitadze.png,skipped: existing vanilla recruit
+GER,SP1106_GER_heinrich_class,ministers/GER/GER_Heinrich_Class.png,new advisor political_advisor
+GER,SP1106_GER_hermann_warmbold,ministers/GER/GER_Hermann_Warmbold.png,new advisor political_advisor
+GER,SP1106_GER_kuno_von_westarp,ministers/GER/GER_Kuno_von_Westarp.png,new advisor political_advisor
+GER,SP1106_GER_bernhard_dernburg,ministers/GER/GER_Bernhard_Dernburg.png,new advisor political_advisor
+GER,SP1106_GER_kurt_von_hammerstein_equord,ministers/GER/GER_Kurt_von_Hammerstein_Equord.png,new advisor high_command
+GER,SP1106_GER_ludwig_von_reuter,ministers/GER/GER_Ludwig_von_Reuter.png,new advisor navy_chief
+GGG,SP1106_GGG_wladyslaw_leopold_jaworski,ministers/GAL/GAL_Wladyslaw_Leopold_Jaworski.png,new advisor political_advisor
+GGG,SP1106_GGG_herman_lieberman,ministers/GAL/GAL_Herman_Lieberman.png,new advisor political_advisor
+GGG,SP1106_GGG_adam_heydel,ministers/GAL/GAL_Adam_Heydel.png,new advisor political_advisor
+GRE,SP1106_GRE_ioannis_sofianopoulos,ministers/GRE/GRE_Ioannis_Sofianopoulos.png,new advisor political_advisor
+GRE,SP1106_GRE_periklis_rallis,ministers/GRE/GRE_Periklis_Rallis.png,new advisor political_advisor
+GRE,SP1106_GRE_alexandros_papanastasiou,ministers/GRE/GRE_Alexandros_Papanastasiou.png,new advisor political_advisor
+GRE,SP1106_GRE_evripidis_bakirtzis,ministers/GRE/GRE_Evripidis_Bakirtzis.png,new advisor high_command
+GUA,SP1106_GUA_julio_domingo_bianchi_smout,ministers/GUA/GUA_Julio_Domingo_Bianchi_Smout.png,new advisor political_advisor
+GUA,SP1106_GUA_clemente_marroquin,ministers/GUA/GUA_Clemente_Marroquin.png,new advisor political_advisor
+GUA,GUA_federico_ponce_vaides,ministers/GUA/GUA_Federico_Ponce_Vaides.png,skipped: existing vanilla recruit
+GXC,SP1106_GXC_zhang_junmai,ministers/GXC/GXC_Zhang_Junmai.png,new advisor political_advisor
+GXC,SP1106_GXC_chen_bingkun,ministers/GXC/GXC_Chen_Bingkun.png,new advisor high_command
+GXC,SP1106_GXC_ma_xiaojun,ministers/GXC/GXC_Ma_Xiaojun.png,new advisor high_command
+HAI,SP1106_HAI_louis_dantes_bellegarde,ministers/HAI/HAI_Louis_Dantes_Bellegarde.png,new advisor political_advisor
+HAI,HAI_georges_leger,ministers/HAI/HAI_Georges_Leger.png,skipped: existing vanilla recruit
+HAI,SP1106_HAI_jules_faine,ministers/HAI/HAI_Jules_Faine.png,new advisor political_advisor
+HAI,SP1106_HAI_jean_price_mars,ministers/HAI/HAI_Jean_Price_Mars.png,new advisor political_advisor
+HAI,SP1106_HAI_leon_laleau,ministers/HAI/HAI_Leon_Laleau.png,new advisor political_advisor
+HOL,SP1106_HOL_charles_guillaume_cramer,ministers/HOL/HOL_Charles_Guillaume_Cramer.png,new advisor political_advisor
+HOL,SP1106_HOL_emanuel_boekman,ministers/HOL/HOL_Emanuel_Boekman.png,new advisor political_advisor
+HOL,SP1106_HOL_jacob_van_gelderen,ministers/HOL/HOL_Jacob_van_Gelderen.png,new advisor political_advisor
+HOL,SP1106_HOL_herman_van_voorst_tot_voorst,ministers/HOL/HOL_Herman_van_Voorst_tot_Voorst.png,new advisor high_command
+HON,SP1106_HON_miguel_angel_oqueli_bustillo,ministers/HON/HON_Miguel_Angel_Oqueli_Bustillo.png,new advisor political_advisor
+HON,SP1106_HON_miguel_paz_barahona,ministers/HON/HON_Miguel_Paz_Barahona.png,new advisor political_advisor
+HON,SP1106_HON_antonio_bermudez_meza,ministers/HON/HON_Antonio_Bermudez_Meza.png,new advisor political_advisor
+HUN,SP1106_HUN_karoly_peyer,ministers/HUN/HUN_Karoly_Peyer.png,new advisor political_advisor
+HUN,SP1106_HUN_tibor_scitovszky,ministers/HUN/HUN_Tibor_Scitovszky.png,new advisor political_advisor
+HUN,SP1106_HUN_pal_teleki_de_szek,ministers/HUN/HUN_Pal_Teleki_de_Szek.png,new advisor political_advisor
+HUN,HUN_vilmos_roder,ministers/HUN/HUN_Vilmos_Roder.png,skipped: existing vanilla recruit
+ICE,ICE_olafur_thors,ministers/ICE/ICE_Olafur_Thors.png,skipped: existing vanilla recruit
+ICE,ICE_stefan_johann_stefansson,ministers/ICE/ICE_Stefan_Johann_Stefansson.png,skipped: existing vanilla recruit
+ICE,SP1106_ICE_hedinn_valdimarsson,ministers/ICE/ICE_Hedinn_Valdimarsson.png,new advisor political_advisor
+ICE,SP1106_ICE_gisli_sveinsson,ministers/ICE/ICE_Gisli_Sveinsson.png,new advisor political_advisor
+ICE,SP1106_ICE_jonas_jonsson,ministers/ICE/ICE_Jonas_Jonsson.png,new advisor political_advisor
+INS,SP1106_INS_soepomo,ministers/INS/INS_Soepomo.png,new advisor political_advisor
+INS,INS_sutan_sjahrir,ministers/INS/INS_Sutan_Sjahrir.png,skipped: existing vanilla recruit
+INS,SP1106_INS_ki_bagus_hadikusumo,ministers/INS/INS_Ki_Bagus_Hadikusumo.png,new advisor political_advisor
+IRE,SP1106_IRE_ernest_blythe,ministers/IRE/IRE_Ernest_Blythe.png,new advisor political_advisor
+IRE,IRE_william_norton,ministers/IRE/IRE_William_Norton.png,skipped: existing vanilla recruit
+IRE,SP1106_IRE_alfie_byrne,ministers/IRE/IRE_Alfie_Byrne.png,new advisor political_advisor
+IRE,IRE_liam_archer,ministers/IRE/IRE_Liam_Archer.png,skipped: existing vanilla recruit
+IRE,SP1106_IRE_joseph_walshe,ministers/IRE/IRE_Joseph_Walshe.png,new advisor political_advisor
+IRE,SP1106_IRE_thomas_derrig,ministers/IRE/IRE_Thomas_Derrig.png,new advisor political_advisor
+IRQ,SP1106_IRQ_naji_al_suwaydi,ministers/IRQ/IRQ_Naji_al_Suwaydi.png,new advisor political_advisor
+IRQ,SP1106_IRQ_rustam_haidar,ministers/IRQ/IRQ_Rustam_Haidar.png,new advisor political_advisor
+IRQ,SP1106_IRQ_taha_al_hashimi,ministers/IRQ/IRQ_Taha_al_Hashimi.png,new advisor army_chief
+ITA,ITA_alberto_beneduce,ministers/ITA/ITA_Alberto_Beneduce.png,skipped: existing vanilla recruit
+ITA,SP1106_ITA_giuseppe_volpi,ministers/ITA/ITA_Giuseppe_Volpi.png,new advisor political_advisor
+ITA,SP1106_ITA_marcello_soleri,ministers/ITA/ITA_Marcello_Soleri.png,new advisor political_advisor
+ITA,SP26_ITA_crown_leader,ministers/ITA/ITA_Luigi_Einaudi.png,existing character / new advisor
+ITA,ITA_alberto_pariani,ministers/ITA/ITA_Alberto_Pariani.png,skipped: existing vanilla recruit
+ITA,ITA_arturo_riccardi,ministers/ITA/ITA_Arturo_Riccardi.png,skipped: existing vanilla recruit
+ITA,SP1106_ITA_mario_stoppani,ministers/ITA/ITA_Mario_Stoppani.png,new advisor air_chief
+JAP,SP1106_JAP_machida_chuji,ministers/JAP/JAP_Machida_Chuji.png,new advisor political_advisor
+JAP,SP1106_JAP_ikeda_shigeaki,ministers/JAP/JAP_Ikeda_Shigeaki.png,new advisor political_advisor
+JAP,SP1106_JAP_shidehara_kijuro,ministers/JAP/JAP_Shidehara_Kijuro.png,new advisor political_advisor
+JAP,SP1106_JAP_yoshida_shigeru,ministers/JAP/JAP_Yoshida_Shigeru.png,new advisor political_advisor
+JAP,SP1106_JAP_ugaki_kazushige,ministers/JAP/JAP_Ugaki_Kazushige.png,new advisor high_command
+JAP,SP1106_JAP_suetsugu_nobumasa,ministers/JAP/JAP_Suetsugu_Nobumasa.png,new advisor navy_chief
+JOR,SP1106_JOR_husain_sirhan,ministers/IRQ/IRQ_Husain_Sirhan.png,new advisor political_advisor
+JOR,SP1106_JOR_mohammed_bin_sharif_al_farouqi,ministers/IRQ/IRQ_Mohammed_bin_Sharif_Al_Farouqi.png,new advisor political_advisor
+KAZ,SP1106_KAZ_akhmet_baytursynov,ministers/ALO/ALO_Akhmet_Baytursynov.png,new advisor political_advisor
+KAZ,SP1106_KAZ_mirzhakip_dulatov,ministers/ALO/ALO_Mirzhakip_Dulatov.png,new advisor political_advisor
+KAZ,SP1106_KAZ_mukhamedjan_tynyshpayev,ministers/ALO/ALO_Mukhamedjan_Tynyshpayev.png,new advisor political_advisor
+KEN,SP1106_KEN_james_gichuru,ministers/KEN/KEN_James_Gichuru.png,new advisor political_advisor
+KEN,SP1106_KEN_paul_kiplimo_boit,ministers/KEN/KEN_Paul_Kiplimo_Boit.png,new advisor political_advisor
+KOR,SP1106_KOR_kim_gyu_sik,ministers/KOR/KOR_Kim_Gyu_Sik.png,new advisor political_advisor
+KOR,SP1106_KOR_yuh_woon_hyung,ministers/KOR/KOR_Yuh_Woon_Hyung.png,new advisor political_advisor
+KOR,SP1106_KOR_kim_won_bong,ministers/KOR/KOR_Kim_Won_Bong.png,new advisor political_advisor
+KSH,SP1106_KSH_stanislaw_stronski,ministers/POL/POL_Stanislaw_Stronski.png,new advisor political_advisor
+KSH,SP1106_KSH_janusz_franciszek_radziwill,ministers/POL/POL_Janusz_Franciszek_Radziwill.png,new advisor political_advisor
+KUB,SP1106_KUB_luka_bych,ministers/KUB/KUB_Luka_Bych.png,new advisor political_advisor
+KUB,SP1106_KUB_kuzma_bezkrovnyi,ministers/KUB/KUB_Kuzma_Bezkrovnyi.png,new advisor political_advisor
+KUB,SP1106_KUB_daniil_skobtsov,ministers/KUB/KUB_Daniil_Skobtsov.png,new advisor political_advisor
+KUB,SP94_KUB_naumenko,ministers/KUB/KUB_Vyacheslav_Naumenko.png,existing character / new advisor
+KUB,SP94_KUB_shkuro,ministers/KUB/KUB_Andrey_Shkuro.png,existing character / new advisor
+KUR,SP1106_KUR_jaladat_ali_badirkhan,ministers/KUR/KUR_Jaladat_Ali_Badirkhan.png,new advisor political_advisor
+KUR,SP1106_KUR_nuri_dersimi,ministers/KUR/KUR_Nuri_Dersimi.png,new advisor political_advisor
+KUR,SP1106_KUR_sheikh_ahmad_barzani,ministers/KUR/KUR_Sheikh_Ahmad_Barzani.png,new advisor political_advisor
+KUR,SP1106_KUR_mustapha_barzani,ministers/KUR/KUR_Mustapha_Barzani.png,new advisor army_chief
+KUW,SP1106_KUW_abdullah_al_ahmad_al_jaber_al_sabah,ministers/IRQ/IRQ_Abdullah_Al_Ahmad_Al_Jaber_Al_Sabah.png,new advisor political_advisor
+KUW,SP1106_KUW_abdullah_iii_al_salim_al_sabah,ministers/IRQ/IRQ_Abdullah_III_Al_Salim_Al_Sabah.png,new advisor political_advisor
+KUW,SP1106_KUW_sheikh_sabah_al_nasser_al_sabah,ministers/IRQ/IRQ_Sheikh_Sabah_Al_Nasser_Al_Sabah.png,new advisor political_advisor
+KUW,SP1106_KUW_abdullah_al_mubarak_al_sabah,ministers/IRQ/IRQ_Abdullah_Al_Mubarak_Al_Sabah.png,new advisor political_advisor
+KYR,SP1106_KYR_kasym_tynystanov,ministers/KYR/KYR_Kasym_Tynystanov.png,new advisor political_advisor
+KYR,SP1106_KYR_imanaly_aydarbekov,ministers/KYR/KYR_Imanaly_Aydarbekov.png,new advisor political_advisor
+KYR,SP1106_KYR_abdykerim_sadykov,ministers/KYR/KYR_Abdykerim_Sadykov.png,new advisor political_advisor
+LAT,SP1106_LAT_alfreds_valdmanis,ministers/LAT/LAT_Alfreds_Valdmanis.png,new advisor political_advisor
+LAT,LAT_vilhelms_munters,ministers/LAT/LAT_Vilhelms_Munters.png,skipped: existing vanilla recruit
+LAT,LAT_fricis_menders,ministers/LAT/LAT_Fricis_Menders.png,skipped: existing vanilla recruit
+LAT,LAT_janis_balodis,ministers/LAT/LAT_Janis_Balodis.png,skipped: existing vanilla recruit
+LAT,SP1106_LAT_karlis_goppers,ministers/LAT/LAT_Karlis_Goppers.png,new advisor high_command
+LEB,SP1106_LEB_ayoub_tabet,ministers/LEB/LEB_Ayoub_Tabet.png,new advisor political_advisor
+LEB,SP1106_LEB_charles_corm,ministers/LEB/LEB_Charles_Corm.png,new advisor political_advisor
+LEB,SP1106_LEB_abdul_hamid_karami,ministers/LEB/LEB_Abdul_Hamid_Karami.png,new advisor political_advisor
+LIB,SP1106_LIB_james_skivring_smith_jr,ministers/LIB/LIB_James_Skivring_Smith_Jr.png,new advisor political_advisor
+LIB,SP1106_LIB_gabriel_johnson,ministers/LIB/LIB_Gabriel_Johnson.png,new advisor political_advisor
+LIB,SP1106_LIB_james_dennis_sr,ministers/LIB/LIB_James_Dennis_Sr.png,new advisor political_advisor
+LIT,SP1106_LIT_juozas_tubelis,ministers/LIT/LIT_Juozas_Tubelis.png,new advisor political_advisor
+LIT,LIT_ernestas_galvanauskas,ministers/LIT/LIT_Ernestas_Galvanauskas.png,skipped: existing vanilla recruit
+LIT,SP1106_LIT_petras_klimas,ministers/LIT/LIT_Petras_Klimas.png,new advisor political_advisor
+LIT,SP1106_LIT_steponas_kairys,ministers/LIT/LIT_Steponas_Kairys.png,new advisor political_advisor
+LIT,LIT_stasys_rastikis,ministers/LIT/LIT_Stasys_Rastikis.png,skipped: existing vanilla recruit
+LIT,LIT_antanas_gustaitis,ministers/LIT/LIT_Antanas_Gustaitis.png,skipped: existing vanilla recruit
+LUX,SP1106_LUX_norbert_dumont,ministers/LUX/LUX_Norbert_Dumont.png,new advisor political_advisor
+LUX,LUX_pierre_krier,ministers/LUX/LUX_Pierre_Krier.png,skipped: existing vanilla recruit
+LUX,SP1106_LUX_gaston_diderich,ministers/LUX/LUX_Gaston_Diderich.png,new advisor political_advisor
+LUX,LUX_emile_speller,ministers/LUX/LUX_Emile_Speller.png,skipped: existing vanilla recruit
+MAL,MAL_onn_jaafar,ministers/MAL/MAL_Onn_bin_Jaafar.png,skipped: existing vanilla recruit
+MAL,MAL_ibrahim_hj_yaacob,ministers/MAL/MAL_Ibrahim_bin_Haji_Yaacob.png,skipped: existing vanilla recruit
+MAL,SP1106_MAL_ishak_haji_muhammad,ministers/MAL/MAL_Ishak_Haji_Muhammad.png,new advisor political_advisor
+MAL,SP1106_MAL_henry_lee_hau_shik,ministers/MAL/MAL_Henry_Lee_Hau_Shik.png,new advisor political_advisor
+MAL,MAL_onn_jaafar,ministers/MAL/MAL_Onn_bin_Jaafar.png,skipped: existing vanilla recruit
+MAN,SP1106_MAN_wang_yitang,ministers/MAN/MAN_Wang_Yitang.png,new advisor political_advisor
+MAN,MAN_sun_qichang,ministers/MAN/MAN_Sun_Qichang.png,skipped: existing vanilla recruit
+MAN,SP1106_MAN_wan_fulin,ministers/MAN/MAN_Wan_Fulin.png,new advisor high_command
+MEK,SP1106_MEK_hans_schlange_schoningen,ministers/GER/GER_Hans_Schlange_Schoningen.png,new advisor political_advisor
+MEK,SP1106_MEK_kurt_von_hammerstein_equord,ministers/GER/GER_Kurt_von_Hammerstein_Equord.png,new advisor high_command
+MEN,MEN_yondonwangchug,ministers/MON/MON_Yondonwangchug.png,skipped: existing vanilla recruit
+MEN,SP1106_MEN_serengdongrub,ministers/MON/MON_Serengdongrub.png,new advisor political_advisor
+MEN,MEN_altanochir,ministers/MON/MON_Altanochir.png,skipped: existing vanilla recruit
+MEN,SP1106_MEN_uenenbayan,ministers/MON/MON_Uenenbayan.png,new advisor political_advisor
+MEN,SP1106_MEN_songjin_wangchucg,ministers/MON/MON_Songjin_Wangchucg.png,new advisor political_advisor
+MEX,SP1106_MEX_alberto_j_pani,ministers/MEX/MEX_Alberto_J_Pani.png,new advisor political_advisor
+MEX,SP1106_MEX_antonio_diaz_soto_y_gama,ministers/MEX/MEX_Antonio_Diaz_Soto_y_Gama.png,new advisor political_advisor
+MEX,SP1106_MEX_tomas_garrido_canabal,ministers/MEX/MEX_Tomas_Garrido_Canabal.png,new advisor political_advisor
+MEX,SP1106_MEX_jacinto_b_trevino,ministers/MEX/MEX_Jacinto_B_Trevino.png,new advisor high_command
+MLR,SP1106_MLR_vasily_shulgin,ministers/RUS/RUS_Vasily_Shulgin.png,new advisor political_advisor
+MLR,SP1106_MLR_ivan_ilyin,ministers/RUS/RUS_Ivan_Ilyin.png,new advisor political_advisor
+MLR,SP1106_MLR_nikolay_markov,ministers/RUS/RUS_Nikolay_Markov.png,new advisor political_advisor
+MLR,SP1106_MLR_nikolay_bredov,ministers/RUS/RUS_Nikolay_Bredov.png,new advisor army_chief
+MLR,SP94_MLR_shteifon,ministers/RUS/RUS_Boris_Shteyfon.png,existing character / new advisor
+MOL,SP1106_MOL_pantelimon_halippa,ministers/ROM/ROM_Pantelimon_Halippa.png,new advisor political_advisor
+MOL,SP1106_MOL_mihail_manoilescu,ministers/ROM/ROM_Mihail_Manoilescu.png,new advisor political_advisor
+MON,SP1106_MON_anujiin_goroncho,ministers/MON/MON_Anujiin_Goroncho.png,new advisor political_advisor
+MON,SP1106_MON_peljidiyn_genden,ministers/MON/MON_Peljidiyn_Genden.png,new advisor political_advisor
+MON,SP1106_MON_gelegdorjiin_demid,ministers/MON/MON_Gelegdorjiin_Demid.png,new advisor high_command
+NEP,SP1106_NEP_padma_shumsher_rana,ministers/NEP/NEP_Padma_Shumsher_Rana.png,new advisor political_advisor
+NEP,SP1106_NEP_kaiser_shumsher_jung_bahadur_rana,ministers/NEP/NEP_Kaiser_Shumsher_Jung_Bahadur_Rana.png,new advisor political_advisor
+NEP,SP1106_NEP_mohan_shumsher_rana,ministers/NEP/NEP_Mohan_Shumsher_Rana.png,new advisor political_advisor
+NGA,SP1106_NGA_herbert_macaulay,ministers/NGR/NGR_Herbert_Macaulay.png,new advisor political_advisor
+NGA,SP1106_NGA_kofo_abayomi,ministers/NGR/NGR_Kofo_Abayomi.png,new advisor political_advisor
+NGA,SP1106_NGA_h_o_davies,ministers/NGR/NGR_H_O_Davies.png,new advisor political_advisor
+NIC,SP1106_NIC_leon_cabrales,ministers/NIC/NIC_Leon_Cabrales.png,new advisor political_advisor
+NIC,SP1106_NIC_francisco_mendieta,ministers/NIC/NIC_Francisco_Mendieta.png,new advisor political_advisor
+NIC,SP1106_NIC_pedro_altamirano,ministers/NIC/NIC_Pedro_Altamirano.png,new advisor high_command
+NOR,SP1106_NOR_ragnar_frisch,ministers/NOR/NOR_Ragnar_Frisch.png,new advisor political_advisor
+NOR,SP1106_NOR_nicolai_rygg,ministers/NOR/NOR_Nicolai_Rygg.png,new advisor political_advisor
+NOR,SP1106_NOR_odd_klingenberg,ministers/NOR/NOR_Odd_Klingenberg.png,new advisor political_advisor
+NOR,NOR_otto_ruge,ministers/NOR/NOR_Otto_Ruge.png,skipped: existing vanilla recruit
+NZL,SP1106_NZL_william_l_martin,ministers/NZL/NZL_William_L_Martin.png,new advisor political_advisor
+NZL,SP1106_NZL_arthur_cook,ministers/NZL/NZL_Arthur_Cook.png,new advisor political_advisor
+NZL,SP1106_NZL_frederick_jones,ministers/NZL/NZL_Frederick_Jones.png,new advisor political_advisor
+NZL,SP1106_NZL_lindsay_m_inglis,ministers/NZL/NZL_Lindsay_M_Inglis.png,new advisor high_command
+OMA,SP1106_OMA_sayyid_muhammad_bin_hamad_al_busaidi,ministers/OMA/OMA_Sayyid_Muhammad_bin_Hamad_Al_Busaidi.png,new advisor political_advisor
+OMA,SP1106_OMA_sayyid_abbas_bin_muhammad_al_said,ministers/OMA/OMA_Sayyid_Abbas_bin_Muhammad_Al_Said.png,new advisor political_advisor
+OMA,SP1106_OMA_sheikh_isa_bin_salih,ministers/OMA/OMA_Sheikh_Isa_bin_Salih.png,new advisor political_advisor
+PAL,SP1106_PAL_ragheed_nashasbibi,ministers/PAL/PAL_Ragheed_Nashasbibi.png,new advisor political_advisor
+PAL,SP1106_PAL_hafiz_pasha_abdul_hadi,ministers/PAL/PAL_Hafiz_Pasha_Abdul_Hadi.png,new advisor political_advisor
+PAL,SP1106_PAL_majid_abd_el_haqq,ministers/PAL/PAL_Majid_Abd_el_Haqq.png,new advisor political_advisor
+PAN,PAN_harmodio_arias_madrid,ministers/PAN/PAN_Harmodio_Arias_de_la_Madrid.png,skipped: existing vanilla recruit
+PAN,SP1106_PAN_horacio_alfaro_diaz,ministers/PAN/PAN_Horacio_Alfaro_Diaz.png,new advisor political_advisor
+PAN,SP1106_PAN_augusto_boyd_briceno,ministers/PAN/PAN_Augusto_Boyd_Briceno.png,new advisor political_advisor
+PAR,PAR_justo_pastor_benitez,ministers/PAR/PAR_Justo_Pastor_Benitez.png,skipped: existing vanilla recruit
+PAR,PAR_juan_stefanich,ministers/PAR/PAR_Juan_Stefanich.png,skipped: existing vanilla recruit
+PAR,SP1106_PAR_justo_pastor_prieto,ministers/PAR/PAR_Justo_Pastor_Prieto.png,new advisor political_advisor
+PAR,SP1106_PAR_cecilio_baez_gonzalez,ministers/PAR/PAR_Cecilio_Baez_Gonzalez.png,new advisor political_advisor
+PAR,PAR_Eusebio_Ayala,ministers/PAR/PAR_Eusebio_Ayala.png,skipped: existing vanilla recruit
+PER,SP1106_PER_sayyed_hasan_taqizadeh,ministers/PER/PER_Sayyed_Hasan_Taqizadeh.png,new advisor political_advisor
+PER,SP1106_PER_ali_soheili,ministers/PER/PER_Ali_Soheili.png,new advisor political_advisor
+PER,SP1106_PER_allah_yar_saleh,ministers/PER/PER_Allah_Yar_Saleh.png,new advisor political_advisor
+PER,PER_hasan_arfa,ministers/PER/PER_Hasan_Arfa.png,skipped: existing vanilla recruit
+PHI,SP1106_PHI_quintin_paredes,ministers/PHI/PHI_Quintin_Paredes.png,new advisor political_advisor
+PHI,PHI_jose_laurel,ministers/PHI/PHI_Jose_P_Laurel.png,skipped: existing vanilla recruit
+PHI,PHI_emilio_aguinaldo,ministers/PHI/PHI_Emilio_Aguinaldo.png,skipped: existing vanilla recruit
+PHI,PHI_basilio_j_valdez,ministers/PHI/PHI_Basilio_J_Valdez.png,skipped: existing vanilla recruit
+PHI,SP1106_PHI_felix_pestana,ministers/PHI/PHI_Felix_Pestana.png,new advisor political_advisor
+PHI,SP1106_PHI_augusto_jurado,ministers/PHI/PHI_Augusto_Jurado.png,new advisor political_advisor
+POL,SP1106_POL_wladyslaw_grabski,ministers/POL/POL_Wladyslaw_Grabski.png,new advisor political_advisor
+POL,SP1106_POL_roman_rybarski,ministers/POL/POL_Roman_Rybarski.png,new advisor political_advisor
+POL,SP1106_POL_stanislaw_august_thugutt,ministers/POL/POL_Stanislaw_August_Thugutt.png,new advisor political_advisor
+POL,SP1106_POL_aleksander_lednicki,ministers/POL/POL_Aleksander_Lednicki.png,new advisor political_advisor
+POL,SP1106_POL_waclaw_stachiewicz,ministers/POL/POL_Waclaw_Stachiewicz.png,new advisor high_command
+POL,SP1106_POL_adam_mohuczy,ministers/POL/POL_Adam_Mohuczy.png,new advisor navy_chief
+POR,SP1106_POR_francisco_cunha_leal,ministers/POR/POR_Francisco_Cunha_Leal.png,new advisor political_advisor
+POR,SP1106_POR_pedro_teotonio_pereira,ministers/POR/POR_Pedro_Teotonio_Pereira.png,new advisor political_advisor
+POR,SP1106_POR_julio_dantas,ministers/POR/POR_Julio_Dantas.png,new advisor political_advisor
+POR,POR_jose_norton_de_matos,ministers/POR/POR_Jose_Norton_de_Matos.png,skipped: existing vanilla recruit
+PRC,PRC_zhou_enlai,ministers/CHI/CHI_Zhou_Enlai.png,skipped: existing vanilla recruit
+PRC,SP1106_PRC_he_xiangning,ministers/CHI/CHI_He_Xiangning.png,new advisor political_advisor
+PRC,SP1106_PRC_zhang_zhizhong,ministers/CHI/CHI_Zhang_Zhizhong.png,new advisor high_command
+PRE,SP1106_PRE_walter_von_keudell,ministers/GER/GER_Walter_von_Keudell.png,new advisor political_advisor
+PRE,SP1106_PRE_august_von_mackensen,ministers/GER/GER_August_Von_Mackensen.png,new advisor high_command
+PRU,SP1106_PRU_adolfo_solf_y_muro,ministers/PRU/PRU_Adolfo_Solf_y_Muro.png,new advisor political_advisor
+PRU,SP1106_PRU_luis_antonio_eguiguren,ministers/PRU/PRU_Luis_Antonio_Eguiguren.png,new advisor political_advisor
+PRU,SP1106_PRU_ernesto_montagne_sanchez,ministers/PRU/PRU_Ernesto_Montagne_Sanchez.png,new advisor high_command
+PUE,SP1106_PUE_antonio_rafael_barcelo,ministers/PUE/PUE_Antonio_Rafael_Barcelo.png,new advisor political_advisor
+PUE,SP1106_PUE_santiago_iglesias_pantin,ministers/PUE/PUE_Santiago_Iglesias_Pantin.png,new advisor political_advisor
+PUE,SP1106_PUE_luis_munoz_marin,ministers/PUE/PUE_Luis_Munoz_Marin.png,new advisor political_advisor
+RAJ,SP1106_RAJ_rajkumari_amrit_kaur,ministers/INR/INR_Rajkumari_Amrit_Kaur.png,new advisor political_advisor
+RAJ,SP1106_RAJ_mahadev_desai,ministers/INR/INR_Mahadev_Desai.png,new advisor political_advisor
+RAJ,SP1106_RAJ_sarat_chandra_bose,ministers/INR/INR_Sarat_Chandra_Bose.png,new advisor political_advisor
+RAJ,RAJ_subroto_mukherjee,ministers/INR/INR_Subroto_Mukherjee.png,skipped: existing vanilla recruit
+RHI,SP1106_RHI_adam_stegerwald,ministers/GER/GER_Adam_Stegerwald.png,new advisor political_advisor
+RHI,SP1106_RHI_joseph_wirth,ministers/GER/GER_Joseph_Wirth.png,new advisor political_advisor
+RHI,SP1106_RHI_heinrich_brauns,ministers/GER/GER_Heinrich_Brauns.png,new advisor political_advisor
+RHI,SP26_RHI_wilhelm_marx,ministers/GER/GER_Wilhelm_Marx.png,existing character / new advisor
+RHI,SP1106_RHI_kurt_schumacher,ministers/GER/GER_Kurt_Schumacher.png,new advisor political_advisor
+RHI,SP1106_RHI_hans_von_seeckt,ministers/GER/GER_Hans_von_Seeckt.png,new advisor high_command
+RHI,SP1106_RHI_otto_wels,ministers/GER/GER_Otto_Wels.png,new advisor political_advisor
+RHI,SP1106_RHI_konrad_haenisch,ministers/GER/GER_Konrad_Haenisch.png,new advisor political_advisor
+ROM,ROM_virgil_madgearu,ministers/ROM/ROM_Virgil_Madgearu.png,skipped: existing vanilla recruit
+ROM,ROM_victor_slavescu,ministers/ROM/ROM_Victor_Slavescu.png,skipped: existing vanilla recruit
+ROM,ROM_ion_mihalache,ministers/ROM/ROM_Ion_Mihalache.png,skipped: existing vanilla recruit
+ROM,ROM_grigore_gafencu,ministers/ROM/ROM_Grigore_Gafencu.png,skipped: existing vanilla recruit
+ROM,SP1106_ROM_florea_tenescu,ministers/ROM/ROM_Florea_Tenescu.png,new advisor high_command
+ROM,ROM_horia_macellariu,ministers/ROM/ROM_Horia_Macellariu.png,skipped: existing vanilla recruit
+ROM,SP1106_ROM_constantin_angelescu,ministers/ROM/ROM_Constantin_Angelescu.png,new advisor political_advisor
+ROM,SP1106_ROM_victor_iamandi,ministers/ROM/ROM_Victor_Iamandi.png,new advisor political_advisor
+RSF,SP1106_RSF_anatoly_lunacharsky,ministers/RUS/RUS_Anatoly_Lunacharsky.png,new advisor political_advisor
+RSF,SP1106_RSF_valerian_kuybyshev,ministers/RUS/RUS_Valerian_Kuybyshev.png,new advisor political_advisor
+RSF,SP1106_RSF_ivan_isakov,ministers/RUS/RUS_Ivan_Isakov.png,new advisor navy_chief
+RSF,SP1106_RSF_vasily_khripin,ministers/RUS/RUS_Vasily_Khripin.png,new advisor air_chief
+RSF,SP1106_RSF_karl_radek,ministers/RUS/RUS_Karl_Radek.png,new advisor political_advisor
+RSF,SP1106_RSF_aleksandr_shlyapnikov,ministers/RUS/RUS_Aleksandr_Shlyapnikov.png,new advisor political_advisor
+SAF,SP1106_SAF_deneys_reitz,ministers/SAF/SAF_Deneys_Reitz.png,new advisor political_advisor
+SAF,SP1106_SAF_walter_madeley,ministers/SAF/SAF_Walter_Madeley.png,new advisor political_advisor
+SAF,SP1106_SAF_j_g_strijdom,ministers/SAF/SAF_J_G_Strijdom.png,new advisor political_advisor
+SAF,SAF_leonard_beyers,ministers/SAF/SAF_Leonard_Beyers.png,skipped: existing vanilla recruit
+SAU,SP1106_SAU_abdallah_bin_abdul_rahman_al_saud,ministers/SAU/SAU_Abdallah_bin_Abdul_Rahman_Al_Saud.png,new advisor political_advisor
+SAU,SP1106_SAU_faisal_bin_abdulaziz,ministers/SAU/SAU_Faisal_bin_Abdulaziz.png,new advisor political_advisor
+SAU,SP1106_SAU_eqab_bin_mohaya,ministers/SAU/SAU_Eqab_bin_Mohaya.png,new advisor political_advisor
+SAX,SP1106_SAX_johann_plenge,ministers/GER/GER_Johann_Plenge.png,new advisor political_advisor
+SAX,SP1106_SAX_otto_gessler,ministers/GER/GER_Otto_Gessler.png,new advisor political_advisor
+SHL,SP1106_SHL_kai_uwe_von_hassel,ministers/GER/GER_Kai_Uwe_von_Hassel.png,new advisor political_advisor
+SHL,SP1106_SHL_wilhelm_souchon,ministers/GER/GER_Wilhelm_Souchon.png,new advisor navy_chief
+SHX,SP1106_SHX_li_shengda,ministers/SHX/SHX_Li_Shengda.png,new advisor high_command
+SHX,SP1106_SHX_sun_liangcheng,ministers/SHX/SHX_Sun_Liangcheng.png,new advisor high_command
+SHX,SP1106_SHX_ge_jinzhang,ministers/SHX/SHX_Ge_Jinzhang.png,new advisor army_chief
+SIA,SP1106_SIA_krachang_tularak,ministers/SIA/SIA_Krachang_Tularak.png,new advisor political_advisor
+SIA,SP1106_SIA_phra_prasartpitthayayut,ministers/SIA/SIA_Phra_Prasartpitthayayut.png,new advisor political_advisor
+SIA,SP1106_SIA_chao_phraya_srithammathibet,ministers/SIA/SIA_Chao_Phraya_Srithammathibet.png,new advisor political_advisor
+SIK,SP1106_SIK_liu_wenlong,ministers/SIK/SIK_Liu_Wenlong.png,new advisor political_advisor
+SIK,SP1106_SIK_li_rong,ministers/SIK/SIK_Li_Rong.png,new advisor political_advisor
+SIK,SP1106_SIK_ma_shaowu,ministers/SIK/SIK_Ma_Shaowu.png,new advisor high_command
+SIL,SP1106_SIL_wladyslaw_folkierski,ministers/POL/POL_Wladyslaw_Folkierski.png,new advisor political_advisor
+SIL,SP1106_SIL_wladyslaw_studnicki,ministers/POL/POL_Wladyslaw_Studnicki.png,new advisor political_advisor
+SLO,SP1106_SLO_martin_razus,ministers/SVK/SVK_Martin_Razus.png,new advisor political_advisor
+SLO,SLO_jan_ursiny,ministers/SVK/SVK_Jan_Ursiny.png,skipped: existing vanilla recruit
+SLO,SP1106_SLO_imrich_karvas,ministers/SVK/SVK_Imrich_Karvas.png,new advisor political_advisor
+SOV,SP1106_SOV_aleksey_putilov,ministers/RUS/RUS_Aleksey_Putilov.png,new advisor political_advisor
+SOV,SP1106_SOV_mikhail_tereshchenko,ministers/RUS/RUS_Mikhail_Tereshchenko.png,new advisor political_advisor
+SOV,SP1106_SOV_pavel_buryshkin,ministers/RUS/RUS_Pavel_Buryshkin.png,new advisor political_advisor
+SOV,SP1106_SOV_sergey_tretyakov,ministers/RUS/RUS_Sergey_Tretyakov.png,new advisor political_advisor
+SOV,SP109_SOV_sakharov,ministers/RUS/RUS_Konstantin_Sakharov.png,existing character / new advisor
+SOV,SP1106_SOV_mikhail_kedrov,ministers/RUS/RUS_Mikhail_Kedrov.png,new advisor navy_chief
+SOV,SP1106_SOV_vyacheslav_tkachev,ministers/RUS/RUS_Vyacheslav_Tkachev.png,new advisor air_chief
+SOV,SP1106_SOV_aleksandr_konovalov,ministers/RUS/RUS_Aleksandr_Konovalov.png,new advisor political_advisor
+SPR,SP1106_SPR_jose_giral_pereira,ministers/SPR/SPR_Jose_Giral_Pereira.png,new advisor political_advisor
+SPR,SP1106_SPR_manuel_portela_valladares,ministers/SPR/SPR_Manuel_Portela_Valladares.png,new advisor political_advisor
+SPR,SPR_francisco_largo_caballero,ministers/SPR/SPR_Francisco_Largo_Caballero.png,skipped: existing vanilla recruit
+SPR,SP1106_SPR_domingo_batet_mestre,ministers/SPR/SPR_Domingo_Batet_Mestre.png,new advisor high_command
+SRL,SP1106_SRL_solomon_bandaranaike,ministers/CEY/CEY_Solomon_Bandaranaike.png,new advisor political_advisor
+SRL,SP1106_SRL_don_stephen_senanayake,ministers/CEY/CEY_Don_Stephen_Senanayake.png,new advisor political_advisor
+SRL,SP1106_SRL_n_m_perera,ministers/CEY/CEY_N_M_Perera.png,new advisor political_advisor
+SUD,SP1106_SUD_sayed_abd_el_rahman_el_mahdi,ministers/SUD/SUD_Sayed_Abd_el_Rahman_el_Mahdi.png,new advisor political_advisor
+SUD,SP1106_SUD_ismael_alazhari,ministers/SUD/SUD_Ismael_Alazhari.png,new advisor political_advisor
+SUD,SP1106_SUD_farik_ibrahim_abboud,ministers/SUD/SUD_Farik_Ibrahim_Abboud.png,new advisor high_command
+SWE,SP1106_SWE_gustav_cassel,ministers/SWE/SWE_Gustav_Cassel.png,new advisor political_advisor
+SWE,SP1106_SWE_richard_j_sandler,ministers/SWE/SWE_Richard_J_Sandler.png,new advisor political_advisor
+SWE,SWE_frans_severin,ministers/SWE/SWE_Frans_Severin.png,skipped: existing vanilla recruit
+SWE,SP1106_SWE_axel_gyllenkrok,ministers/SWE/SWE_Axel_Gyllenkrok.png,new advisor high_command
+SWI,SWI_marcel_pilet_golaz,ministers/SWI/SWI_Marcel_Pilet_Golaz.png,skipped: existing vanilla recruit
+SWI,SWI_ernst_laur,ministers/SWI/SWI_Ernst_Laur.png,skipped: existing vanilla recruit
+SWI,SP1106_SWI_emil_sonderegger,ministers/SWI/SWI_Emil_Sonderegger.png,new advisor high_command
+SWI,SP1106_SWI_andre_oltramare,ministers/SWI/SWI_Andre_Oltramare.png,new advisor political_advisor
+SWI,SP1106_SWI_rudolf_gelpke,ministers/SWI/SWI_Rudolf_Gelpke.png,new advisor political_advisor
+SYR,SP1106_SYR_faris_al_khoury,ministers/SYR/SYR_Faris_al_Khoury.png,new advisor political_advisor
+SYR,SP1106_SYR_muhammad_kurd_ali,ministers/SYR/SYR_Muhammad_Kurd_Ali.png,new advisor political_advisor
+SYR,SP1106_SYR_ibrahim_hananu,ministers/SYR/SYR_Ibrahim_Hananu.png,new advisor political_advisor
+TAN,SP1106_TAN_khertek_anchimaa_toka,ministers/TAN/TAN_Khertek_Anchimaa_Toka.png,new advisor political_advisor
+TAN,SP1106_TAN_salchak_gyrmittai,ministers/TAN/TAN_Salchak_Gyrmittai.png,new advisor political_advisor
+TAN,SP1106_TAN_belek_ondar,ministers/TAN/TAN_Belek_Ondar.png,new advisor political_advisor
+TIB,TIB_tsarong_dzasa,ministers/TIB/TIB_Tsarong_Dzasa.png,skipped: existing vanilla recruit
+TIB,SP1106_TIB_thubten_kunphela,ministers/TIB/TIB_Thubten_Kunphela.png,new advisor political_advisor
+TIB,SP1106_TIB_sonam_wangfel_laden,ministers/TIB/TIB_Sonam_Wangfel_Laden.png,new advisor political_advisor
+TMS,SP94_TMS_chokay,ministers/TRK/TRK_Mustafa_Shokay.png,existing character / new advisor
+TMS,SP1106_TMS_seraly_lapin,ministers/TRK/TRK_Seraly_Lapin.png,new advisor political_advisor
+TMS,SP1106_TMS_abdurakhman_urazayev,ministers/TRK/TRK_Abdurakhman_Urazayev.png,new advisor political_advisor
+TSR,SP1106_TSR_turar_ryskulov,ministers/TRK/TRK_Turar_Ryskulov.png,new advisor political_advisor
+TSR,SP94_TSR_rakhimbaev,ministers/TRK/TRK_Abdullo_Rakhimboyev.png,existing character / new advisor
+TSR,SP1106_TSR_nazir_torekulov,ministers/TRK/TRK_Nazir_Torekulov.png,new advisor political_advisor
+TSR,SP1106_TSR_sanjar_asfendiyarov,ministers/TRK/TRK_Sanjar_Asfendiyarov.png,new advisor political_advisor
+TUR,SP1106_TUR_mustafa_abduelhalik_pasa,ministers/OTT/OTT_Mustafa_Abduelhalik_Pasa.png,new advisor political_advisor
+TUR,SP1106_TUR_hueseyin_rauf_pasa,ministers/OTT/OTT_Hueseyin_Rauf_Pasa.png,new advisor political_advisor
+TUR,SP1106_TUR_ali_fethi_pasa,ministers/OTT/OTT_Ali_Fethi_Pasa.png,new advisor political_advisor
+TUR,SP1106_TUR_musa_kazim_karabekir_pasa,ministers/OTT/OTT_Musa_Kazim_Karabekir_Pasa.png,new advisor army_chief
+TUR,SP1106_TUR_mehmed_vehip_pasa,ministers/OTT/OTT_Mehmed_Vehip_Pasa.png,new advisor high_command
+UGA,SP1106_UGA_daudi_cwa_ii,ministers/UGA/UGA_Daudi_Cwa_II.png,new advisor political_advisor
+UGA,SP1106_UGA_mutesa_ii,ministers/UGA/UGA_Mutesa_II.png,new advisor political_advisor
+UKR,SP1106_UKR_dmitri_doroshenko,ministers/UKR/UKR_Dmitri_Doroshenko.png,new advisor political_advisor
+UKR,SP1106_UKR_isaak_mazepa,ministers/UKR/UKR_Isaak_Mazepa.png,new advisor political_advisor
+UKR,SP1106_UKR_volodymyr_starosolskyi,ministers/UKR/UKR_Volodymyr_Starosolskyi.png,new advisor political_advisor
+UKR,SP1106_UKR_mykhailo_tymofiiv,ministers/UKR/UKR_Mykhailo_Tymofiiv.png,new advisor political_advisor
+UKR,SP1106_UKR_oleksander_hrekiv,ministers/UKR/UKR_Oleksander_Hrekiv.png,new advisor army_chief
+UKR,SP1106_UKR_mykola_kapustianskyi,ministers/UKR/UKR_Mykola_Kapustianskyi.png,new advisor high_command
+UKR,SP1106_UKR_mykhailo_bilynskyi,ministers/UKR/UKR_Mykhailo_Bilynskyi.png,new advisor navy_chief
+UKR,SP1106_UKR_viktor_pavlenko,ministers/UKR/UKR_Viktor_Pavlenko.png,new advisor air_chief
+URG,SP1106_URG_jose_serrato,ministers/URG/URG_Jose_Serrato.png,new advisor political_advisor
+URG,SP1106_URG_carlos_quijano,ministers/URG/URG_Carlos_Quijano.png,new advisor political_advisor
+URG,SP1106_URG_hipolito_gallinal_carbajal,ministers/URG/URG_Hipolito_Gallinal_Carbajal.png,new advisor political_advisor
+USA,SP1106_USA_jesse_holman_jones,ministers/USA/USA_Jesse_Holman_Jones.png,new advisor political_advisor
+USA,SP1106_USA_daniel_calhoun_roper,ministers/USA/USA_Daniel_Calhoun_Roper.png,new advisor political_advisor
+USA,USA_harold_ickes,ministers/USA/USA_Harold_LeClair_Ickes.png,skipped: existing vanilla recruit
+USA,SP1106_USA_fannie_coralie_perkins,ministers/USA/USA_Fannie_Coralie_Perkins.png,new advisor political_advisor
+USA,SP1106_USA_robert_ferdinand_wagner_i,ministers/USA/USA_Robert_Ferdinand_Wagner_I.png,new advisor political_advisor
+USA,SP1106_USA_malin_craig,ministers/USA/USA_Malin_Craig.png,new advisor high_command
+USA,SP1106_USA_william_daniel_leahy,ministers/USA/USA_William_Daniel_Leahy.png,new advisor navy_chief
+USR,SP1106_USR_mykola_skrypnyk,ministers/UKR/UKR_Mykola_Skrypnyk.png,new advisor political_advisor
+USR,SP1106_USR_oleksander_shumsky,ministers/UKR/UKR_Oleksander_Shumsky.png,new advisor political_advisor
+USR,SP1106_USR_vlas_chubar,ministers/UKR/UKR_Vlas_Chubar.png,new advisor political_advisor
+USR,SP1106_USR_hryhorii_hrynko,ministers/UKR/UKR_Hryhorii_Hrynko.png,new advisor political_advisor
+USR,SP1106_USR_emelian_volokh,ministers/UKR/UKR_Emelian_Volokh.png,new advisor high_command
+UZB,SP1106_UZB_abdurauf_fitrat,ministers/UZB/UZB_Abdurauf_Fitrat.png,new advisor political_advisor
+UZB,SP94_UZB_khodjaev,ministers/UZB/UZB_Fayzullah_Khodjaev.png,existing character / new advisor
+UZB,SP1106_UZB_usman_hodzha,ministers/UZB/UZB_Usman_Hodzha.png,new advisor political_advisor
+VEN,SP1106_VEN_esteban_gil_borges,ministers/VEN/VEN_Esteban_Gil_Borges.png,new advisor political_advisor
+VEN,SP1106_VEN_santiago_key_ayala,ministers/VEN/VEN_Santiago_Key_Ayala.png,new advisor political_advisor
+VEN,SP1106_VEN_juan_bautista_perez,ministers/VEN/VEN_Juan_Bautista_Perez.png,new advisor political_advisor
+WGR,SP1106_WGR_thomas_dehler,ministers/GER/GER_Thomas_Dehler.png,new advisor political_advisor
+WGR,SP1106_WGR_heinrich_bruening,ministers/GER/GER_Heinrich_Bruening.png,new advisor political_advisor
+WGR,GM_WGR_adenauer,ministers/GER/GER_Konrad_Adenauer.png,existing character / new advisor
+WGR,SP1106_WGR_carl_friedrich_goerdeler,ministers/GER/GER_Carl_Friedrich_Goerdeler.png,new advisor political_advisor
+WHT,SP1106_WHT_vladimir_burtsev,ministers/RUS/RUS_Vladimir_Burtsev.png,new advisor political_advisor
+WHT,SP1106_WHT_ariadna_tyrkova_williams,ministers/RUS/RUS_Ariadna_Tyrkova_Williams.png,new advisor political_advisor
+WHT,SP94_WHT_vitkovsky,ministers/RUS/RUS_Vladimir_Vitkovsky.png,existing character / new advisor
+WHT,SP1106_WHT_ivan_erdeli,ministers/RUS/RUS_Ivan_Erdeli.png,new advisor high_command
+WHT,SP1106_WHT_dmitry_verderevsky,ministers/RUS/RUS_Dmitry_Verderevsky.png,new advisor navy_chief
+WHT,SP1106_WHT_aleksandr_kazakov,ministers/RUS/RUS_Aleksandr_Kazakov.png,new advisor air_chief
+XSM,QHM_ma_lin,ministers/XSM/XSM_Ma_Lin.png,skipped: existing vanilla recruit
+XSM,XSM_ma_buqing,ministers/XSM/XSM_Ma_Buqing.png,skipped: existing vanilla recruit
+XSM,SP1106_XSM_ma_biao,ministers/XSM/XSM_Ma_Biao.png,new advisor high_command
+XSM,SP1106_XSM_ma_fuxiang,ministers/XSM/XSM_Ma_Fuxiang.png,new advisor political_advisor
+YEM,SP1106_YEM_sheikh_abdullah_al_hakimi,ministers/YEM/YEM_Sheikh_Abdullah_al_Hakimi.png,new advisor political_advisor
+YEM,SP1106_YEM_abdullah_al_wazir,ministers/YEM/YEM_Abdullah_Al_Wazir.png,new advisor political_advisor
+YEM,SP1106_YEM_carl_rathjens,ministers/YEM/YEM_Carl_Rathjens.png,new advisor political_advisor
+YUG,YUG_slobodan_jovanovic,ministers/YUG/YUG_Slobodan_Jovanovic.png,skipped: existing vanilla recruit
+YUG,YUG_ivan_ribar,ministers/YUG/YUG_Ivan_Ribar.png,skipped: existing vanilla recruit
+YUG,SP1106_YUG_drogoljub_jovanovic,ministers/YUG/YUG_Drogoljub_Jovanovic.png,new advisor political_advisor
+YUG,YUG_dusan_simovic,ministers/YUG/YUG_Dusan_Simovic.png,skipped: existing vanilla recruit
+YUG,YUG_milan_grol,ministers/YUG/YUG_Milan_Grol.png,skipped: existing vanilla recruit
+YUG,SP1106_YUG_momcilo_nincic,ministers/YUG/YUG_Momcilo_Nincic.png,new advisor political_advisor
+YUG,SP1106_YUG_stanoje_simic,ministers/YUG/YUG_Stanoje_Simic.png,new advisor political_advisor
+YUN,SP1106_YUN_miao_yuntai,ministers/YUN/YUN_Miao_Yuntai.png,new advisor political_advisor
+YUN,SP1106_YUN_ren_kecheng,ministers/YUN/YUN_Ren_Kecheng.png,new advisor political_advisor
+YUN,YUN_hu_ruoyu,ministers/YUN/YUN_Hu_Ruoyu.png,skipped: existing vanilla recruit
+ZKS,SP1106_ZKS_pavel_nazarov,ministers/TRK/TRK_Pavel_Nazarov.png,new advisor political_advisor
+ZKS,SP1106_ZKS_ivan_zaitsev,ministers/TRK/TRK_Ivan_Zaitsev.png,new advisor army_chief
+ZKS,SP1106_ZKS_konstantin_osipov,ministers/TRK/TRK_Konstantin_Osipov.png,new advisor high_command

@@ -111,3 +111,8 @@ create_country_leader = {
 		#
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_LEB_ayoub_tabet
+recruit_character = SP1106_LEB_charles_corm
+recruit_character = SP1106_LEB_abdul_hamid_karami

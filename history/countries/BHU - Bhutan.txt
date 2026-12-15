@@ -94,3 +94,8 @@ set_popularities = {
 		neutrality = 100
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_BHU_zamadar_chencho
+recruit_character = SP1106_BHU_dorji_rabden
+recruit_character = SP1106_BHU_samten_jamtsho

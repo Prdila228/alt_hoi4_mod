@@ -176,3 +176,6 @@ set_grand_doctrine = grand_battleplan
 set_grand_doctrine = new_fleet_in_being
 set_grand_doctrine = new_strategic_destruction
 
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_MAL_ishak_haji_muhammad
+recruit_character = SP1106_MAL_henry_lee_hau_shik

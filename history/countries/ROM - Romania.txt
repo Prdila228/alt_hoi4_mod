@@ -761,3 +761,8 @@ if = {
 		limit = { has_dlc = "Man the Guns" }
 	}
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_ROM_florea_tenescu
+recruit_character = SP1106_ROM_constantin_angelescu
+recruit_character = SP1106_ROM_victor_iamandi

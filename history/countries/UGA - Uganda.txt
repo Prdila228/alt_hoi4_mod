@@ -88,3 +88,7 @@ set_popularities = {
 	communism = 5
 	neutrality = 25
 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_UGA_daudi_cwa_ii
+recruit_character = SP1106_UGA_mutesa_ii

@@ -141,3 +141,8 @@ set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
 recruit_character = SP100_KAZ_democratic
 set_politics = { ruling_party = democratic elections_allowed = yes }
 set_popularities = { democratic = 65 neutrality = 20 communism = 10 fascism = 5 }
+
+# v1.10.6: national cabinet appointments
+recruit_character = SP1106_KAZ_akhmet_baytursynov
+recruit_character = SP1106_KAZ_mirzhakip_dulatov
+recruit_character = SP1106_KAZ_mukhamedjan_tynyshpayev

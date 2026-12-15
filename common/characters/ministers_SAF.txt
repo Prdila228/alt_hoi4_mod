@@ -1,0 +1,5 @@
+characters = {
+ SP1106_SAF_deneys_reitz = { name = SP1106_SAF_deneys_reitz portraits = { civilian = { small = "GFX_idea_sp1106_saf_saf_deneys_reitz_167e1ee" } } advisor = { slot = political_advisor idea_token = SP1106_SAF_deneys_reitz_advisor allowed = { original_tag = SAF } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_SAF_walter_madeley = { name = SP1106_SAF_walter_madeley portraits = { civilian = { small = "GFX_idea_sp1106_saf_saf_walter_madeley_f617492" } } advisor = { slot = political_advisor idea_token = SP1106_SAF_walter_madeley_advisor allowed = { original_tag = SAF } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_SAF_j_g_strijdom = { name = SP1106_SAF_j_g_strijdom portraits = { civilian = { small = "GFX_idea_sp1106_saf_saf_j_g_strijdom_0b71c56" } } advisor = { slot = political_advisor idea_token = SP1106_SAF_j_g_strijdom_advisor allowed = { original_tag = SAF } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}

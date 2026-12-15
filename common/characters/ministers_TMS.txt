@@ -1,0 +1,4 @@
+characters = {
+ SP1106_TMS_seraly_lapin = { name = SP1106_TMS_seraly_lapin portraits = { civilian = { small = "GFX_idea_sp1106_trk_trk_seraly_lapin_694f7b7" } } advisor = { slot = political_advisor idea_token = SP1106_TMS_seraly_lapin_advisor allowed = { original_tag = TMS } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_TMS_abdurakhman_urazayev = { name = SP1106_TMS_abdurakhman_urazayev portraits = { civilian = { small = "GFX_idea_sp1106_trk_trk_abdurakhman_urazayev_90a8298" } } advisor = { slot = political_advisor idea_token = SP1106_TMS_abdurakhman_urazayev_advisor allowed = { original_tag = TMS } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+}
