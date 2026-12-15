@@ -1,0 +1,70 @@
+ideas = {
+ country = {
+  SP108_KAZ_trade_cooperatives = {
+   picture = SP95_563b3de7f1fa
+   allowed = { original_tag = KAZ }
+   removal_cost = -1
+   modifier = { trade_opinion_factor = 0.15 production_speed_industrial_complex_factor = 0.10 }
+  }
+  SP108_KAZ_alash_compact = {
+   picture = SP95_a20b1b172828
+   allowed = { original_tag = KAZ }
+   removal_cost = -1
+   modifier = { stability_factor = 0.05 army_defence_factor = 0.07 }
+  }
+  SP108_KAZ_soviet_order = {
+   picture = SP95_e2bc0b13f19c
+   allowed = { original_tag = KAZ }
+   removal_cost = -1
+   modifier = { industrial_capacity_factory = 0.08 recruitable_population_factor = 0.05 stability_factor = -0.04 }
+  }
+  SP108_KAZ_steppe_industry = {
+   picture = SP95_e2bc0b13f19c
+   allowed = { original_tag = KAZ }
+   removal_cost = -1
+   modifier = { industrial_capacity_factory = 0.08 production_factory_max_efficiency_factor = 0.05 }
+  }
+  SP108_KAZ_steppe_army = {
+   picture = SP95_84d892fe18a6
+   allowed = { original_tag = KAZ }
+   removal_cost = -1
+   modifier = { army_org_factor = 0.05 training_time_factor = -0.08 }
+  }
+  SP108_BLR_bnr_legacy = {
+   picture = SP95_0518affdb40e
+   allowed = { original_tag = BLR }
+   removal_cost = -1
+   modifier = { political_power_gain = 0.08 stability_factor = 0.03 }
+  }
+  SP108_BLR_border_pact = {
+   picture = SP95_a20b1b172828
+   allowed = { original_tag = BLR }
+   removal_cost = -1
+   modifier = { stability_factor = 0.05 army_defence_factor = 0.07 }
+  }
+  SP108_BLR_soviet_order = {
+   picture = SP95_e2bc0b13f19c
+   allowed = { original_tag = BLR }
+   removal_cost = -1
+   modifier = { industrial_capacity_factory = 0.08 recruitable_population_factor = 0.05 stability_factor = -0.04 }
+  }
+  SP108_BLR_national_legions = {
+   picture = SP95_8ba3dffe27a3
+   allowed = { original_tag = BLR }
+   removal_cost = -1
+   modifier = { army_attack_factor = 0.05 war_support_factor = 0.05 stability_factor = -0.03 }
+  }
+  SP108_BLR_border_industry = {
+   picture = SP95_e2bc0b13f19c
+   allowed = { original_tag = BLR }
+   removal_cost = -1
+   modifier = { industrial_capacity_factory = 0.08 production_factory_max_efficiency_factor = 0.05 }
+  }
+  SP108_BLR_border_army = {
+   picture = SP95_84d892fe18a6
+   allowed = { original_tag = BLR }
+   removal_cost = -1
+   modifier = { army_org_factor = 0.05 training_time_factor = -0.08 }
+  }
+ }
+}

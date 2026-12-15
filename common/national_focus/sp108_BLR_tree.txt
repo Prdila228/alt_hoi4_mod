@@ -1,0 +1,506 @@
+focus_tree = {
+ id = sp108_BLR_tree
+ country = { factor = 0 modifier = { add = 1000010 original_tag = BLR } }
+ default = no
+ reset_on_civilwar = no
+ continuous_focus_position = { x = 50 y = 900 }
+
+ focus = {
+  id = SP108_BLR_proclamation
+  icon = GFX_SP40_goal_GEN_parliament_reform
+  x = 9
+  y = 0
+  cost = 5
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_political_power = 40
+   add_stability = 0.02
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_bnr_assembly
+  icon = GFX_SP40_goal_GEN_dem_concert
+  x = 3
+  y = 1
+  cost = 7
+  prerequisite = { focus = SP108_BLR_proclamation }
+  mutually_exclusive = { focus = SP108_BLR_astrouski_council focus = SP108_BLR_soviet_belarus focus = SP108_BLR_legions_take_power }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   set_politics = { ruling_party = democratic elections_allowed = yes }
+   set_party_name = { ideology = democratic name = SP108_BLR_party_democratic long_name = SP108_BLR_party_democratic }
+   set_popularities = { democratic = 62 neutrality = 25 fascism = 8 communism = 5 }
+   promote_character = { character = SP65_BLR_leader ideology = liberalism }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_land_reform
+  icon = GFX_SP40_goal_GEN_dem_sovereign_guard
+  x = 1
+  y = 2
+  cost = 6
+  prerequisite = { focus = SP108_BLR_bnr_assembly }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP108_BLR_bnr_legacy
+   add_stability = 0.05
+   add_political_power = 50
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_parish_schools
+  icon = GFX_SP40_goal_GEN_dem_citizen_militia
+  x = 5
+  y = 2
+  cost = 6
+  prerequisite = { focus = SP108_BLR_bnr_assembly }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_stability = 0.04
+   add_political_power = 35
+   add_manpower = 4000
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_open_borderlands
+  icon = GFX_SP40_goal_GEN_dem_international_missions
+  x = 3
+  y = 3
+  cost = 7
+  prerequisite = { focus = SP108_BLR_land_reform }
+  prerequisite = { focus = SP108_BLR_parish_schools }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   if = { limit = { is_subject = yes } add_autonomy_score = { value = 350 localization = SP108_BLR_open_borderlands } }
+   if = {
+    limit = { country_exists = POL NOT = { has_war_with = POL } }
+    add_opinion_modifier = { target = POL modifier = SP101_treaty_opinion }
+    POL = { add_opinion_modifier = { target = BLR modifier = SP101_treaty_opinion } }
+   }
+   if = {
+    limit = { country_exists = UKR NOT = { has_war_with = UKR } }
+    add_opinion_modifier = { target = UKR modifier = SP101_treaty_opinion }
+    UKR = { add_opinion_modifier = { target = BLR modifier = SP101_treaty_opinion } }
+   }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 producer = ROOT }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_consolidated_bnr
+  icon = GFX_SP40_goal_GEN_consolidated_democracy
+  x = 3
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP108_BLR_open_borderlands }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_stability = 0.06
+   add_political_power = 75
+   random_owned_controlled_state = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_astrouski_council
+  icon = GFX_SP40_goal_GEN_choose_neutrality
+  x = 11
+  y = 1
+  cost = 7
+  prerequisite = { focus = SP108_BLR_proclamation }
+  mutually_exclusive = { focus = SP108_BLR_bnr_assembly focus = SP108_BLR_soviet_belarus focus = SP108_BLR_legions_take_power }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   set_politics = { ruling_party = neutrality elections_allowed = no }
+   set_party_name = { ideology = neutrality name = SP108_BLR_party_neutrality long_name = SP108_BLR_party_neutrality }
+   set_popularities = { neutrality = 67 democratic = 20 fascism = 8 communism = 5 }
+   promote_character = { character = SP94_BLR_astrouski ideology = despotism }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_border_compact
+  icon = GFX_SP40_goal_GEN_stable_order
+  x = 9
+  y = 2
+  cost = 6
+  prerequisite = { focus = SP108_BLR_astrouski_council }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP108_BLR_border_pact
+   add_manpower = 4000
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_border_census
+  icon = GFX_SP40_goal_GEN_neu_frontier
+  x = 13
+  y = 2
+  cost = 6
+  prerequisite = { focus = SP108_BLR_astrouski_council }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_manpower = 6000
+   add_stability = 0.04
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_armed_neutrality
+  icon = GFX_SP40_goal_GEN_neu_fortress
+  x = 11
+  y = 3
+  cost = 7
+  prerequisite = { focus = SP108_BLR_border_compact }
+  prerequisite = { focus = SP108_BLR_border_census }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_war_support = 0.04
+   add_stability = 0.02
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 800 producer = ROOT }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_border_union
+  icon = GFX_SP40_goal_GEN_neu_guaranteed
+  x = 11
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP108_BLR_armed_neutrality }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_war_support = 0.03
+   add_political_power = 50
+   add_manpower = 8000
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_soviet_belarus
+  icon = GFX_SP40_goal_GEN_choose_communism
+  x = 19
+  y = 1
+  cost = 7
+  prerequisite = { focus = SP108_BLR_proclamation }
+  mutually_exclusive = { focus = SP108_BLR_bnr_assembly focus = SP108_BLR_astrouski_council focus = SP108_BLR_legions_take_power }
+  ai_will_do = { factor = 45 }
+  completion_reward = {
+   set_politics = { ruling_party = communism elections_allowed = no }
+   set_party_name = { ideology = communism name = SP108_BLR_party_communism long_name = SP108_BLR_party_communism }
+   set_popularities = { communism = 62 democratic = 15 neutrality = 15 fascism = 8 }
+   promote_character = { character = BLR_panteleimon_ponomarenko ideology = stalinism }
+   add_stability = -0.03
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_collectivize
+  icon = GFX_SP40_goal_GEN_com_export
+  x = 19
+  y = 2
+  cost = 6
+  prerequisite = { focus = SP108_BLR_soviet_belarus }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP108_BLR_soviet_order
+   random_owned_controlled_state = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_join_rsf
+  icon = GFX_SP40_goal_GEN_com_commonwealth
+  x = 17
+  y = 3
+  cost = 6
+  prerequisite = { focus = SP108_BLR_collectivize }
+  mutually_exclusive = { focus = SP108_BLR_independent_soviets }
+  ai_will_do = { factor = 45 }
+  completion_reward = {
+   add_stability = 0.03
+   add_political_power = 50
+   if = {
+    limit = { country_exists = RSF NOT = { has_war_with = RSF } }
+    add_opinion_modifier = { target = RSF modifier = SP101_treaty_opinion }
+   }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_rsf_republic
+  icon = GFX_SP40_goal_GEN_com_world_bureau
+  x = 17
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP108_BLR_join_rsf }
+  ai_will_do = { factor = 45 }
+  completion_reward = {
+   add_political_power = 50
+   add_stability = 0.05
+   if = {
+    limit = { country_exists = RSF NOT = { has_war_with = RSF } is_subject = no }
+    RSF = {
+     puppet = { target = BLR end_wars = no }
+     set_autonomy = { target = BLR autonomy_state = autonomy_sp83_soviet_republic freedom_level = 0.5 end_wars = no }
+    }
+   }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_independent_soviets
+  icon = GFX_SP40_goal_GEN_com_fortress_state
+  x = 21
+  y = 3
+  cost = 6
+  prerequisite = { focus = SP108_BLR_collectivize }
+  mutually_exclusive = { focus = SP108_BLR_join_rsf }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_stability = 0.04
+   add_political_power = 50
+   if = {
+    limit = { country_exists = RSF NOT = { has_war_with = RSF } }
+    add_opinion_modifier = { target = RSF modifier = SP26_GEN_imperial_bluster }
+   }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_workers_militia
+  icon = GFX_SP40_goal_GEN_com_purge_elites
+  x = 21
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP108_BLR_independent_soviets }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_manpower = 8000
+   add_war_support = 0.03
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 producer = ROOT }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_legions_take_power
+  icon = GFX_SP40_goal_GEN_choose_fascism
+  x = 27
+  y = 1
+  cost = 8
+  prerequisite = { focus = SP108_BLR_proclamation }
+  mutually_exclusive = { focus = SP108_BLR_bnr_assembly focus = SP108_BLR_astrouski_council focus = SP108_BLR_soviet_belarus }
+  ai_will_do = { factor = 10 }
+  completion_reward = {
+   set_politics = { ruling_party = fascism elections_allowed = no }
+   set_party_name = { ideology = fascism name = SP108_BLR_party_fascism long_name = SP108_BLR_party_fascism }
+   set_popularities = { fascism = 55 neutrality = 28 democratic = 12 communism = 5 }
+   promote_character = { character = BLR_radislau_astrouski ideology = fascism_ideology }
+   add_stability = -0.06
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_requisition
+  icon = GFX_SP40_goal_GEN_corporative_state
+  x = 25
+  y = 2
+  cost = 6
+  prerequisite = { focus = SP108_BLR_legions_take_power }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP108_BLR_national_legions
+   random_owned_controlled_state = { add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_youth_legions
+  icon = GFX_SP40_goal_GEN_fas_spheres
+  x = 29
+  y = 2
+  cost = 6
+  prerequisite = { focus = SP108_BLR_legions_take_power }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_manpower = 6000
+   add_war_support = 0.03
+   add_stability = -0.02
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_border_guard_army
+  icon = GFX_SP40_goal_GEN_fas_war_staff
+  x = 27
+  y = 3
+  cost = 7
+  prerequisite = { focus = SP108_BLR_requisition }
+  prerequisite = { focus = SP108_BLR_youth_legions }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   army_experience = 25
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 producer = ROOT }
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 150 producer = ROOT }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_national_state
+  icon = GFX_SP40_goal_GEN_new_order
+  x = 27
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP108_BLR_border_guard_army }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_war_support = 0.05
+   add_political_power = 50
+   add_manpower = 8000
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_peasant_fields
+  icon = GFX_SP40_goal_GEN_agriculture_program
+  x = 34
+  y = 1
+  cost = 5
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_stability = 0.03
+   add_political_power = 35
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_border_railways
+  icon = GFX_SP40_goal_GEN_infrastructure_program
+  x = 34
+  y = 2
+  cost = 6
+  prerequisite = { focus = SP108_BLR_peasant_fields }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   random_owned_controlled_state = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+   add_equipment_to_stockpile = { type = train_equipment_1 amount = 15 producer = ROOT }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_minsk_workshops
+  icon = GFX_SP40_goal_GEN_industry_drive
+  x = 34
+  y = 3
+  cost = 7
+  prerequisite = { focus = SP108_BLR_border_railways }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   random_owned_controlled_state = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_power_grid
+  icon = GFX_SP40_goal_GEN_power_grid
+  x = 34
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP108_BLR_minsk_workshops }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   random_owned_controlled_state = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+   add_stability = 0.03
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_industrial_mobilization
+  icon = GFX_SP40_goal_GEN_economic_mobilization
+  x = 34
+  y = 5
+  cost = 7
+  prerequisite = { focus = SP108_BLR_power_grid }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP108_BLR_border_industry
+   add_political_power = 50
+   random_owned_controlled_state = { add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_border_militia
+  icon = GFX_SP40_goal_GEN_neu_frontier
+  x = 40
+  y = 1
+  cost = 5
+  ai_will_do = { factor = 60 }
+  completion_reward = {
+   add_manpower = 5000
+   army_experience = 15
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_officer_courses
+  icon = GFX_SP40_goal_GEN_infantry_school
+  x = 40
+  y = 2
+  cost = 6
+  prerequisite = { focus = SP108_BLR_border_militia }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   army_experience = 20
+   add_tech_bonus = { name = SP108_BLR_officer_courses bonus = 0.5 uses = 1 category = infantry_weapons }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_artillery_school
+  icon = GFX_SP40_goal_GEN_artillery_school
+  x = 40
+  y = 3
+  cost = 6
+  prerequisite = { focus = SP108_BLR_officer_courses }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 150 producer = ROOT }
+   add_tech_bonus = { name = SP108_BLR_artillery_school bonus = 0.5 uses = 1 category = artillery }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_territorial_reserve
+  icon = GFX_SP40_goal_GEN_territorial_defense
+  x = 40
+  y = 4
+  cost = 7
+  prerequisite = { focus = SP108_BLR_artillery_school }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_manpower = 10000
+   add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1200 producer = ROOT }
+  }
+ }
+
+ focus = {
+  id = SP108_BLR_modern_reserve
+  icon = GFX_SP40_goal_GEN_modern_army
+  x = 40
+  y = 5
+  cost = 7
+  prerequisite = { focus = SP108_BLR_territorial_reserve }
+  ai_will_do = { factor = 35 }
+  completion_reward = {
+   add_ideas = SP108_BLR_border_army
+   army_experience = 25
+   add_war_support = 0.05
+  }
+ }
+}

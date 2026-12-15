@@ -275,9 +275,19 @@ focus_tree = {
   y = 1
   cost = 5
   prerequisite = { focus = SP26_GEN_political_debate }
-  available = { has_government = democratic }
+  available = {
+   OR = {
+    has_government = democratic
+    is_ai = no
+   }
+   NOT = { has_completed_focus = SP26_GEN_choose_neutrality }
+   NOT = { has_completed_focus = SP26_GEN_choose_communism }
+   NOT = { has_completed_focus = SP26_GEN_choose_fascism }
+  }
   ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = democratic } } modifier = { factor = 0.2 limit = { NOT = { has_government = democratic } } } }
   completion_reward = {
+   set_politics = { ruling_party = democratic elections_allowed = yes }
+   set_popularities = { democratic = 75 neutrality = 10 communism = 8 fascism = 7 }
    add_political_power = 75
    add_stability = 0.05
   }
@@ -415,9 +425,19 @@ focus_tree = {
   y = 1
   cost = 5
   prerequisite = { focus = SP26_GEN_political_debate }
-  available = { has_government = neutrality }
+  available = {
+   OR = {
+    has_government = neutrality
+    is_ai = no
+   }
+   NOT = { has_completed_focus = SP26_GEN_choose_democratic }
+   NOT = { has_completed_focus = SP26_GEN_choose_communism }
+   NOT = { has_completed_focus = SP26_GEN_choose_fascism }
+  }
   ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = neutrality } } modifier = { factor = 0.2 limit = { NOT = { has_government = neutrality } } } }
   completion_reward = {
+   set_politics = { ruling_party = neutrality elections_allowed = no }
+   set_popularities = { neutrality = 75 democratic = 10 communism = 8 fascism = 7 }
    add_political_power = 75
    add_stability = 0.05
   }
@@ -556,9 +576,19 @@ focus_tree = {
   y = 1
   cost = 5
   prerequisite = { focus = SP26_GEN_political_debate }
-  available = { has_government = communism }
+  available = {
+   OR = {
+    has_government = communism
+    is_ai = no
+   }
+   NOT = { has_completed_focus = SP26_GEN_choose_democratic }
+   NOT = { has_completed_focus = SP26_GEN_choose_neutrality }
+   NOT = { has_completed_focus = SP26_GEN_choose_fascism }
+  }
   ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = communism } } modifier = { factor = 0.2 limit = { NOT = { has_government = communism } } } }
   completion_reward = {
+   set_politics = { ruling_party = communism elections_allowed = no }
+   set_popularities = { communism = 75 democratic = 10 neutrality = 8 fascism = 7 }
    add_political_power = 75
    add_stability = 0.05
   }
@@ -696,9 +726,19 @@ focus_tree = {
   y = 1
   cost = 5
   prerequisite = { focus = SP26_GEN_political_debate }
-  available = { has_government = fascism_ideology }
-  ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = fascism_ideology } } modifier = { factor = 0.2 limit = { NOT = { has_government = fascism_ideology } } } }
+  available = {
+   OR = {
+    has_government = fascism
+    is_ai = no
+   }
+   NOT = { has_completed_focus = SP26_GEN_choose_democratic }
+   NOT = { has_completed_focus = SP26_GEN_choose_neutrality }
+   NOT = { has_completed_focus = SP26_GEN_choose_communism }
+  }
+  ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = fascism } } modifier = { factor = 0.2 limit = { NOT = { has_government = fascism } } } }
   completion_reward = {
+   set_politics = { ruling_party = fascism elections_allowed = no }
+   set_popularities = { fascism = 75 democratic = 10 neutrality = 8 communism = 7 }
    add_political_power = 75
    add_war_support = 0.05
   }
@@ -710,7 +750,7 @@ focus_tree = {
   y = 2
   cost = 5
   prerequisite = { focus = SP26_GEN_choose_fascism }
-  ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = fascism_ideology } } modifier = { factor = 0.2 limit = { NOT = { has_government = fascism_ideology } } } }
+  ai_will_do = { base = 10 modifier = { factor = 5 limit = { has_government = fascism } } modifier = { factor = 0.2 limit = { NOT = { has_government = fascism } } } }
   completion_reward = {
    add_political_power = 50
    add_war_support = 0.05

@@ -71,6 +71,6 @@ set_popularities = {
 	neutrality = 60
 	fascism = 7
 }
-promote_character = GM_KUR_bedir
+promote_character = KUR_mahmud_barzanji
 
 set_oob = "SP23_KUR_1936"

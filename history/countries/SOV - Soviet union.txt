@@ -1301,7 +1301,7 @@ recruit_character = SP26_SOV_directorate_leader
 recruit_character = SP26_SOV_romanov_leader
 recruit_character = SP26_SOV_revolution_leader
 set_politics = { ruling_party = neutrality elections_allowed = no }
-set_popularities = { neutrality = 65 communism = 25 democratic = 7 fascism = 3 }
+set_popularities = { neutrality = 65 communism = 10 democratic = 19 fascism = 6 }
 promote_character = SP26_SOV_directorate_leader
 set_cosmetic_tag = SP64_RUS_STATE
 set_party_name = { ideology = neutrality name = SP64_RUS_junta_party long_name = SP64_RUS_junta_party_long }
