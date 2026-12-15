@@ -15,11 +15,7 @@ country_event = {
     option = {
         name = wupr.1.a
 		drop_cosmetic_tag = yes
-		UKR = {
-			country_event = {
-				id = wupr.2
-			}
-		}
+		if = { limit = { country_exists = UKR } UKR = { country_event = { id = wupr.2 } } }
 		hidden_effect = {
 			set_cosmetic_tag = GGG_wupr
 			set_rule = { can_join_factions = no can_create_factions = no }

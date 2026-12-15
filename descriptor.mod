@@ -1,9 +1,9 @@
-version="1.11.8"
+version="1.12.1"
 tags={
  "Alternative History"
  "Gameplay"
 }
-name="The Sixtus Peace: 1936 (v1.11.8 Galician Expansion)"
+name="The Sixtus Peace: 1936 (v1.12.1 Hungarian Portraits & Rhenish Parties)"
 supported_version="1.20.*"
 replace_path="common/national_focus"
 replace_path="common/ideas"

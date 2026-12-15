@@ -46,10 +46,8 @@ country_event = {
 		add_ideas = FRA_rhine_france_occupation
 
         FROM = {
-            set_autonomy = {
-                target = ROOT
-                autonomy_state = autonomy_puppet
-            }
+            if = { limit = { ROOT = { is_subject_of = FRA } } set_autonomy = { target = ROOT autonomy_state = autonomy_free end_wars = no } }
+            give_guarantee = ROOT
         }
     }
 
