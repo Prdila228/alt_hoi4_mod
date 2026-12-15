@@ -1,4 +1,4 @@
-capital = 229
+﻿capital = 229
 
 oob = "AZR_1936"
 
@@ -134,6 +134,15 @@ recruit_character = SP65_AZR_leader
 set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
 
 # v1.10.6: national cabinet appointments
-recruit_character = SP1106_AZR_mammad_yusif_jafarov
+
 recruit_character = SP1106_AZR_samed_bey_mehmandarov
 recruit_character = SP1106_AZR_ali_agha_shikhlinski
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_AZR_02
+recruit_character = SP1110_AZR_03
+recruit_character = SP1110_AZR_05
+recruit_character = SP1110_AZR_06
+recruit_character = SP1110_AZR_08
+recruit_character = SP1110_AZR_09
+recruit_character = SP1110_AZR_10

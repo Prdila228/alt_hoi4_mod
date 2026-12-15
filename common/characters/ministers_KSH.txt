@@ -1,4 +1,4 @@
 characters = {
- SP1106_KSH_stanislaw_stronski = { name = SP1106_KSH_stanislaw_stronski portraits = { civilian = { small = "GFX_idea_sp1106_pol_pol_stanislaw_stronski_29771d6" } } advisor = { slot = political_advisor idea_token = SP1106_KSH_stanislaw_stronski_advisor allowed = { original_tag = KSH } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_KSH_janusz_franciszek_radziwill = { name = SP1106_KSH_janusz_franciszek_radziwill portraits = { civilian = { small = "GFX_idea_sp1106_pol_pol_janusz_franciszek_radziwill_c0b472f" } } advisor = { slot = political_advisor idea_token = SP1106_KSH_janusz_franciszek_radziwill_advisor allowed = { original_tag = KSH } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_KSH_stanislaw_stronski = { name = SP1106_KSH_stanislaw_stronski portraits = { civilian = {    small = "GFX_idea_sp1110_29771d6ea1bd73" }  army = {    small = "GFX_idea_sp1110_29771d6ea1bd73" }  navy = {  small = "GFX_idea_sp1110_29771d6ea1bd73" } } advisor = { slot = political_advisor idea_token = SP1106_KSH_stanislaw_stronski_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = KSH } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
 }

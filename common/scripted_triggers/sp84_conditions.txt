@@ -1,7 +1,8 @@
 SP84_germany_united = {
  OR = { AND = { original_tag = GER has_completed_focus = SP29_GER_union } AND = { original_tag = PRE has_global_flag = germany_reformed_flag } }
  NOT = { country_exists = WGR }
- owns_state = 42 owns_state = 50 owns_state = 51 owns_state = 52 owns_state = 53 owns_state = 54 owns_state = 55 owns_state = 56 owns_state = 57 owns_state = 59 owns_state = 60 owns_state = 978
+ # RHI (42 and 51) is optional, as in the German union focus.
+ owns_state = 50 owns_state = 52 owns_state = 53 owns_state = 54 owns_state = 55 owns_state = 56 owns_state = 57 owns_state = 59 owns_state = 60 owns_state = 978
 }
 SP84_prussia_poland_allowed = { OR = { NOT = { OR = { original_tag = GER original_tag = PRE } } SP84_germany_united = yes } }
 SP84_russian_conflict = {

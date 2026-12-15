@@ -1,0 +1,28 @@
+state={
+	id=1091
+	name="STATE_1091"
+	resources={
+	}
+
+	history={
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = UKR
+		add_core_of = MOL
+		victory_points = {
+			3407 1
+		}
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces={
+		3407
+	}
+	manpower=180000
+	buildings_max_level_factor=1.000
+	state_category=pastoral
+
+	local_supplies=0.0 
+}

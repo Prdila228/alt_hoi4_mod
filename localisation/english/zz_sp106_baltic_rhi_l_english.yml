@@ -307,7 +307,7 @@
  SP106_LIT_nordic_union:0 "The Nordic-Baltic Federation"
  SP106_LIT_nordic_union_desc:0 "Lithuania must strengthen its institutions and resources to face an uncertain future. The Nordic-Baltic Federation is a necessary step in that programme."
  SP106_FIN_economy:0 "Helsinki Economic Conference"
- SP106_FIN_economy_desc:0 "Bring industrialists, cooperatives and municipal authorities to Helsinki to plan national recovery."
+ SP106_FIN_economy_desc:0 "A sovereign economy requires a plan for redirecting trade and investment away from dependence on the Russian treasury."
  SP106_FIN_civilian:0 "Factories of Tampere"
  SP106_FIN_civilian_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Factories of Tampere is a necessary step in that programme."
  SP106_FIN_rail:0 "Restore the Rail Network"
@@ -327,7 +327,7 @@
  SP106_FIN_industry_final:0 "A Self-Reliant Economy"
  SP106_FIN_industry_final_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. A Self-Reliant Economy is a necessary step in that programme."
  SP106_FIN_army:0 "Reorganise the Finland Army"
- SP106_FIN_army_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Reorganise the Finland Army is a necessary step in that programme."
+ SP106_FIN_army_desc:0 "The end of Russian tutelage leaves Helsinki responsible for its own defence. A national command structure must replace dependence on imperial institutions."
  SP106_FIN_infantry:0 "Expand the Suojeluskunta"
  SP106_FIN_infantry_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Expand the Suojeluskunta is a necessary step in that programme."
  SP106_FIN_artillery:0 "Field Artillery Programme"
@@ -349,53 +349,53 @@
  SP106_FIN_army_final:0 "A Modern Defence Force"
  SP106_FIN_army_final_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. A Modern Defence Force is a necessary step in that programme."
  SP106_FIN_politics:0 "The Future of Finland"
- SP106_FIN_politics_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. The Future of Finland is a necessary step in that programme."
+ SP106_FIN_politics_desc:0 "Independence has raised the question of what kind of state Finland will become. Parliamentary, conservative, socialist and nationalist movements compete to shape the new order."
  SP106_FIN_democratic:0 "Parliamentary Government"
- SP106_FIN_democratic_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Parliamentary Government is a necessary step in that programme."
+ SP106_FIN_democratic_desc:0 "The republic shall be governed through elected representatives, with constitutional guarantees for political opposition."
  SP106_FIN_democratic_reform:0 "Constitutional Reform"
  SP106_FIN_democratic_reform_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Constitutional Reform is a necessary step in that programme."
- SP106_FIN_democratic_settlement:0 "Consolidate the New Order"
+ SP106_FIN_democratic_settlement:0 "A Parliamentary Settlement"
  SP106_FIN_democratic_settlement_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Consolidate the New Order is a necessary step in that programme."
  SP106_FIN_neutrality:0 "National Executive"
- SP106_FIN_neutrality_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. National Executive is a necessary step in that programme."
+ SP106_FIN_neutrality_desc:0 "A strong executive and disciplined civil service will secure continuity in a dangerous international environment."
  SP106_FIN_neutrality_reform:0 "Strengthen the Civil Service"
  SP106_FIN_neutrality_reform_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Strengthen the Civil Service is a necessary step in that programme."
- SP106_FIN_neutrality_settlement:0 "Consolidate the New Order"
+ SP106_FIN_neutrality_settlement:0 "A Stable National Executive"
  SP106_FIN_neutrality_settlement_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Consolidate the New Order is a necessary step in that programme."
  SP106_FIN_communism:0 "Workers’ Congress"
- SP106_FIN_communism_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Workers’ Congress is a necessary step in that programme."
+ SP106_FIN_communism_desc:0 "Organised labour demands a socialist course. The congress seeks to take power through political consolidation rather than another Finnish civil war."
  SP106_FIN_communism_reform:0 "Land and Labour Reform"
  SP106_FIN_communism_reform_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Land and Labour Reform is a necessary step in that programme."
- SP106_FIN_communism_settlement:0 "Consolidate the New Order"
+ SP106_FIN_communism_settlement:0 "A Workers’ State"
  SP106_FIN_communism_settlement_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Consolidate the New Order is a necessary step in that programme."
  SP106_FIN_fascism:0 "Nationalist Ascendancy"
- SP106_FIN_fascism_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Nationalist Ascendancy is a necessary step in that programme."
+ SP106_FIN_fascism_desc:0 "Nationalist organisations seek a centralised state and mass mobilisation. Their programme will reshape Finnish institutions without a scripted internal conflict."
  SP106_FIN_fascism_reform:0 "Centralise the State"
  SP106_FIN_fascism_reform_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Centralise the State is a necessary step in that programme."
- SP106_FIN_fascism_settlement:0 "Consolidate the New Order"
+ SP106_FIN_fascism_settlement:0 "The Nationalist State"
  SP106_FIN_fascism_settlement_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Consolidate the New Order is a necessary step in that programme."
  SP106_FIN_sovereignty:0 "Secure National Sovereignty"
- SP106_FIN_sovereignty_desc:0 "No foreign power should dictate our future. An independent foreign policy is the first step towards regional cooperation."
- SP106_FIN_congress:0 "The Helsinki Baltic Congress"
- SP106_FIN_congress_desc:0 "Invite delegates from the Baltic nations to discuss common defence and a federal constitution. Independence need not mean isolation."
- SP106_FIN_diplomacy:0 "Voluntary Federation"
- SP106_FIN_diplomacy_desc:0 "The union should be founded on consent. Open negotiations with the independent republics and offer a common future."
- SP106_FIN_force:0 "Unity Through Strength"
- SP106_FIN_force_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Unity Through Strength is a necessary step in that programme."
- SP106_FIN_common_market:0 "The Baltic Common Market"
- SP106_FIN_common_market_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. The Baltic Common Market is a necessary step in that programme."
- SP106_FIN_war_plans:0 "Plan Regional Liberation"
- SP106_FIN_war_plans_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Plan Regional Liberation is a necessary step in that programme."
- SP106_FIN_unification_agenda:0 "The Baltic Unification Agenda"
- SP106_FIN_unification_agenda_desc:0 "Negotiations and regional claims will now be available in the Decisions menu. Unification requires ownership of the three Baltic republics, not merely occupation."
- SP106_FIN_federation:0 "Proclaim the Baltic Federation"
- SP106_FIN_federation_desc:0 "With Estonia, Latvia and Lithuania united under one government, the Baltic Federation can finally be proclaimed. All integrated Baltic states become cores."
- SP106_FIN_federal_army:0 "A United Baltic Army"
- SP106_FIN_federal_army_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. A United Baltic Army is a necessary step in that programme."
- SP106_FIN_federal_industry:0 "Federal Industrial Council"
- SP106_FIN_federal_industry_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. Federal Industrial Council is a necessary step in that programme."
- SP106_FIN_nordic_union:0 "A Federation Across the Gulf"
- SP106_FIN_nordic_union_desc:0 "Finland must strengthen its institutions and resources to face an uncertain future. A Federation Across the Gulf is a necessary step in that programme."
+ SP106_FIN_sovereignty_desc:0 "With the new political order consolidated, Helsinki can concentrate on defending its independence rather than seeking a Baltic federation."
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
  SP106_Baltic_industry:0 "Self-Reliant Industry"
  SP106_Baltic_industry_desc:0 "Self-Reliant Industry"
  SP106_Baltic_defence:0 "Territorial Defence"
@@ -710,3 +710,12 @@
  sp106_baltic.5.d:0 "Our overlord has refused. We can wait for circumstances to change or take the decision to break away by force."
  sp106_baltic.5.a:0 "We must consider our options"
 
+
+ SP106_FIN_national_reconstruction:0 "National Reconstruction"
+ SP106_FIN_national_reconstruction_desc:0 "The Russian conflict has disrupted commerce and government across the region. Finland must restore normal administration and economic activity without becoming a participant in the war."
+
+ SP106_FIN_defend_independence:0 "Defend Finnish Independence"
+ SP106_FIN_defend_independence_desc:0 "Our armed forces must secure Finland against outside pressure."
+
+ SP106_FIN_independent_economy:0 "An Independent Economy"
+ SP106_FIN_independent_economy_desc:0 "Invest in Finnish industry and reduce dependence on foreign powers."

@@ -1,6 +1,6 @@
 characters = {
- SP1106_IRE_ernest_blythe = { name = SP1106_IRE_ernest_blythe portraits = { civilian = { small = "GFX_idea_sp1106_ire_ire_ernest_blythe_0f1b534" } } advisor = { slot = political_advisor idea_token = SP1106_IRE_ernest_blythe_advisor allowed = { original_tag = IRE } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_IRE_alfie_byrne = { name = SP1106_IRE_alfie_byrne portraits = { civilian = { small = "GFX_idea_sp1106_ire_ire_alfie_byrne_dd2c385" } } advisor = { slot = political_advisor idea_token = SP1106_IRE_alfie_byrne_advisor allowed = { original_tag = IRE } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_IRE_joseph_walshe = { name = SP1106_IRE_joseph_walshe portraits = { civilian = { small = "GFX_idea_sp1106_ire_ire_joseph_walshe_8aa542b" } } advisor = { slot = political_advisor idea_token = SP1106_IRE_joseph_walshe_advisor allowed = { original_tag = IRE } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_IRE_thomas_derrig = { name = SP1106_IRE_thomas_derrig portraits = { civilian = { small = "GFX_idea_sp1106_ire_ire_thomas_derrig_e1cc724" } } advisor = { slot = political_advisor idea_token = SP1106_IRE_thomas_derrig_advisor allowed = { original_tag = IRE } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_IRE_ernest_blythe = { name = SP1106_IRE_ernest_blythe portraits = { civilian = {    small = "GFX_idea_sp1110_0f1b5343285058" }  army = {    small = "GFX_idea_sp1110_0f1b5343285058" }  navy = {  small = "GFX_idea_sp1110_0f1b5343285058" } } advisor = { slot = political_advisor idea_token = SP1106_IRE_ernest_blythe_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = IRE } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
+ 
 }

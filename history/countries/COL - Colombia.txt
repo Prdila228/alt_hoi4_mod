@@ -72,78 +72,11 @@ recruit_character = COL_raphael_hollmann
 recruit_character = COL_jorge_lopez_suyo
 
 
-set_country_flag = monroe_doctrine
+
 
 set_convoys = 10
 
-1939.1.1 = {
 
-	add_political_power = 1198
-	add_command_power = 100
-	
-	#generic focuses
-	complete_national_focus = army_effort
-	complete_national_focus = equipment_effort
-	complete_national_focus = motorization_effort
-	complete_national_focus = aviation_effort
-	complete_national_focus = naval_effort
-	complete_national_focus = large_navy
-	complete_national_focus = industrial_effort
-	complete_national_focus = construction_effort
-	complete_national_focus = production_effort
-	
-	oob = "COL_1939"
-	if = {
-		limit = { has_dlc = "Man the Guns" }
-			set_naval_oob = "COL_1939_naval_mtg"
-		else = {
-			set_naval_oob = "COL_1939_naval_legacy"
-		}
-	}
-	if = {
-		limit = { has_dlc = "By Blood Alone" }
-			set_air_oob = "COL_1939_air_bba"
-		else = {
-			set_air_oob = "COL_1939_air_legacy"
-		}
-	}
-
-	set_technology = {
-		interwar_artillery = 1
-		infantry_weapons1 = 1
-		infantry_weapons2 = 1
-		support_weapons = 1
-
-		#doctrines
-		#air_superiority = 1
-
-		#electronics
-		electronic_mechanical_engineering = 1
-		radio = 1
-		mechanical_computing = 1
-
-		#industry
-		basic_machine_tools = 1
-		improved_machine_tools = 1
-		advanced_machine_tools = 1
-		synth_oil_experiments = 1
-		fuel_silos = 1
-		oil_processing = 1
-		improved_oil_processing = 1
-		construction1 = 1
-		construction2 = 1
-		dispersed_industry = 1
-		dispersed_industry2 = 1
-	}
-
-set_grand_doctrine = grand_battleplan
-set_grand_doctrine = new_fleet_in_being
-set_grand_doctrine = new_strategic_destruction
-
-	complete_special_project = {
-		project = sp:sp_air_radar
-	}
-}
 
 set_convoys = 5
 set_politics = {
@@ -158,30 +91,12 @@ set_popularities = {
 }
 
 
-1939.1.1 = {
-	set_politics = {
-		ruling_party = democratic
-		last_election = "1938.5.1"
-		election_frequency = 48  
-		elections_allowed = yes
-	}
 
-	set_popularities = {
-		democratic = 100
-	}
-
-	recruit_character = COL_eduardo_santos
-	promote_character = COL_eduardo_santos
-	retire_character = COL_alfonso_lópez_pumarejo
-}
 
 
 ### VARIANTS ###
 # 1936 Start #
-if = {
-	limit = { not = { has_dlc = "Man the Guns" } }
-	### Ship Variants ###
-}
+
 if = {
 	limit = { has_dlc = "Man the Guns" }
 	create_equipment_variant = {
@@ -205,4 +120,14 @@ if = {
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_COL_esteban_jaramillo
 recruit_character = SP1106_COL_carlos_arango_velez
-recruit_character = SP1106_COL_jose_umana_bernal
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_COL_03
+recruit_character = SP1110_COL_04
+recruit_character = SP1110_COL_05
+recruit_character = SP1110_COL_06
+recruit_character = SP1110_COL_07
+recruit_character = SP1110_COL_08
+recruit_character = SP1110_COL_09
+recruit_character = SP1110_COL_10

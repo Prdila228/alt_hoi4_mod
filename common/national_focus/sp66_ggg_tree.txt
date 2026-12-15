@@ -38,41 +38,903 @@ focus = { id = SP66_GGG_reconstruction icon = GFX_SP100_goal_add16cf68d0d1e x = 
 } if = { limit = { owns_state = 89 }
 89 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
 } } }
- focus = { id = SP96_ZUNR_proclaim icon = GFX_SP100_goal_4ac997bd26ff2a x = 24 y = 0 cost = 1  
-  available = { has_global_flag = SP94_wupr_created is_subject = no } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_stability = 0.08 add_political_power = 60 }
- }
- focus = { id = SP96_ZUNR_rada icon = GFX_SP100_goal_472a6071dadc57 x = 20 y = 1 cost = 2 prerequisite = { focus = SP96_ZUNR_proclaim } 
-  available = { has_global_flag = SP94_wupr_created is_subject = no } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_stability = 0.05 add_war_support = 0.08 }
- }
- focus = { id = SP96_ZUNR_army icon = GFX_SP100_goal_4f36cef7be0a5d x = 24 y = 1 cost = 1 prerequisite = { focus = SP96_ZUNR_proclaim } 
-  available = { has_global_flag = SP94_wupr_created is_subject = no } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_manpower = 20000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3500 producer = GGG } }
- }
- focus = { id = SP96_ZUNR_rail icon = GFX_SP100_goal_af75310038a256 x = 28 y = 1 cost = 2 prerequisite = { focus = SP96_ZUNR_proclaim } 
-  available = { has_global_flag = SP94_wupr_created is_subject = no } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_equipment_to_stockpile = { type = train_equipment_1 amount = 35 producer = GGG } add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 150 producer = GGG } if = { limit = { owns_state = 89 controls_state = 89 } 89 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } }
- }
- focus = { id = SP96_ZUNR_volunteers icon = GFX_SP100_goal_166fbb766b3f23 x = 24 y = 2 cost = 1 prerequisite = { focus = SP96_ZUNR_army } 
-  available = { has_global_flag = SP94_wupr_created is_subject = no } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_manpower = 16000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2500 producer = GGG } }
- }
- focus = { id = SP96_ZUNR_poland icon = GFX_SP100_goal_ae454667b3cf27 x = 24 y = 3 cost = 1 prerequisite = { focus = SP96_ZUNR_volunteers } 
-  available = { has_global_flag = SP94_wupr_created is_subject = no } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_timed_idea = { idea = SP96_ZUNR_defence days = 240 } add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 200 producer = GGG } }
- }
- focus = { id = SP96_ZUNR_arsenal icon = GFX_SP100_goal_17dc7be6bee6f3 x = 28 y = 2 cost = 2 prerequisite = { focus = SP96_ZUNR_rail } 
-  available = { has_global_flag = SP94_wupr_created is_subject = no } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { if = { limit = { owns_state = 89 controls_state = 89 } 89 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } }
- }
- focus = { id = SP96_ZUNR_land icon = GFX_SP100_goal_bbd629c11d049a x = 20 y = 2 cost = 2 prerequisite = { focus = SP96_ZUNR_rada } 
-  available = { has_global_flag = SP94_wupr_created is_subject = no } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_stability = 0.05 if = { limit = { owns_state = 91 controls_state = 91 } 91 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } }
- }
- focus = { id = SP96_ZUNR_diplomacy icon = GFX_SP100_goal_feaa7ddb306286 x = 20 y = 3 cost = 2 prerequisite = { focus = SP96_ZUNR_land } 
-  available = { has_global_flag = SP94_wupr_created is_subject = no } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_political_power = 75 add_stability = 0.03 }
- }
- focus = { id = SP96_ZUNR_reserves icon = GFX_SP100_goal_417301d4d6b775 x = 24 y = 4 cost = 1 prerequisite = { focus = SP96_ZUNR_poland } 
-  available = { has_global_flag = SP94_wupr_created is_subject = no } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { add_manpower = 18000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3000 producer = GGG } }
- }
- focus = { id = SP96_ZUNR_rebuild icon = GFX_SP100_goal_f2ad251d3ab6a3 x = 28 y = 3 cost = 2 prerequisite = { focus = SP96_ZUNR_arsenal } 
-  available = { has_global_flag = SP94_wupr_created is_subject = no } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { if = { limit = { owns_state = 89 controls_state = 89 } 89 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } if = { limit = { owns_state = 91 controls_state = 91 } 91 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } }
- }
- focus = { id = SP96_ZUNR_kyiv icon = GFX_SP100_goal_031bbf880bee6c x = 20 y = 4 cost = 2 prerequisite = { focus = SP96_ZUNR_diplomacy } 
-  available = { has_global_flag = SP94_wupr_created is_subject = no } cancel_if_invalid = yes ai_will_do = { factor = 90 } completion_reward = { if = { limit = { country_exists = UKR NOT = { has_war_with = UKR } } UKR = { country_event = { id = sp96_zunr.1 } } } }
- }
-
+focus = {
+		id = ZUN_galician_army
+		icon = GFX_GAL_Prizn_zunr
+		x = 32
+		y = 0
+		cost = 2
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			hidden_trigger = {
+				has_country_flag = WUPR
+			}
+		}
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_ideas = { ZUN_galician_army_idea ZUN_intelligentsia_shortage_idea }
+			if = {
+				limit = { NOT = { has_idea = ZUN_officer_shortage_idea } }
+				add_ideas = ZUN_officer_shortage_idea
+			}
+			add_political_power = 50
+		}
+	}
+focus = {
+		id = ZUN_appeal_europe
+		icon = GFX_GAL_Call_Ukr
+		x = 28
+		y = 1
+		cost = 2
+		prerequisite = { focus = ZUN_galician_army }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+focus = {
+		id = ZUN_help_unr
+		icon = GFX_GAL_Dopomoga_UKR
+		x = 27
+		y = 2
+		cost = 2
+		prerequisite = { focus = ZUN_appeal_europe }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2000 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 140 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 80 }
+		}
+	}
+focus = {
+		id = ZUN_czech_weapons
+		icon = GFX_GAL_Pidor_in_czhex
+		x = 29
+		y = 2
+		cost = 2
+		prerequisite = { focus = ZUN_appeal_europe }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 }
+			add_equipment_to_stockpile = { type = anti_tank_equipment_1 amount = 60 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 40 }
+		}
+	}
+focus = {
+		id = ZUN_austro_veterans
+		icon = GFX_GAL_Kik_auh_ger
+		x = 27
+		y = 3
+		cost = 2
+		prerequisite = { focus = ZUN_help_unr }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			army_experience = 50
+		}
+	}
+focus = {
+		id = ZUN_romanian_border
+		icon = GFX_GAL_Pidor_in_rom
+		x = 29
+		y = 3
+		cost = 2
+		prerequisite = { focus = ZUN_czech_weapons }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+		}
+	}
+focus = {
+		id = ZUN_international_pressure
+		icon = GFX_GAL_Otchaynie_meri
+		x = 28
+		y = 4
+		cost = 2
+		prerequisite = { focus = ZUN_austro_veterans }
+		prerequisite = { focus = ZUN_romanian_border }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+focus = {
+		id = ZUN_officer_corps
+		icon = GFX_GAL_oficer
+		x = 31
+		y = 1
+		cost = 2
+		prerequisite = { focus = ZUN_galician_army }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_political_power = 25
+			army_experience = 40
+		}
+	}
+focus = {
+		id = ZUN_secret_mobilization
+		icon = GFX_GAL_Mob_Of
+		x = 33
+		y = 1
+		cost = 2
+		prerequisite = { focus = ZUN_galician_army }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_war_support = 0.05
+			add_manpower = 15000
+		}
+	}
+focus = {
+		id = ZUN_arms_purchase
+		icon = GFX_GAL_Take_weap
+		x = 35
+		y = 1
+		cost = 2
+		prerequisite = { focus = ZUN_galician_army }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 100 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 60 }
+			add_equipment_to_stockpile = { type = anti_tank_equipment_1 amount = 40 }
+		}
+	}
+focus = {
+		id = ZUN_volunteer_divisions
+		icon = GFX_GAL_Milit
+		x = 31
+		y = 2
+		cost = 2
+		prerequisite = { focus = ZUN_officer_corps }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_manpower = 10000
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 90 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 60 }
+		}
+	}
+focus = {
+		id = ZUN_border_fortification
+		icon = GFX_GAL_Cent_rad
+		x = 33
+		y = 2
+		cost = 2
+		prerequisite = { focus = ZUN_secret_mobilization }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_ideas = ZUN_fortification_idea
+		}
+	}
+focus = {
+		id = ZUN_domestic_arsenal
+		icon = GFX_GAL_grivna
+		x = 35
+		y = 2
+		cost = 2
+		prerequisite = { focus = ZUN_arms_purchase }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 40 }
+		}
+	}
+focus = {
+		id = ZUN_defense_plan
+		icon = GFX_GAL_Genshtab
+		x = 33
+		y = 3
+		cost = 2
+		prerequisite = { focus = ZUN_volunteer_divisions }
+		prerequisite = { focus = ZUN_border_fortification }
+		prerequisite = { focus = ZUN_domestic_arsenal }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_political_power = 75
+			army_experience = 25
+		}
+	}
+focus = {
+		id = ZUN_lviv_defense
+		icon = GFX_GAL_Uvo
+		x = 31
+		y = 4
+		cost = 2
+		prerequisite = { focus = ZUN_defense_plan }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_war_support = 0.05
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2800 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 120 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 120 }
+			add_equipment_to_stockpile = { type = anti_tank_equipment_1 amount = 40 }
+		}
+	}
+focus = {
+		id = ZUN_partisans
+		icon = GFX_GAL_Partizane
+		x = 35
+		y = 4
+		cost = 2
+		prerequisite = { focus = ZUN_defense_plan }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_ideas = ZUN_partisan_idea
+		}
+	}
+focus = {
+		id = ZUN_total_mobilization
+		icon = GFX_GAL_Mobilizat
+		x = 33
+		y = 5
+		cost = 2
+		prerequisite = { focus = ZUN_lviv_defense }
+		prerequisite = { focus = ZUN_partisans }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_war_support = 0.05
+			add_manpower = 30000
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 170 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 60 }
+			add_equipment_to_stockpile = { type = anti_tank_equipment_1 amount = 60 }
+		}
+	}
+focus = {
+		id = ZUN_counteroffensive
+		icon = GFX_GAL_Attack_kiiv
+		x = 33
+		y = 6
+		cost = 2
+		prerequisite = { focus = ZUN_total_mobilization }
+		prerequisite = { focus = ZUN_international_pressure }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			OR = { has_war_with = POL has_global_flag = SP98_wupr_resolved }
+		}
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			army_experience = 30
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1600 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 60 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 80 }
+		}
+	}
+focus = {
+		id = ZUN_independence_saved
+		icon = GFX_GAL_ACT_Zluki
+		x = 33
+		y = 7
+		cost = 2
+		prerequisite = { focus = ZUN_counteroffensive }
+		available = { has_global_flag = SP94_wupr_created is_subject = no has_global_flag = SP98_wupr_resolved NOT = { has_war_with = POL } }
+		ai_will_do = { factor = 90 }
+		completion_reward = {
+			add_stability = 0.10
+			add_political_power = 100
+			army_experience = 50
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 100 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 80 }
+			add_equipment_to_stockpile = { type = anti_tank_equipment_1 amount = 60 }
+		}
+	}
+focus = {
+		id = ZUN_expel_officials
+		icon = GFX_GAL_Upravlenie
+		x = 38
+		y = 1
+		cost = 5
+		prerequisite = { focus = ZUN_galician_army }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			set_country_flag = ZUN_russian_officials_expelled
+			add_political_power = 50
+		}
+	}
+focus = {
+		id = ZUN_galician_law
+		icon = GFX_GAL_utverdit_zak
+		x = 37
+		y = 2
+		cost = 5
+		prerequisite = { focus = ZUN_expel_officials }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 25
+			add_stability = 0.05
+		}
+	}
+focus = {
+		id = ZUN_ukrainization
+		icon = GFX_GAL_Ukr_cult_attackr
+		x = 39
+		y = 2
+		cost = 5
+		prerequisite = { focus = ZUN_expel_officials }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_stability = 0.03
+			add_war_support = 0.05
+		}
+	}
+focus = {
+		id = ZUN_land_reform
+		icon = GFX_GAL_Zemel_reform
+		x = 37
+		y = 3
+		cost = 5
+		prerequisite = { focus = ZUN_galician_law }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_war_support = 0.03
+			add_stability = 0.05
+		}
+	}
+focus = {
+		id = ZUN_communications
+		icon = GFX_GAL_pochta
+		x = 39
+		y = 3
+		cost = 5
+		prerequisite = { focus = ZUN_ukrainization }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 50
+		}
+	}
+focus = {
+		id = ZUN_open_central_rada
+		icon = GFX_GAL_Cent_rad
+		x = 38
+		y = 4
+		cost = 5
+		prerequisite = { focus = ZUN_land_reform }
+		prerequisite = { focus = ZUN_communications }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_ideas = ZUN_central_rada_idea
+			add_political_power = 100
+			add_stability = 0.05
+			set_country_flag = ZUN_central_rada_opened
+		}
+	}
+focus = {
+		id = ZUN_rada_mandate
+		icon = GFX_GAL_Utverdit_otn
+		x = 37
+		y = 5
+		cost = 5
+		prerequisite = { focus = ZUN_open_central_rada }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			army_experience = 20
+			add_war_support = 0.05
+		}
+	}
+focus = {
+		id = ZUN_rada_economy
+		icon = GFX_GAL_CreditSoc
+		x = 39
+		y = 5
+		cost = 5
+		prerequisite = { focus = ZUN_open_central_rada }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_stability = 0.03
+			add_political_power = 50
+		}
+	}
+focus = {
+		id = ZUN_constitution
+		icon = GFX_GAL_Nezalesh
+		x = 38
+		y = 6
+		cost = 5
+		prerequisite = { focus = ZUN_rada_mandate }
+		prerequisite = { focus = ZUN_rada_economy }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			remove_ideas = ZUN_intelligentsia_shortage_idea
+			add_stability = 0.10
+			add_war_support = 0.10
+			add_political_power = 100
+		}
+	}
+focus = {
+		id = ZUN_officer_school
+		icon = GFX_GAL_voen_ved
+		x = 42
+		y = 1
+		cost = 5
+		prerequisite = { focus = ZUN_galician_army }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			army_experience = 20
+			add_political_power = 25
+		}
+	}
+focus = {
+		id = ZUN_return_emigres
+		icon = GFX_GAL_return_ukraine_army
+		x = 41
+		y = 2
+		cost = 5
+		prerequisite = { focus = ZUN_officer_school }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			army_experience = 30
+		}
+	}
+focus = {
+		id = ZUN_invite_unr_officers
+		icon = GFX_GAL_invait_ukraine_off
+		x = 43
+		y = 2
+		cost = 5
+		prerequisite = { focus = ZUN_officer_school }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			army_experience = 30
+		}
+	}
+focus = {
+		id = ZUN_officer_academy
+		icon = GFX_GAL_Unr_bat
+		x = 42
+		y = 3
+		cost = 5
+		prerequisite = { focus = ZUN_return_emigres }
+		prerequisite = { focus = ZUN_invite_unr_officers }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			remove_ideas = ZUN_officer_shortage_idea
+			set_country_flag = ZUN_officer_shortage_solved
+			army_experience = 50
+			add_political_power = 50
+		}
+	}
+focus = {
+		id = ZUN_radical_question
+		icon = GFX_GAL_Avt
+		x = 46
+		y = 1
+		cost = 5
+		prerequisite = { focus = ZUN_galician_army }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			NOT = { has_country_flag = ZUN_radicals_in_power }
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			country_event = ZUN_radicals.1
+		}
+	}
+focus = {
+		id = ZUN_radical_talks
+		icon = GFX_GAL_Otchaynie_meri
+		x = 45
+		y = 2
+		cost = 5
+		prerequisite = { focus = ZUN_radical_question }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			NOT = { has_country_flag = ZUN_radicals_in_power }
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			country_event = ZUN_radicals.2
+		}
+	}
+focus = {
+		id = ZUN_radical_demands
+		icon = GFX_GAL_Dopomoga_ant
+		x = 47
+		y = 2
+		cost = 5
+		prerequisite = { focus = ZUN_radical_question }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			NOT = { has_country_flag = ZUN_radicals_in_power }
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			country_event = ZUN_radicals.3
+		}
+	}
+focus = {
+		id = ZUN_radical_youth
+		icon = GFX_GAL_Cosmopolit
+		x = 45
+		y = 3
+		cost = 5
+		prerequisite = { focus = ZUN_radical_talks }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			NOT = { has_country_flag = ZUN_radicals_in_power }
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			country_event = ZUN_radicals.4
+		}
+	}
+focus = {
+		id = ZUN_radical_press
+		icon = GFX_GAL_Pismo_kiev
+		x = 47
+		y = 3
+		cost = 5
+		prerequisite = { focus = ZUN_radical_demands }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			NOT = { has_country_flag = ZUN_radicals_in_power }
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			country_event = ZUN_radicals.5
+		}
+	}
+focus = {
+		id = ZUN_radical_resolution
+		icon = GFX_GAL_integrate_rads
+		x = 46
+		y = 4
+		cost = 5
+		prerequisite = { focus = ZUN_radical_youth }
+		prerequisite = { focus = ZUN_radical_press }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			NOT = { has_country_flag = ZUN_radicals_in_power }
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			country_event = ZUN_radicals.6
+		}
+	}
+focus = {
+		id = ZUN_governor_generalship
+		icon = GFX_GAL_Borba_s_pol
+		x = 24
+		y = 1
+		cost = 5
+		available = { is_subject = yes NOT = { has_global_flag = SP94_wupr_created } }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 50
+			set_country_flag = ZUN_governor_generalship
+		}
+	}
+focus = {
+		id = ZUN_russian_administration
+		icon = GFX_GAL_jude_avt
+		x = 23
+		y = 2
+		cost = 5
+		prerequisite = { focus = ZUN_governor_generalship }
+		available = { is_subject = yes NOT = { has_global_flag = SP94_wupr_created } }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 75
+			add_stability = -0.03
+		}
+	}
+focus = {
+		id = ZUN_russian_schools
+		icon = GFX_GAL_Tima_rakov
+		x = 25
+		y = 2
+		cost = 5
+		prerequisite = { focus = ZUN_governor_generalship }
+		available = { is_subject = yes NOT = { has_global_flag = SP94_wupr_created } }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 25
+			add_stability = -0.05
+		}
+	}
+focus = {
+		id = ZUN_church_unification
+		icon = GFX_GAL_Ukraine_exp
+		x = 23
+		y = 3
+		cost = 5
+		prerequisite = { focus = ZUN_russian_administration }
+		available = { is_subject = yes NOT = { has_global_flag = SP94_wupr_created } }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_stability = -0.05
+			add_political_power = 50
+		}
+	}
+focus = {
+		id = ZUN_ban_ukrainian_press
+		icon = GFX_GAL_batlle_for_mahno
+		x = 25
+		y = 3
+		cost = 5
+		prerequisite = { focus = ZUN_russian_schools }
+		available = { is_subject = yes NOT = { has_global_flag = SP94_wupr_created } }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_war_support = -0.05
+			add_political_power = 50
+		}
+	}
+focus = {
+		id = ZUN_russified_galicia
+		icon = GFX_GAL_forward_Ukraine
+		x = 24
+		y = 4
+		cost = 5
+		prerequisite = { focus = ZUN_church_unification }
+		prerequisite = { focus = ZUN_ban_ukrainian_press }
+		available = { is_subject = yes NOT = { has_global_flag = SP94_wupr_created } }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 100
+			set_country_flag = ZUN_galicia_russified
+		}
+	}
+focus = {
+		id = ZUN_eastern_ambitions
+		icon = GFX_GAL_forward_Ukraine
+		x = 33
+		y = 8
+		cost = 5
+		prerequisite = { focus = ZUN_independence_saved }
+		mutually_exclusive = { focus = ZUN_act_zluky }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			OR = {
+				has_government = neutrality
+				has_government = communism
+				has_government = fascism
+			}
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 50
+			add_war_support = 0.05
+			set_country_flag = ZUN_eastern_ambitions
+		}
+	}
+focus = {
+		id = ZUN_eastern_army_reform
+		icon = GFX_GAL_Genshtab
+		x = 32
+		y = 9
+		cost = 5
+		prerequisite = { focus = ZUN_eastern_ambitions }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			army_experience = 30
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 50 }
+		}
+	}
+focus = {
+		id = ZUN_eastern_propaganda
+		icon = GFX_GAL_Pismo_kiev
+		x = 34
+		y = 9
+		cost = 5
+		prerequisite = { focus = ZUN_eastern_ambitions }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_war_support = 0.05
+			add_political_power = 50
+		}
+	}
+focus = {
+		id = ZUN_ukraine_ultimatum
+		icon = GFX_GAL_Otchaynie_meri
+		x = 33
+		y = 10
+		cost = 5
+		prerequisite = { focus = ZUN_eastern_army_reform }
+		prerequisite = { focus = ZUN_eastern_propaganda }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			OR = {
+				has_government = neutrality
+				has_government = communism
+				has_government = fascism
+			}
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 75
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1000 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 60 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 40 }
+		}
+	}
+focus = {
+		id = ZUN_attack_ukraine
+		icon = GFX_GAL_Attack_kiiv
+		x = 33
+		y = 11
+		cost = 5
+		prerequisite = { focus = ZUN_ukraine_ultimatum }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			OR = {
+				has_government = neutrality
+				has_government = communism
+				has_government = fascism
+			}
+			country_exists = UKR
+			NOT = { has_war_with = UKR }
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			declare_war_on = {
+				target = UKR
+				type = annex_everything
+			}
+			add_war_support = 0.05
+			army_experience = 30
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 90 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 60 }
+			every_state = {
+				limit = {
+					is_core_of = UKR
+					NOT = { is_core_of = ROOT }
+				}
+				add_core_of = ROOT
+			}
+		}
+	}
+focus = {
+		id = ZUN_eastern_front
+		icon = GFX_GAL_Mobilizat
+		x = 33
+		y = 12
+		cost = 5
+		prerequisite = { focus = ZUN_attack_ukraine }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			has_war_with = UKR
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_manpower = 20000
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1800 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 120 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 40 }
+		}
+	}
+focus = {
+		id = ZUN_kiev_march
+		icon = GFX_GAL_ACT_Zluki
+		x = 33
+		y = 13
+		cost = 5
+		prerequisite = { focus = ZUN_eastern_front }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			has_war_with = UKR
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 100
+			army_experience = 50
+			add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 100 }
+			add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 80 }
+			add_equipment_to_stockpile = { type = anti_tank_equipment_1 amount = 60 }
+		}
+	}
+focus = {
+		id = ZUN_act_zluky
+		icon = GFX_GAL_ACT_Zluki
+		x = 31
+		y = 8
+		cost = 5
+		prerequisite = { focus = ZUN_independence_saved }
+		mutually_exclusive = { focus = ZUN_eastern_ambitions }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			country_exists = UKR
+			NOT = { has_war_with = UKR }
+			UKR = {
+				has_government = democratic
+			}
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_stability = 0.10
+			add_war_support = 0.10
+			add_political_power = 100
+			set_country_flag = ZUN_act_zluky_signed
+			puppet = UKR
+			UKR = {
+				every_owned_state = {
+					add_core_of = ROOT
+				}
+			}
+		}
+	}
+focus = {
+		id = ZUN_zakarpattia_question
+		icon = GFX_GAL_Borba_s_pol
+		x = 36
+		y = 8
+		cost = 5
+		prerequisite = { focus = ZUN_independence_saved }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 50
+			set_country_flag = ZUN_zakarpattia_question
+		}
+	}
+focus = {
+		id = ZUN_rusyn_delegation
+		icon = GFX_GAL_Pismo_kiev
+		x = 36
+		y = 9
+		cost = 5
+		prerequisite = { focus = ZUN_zakarpattia_question }
+		available = { has_global_flag = SP94_wupr_created is_subject = no }
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 50
+			add_war_support = 0.03
+		}
+	}
+focus = {
+		id = ZUN_vienna_negotiations
+		icon = GFX_GAL_Genshtab
+		x = 36
+		y = 10
+		cost = 5
+		prerequisite = { focus = ZUN_rusyn_delegation }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			country_exists = AUS AUS = { owns_state = 73 }  
+			NOT = { has_war_with = AUS }
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_political_power = 50
+			AUS = {
+				country_event = { id = zun_zak.1 }
+			}
+		}
+	}
+focus = {
+		id = ZUN_zakarpattia_returned
+		icon = GFX_GAL_forward_Ukraine
+		x = 36
+		y = 11
+		cost = 5
+		prerequisite = { focus = ZUN_vienna_negotiations }
+		available = { has_global_flag = SP94_wupr_created is_subject = no 
+			has_country_flag = ZUN_zakarpattia_agreed
+		}
+		ai_will_do = { factor = 20 }
+		completion_reward = {
+			add_state_core = 73
+		}
+	}
 }

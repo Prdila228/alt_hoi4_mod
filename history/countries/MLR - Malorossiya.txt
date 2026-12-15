@@ -1,4 +1,4 @@
-capital = 227
+﻿capital = 227
 
 set_research_slots = 3
 
@@ -37,6 +37,15 @@ set_technology = { infantry_weapons1 = 1 basic_train = 1 tech_trucks = 1 basic_m
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_MLR_vasily_shulgin
-recruit_character = SP1106_MLR_ivan_ilyin
-recruit_character = SP1106_MLR_nikolay_markov
+
+
 recruit_character = SP1106_MLR_nikolay_bredov
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_MLR_02
+recruit_character = SP1110_MLR_03
+recruit_character = SP1110_MLR_05
+recruit_character = SP1110_MLR_06
+recruit_character = SP1110_MLR_08
+recruit_character = SP1110_MLR_09
+recruit_character = SP1110_MLR_10

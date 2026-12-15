@@ -69,3 +69,15 @@ recruit_character = KAT_moise_tshombe
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_KAT_01
+recruit_character = SP1110_KAT_02
+recruit_character = SP1110_KAT_03
+recruit_character = SP1110_KAT_04
+recruit_character = SP1110_KAT_05
+recruit_character = SP1110_KAT_06
+recruit_character = SP1110_KAT_07
+recruit_character = SP1110_KAT_08
+recruit_character = SP1110_KAT_09
+recruit_character = SP1110_KAT_10

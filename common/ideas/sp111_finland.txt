@@ -1,0 +1,11 @@
+ideas = { country = {
+ SP111_FIN_industry = { picture = SP95_e2bc0b13f19c allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.08 production_factory_max_efficiency_factor = 0.05 } }
+ SP111_FIN_defence = { picture = SP95_8ba3dffe27a3 allowed = { always = no } removal_cost = -1 modifier = { army_core_defence_factor = 0.10 army_org_factor = 0.03 } }
+ SP111_FIN_logistics = { picture = SP95_98a55e307f8d allowed = { always = no } removal_cost = -1 modifier = { supply_consumption_factor = -0.07 } }
+ SP111_FIN_army = { picture = SP95_84d892fe18a6 allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.05 training_time_factor = -0.08 } }
+ SP111_FIN_parliament = { picture = SP95_0518affdb40e allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.05 political_power_gain = 0.05 } }
+ SP111_FIN_executive = { picture = SP95_84d892fe18a6 allowed = { always = no } removal_cost = -1 modifier = { army_org_factor = 0.03 political_power_gain = 0.05 } }
+ SP111_FIN_workers = { picture = SP95_e2bc0b13f19c allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.05 production_factory_max_efficiency_factor = 0.03 } }
+ SP111_FIN_mobilisation = { picture = SP95_8ba3dffe27a3 allowed = { always = no } removal_cost = -1 modifier = { mobilization_speed = 0.10 war_support_factor = 0.05 } }
+ SP111_FIN_sovereign_state = { picture = SP95_0518affdb40e allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.04 political_power_gain = 0.05 } }
+} }

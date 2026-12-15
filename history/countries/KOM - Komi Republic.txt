@@ -101,3 +101,15 @@ set_popularities = {
 recruit_character = KOM_pavel_murashev
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_KOM_01
+recruit_character = SP1110_KOM_02
+recruit_character = SP1110_KOM_03
+recruit_character = SP1110_KOM_04
+recruit_character = SP1110_KOM_05
+recruit_character = SP1110_KOM_06
+recruit_character = SP1110_KOM_07
+recruit_character = SP1110_KOM_08
+recruit_character = SP1110_KOM_09
+recruit_character = SP1110_KOM_10

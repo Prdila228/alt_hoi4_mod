@@ -1,5 +1,5 @@
 characters = {
- SP1106_LIB_james_skivring_smith_jr = { name = SP1106_LIB_james_skivring_smith_jr portraits = { civilian = { small = "GFX_idea_sp1106_lib_lib_james_skivring_smith_jr_59382b3" } } advisor = { slot = political_advisor idea_token = SP1106_LIB_james_skivring_smith_jr_advisor allowed = { original_tag = LIB } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_LIB_gabriel_johnson = { name = SP1106_LIB_gabriel_johnson portraits = { civilian = { small = "GFX_idea_sp1106_lib_lib_gabriel_johnson_b2bf25d" } } advisor = { slot = political_advisor idea_token = SP1106_LIB_gabriel_johnson_advisor allowed = { original_tag = LIB } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_LIB_james_dennis_sr = { name = SP1106_LIB_james_dennis_sr portraits = { civilian = { small = "GFX_idea_sp1106_lib_lib_james_dennis_sr_0bea7c0" } } advisor = { slot = political_advisor idea_token = SP1106_LIB_james_dennis_sr_advisor allowed = { original_tag = LIB } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_LIB_james_skivring_smith_jr = { name = SP1106_LIB_james_skivring_smith_jr portraits = { civilian = {    small = "GFX_idea_sp1110_59382b3203e821" }  army = {    small = "GFX_idea_sp1110_59382b3203e821" }  navy = {  small = "GFX_idea_sp1110_59382b3203e821" } } advisor = { slot = political_advisor idea_token = SP1106_LIB_james_skivring_smith_jr_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = LIB } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
 }

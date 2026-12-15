@@ -108,3 +108,15 @@ recruit_character = KAL_nikolai_tundutov
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_KAL_01
+recruit_character = SP1110_KAL_02
+recruit_character = SP1110_KAL_03
+recruit_character = SP1110_KAL_04
+recruit_character = SP1110_KAL_05
+recruit_character = SP1110_KAL_06
+recruit_character = SP1110_KAL_07
+recruit_character = SP1110_KAL_08
+recruit_character = SP1110_KAL_09
+recruit_character = SP1110_KAL_10

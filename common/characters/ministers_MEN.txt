@@ -1,5 +1,5 @@
 characters = {
- SP1106_MEN_serengdongrub = { name = SP1106_MEN_serengdongrub portraits = { civilian = { small = "GFX_idea_sp1106_mon_mon_serengdongrub_f979139" } } advisor = { slot = political_advisor idea_token = SP1106_MEN_serengdongrub_advisor allowed = { original_tag = MEN } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_MEN_uenenbayan = { name = SP1106_MEN_uenenbayan portraits = { civilian = { small = "GFX_idea_sp1106_mon_mon_uenenbayan_cb58125" } } advisor = { slot = political_advisor idea_token = SP1106_MEN_uenenbayan_advisor allowed = { original_tag = MEN } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_MEN_songjin_wangchucg = { name = SP1106_MEN_songjin_wangchucg portraits = { civilian = { small = "GFX_idea_sp1106_mon_mon_songjin_wangchucg_1083b6f" } } advisor = { slot = political_advisor idea_token = SP1106_MEN_songjin_wangchucg_advisor allowed = { original_tag = MEN } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_MEN_serengdongrub = { name = SP1106_MEN_serengdongrub portraits = { civilian = {    small = "GFX_idea_sp1110_f9791397c73edc" }  army = {    small = "GFX_idea_sp1110_f9791397c73edc" }  navy = {  small = "GFX_idea_sp1110_f9791397c73edc" } } advisor = { slot = political_advisor idea_token = SP1106_MEN_serengdongrub_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = MEN } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
 }

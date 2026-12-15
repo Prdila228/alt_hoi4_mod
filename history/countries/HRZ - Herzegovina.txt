@@ -100,3 +100,15 @@ recruit_character = HRZ_mt
 recruit_character = HRZ_ncm
 recruit_character = HRZ_nt
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_HRZ_01
+recruit_character = SP1110_HRZ_02
+recruit_character = SP1110_HRZ_03
+recruit_character = SP1110_HRZ_04
+recruit_character = SP1110_HRZ_05
+recruit_character = SP1110_HRZ_06
+recruit_character = SP1110_HRZ_07
+recruit_character = SP1110_HRZ_08
+recruit_character = SP1110_HRZ_09
+recruit_character = SP1110_HRZ_10

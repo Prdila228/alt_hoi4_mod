@@ -1,4 +1,4 @@
 characters = {
- SP1106_UGA_daudi_cwa_ii = { name = SP1106_UGA_daudi_cwa_ii portraits = { civilian = { small = "GFX_idea_sp1106_uga_uga_daudi_cwa_ii_63dc533" } } advisor = { slot = political_advisor idea_token = SP1106_UGA_daudi_cwa_ii_advisor allowed = { original_tag = UGA } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_UGA_mutesa_ii = { name = SP1106_UGA_mutesa_ii portraits = { civilian = { small = "GFX_idea_sp1106_uga_uga_mutesa_ii_8a56cdd" } } advisor = { slot = political_advisor idea_token = SP1106_UGA_mutesa_ii_advisor allowed = { original_tag = UGA } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_UGA_daudi_cwa_ii = { name = SP1106_UGA_daudi_cwa_ii portraits = { civilian = {    small = "GFX_idea_sp1110_63dc5334d3cdaf" }  army = {    small = "GFX_idea_sp1110_63dc5334d3cdaf" }  navy = {  small = "GFX_idea_sp1110_63dc5334d3cdaf" } } advisor = { slot = political_advisor idea_token = SP1106_UGA_daudi_cwa_ii_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = UGA } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
 }

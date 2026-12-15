@@ -1,4 +1,4 @@
-capital = 583
+﻿capital = 583
 
 oob = "KAZ_1936"
 
@@ -144,5 +144,15 @@ set_popularities = { democratic = 65 neutrality = 20 communism = 10 fascism = 5 
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_KAZ_akhmet_baytursynov
-recruit_character = SP1106_KAZ_mirzhakip_dulatov
+
 recruit_character = SP1106_KAZ_mukhamedjan_tynyshpayev
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_KAZ_03
+recruit_character = SP1110_KAZ_04
+recruit_character = SP1110_KAZ_05
+recruit_character = SP1110_KAZ_06
+recruit_character = SP1110_KAZ_07
+recruit_character = SP1110_KAZ_08
+recruit_character = SP1110_KAZ_09
+recruit_character = SP1110_KAZ_10

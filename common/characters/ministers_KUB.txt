@@ -1,5 +1,5 @@
 characters = {
- SP1106_KUB_luka_bych = { name = SP1106_KUB_luka_bych portraits = { civilian = { small = "GFX_idea_sp1106_kub_kub_luka_bych_5f6aa89" } } advisor = { slot = political_advisor idea_token = SP1106_KUB_luka_bych_advisor allowed = { original_tag = KUB } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_KUB_kuzma_bezkrovnyi = { name = SP1106_KUB_kuzma_bezkrovnyi portraits = { civilian = { small = "GFX_idea_sp1106_kub_kub_kuzma_bezkrovnyi_6721f20" } } advisor = { slot = political_advisor idea_token = SP1106_KUB_kuzma_bezkrovnyi_advisor allowed = { original_tag = KUB } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_KUB_daniil_skobtsov = { name = SP1106_KUB_daniil_skobtsov portraits = { civilian = { small = "GFX_idea_sp1106_kub_kub_daniil_skobtsov_201e840" } } advisor = { slot = political_advisor idea_token = SP1106_KUB_daniil_skobtsov_advisor allowed = { original_tag = KUB } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_KUB_luka_bych = { name = SP1106_KUB_luka_bych portraits = { civilian = {    small = "GFX_idea_sp1110_5f6aa89c202e21" }  army = {    small = "GFX_idea_sp1110_5f6aa89c202e21" }  navy = {  small = "GFX_idea_sp1110_5f6aa89c202e21" } } advisor = { slot = political_advisor idea_token = SP1106_KUB_luka_bych_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = KUB } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
 }

@@ -1,4 +1,4 @@
-SOV = { set_autonomy = { target = GGG autonomy_state = autonomy_sp64_galician_governorate freedom_level = 0.15 } }
+﻿SOV = { set_autonomy = { target = GGG autonomy_state = autonomy_sp64_galician_governorate freedom_level = 0.15 } }
 capital = 91
 set_research_slots = 2
 set_stability = 0.55
@@ -32,5 +32,15 @@ add_ideas = SP66_GGG_government
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_GGG_wladyslaw_leopold_jaworski
-recruit_character = SP1106_GGG_herman_lieberman
+
 recruit_character = SP1106_GGG_adam_heydel
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_GGG_03
+recruit_character = SP1110_GGG_04
+recruit_character = SP1110_GGG_05
+recruit_character = SP1110_GGG_06
+recruit_character = SP1110_GGG_07
+recruit_character = SP1110_GGG_08
+recruit_character = SP1110_GGG_09
+recruit_character = SP1110_GGG_10

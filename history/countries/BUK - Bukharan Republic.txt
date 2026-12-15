@@ -106,3 +106,15 @@ recruit_character = BUK_polat_usmon
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_BUK_01
+recruit_character = SP1110_BUK_02
+recruit_character = SP1110_BUK_03
+recruit_character = SP1110_BUK_04
+recruit_character = SP1110_BUK_05
+recruit_character = SP1110_BUK_06
+recruit_character = SP1110_BUK_07
+recruit_character = SP1110_BUK_08
+recruit_character = SP1110_BUK_09
+recruit_character = SP1110_BUK_10

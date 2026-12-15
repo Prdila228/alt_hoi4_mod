@@ -100,3 +100,15 @@ set_popularities = {
 recruit_character = TAT_alexandr_alemasov
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_TAT_01
+recruit_character = SP1110_TAT_02
+recruit_character = SP1110_TAT_03
+recruit_character = SP1110_TAT_04
+recruit_character = SP1110_TAT_05
+recruit_character = SP1110_TAT_06
+recruit_character = SP1110_TAT_07
+recruit_character = SP1110_TAT_08
+recruit_character = SP1110_TAT_09
+recruit_character = SP1110_TAT_10

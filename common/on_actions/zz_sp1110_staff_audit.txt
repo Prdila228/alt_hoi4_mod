@@ -1,0 +1,5 @@
+on_actions = {
+ on_startup = { effect = { every_country = { SP1110_audit_staff = yes } } }
+ on_daily = { effect = { if = { limit = { NOT = { has_country_flag = SP1110_staff_audited } } SP1110_audit_staff = yes } } }
+ on_weekly = { effect = { SP1110_audit_staff = yes } }
+}

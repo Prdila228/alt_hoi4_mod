@@ -573,3 +573,15 @@ IF = {
 		}
 	}
 }
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_TTS_01
+recruit_character = SP1110_TTS_02
+recruit_character = SP1110_TTS_03
+recruit_character = SP1110_TTS_04
+recruit_character = SP1110_TTS_05
+recruit_character = SP1110_TTS_06
+recruit_character = SP1110_TTS_07
+recruit_character = SP1110_TTS_08
+recruit_character = SP1110_TTS_09
+recruit_character = SP1110_TTS_10

@@ -53,3 +53,15 @@ set_popularities = {
 	democratic = 40
 }
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_CBV_01
+recruit_character = SP1110_CBV_02
+recruit_character = SP1110_CBV_03
+recruit_character = SP1110_CBV_04
+recruit_character = SP1110_CBV_05
+recruit_character = SP1110_CBV_06
+recruit_character = SP1110_CBV_07
+recruit_character = SP1110_CBV_08
+recruit_character = SP1110_CBV_09
+recruit_character = SP1110_CBV_10

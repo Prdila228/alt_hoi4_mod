@@ -1,53 +1,45 @@
 characters = {
  SP74_RSF_rykov = {
   name = SP74_RSF_rykov
-  portraits = { civilian = { large = "GFX_SP95_portrait_b16727985df1" small = "GFX_idea_sp1106_rus_rus_aleksey_rykov_57897e4" } }
-  advisor = { slot = political_advisor idea_token = SP74_RSF_rykov_advisor allowed = { original_tag = RSF } traits = { captain_of_industry } cost = 150 }
+  portraits = { civilian = {  large = "GFX_SP95_portrait_b16727985df1"   small = "GFX_idea_sp1110_57897e4fc7fc33" }  army = {    small = "GFX_idea_sp1110_57897e4fc7fc33" }  navy = {  small = "GFX_idea_sp1110_57897e4fc7fc33" } }
+  advisor = { slot = political_advisor idea_token = SP74_RSF_rykov_advisor  traits = { captain_of_industry } cost = 150  allowed = { original_tag = RSF } available = { always = yes } ai_will_do = { factor = 1 } }
  }
  SP74_RSF_tomsky = {
   name = SP74_RSF_tomsky
-  portraits = { civilian = { large = "GFX_SP95_portrait_20095c27f0a2" small = "GFX_idea_sp1106_rus_rus_mikhail_tomsky_6655077" } }
-  advisor = { slot = political_advisor idea_token = SP74_RSF_tomsky_advisor allowed = { original_tag = RSF } traits = { silent_workhorse } cost = 150 }
+  portraits = { civilian = {  large = "GFX_SP95_portrait_20095c27f0a2"   small = "GFX_idea_sp1110_665507710329cd" }  army = {    small = "GFX_idea_sp1110_665507710329cd" }  navy = {  small = "GFX_idea_sp1110_665507710329cd" } }
+  advisor = { slot = political_advisor idea_token = SP74_RSF_tomsky_advisor  traits = { silent_workhorse } cost = 150  allowed = { original_tag = RSF } available = { always = yes } ai_will_do = { factor = 1 } }
  }
- SP74_RSF_sokolnikov = {
-  name = SP74_RSF_sokolnikov
-  portraits = { civilian = { large = "GFX_SP95_portrait_3b2ff53a3994" small = "GFX_idea_sp1106_rus_rus_grigory_sokolnikov_900b687" } }
-  advisor = { slot = political_advisor idea_token = SP74_RSF_sokolnikov_advisor allowed = { original_tag = RSF } traits = { captain_of_industry } cost = 150 }
- }
+ 
  SP74_RSF_kollontai = {
   name = SP74_RSF_kollontai
   gender = female
-  portraits = { civilian = { large = "GFX_SP95_portrait_ad2dfb501298" small = "GFX_idea_sp1106_rus_rus_aleksandra_kollontai_e714de9" } }
-  advisor = { slot = political_advisor idea_token = SP74_RSF_kollontai_advisor allowed = { original_tag = RSF } traits = { popular_figurehead } cost = 150 }
+  portraits = { civilian = {  large = "GFX_SP95_portrait_ad2dfb501298"   small = "GFX_idea_sp1110_e714de9e918024" }  army = {    small = "GFX_idea_sp1110_e714de9e918024" }  navy = {  small = "GFX_idea_sp1110_e714de9e918024" } }
+  advisor = { slot = political_advisor idea_token = SP74_RSF_kollontai_advisor  traits = { popular_figurehead } cost = 150  allowed = { original_tag = RSF } available = { always = yes } ai_will_do = { factor = 1 } }
  }
- SP74_RSF_tupolev = {
-  name = SP74_RSF_tupolev
-  portraits = { civilian = { large = "GFX_SP102_tupolev" small = "GFX_SP102_tupolev_small" } }
-  advisor = { slot = political_advisor idea_token = SP74_RSF_tupolev_advisor allowed = { original_tag = RSF } traits = { war_industrialist } cost = 150 }
- }
+ 
  SP74_RSF_tukhachevsky = {
   name = SP74_RSF_tukhachevsky
-  portraits = { civilian = { large = "GFX_SP101_tukhachevsky" small = "GFX_idea_sp1106_rus_rus_mikhail_tukhachevsky_a53f76e" } army = { large = "GFX_SP101_tukhachevsky" small = "GFX_idea_sp1106_rus_rus_mikhail_tukhachevsky_a53f76e" } }
+  portraits = { civilian = {  large = "GFX_SP101_tukhachevsky"   small = "GFX_idea_sp1110_a53f76ec451915" }  army = {  large = "GFX_SP101_tukhachevsky"   small = "GFX_idea_sp1110_a53f76ec451915" }  navy = {  small = "GFX_idea_sp1110_a53f76ec451915" } }
   field_marshal = { skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
-  advisor = { slot = army_chief idea_token = SP74_RSF_tukhachevsky_advisor allowed = { original_tag = RSF } traits = { army_chief_offensive_2 } cost = 150 }
+  advisor = { slot = army_chief idea_token = SP74_RSF_tukhachevsky_advisor  traits = { army_chief_offensive_2 } cost = 150  allowed = { original_tag = RSF } available = { always = yes } ai_will_do = { factor = 1 } }
  }
  SP74_RSF_shaposhnikov = {
   name = SP74_RSF_shaposhnikov
-  portraits = { civilian = { large = "GFX_SP101_shaposhnikov" small = "GFX_idea_sp1106_rus_rus_boris_shaposhnikov_92c895d" } army = { large = "GFX_SP101_shaposhnikov" small = "GFX_idea_sp1106_rus_rus_boris_shaposhnikov_92c895d" } }
+  portraits = { civilian = {  large = "GFX_SP101_shaposhnikov"   small = "GFX_idea_sp1110_92c895d3436ca4" }  army = {  large = "GFX_SP101_shaposhnikov"   small = "GFX_idea_sp1110_92c895d3436ca4" }  navy = {  small = "GFX_idea_sp1110_92c895d3436ca4" } }
   field_marshal = { skill = 4 attack_skill = 3 defense_skill = 4 planning_skill = 4 logistics_skill = 3 }
-  advisor = { slot = army_chief idea_token = SP74_RSF_shaposhnikov_advisor allowed = { original_tag = RSF } traits = { army_chief_defensive_2 } cost = 150 }
+  advisor = { slot = army_chief idea_token = SP74_RSF_shaposhnikov_advisor  traits = { army_chief_defensive_2 } cost = 150  allowed = { original_tag = RSF } available = { always = yes } ai_will_do = { factor = 1 } }
  }
  SP74_RSF_zhukov = {
   name = SP74_RSF_zhukov
-  portraits = { civilian = { large = "GFX_SP101_zhukov" small = "GFX_idea_sp1106_rus_rus_georgy_zhukov_7478f44" } army = { large = "GFX_SP101_zhukov" small = "GFX_idea_sp1106_rus_rus_georgy_zhukov_7478f44" } }
+  portraits = { civilian = {  large = "GFX_SP101_zhukov"   small = "GFX_idea_sp1110_7478f44dfc0f00" }  army = {  large = "GFX_SP101_zhukov"   small = "GFX_idea_sp1110_7478f44dfc0f00" }  navy = {  small = "GFX_idea_sp1110_7478f44dfc0f00" } }
   corps_commander = { skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
-  advisor = { slot = high_command ledger = army idea_token = SP74_RSF_zhukov_advisor allowed = { original_tag = RSF } traits = { army_armored_2 } cost = 150 }
+  advisor = { slot = high_command ledger = army idea_token = SP74_RSF_zhukov_advisor  traits = { army_armored_2 } cost = 150  allowed = { original_tag = RSF } available = { always = yes } ai_will_do = { factor = 1 } }
  }
  SP74_RSF_rokossovsky = {
   name = SP74_RSF_rokossovsky
-  portraits = { civilian = { large = "GFX_SP101_rokossovsky" small = "GFX_idea_sp1106_rus_rus_konstantin_rokossovsky_10d7c9a" } army = { large = "GFX_SP101_rokossovsky" small = "GFX_idea_sp1106_rus_rus_konstantin_rokossovsky_10d7c9a" } }
+  portraits = { civilian = {  large = "GFX_SP101_rokossovsky"   small = "GFX_idea_sp1110_10d7c9a166fbba" }  army = {  large = "GFX_SP101_rokossovsky"   small = "GFX_idea_sp1110_10d7c9a166fbba" }  navy = {  small = "GFX_idea_sp1110_10d7c9a166fbba" } }
   corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
-  advisor = { slot = high_command ledger = army idea_token = SP74_RSF_rokossovsky_advisor allowed = { original_tag = RSF } traits = { army_infantry_2 } cost = 150 }
+  advisor = { slot = high_command ledger = army idea_token = SP74_RSF_rokossovsky_advisor  traits = { army_infantry_2 } cost = 150  allowed = { original_tag = RSF } available = { always = yes } ai_will_do = { factor = 1 } }
  }
  SP74_RSF_konev = {
   name = SP74_RSF_konev
@@ -56,58 +48,50 @@ characters = {
  }
  SP74_RSF_vasilevsky = {
   name = SP74_RSF_vasilevsky
-  portraits = { civilian = { large = "GFX_SP101_vasilevsky" small = "GFX_idea_sp1106_rus_rus_aleksandr_vasilevsky_6f871cc" } army = { large = "GFX_SP101_vasilevsky" small = "GFX_idea_sp1106_rus_rus_aleksandr_vasilevsky_6f871cc" } }
+  portraits = { civilian = {  large = "GFX_SP101_vasilevsky"   small = "GFX_idea_sp1110_6f871cccdcb076" }  army = {  large = "GFX_SP101_vasilevsky"   small = "GFX_idea_sp1110_6f871cccdcb076" }  navy = {  small = "GFX_idea_sp1110_6f871cccdcb076" } }
   corps_commander = { skill = 3 attack_skill = 2 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
-  advisor = { slot = high_command ledger = army idea_token = SP74_RSF_vasilevsky_advisor allowed = { original_tag = RSF } traits = { army_logistics_2 } cost = 150 }
+  advisor = { slot = high_command ledger = army idea_token = SP74_RSF_vasilevsky_advisor  traits = { army_logistics_2 } cost = 150  allowed = { original_tag = RSF } available = { always = yes } ai_will_do = { factor = 1 } }
  }
  SP74_WHT_struve = {
   name = SP74_WHT_struve
-  portraits = { civilian = { large = "GFX_SP102_struve" small = "GFX_idea_sp1106_rus_rus_pyetr_struve_80345c9" } }
-  advisor = { slot = political_advisor idea_token = SP74_WHT_struve_advisor allowed = { original_tag = WHT } traits = { captain_of_industry } cost = 150 }
+  portraits = { civilian = {  large = "GFX_SP102_struve"   small = "GFX_idea_sp1110_80345c98031162" }  army = {    small = "GFX_idea_sp1110_80345c98031162" }  navy = {  small = "GFX_idea_sp1110_80345c98031162" } }
+  advisor = { slot = political_advisor idea_token = SP74_WHT_struve_advisor  traits = { captain_of_industry } cost = 150  allowed = { original_tag = WHT } available = { always = yes } ai_will_do = { factor = 1 } }
  }
  SP74_WHT_maklakov = {
   name = SP74_WHT_maklakov
-  portraits = { civilian = { large = "GFX_SP95_portrait_fd7f5c33cb32" small = "GFX_idea_sp1106_rus_rus_vasiliy_maklakov_cc26aa5" } }
-  advisor = { slot = political_advisor idea_token = SP74_WHT_maklakov_advisor allowed = { original_tag = WHT } traits = { silent_workhorse } cost = 150 }
+  portraits = { civilian = {  large = "GFX_SP95_portrait_fd7f5c33cb32"   small = "GFX_idea_sp1110_cc26aa56c372be" }  army = {    small = "GFX_idea_sp1110_cc26aa56c372be" }  navy = {  small = "GFX_idea_sp1110_cc26aa56c372be" } }
+  advisor = { slot = political_advisor idea_token = SP74_WHT_maklakov_advisor  traits = { silent_workhorse } cost = 150  allowed = { original_tag = WHT } available = { always = yes } ai_will_do = { factor = 1 } }
  }
- SP74_WHT_prokopovich = {
-  name = SP74_WHT_prokopovich
-  portraits = { civilian = { large = "GFX_SP102_prokopovich" small = "GFX_SP102_prokopovich_small" } }
-  advisor = { slot = political_advisor idea_token = SP74_WHT_prokopovich_advisor allowed = { original_tag = WHT } traits = { captain_of_industry } cost = 150 }
- }
+ 
  SP74_WHT_sikorsky = {
   name = SP74_WHT_sikorsky
-  portraits = { civilian = { large = "GFX_SP95_portrait_2a8a3762bad8" small = "GFX_idea_sp1106_rus_rus_igor_sikorsky_4df8764" } }
-  advisor = { slot = political_advisor idea_token = SP74_WHT_sikorsky_advisor allowed = { original_tag = WHT } traits = { war_industrialist } cost = 150 }
+  portraits = { civilian = {  large = "GFX_SP95_portrait_2a8a3762bad8"   small = "GFX_idea_sp1110_4df876443a5aea" }  army = {    small = "GFX_idea_sp1110_4df876443a5aea" }  navy = {  small = "GFX_idea_sp1110_4df876443a5aea" } }
+  advisor = { slot = political_advisor idea_token = SP74_WHT_sikorsky_advisor  traits = { war_industrialist } cost = 150  allowed = { original_tag = WHT } available = { always = yes } ai_will_do = { factor = 1 } }
  }
- SP74_WHT_avksentiev = {
-  name = SP74_WHT_avksentiev
-  portraits = { civilian = { large = "GFX_SP95_portrait_76ba61e46024" small = "GFX_SP95_advisor_76ba61e46024" } }
-  advisor = { slot = political_advisor idea_token = SP74_WHT_avksentiev_advisor allowed = { original_tag = WHT } traits = { popular_figurehead } cost = 150 }
- }
+ 
  SP74_WHT_miller = {
   name = SP74_WHT_miller
-  portraits = { civilian = { large = "GFX_SP101_miller" small = "GFX_idea_sp1106_rus_rus_yevgeny_miller_a3ce377" } army = { large = "GFX_SP101_miller" small = "GFX_idea_sp1106_rus_rus_yevgeny_miller_a3ce377" } }
+  portraits = { civilian = {  large = "GFX_SP101_miller"   small = "GFX_idea_sp1110_a3ce37747d7063" }  army = {  large = "GFX_SP101_miller"   small = "GFX_idea_sp1110_a3ce37747d7063" }  navy = {  small = "GFX_idea_sp1110_a3ce37747d7063" } }
   field_marshal = { skill = 4 attack_skill = 3 defense_skill = 4 planning_skill = 4 logistics_skill = 3 }
-  advisor = { slot = army_chief idea_token = SP74_WHT_miller_advisor allowed = { original_tag = WHT } traits = { army_chief_defensive_2 } cost = 150 }
+  advisor = { slot = army_chief idea_token = SP74_WHT_miller_advisor  traits = { army_chief_defensive_2 } cost = 150  allowed = { original_tag = WHT } available = { always = yes } ai_will_do = { factor = 1 } }
  }
  SP74_WHT_lukomsky = {
   name = SP74_WHT_lukomsky
-  portraits = { civilian = { large = "GFX_SP101_lukomsky" small = "GFX_idea_sp1106_rus_rus_aleksandr_lukomskiy_5137c04" } army = { large = "GFX_SP101_lukomsky" small = "GFX_idea_sp1106_rus_rus_aleksandr_lukomskiy_5137c04" } }
+  portraits = { civilian = {  large = "GFX_SP101_lukomsky"   small = "GFX_idea_sp1110_5137c040f288ad" }  army = {  large = "GFX_SP101_lukomsky"   small = "GFX_idea_sp1110_5137c040f288ad" }  navy = {  small = "GFX_idea_sp1110_5137c040f288ad" } }
   field_marshal = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 4 logistics_skill = 3 }
-  advisor = { slot = army_chief idea_token = SP74_WHT_lukomsky_advisor allowed = { original_tag = WHT } traits = { army_chief_offensive_2 } cost = 150 }
+  advisor = { slot = army_chief idea_token = SP74_WHT_lukomsky_advisor  traits = { army_chief_offensive_2 } cost = 150  allowed = { original_tag = WHT } available = { always = yes } ai_will_do = { factor = 1 } }
  }
  SP74_WHT_voitsehovsky = {
   name = SP74_WHT_voitsehovsky
-  portraits = { civilian = { large = "GFX_SP101_voitsehovsky" small = "GFX_idea_sp1106_trm_trm_sergey_voytsekhovskiy_27cdf09" } army = { large = "GFX_SP101_voitsehovsky" small = "GFX_idea_sp1106_trm_trm_sergey_voytsekhovskiy_27cdf09" } }
+  portraits = { civilian = {  large = "GFX_SP101_voitsehovsky"   small = "GFX_idea_sp1110_27cdf091cff332" }  army = {  large = "GFX_SP101_voitsehovsky"   small = "GFX_idea_sp1110_27cdf091cff332" }  navy = {  small = "GFX_idea_sp1110_27cdf091cff332" } }
   corps_commander = { skill = 4 attack_skill = 4 defense_skill = 3 planning_skill = 3 logistics_skill = 3 }
-  advisor = { slot = high_command ledger = army idea_token = SP74_WHT_voitsehovsky_advisor allowed = { original_tag = WHT } traits = { army_infantry_2 } cost = 150 }
+  advisor = { slot = high_command ledger = army idea_token = SP74_WHT_voitsehovsky_advisor  traits = { army_infantry_2 } cost = 150  allowed = { original_tag = WHT } available = { always = yes } ai_will_do = { factor = 1 } }
  }
  SP74_WHT_molchanov = {
   name = SP74_WHT_molchanov
-  portraits = { civilian = { large = "GFX_SP101_molchanov" small = "GFX_idea_sp1106_trm_trm_viktorin_molchanov_7037384" } army = { large = "GFX_SP101_molchanov" small = "GFX_idea_sp1106_trm_trm_viktorin_molchanov_7037384" } }
+  portraits = { civilian = {  large = "GFX_SP101_molchanov"   small = "GFX_idea_sp1110_7037384fe9122a" }  army = {  large = "GFX_SP101_molchanov"   small = "GFX_idea_sp1110_7037384fe9122a" }  navy = {  small = "GFX_idea_sp1110_7037384fe9122a" } }
   corps_commander = { skill = 3 attack_skill = 3 defense_skill = 3 planning_skill = 3 logistics_skill = 4 }
-  advisor = { slot = high_command ledger = army idea_token = SP74_WHT_molchanov_advisor allowed = { original_tag = WHT } traits = { army_logistics_2 } cost = 150 }
+  advisor = { slot = high_command ledger = army idea_token = SP74_WHT_molchanov_advisor  traits = { army_logistics_2 } cost = 150  allowed = { original_tag = WHT } available = { always = yes } ai_will_do = { factor = 1 } }
  }
  SP74_WHT_kislitsin = {
   name = SP74_WHT_kislitsin

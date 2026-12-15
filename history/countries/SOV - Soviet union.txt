@@ -1,4 +1,4 @@
-set_party_name = {
+﻿set_party_name = {
 	ideology = communism
 	long_name = SOV_communism_party_russian_long
 	name = SOV_communism_party_russian
@@ -11,9 +11,9 @@ set_party_name = {
 # Russian State: independent white roster, no Soviet characters.
 recruit_character = SP109_SOV_struve
 recruit_character = SP109_SOV_maklakov
-recruit_character = SP109_SOV_prokopovich
+
 recruit_character = SP109_SOV_sikorsky
-recruit_character = SP109_SOV_avksentiev
+
 recruit_character = SP109_SOV_miller
 recruit_character = SP109_SOV_lukomsky
 recruit_character = SP109_SOV_voitsehovsky
@@ -21,565 +21,193 @@ recruit_character = SP109_SOV_molchanov
 recruit_character = SP109_SOV_kislitsin
 recruit_character = SP109_SOV_sakharov
 
-set_variable = {
-	SOV_new_propaganda_campaign = 0
-}
-set_variable = {
-	SOV_propaganda_campaign_to_remove = 0
-}
-set_variable = {
-	SOV_propaganda_locked_slot_index = 1
-}
-set_variable = {
-	SOV_propaganda_empty_slot_index = 2
-}
-set_variable = {
-	SOV_poster_left_icon_frame = SOV_propaganda_locked_slot_index
-}
-set_variable = {
-	SOV_poster_center_icon_frame = SOV_propaganda_locked_slot_index
-}
-set_variable = {
-	SOV_poster_right_icon_frame = SOV_propaganda_locked_slot_index
-}
-set_variable = {
-	SOV_default_propaganda_campaign_duration = 180
-}
-set_variable = {
-	SOV_default_propaganda_campaign_cooldown = 90
-}
-set_variable = {
-	SOV_default_propaganda_campaign_old_days = 150
-}
-set_variable = {
-	SOV_propaganda_cost = 15
-}
-set_variable = {
-	SOV_propaganda_cost_increase = 2
-}
-set_variable = {
-	SOV_propaganda_motherland_calls_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_victory_at_hand_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_defend_moscow_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_fight_to_the_last_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_hit_of_hammer_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_transport_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_oil_for_the_motherland_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_more_metal_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_high_yield_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_for_the_motherland_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_heroes_forward_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_anti_capitalism_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_anti_fascism_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_treacherous_enemy_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_do_not_blab_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_sweep_scum_out_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_knowledge_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_builders_of_communism_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_glory_to_partisans_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_death_to_invaders_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_stalin_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_rebuild_to_glory_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_peace_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_happy_life_cost = SOV_propaganda_cost
-}
-set_variable = {
-	SOV_propaganda_campaigns_taken = 0
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # SP68: No vanilla Soviet paranoia, purge or opposition frame-up initialization.
-set_variable = {
-	SOV_gosproyektstroy_decision_cost = 50
-}
-set_variable = {
-	SOV_gosproyektstroy_decision_time = 90
-}
-set_variable = {
-	SOV_national_academy_of_sciences_research_increase = 0.01
-}
-set_variable = {
-	SOV_academy_of_sciences_research_speed_factor = 0.01
-}
-set_variable = {
-	SOV_national_academy_of_sciences_construction_cost = 50
-}
-set_variable = {
-	SOV_national_academy_of_sciences_construction_time = 90
-}
-set_variable = {
-	SOV_academies_required_for_atomic_bomb_project = 7
-}
-set_variable = {
-	SOV_fyp_factory_requirement_tier_1 = 100
-}
-set_variable = {
-	SOV_fyp_factory_requirement_tier_2 = 120
-}
-set_variable = {
-	SOV_fyp_factory_requirement_tier_3 = 130
-}
-set_variable = {
-	SOV_fyp_factory_requirement_tier_4 = 150
-}
-set_variable = {
-	SOV_fyp_factory_requirement_tier_5 = 200
-}
-set_variable = {
-	SOV_fyp_production_factory_efficiency_gain_factor = -0.15
-}
-set_variable = {
-	SOV_fyp_production_factory_max_efficiency_factor = 0.05
-}
-set_variable = {
-	SOV_fyp_consumer_goods_factor = 0.10
-}
-set_variable = {
-	SOV_fyp_production_speed_industrial_complex_factor = 0.05
-}
-set_variable = {
-	SOV_fyp_industrial_concern_cost_factor = -0.15
-}
-set_variable = {
-	SOV_fyp_local_resources_factor = 0
-}
-set_variable = {
-	SOV_fyp_line_change_production_efficiency_factor = 0
-}
-set_variable = {
-	SOV_fyp_production_speed_arms_factory_factor = 0.1
-}
-set_variable = {
-	SOV_fyp_production_factory_start_efficiency_factor = 0
-}
-set_variable = {
-	SOV_fyp_industrial_capacity_factory = 0
-}
-set_variable = {
-	SOV_fyp_industrial_capacity_dockyard = 0
-}
-set_variable = {
-	SOV_fyp_fuel_gain_factor_from_states = 0
-}
-set_variable = {
-	SOV_fyp_production_oil_factor = 0
-}
-set_variable = {
-	SOV_fyp_industry_repair_factor = 0.1
-}
-set_variable = {
-	SOV_soviet_airforce_air_accidents_factor = 0.75
-}
-set_variable = {
-	SOV_soviet_airforce_air_ace_generation_chance_factor = -0.5
-}
-set_variable = {
-	SOV_soviet_airforce_air_night_penalty = 0.3
-}
-set_variable = {
-	SOV_soviet_airforce_air_weather_penalty = 0.3
-}
-set_variable = {
-	SOV_soviet_airforce_air_wing_xp_loss_when_killed_factor = 0.3
-}
-set_variable = {
-	SOV_soviet_airforce_air_mission_xp_gain_factor = 0.1
-}
-set_variable = {
-	SOV_soviet_airforce_air_training_xp_gain_factor = -0.1
-}
-set_variable = {
-	SOV_soviet_airforce_aircraft_manufacturer_cost_factor = 0
-}
-set_variable = {
-	SOV_soviet_airforce_air_fuel_consumption_factor = 0
-}
-set_variable = {
-	SOV_soviet_airforce_air_range_factor = 0
-}
-set_variable = {
-	SOV_soviet_airforce_air_agility_factor = 0
-}
-set_variable = {
-	SOV_soviet_airforce_air_strategic_bomber_night_penalty = 0
-}
-set_variable = {
-	SOV_soviet_airforce_air_cas_present_factor = 0
-}
-set_variable = {
-	SOV_soviet_airforce_strategic_bomb_visibility = 0
-}
-set_variable = {
-	SOV_soviet_airforce_air_mission_efficiency = 0
-}
-set_variable = {
-	SOV_soviet_airforce_air_nav_efficiency = 0
-}
-set_variable = {
-	SOV_red_fleet_navy_refit_ic_cost = -0.05
-}
-set_variable = {
-	SOV_red_fleet_repair_speed_factor = 0.05
-}
-set_variable = {
-	SOV_red_fleet_naval_coordination = 0
-}
-set_variable = {
-	SOV_red_fleet_navy_visibility = 0
-}
-set_variable = {
-	SOV_red_fleet_positioning = 0
-}
-set_variable = {
-	SOV_red_fleet_screening_efficiency = 0
-}
-set_variable = {
-	SOV_red_fleet_naval_invasion_capacity = 0
-}
-set_variable = {
-	SOV_red_fleet_invasion_preparation = 0
-}
-set_variable = {
-	SOV_red_fleet_special_forces_cap = 0
-}
-set_variable = {
-	SOV_defense_industry_conversion_cost_civ_to_mil_factor = -0.2
-}
-set_variable = {
-	SOV_defense_industry_production_factory_max_efficiency_factor = 0.05
-}
-set_variable = {
-	SOV_defense_industry_production_factory_efficiency_gain_factor = -0.05
-}
-set_variable = {
-	SOV_defense_industry_line_change_production_efficiency_factor = -0.1
-}
-set_variable = {
-	SOV_defense_industry_tank_manufacturer_cost_factor = 0
-}
-set_variable = {
-	SOV_defense_industry_land_equipment_upgrade_xp_cost = 0
-}
-set_variable = {
-	SOV_defense_industry_materiel_manufacturer_cost_factor = 0
-}
-set_variable = {
-	SOV_defense_industry_breakthrough_factor = 0
-}
-set_variable = {
-	SOV_defense_industry_production_speed_coastal_bunker_factor = 0
-}
-set_variable = {
-	SOV_defense_industry_production_speed_bunker_factor = 0
-}
-set_variable = {
-	SOV_defense_industry_max_dig_in = 0
-}
-set_variable = {
-	SOV_defense_industry_army_artillery_defence_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_mobilization_laws_cost_factor = -0.1
-}
-set_variable = {
-	SOV_the_red_army_army_org_factor = -0.15
-}
-set_variable = {
-	SOV_the_red_army_experience_loss_factor = 0.25
-}
-set_variable = {
-	SOV_the_red_army_mastery_loss_factor = -0.15
-}
-set_variable = {
-	SOV_the_red_army_mastery_loss_factor_inverted = SOV_the_red_army_mastery_loss_factor
-}
-multiply_variable = {
-	SOV_the_red_army_mastery_loss_factor_inverted = -1
-}
-set_variable = {
-	SOV_the_red_army_mobilization_speed = 0
-}
-set_variable = {
-	SOV_the_red_army_conscription_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_modifier_army_sub_unit_cavalry_speed_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_cavalry_attack_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_training_time_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_heat_attrition_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_winter_attrition_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_acclimatization_cold_climate_gain_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_acclimatization_hot_climate_gain_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_terrain_trait_xp_gain_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_unit_infantry_design_cost_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_unit_artillery_brigade_design_cost_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_army_org_regain = 0
-}
-set_variable = {
-	SOV_the_red_army_special_forces_cap = 0
-}
-set_variable = {
-	SOV_the_red_army_land_doctrine_cost_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_cas_damage_reduction = 0
-}
-set_variable = {
-	SOV_the_red_army_max_dig_in = 0
-}
-set_variable = {
-	SOV_the_red_army_dig_in_speed_factor = 0
-}
-set_variable = {
-	SOV_the_red_army_operative_slot = 0
-}
-set_variable = {
-	SOV_the_red_army_max_command_power_mult = 0
-}
-set_variable = {
-	SOV_the_politburo_communism_drift = 0.05
-}
-set_variable = {
-	SOV_the_politburo_defensive_war_stability_factor = 0
-}
-set_variable = {
-	SOV_the_politburo_drift_defence_factor = 0
-}
-set_variable = {
-	SOV_the_politburo_political_power_factor = 0
-}
-set_variable = {
-	SOV_the_politburo_economy_cost_factor = 0
-}
-set_variable = {
-	SOV_the_politburo_trade_laws_cost_factor = 0
-}
-set_variable = {
-	SOV_the_politburo_mobilization_laws_cost_factor = 0
-}
-set_variable = {
-	SOV_the_politburo_good_consumer_goods_factor = 0
-}
-set_variable = {
-	SOV_the_politburo_production_speed_buildings_factor = 0
-}
-set_variable = {
-	SOV_the_politburo_global_building_slots_factor = 0
-}
-set_variable = {
-	SOV_the_politburo_max_surrender_limit_offset = 0
-}
-set_variable = {
-	SOV_the_politburo_max_command_power = 0
-}
-set_variable = {
-	SOV_the_politburo_mobilization_speed = 0
-}
-set_variable = {
-	SOV_the_politburo_operative_slot = 0
-}
-set_variable = {
-	SOV_the_politburo_political_advisor_cost_factor = 0
-}
-set_variable = {
-	SOV_the_politburo_opinion_gain_monthly_same_ideology_factor = 0
-}
-set_variable = {
-	SOV_factionalism_political_power_factor = -0.10
-}
-set_variable = {
-	SOV_factionalism_political_advisor_cost_factor = 0
-}
-set_variable = {
-	SOV_factionalism_popularity_stability_cost_factor = -0.1
-}
-set_variable = {
-	SOV_default_poum_days = 30
-}
-set_variable = {
-	SOV_default_poum_cd = 180
-}
-set_variable = {
-	SOV_long_poum_cd = 365
-}
-set_variable = {
-	SOV_merge_designers_cost = 50
-}
-set_variable = {
-	SOV_merge_designers_time = 180
-}
-set_variable = {
-	SOV_industrial_relocation_max_factories = 4
-}
-set_variable = {
-	SOV_industrial_relocation_days = 60
-}
-set_variable = {
-	SOV_industrial_relocation_trains_focus = 120
-}
-set_variable = {
-	SOV_industrial_relocation_trains_focus_negative = -120
-}
-set_variable = {
-	SOV_industrial_relocation_trains_decision = 80
-}
-set_variable = {
-	SOV_industrial_relocation_trains_decision_negative = -80
-}
-set_variable = {
-	SOV_industrial_relocation_trains_decision_aluminium = 20
-}
-set_variable = {
-	SOV_industrial_relocation_trains_decision_aluminium_negative = -20
-}
-set_variable = {
-	SOV_pressure_country_government_cost = 50
-}
-set_variable = {
-	SOV_promote_ideology_rallies_cost = 50
-}
-set_variable = {
-	SOV_send_ultimatum_to_country_cost = 75
-}
-set_variable = {
-	SOV_send_infantry_equipment_cost = 50
-}
-set_variable = {
-	SOV_peace_deal_cost = 15
-}
-set_variable = {
-	SOV_sinkiang_proposal_cost = 15
-}
-set_variable = {
-	SOV_sinkiang_puppeting_cost = 100
-}
-set_variable = {
-	SOV_sinkiang_puppeting_cost_increase_per_state = 15
-}
-set_variable = {
-	SOV_sinkiang_mineral_prospection_days = 180
-}
-set_variable = {
-	SOV_sinkiang_oil_prospection_days = 270
-}
-set_variable = {
-	SOV_sinkiang_military_aid_days = 90
-}
-set_variable = {
-	SOV_sinkiang_support_expansion_days = 365
-}
-set_variable = {
-	SOV_pressure_government_days = 30
-}
-set_variable = {
-	SOV_pressure_government_cd = 365
-}
-set_variable = {
-	SOV_ideological_rallies_days = 90
-}
-set_variable = {
-	SOV_ultimatum_days = 14
-}
-set_variable = {
-	SOV_send_infantry_equipment_cd = 180
-}
-set_variable = {
-	SOV_operation_countenance_preparation_days = 30
-}
-set_variable = {
-	SOV_operation_countenance_mission_days = 30
-}
-set_variable = {
-	SOV_permanent_revolution_uprising_days = 90
-}
-set_variable = {
-	SOV_planned_economy_industrial_capacity_factory_initial = 0.01
-}
-set_variable = {
-	SOV_planned_economy_production_lack_of_resource_penalty_factor_initial = -0.01
-}
-set_variable = {
-	SOV_planned_economy_industrial_capacity_factory_extra = 0.01
-}
-set_variable = {
-	SOV_planned_economy_production_lack_of_resource_penalty_factor_extra = -0.01
-}
-set_variable = {
-	SOV_planned_economy_party_popularity_stability_factor = 0
-}
-set_variable = {
-	SOV_planned_economy_max_surrender_limit_offset = 0
-}
-set_variable = {
-	SOV_planned_economy_industry_repair_factor = 0
-}
-set_variable = {
-	SOV_planned_economy_consumer_goods_factor = 0
-}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 set_technology = {
 	synth_oil_experiments = 1
 }
@@ -743,71 +371,9 @@ if = {
 		armored_car1 = 1
 	}
 }
-set_country_flag = SOV_TEST_REMOVE_VANILLA_ADVISORS_flag
+
 set_convoys = 50
-if = {
-	limit = {
-		has_dlc = "La Resistance"
-	}
-	create_operative_leader = {
-		name = SOV_alexander_rado
-		GFX = GFX_portrait_alexander_rado
-		traits = {
-			operative_natural_orator
-		}
-		bypass_recruitment = no
-		available_to_spy_master = yes
-		nationalities = {
-			SOV
-			HUN
-		}
-	}
-	create_operative_leader = {
-		name = SOV_kim_philby
-		GFX = GFX_portrait_kim_philby
-		traits = {
-			operative_double_agent
-			operative_infiltrator
-		}
-		bypass_recruitment = no
-		available_to_spy_master = yes
-		nationalities = {
-			SOV
-			ENG
-		}
-	}
-	create_operative_leader = {
-		name = SOV_richard_sorge
-		GFX = GFX_portrait_richard_sorge
-		traits = {
-			operative_well_groomed
-		}
-		bypass_recruitment = no
-		available_to_spy_master = yes
-		nationalities = {
-			SOV
-			GER
-		}
-	}
-	create_operative_leader = {
-		name = SOV_yan_chernyak
-		GFX = GFX_portrait_SOV_yan_chernyak
-		traits = {
-			operative_linguist
-			operative_infiltrator
-		}
-		bypass_recruitment = no
-		available_to_spy_master = yes
-		nationalities = {
-			SOV
-			GER
-			HUN
-			ROM
-			CZE
-			SLO
-		}
-	}
-}
+
 if = {
 	limit = {
 		has_dlc = "By Blood Alone"
@@ -1310,16 +876,21 @@ set_war_support = 0.35
 add_ideas = { GM_civil_war_legacy SP64_junta }
 
 # SP68: Russian State and the RSFSR never use the Stalin paranoia system.
-clr_country_flag = SOV_paranoia_system_active_flag
-clr_country_flag = SOV_debug_show_paranoia_system_flag
-clr_country_flag = SOV_paranoia_conducting_inspection_flag
+
+
+
 set_country_flag = SP68_no_vanilla_paranoia
 
 # v1.10.6: national cabinet appointments
-recruit_character = SP1106_SOV_aleksey_putilov
-recruit_character = SP1106_SOV_mikhail_tereshchenko
-recruit_character = SP1106_SOV_pavel_buryshkin
-recruit_character = SP1106_SOV_sergey_tretyakov
+
+
+
+
 recruit_character = SP1106_SOV_mikhail_kedrov
 recruit_character = SP1106_SOV_vyacheslav_tkachev
-recruit_character = SP1106_SOV_aleksandr_konovalov
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_SOV_03
+recruit_character = SP1110_SOV_09
+recruit_character = SP1110_SOV_10

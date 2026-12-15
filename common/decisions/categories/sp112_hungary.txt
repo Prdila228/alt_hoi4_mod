@@ -1,0 +1,1 @@
+SP112_AUS_reconquest_category = { icon = generic_political_discourse allowed = { original_tag = AUS } visible = { has_global_flag = SP39_hungarian_secession } }

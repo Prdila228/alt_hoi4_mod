@@ -1,4 +1,4 @@
-capital = 1052 #Bali
+﻿capital = 1052 #Bali
 
 
 recruit_character = INS_dewa_geg 
@@ -55,3 +55,15 @@ set_popularities = {
 }
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_BLI_01
+recruit_character = SP1110_BLI_02
+recruit_character = SP1110_BLI_03
+recruit_character = SP1110_BLI_04
+recruit_character = SP1110_BLI_05
+recruit_character = SP1110_BLI_06
+recruit_character = SP1110_BLI_07
+recruit_character = SP1110_BLI_08
+recruit_character = SP1110_BLI_09
+recruit_character = SP1110_BLI_10

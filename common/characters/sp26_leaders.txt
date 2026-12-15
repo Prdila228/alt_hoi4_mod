@@ -61,7 +61,7 @@ SP26_ENG_balance_leader = { name = SP26_ENG_balance_leader portraits = { civilia
 SP26_ENG_labour_leader = { name = SP26_ENG_labour_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_ENG_labour_leader" } }  country_leader = { ideology = socialism expire = "1965.1.1" } }
 SP26_ENG_emergency_leader = { name = SP26_ENG_emergency_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_ENG_emergency_leader" } }  country_leader = { ideology = fascism_ideology expire = "1965.1.1" } }
 SP26_ITA_revision_leader = { name = SP26_ITA_revision_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_ITA_revision_leader" } }  country_leader = { ideology = fascism_ideology expire = "1965.1.1" } }
-SP26_ITA_crown_leader = { name = SP26_ITA_crown_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_ITA_crown_leader" small = "GFX_idea_sp1106_ita_ita_luigi_einaudi_f22cc0e" } }  country_leader = { ideology = liberalism expire = "1965.1.1" }  advisor = { slot = political_advisor idea_token = SP1106_SP26_ITA_crown_leader_advisor allowed = { original_tag = ITA } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } }
+SP26_ITA_crown_leader = { name = SP26_ITA_crown_leader portraits = { civilian = {  large = "GFX_SP55_portrait_SP26_ITA_crown_leader"   small = "GFX_idea_sp1110_f22cc0e8a5640e" }  army = {    small = "GFX_idea_sp1110_f22cc0e8a5640e" }  navy = {  small = "GFX_idea_sp1110_f22cc0e8a5640e" } }  country_leader = { ideology = liberalism expire = "1965.1.1" }  advisor = { slot = political_advisor idea_token = SP1106_SP26_ITA_crown_leader_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = ITA } available = { always = yes } ai_will_do = { factor = 1 } }
  }
 SP26_ITA_social_leader = { name = SP26_ITA_social_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_ITA_social_leader" } }  country_leader = { ideology = marxism expire = "1965.1.1" } }
 SP26_POL_federal_leader = { name = SP26_POL_federal_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_POL_federal_leader" } }  country_leader = { ideology = liberalism expire = "1965.1.1" } }
@@ -71,7 +71,7 @@ SP26_TUR_sultan_leader = { name = SP26_TUR_sultan_leader portraits = { civilian 
 SP26_TUR_republic_leader = { name = SP26_TUR_republic_leader portraits = { civilian = { large = "GFX_SP40_portrait_TUR_mustafa_kemal" } }  country_leader = { ideology = conservatism expire = "1965.1.1" } }
 SP26_TUR_revenge_leader = { name = SP26_TUR_revenge_leader portraits = { civilian = { large = "GFX_SP40_portrait_TUR_fevzi_cakmak" } }  country_leader = { ideology = fascism_ideology expire = "1965.1.1" } }
 SP26_AUS_federal_leader = { name = SP26_AUS_federal_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_AUS_federal_leader" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
-SP26_AUS_councils_leader = { name = SP26_AUS_councils_leader portraits = { civilian = { large = "GFX_portrait_AUS_otto_bauer" small = "GFX_idea_sp1106_aus_aus_otto_bauer_635db25" } } country_leader = { ideology = marxism expire = "1965.1.1" }  advisor = { slot = political_advisor idea_token = SP1106_SP26_AUS_councils_leader_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } }
+SP26_AUS_councils_leader = { name = SP26_AUS_councils_leader portraits = { civilian = {  large = "GFX_portrait_AUS_otto_bauer"   small = "GFX_idea_sp1110_635db2561c674d" }  army = {    small = "GFX_idea_sp1110_635db2561c674d" }  navy = {  small = "GFX_idea_sp1110_635db2561c674d" } } country_leader = { ideology = marxism expire = "1965.1.1" }  advisor = { slot = political_advisor idea_token = SP1106_SP26_AUS_councils_leader_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = AUS } available = { always = yes } ai_will_do = { factor = 1 } }
  }
 SP26_GER_reconcile_leader = { name = SP26_GER_reconcile_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_GER_reconcile_leader" } } country_leader = { ideology = socialism expire = "1965.1.1" } }
 SP26_GER_crown_leader = { name = SP26_GER_crown_leader portraits = { civilian = { large = "GFX_SP55_portrait_SP26_GER_crown_leader" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
@@ -85,15 +85,13 @@ SP26_POL_founder_leader = { name = SP26_POL_founder_leader portraits = { civilia
 SP26_TUR_communist_leader = { name = SP26_TUR_communist_leader portraits = { civilian = { large = "GFX_SP40_portrait_TUR_sefik_husnu" } } country_leader = { ideology = marxism expire = "1965.1.1" } }
 	SP26_RHI_wilhelm_marx = {
 		name = SP26_RHI_wilhelm_marx
-		portraits = {
-			civilian = {
-				large = "GFX_SP55_portrait_SP26_RHI_wilhelm_marx" small = "GFX_idea_sp1106_ger_ger_wilhelm_marx_0409886" }
-		}
+		portraits = { civilian = { 
+				large = "GFX_SP55_portrait_SP26_RHI_wilhelm_marx"   small = "GFX_idea_sp1110_0409886603d472" }  army = {    small = "GFX_idea_sp1110_0409886603d472" }  navy = {  small = "GFX_idea_sp1110_0409886603d472" } }
 		country_leader = {
 			ideology = conservatism
 			expire = "1965.1.1"
 		}
-	 advisor = { slot = political_advisor idea_token = SP1106_SP26_RHI_wilhelm_marx_advisor allowed = { original_tag = RHI } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } }
+	 advisor = { slot = political_advisor idea_token = SP1106_SP26_RHI_wilhelm_marx_advisor   traits = { captain_of_industry } cost = 150   allowed = { original_tag = RHI } available = { always = yes } ai_will_do = { factor = 1 } }
  }
 	SP26_RHI_landtag = {
 		name = SP26_RHI_landtag

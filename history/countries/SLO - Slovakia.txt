@@ -124,72 +124,11 @@ if = {
 	recruit_character = SLO_julius_thorzo		#replacement navy chief, since SLO_jozef_turanec was a general irl
 }
 
-add_ideas = {
-	SLO_slovak_army
-	low_economic_mobilisation
-}
+add_ideas = { low_economic_mobilisation }
 
-if = {
-	limit = {
-		has_dlc = "Peace For Our Time"
-	}
-	add_ideas = {
-		SLO_clerical_politics
-		SLO_rapid_brigades
-	}
-}
 
-1939.1.1 = {
-	
-	add_political_power = 1198
-	add_command_power = 100
 
-	if = {
-		limit = {
-			has_dlc = "Peace For Our Time"
-		}
-		add_ideas = {
-			SLO_vojtech_tuka
-			SLO_stefan_jurech
-		}
-	}
 
-	#generic focuses
-	complete_national_focus = army_effort
-	complete_national_focus = equipment_effort
-	complete_national_focus = motorization_effort
-	complete_national_focus = aviation_effort
-	complete_national_focus = naval_effort
-	complete_national_focus = flexible_navy
-	complete_national_focus = industrial_effort
-	complete_national_focus = construction_effort
-	complete_national_focus = production_effort
-	
-	set_technology = {
-		#doctrines
-		#formation_flying = 1
-
-		#electronics
-		electronic_mechanical_engineering = 1
-		radio = 1
-		mechanical_computing = 1
-		computing_machine = 1
-
-		#industry
-		basic_machine_tools = 1
-		improved_machine_tools = 1
-		fuel_silos = 1
-		construction1 = 1
-		concentrated_industry = 1
-	}
-
-set_grand_doctrine = grand_battleplan
-set_grand_doctrine = new_battlefield_support
-
-	complete_special_project = {
-		project = sp:sp_air_radar
-	}
-}
 
 set_politics = {
 	ruling_party = fascism
@@ -206,3 +145,13 @@ set_popularities = {
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_SLO_martin_razus
 recruit_character = SP1106_SLO_imrich_karvas
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_SLO_03
+recruit_character = SP1110_SLO_04
+recruit_character = SP1110_SLO_05
+recruit_character = SP1110_SLO_06
+recruit_character = SP1110_SLO_07
+recruit_character = SP1110_SLO_08
+recruit_character = SP1110_SLO_09
+recruit_character = SP1110_SLO_10

@@ -105,3 +105,15 @@ recruit_character = KHI_junaid_khan
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_KHI_01
+recruit_character = SP1110_KHI_02
+recruit_character = SP1110_KHI_03
+recruit_character = SP1110_KHI_04
+recruit_character = SP1110_KHI_05
+recruit_character = SP1110_KHI_06
+recruit_character = SP1110_KHI_07
+recruit_character = SP1110_KHI_08
+recruit_character = SP1110_KHI_09
+recruit_character = SP1110_KHI_10

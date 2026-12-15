@@ -1,4 +1,4 @@
 characters = {
- SP1106_GUA_julio_domingo_bianchi_smout = { name = SP1106_GUA_julio_domingo_bianchi_smout portraits = { civilian = { small = "GFX_idea_sp1106_gua_gua_julio_domingo_bianchi_smout_1500cfd" } } advisor = { slot = political_advisor idea_token = SP1106_GUA_julio_domingo_bianchi_smout_advisor allowed = { original_tag = GUA } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_GUA_clemente_marroquin = { name = SP1106_GUA_clemente_marroquin portraits = { civilian = { small = "GFX_idea_sp1106_gua_gua_clemente_marroquin_022cf88" } } advisor = { slot = political_advisor idea_token = SP1106_GUA_clemente_marroquin_advisor allowed = { original_tag = GUA } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_GUA_julio_domingo_bianchi_smout = { name = SP1106_GUA_julio_domingo_bianchi_smout portraits = { civilian = {    small = "GFX_idea_sp1110_1500cfdf696042" }  army = {    small = "GFX_idea_sp1110_1500cfdf696042" }  navy = {  small = "GFX_idea_sp1110_1500cfdf696042" } } advisor = { slot = political_advisor idea_token = SP1106_GUA_julio_domingo_bianchi_smout_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = GUA } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
 }

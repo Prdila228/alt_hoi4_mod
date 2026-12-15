@@ -65,10 +65,7 @@ set_popularities = {
 
 ### VARIANTS ###
 # 1936 Start #
-IF = {
-	limit = { not = { has_dlc = "Man the Guns" } }
-	### Ship Variants ###
-}
+
 IF = {
 	limit = { has_dlc = "Man the Guns" }
 	create_equipment_variant = {
@@ -88,3 +85,15 @@ IF = {
 		}
 	}
 }
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_NAH_01
+recruit_character = SP1110_NAH_02
+recruit_character = SP1110_NAH_03
+recruit_character = SP1110_NAH_04
+recruit_character = SP1110_NAH_05
+recruit_character = SP1110_NAH_06
+recruit_character = SP1110_NAH_07
+recruit_character = SP1110_NAH_08
+recruit_character = SP1110_NAH_09
+recruit_character = SP1110_NAH_10

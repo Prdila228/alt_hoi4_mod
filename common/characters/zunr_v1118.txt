@@ -1,0 +1,1 @@
+characters = { ZUN_melnyk = { name = ZUN_melnyk portraits = { civilian = { large = "GFX_ZUN_melnyk" } } country_leader = { ideology = fascism_ideology expire = "1965.1.1" } } }

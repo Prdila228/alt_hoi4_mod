@@ -1,0 +1,43 @@
+{
+  "history_files_changed": {
+    "country": 259,
+    "state": 194
+  },
+  "removed": {
+    "vanilla set_variable": 2763,
+    "vanilla idea": 265,
+    "vanilla dynamic modifier or balance of power": 148,
+    "post-1936 history block": 519,
+    "vanilla opinion modifier": 40,
+    "empty inherited scope": 107,
+    "vanilla add_to_array": 43,
+    "vanilla timed idea": 3,
+    "vanilla history effect": 169,
+    "vanilla set_country_flag": 40,
+    "vanilla subtract_from_variable": 3,
+    "vanilla add_to_variable": 4,
+    "vanilla event call": 17,
+    "vanilla set_global_flag": 7,
+    "vanilla clamp_variable": 6,
+    "vanilla multiply_variable": 12,
+    "vanilla set_state_flag": 10,
+    "vanilla clr_country_flag": 3
+  },
+  "custom_idea_count": 761,
+  "custom_focus_count": 2202,
+  "custom_event_refs": 1592,
+  "directory_overrides": [
+    "common/national_focus",
+    "common/ideas",
+    "common/decisions",
+    "common/on_actions",
+    "common/ai_strategy_plans",
+    "common/ai_strategy",
+    "common/bookmarks",
+    "events",
+    "history/countries",
+    "history/states"
+  ],
+  "neutral_core_laws": 18,
+  "empty_conditional_blocks_removed": 129
+}

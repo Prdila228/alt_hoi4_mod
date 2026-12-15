@@ -32,41 +32,7 @@ recruit_character = PUE_ar
 recruit_character = PUE_acgs
 
 
-1939.1.1 = {
-	#generic focuses
-	complete_national_focus = army_effort
-	complete_national_focus = equipment_effort
-	complete_national_focus = motorization_effort
-	complete_national_focus = aviation_effort
-	complete_national_focus = naval_effort
-	complete_national_focus = flexible_navy
-	complete_national_focus = industrial_effort
-	complete_national_focus = construction_effort
-	complete_national_focus = production_effort
-	
-	set_technology = {
 
-		#electronics
-		electronic_mechanical_engineering = 1
-		radio = 1
-		mechanical_computing = 1
-
-		#industry
-		basic_machine_tools = 1
-		improved_machine_tools = 1
-		advanced_machine_tools = 1
-		construction1 = 1
-		construction2 = 1
-		dispersed_industry = 1
-		dispersed_industry2 = 1
-	}
-
-set_grand_doctrine = grand_battleplan
-
-	complete_special_project = {
-		project = sp:sp_air_radar
-	}
-}
 set_politics = {
 	ruling_party = democratic
 	last_election = "1936.1.1"
@@ -93,5 +59,16 @@ set_popularities = {
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_PUE_antonio_rafael_barcelo
-recruit_character = SP1106_PUE_santiago_iglesias_pantin
-recruit_character = SP1106_PUE_luis_munoz_marin
+
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_PUE_02
+recruit_character = SP1110_PUE_03
+recruit_character = SP1110_PUE_04
+recruit_character = SP1110_PUE_05
+recruit_character = SP1110_PUE_06
+recruit_character = SP1110_PUE_07
+recruit_character = SP1110_PUE_08
+recruit_character = SP1110_PUE_09
+recruit_character = SP1110_PUE_10

@@ -110,3 +110,15 @@ set_popularities = {
 }
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_BOU_01
+recruit_character = SP1110_BOU_02
+recruit_character = SP1110_BOU_03
+recruit_character = SP1110_BOU_04
+recruit_character = SP1110_BOU_05
+recruit_character = SP1110_BOU_06
+recruit_character = SP1110_BOU_07
+recruit_character = SP1110_BOU_08
+recruit_character = SP1110_BOU_09
+recruit_character = SP1110_BOU_10

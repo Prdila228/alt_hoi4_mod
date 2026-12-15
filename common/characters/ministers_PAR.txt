@@ -1,4 +1,4 @@
 characters = {
- SP1106_PAR_justo_pastor_prieto = { name = SP1106_PAR_justo_pastor_prieto portraits = { civilian = { small = "GFX_idea_sp1106_par_par_justo_pastor_prieto_73f2d05" } } advisor = { slot = political_advisor idea_token = SP1106_PAR_justo_pastor_prieto_advisor allowed = { original_tag = PAR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_PAR_cecilio_baez_gonzalez = { name = SP1106_PAR_cecilio_baez_gonzalez portraits = { civilian = { small = "GFX_idea_sp1106_par_par_cecilio_baez_gonzalez_7f95756" } } advisor = { slot = political_advisor idea_token = SP1106_PAR_cecilio_baez_gonzalez_advisor allowed = { original_tag = PAR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_PAR_justo_pastor_prieto = { name = SP1106_PAR_justo_pastor_prieto portraits = { civilian = {    small = "GFX_idea_sp1110_73f2d0592da194" }  army = {    small = "GFX_idea_sp1110_73f2d0592da194" }  navy = {  small = "GFX_idea_sp1110_73f2d0592da194" } } advisor = { slot = political_advisor idea_token = SP1106_PAR_justo_pastor_prieto_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = PAR } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
 }

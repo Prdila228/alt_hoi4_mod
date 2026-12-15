@@ -198,12 +198,8 @@ if = {
 
 
 
-	SPR_enrique_lister = {
-		set_character_flag = SPR_do_not_align_me_flag
-	}
-	SPR_valentin_gonzalez = {
-		set_character_flag = SPR_do_not_align_me_flag
-	}
+	
+	
 }
 
 set_research_slots = 3
@@ -281,17 +277,9 @@ set_stability = 0.5
 
 
 
-if = {
-	limit = {
-		NOT = { has_dlc = "La Resistance" }
-	}
-}
 
-if = {
-	limit = {
-		has_dlc = "La Resistance"
-	}
-}
+
+
 
 ### VARIANTS ###
 # 1936 Start #
@@ -492,12 +480,22 @@ if = {
 # 1939 Start #
 
 # The historical Spanish Civil War does not exist in this timeline.
-set_global_flag = scw_over
+
 set_popularities = { democratic = 60 fascism = 15 communism = 15 neutrality = 10 }
 set_stability = 0.60
 set_war_support = 0.25
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_SPR_jose_giral_pereira
-recruit_character = SP1106_SPR_manuel_portela_valladares
+
 recruit_character = SP1106_SPR_domingo_batet_mestre
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_SPR_02
+recruit_character = SP1110_SPR_03
+recruit_character = SP1110_SPR_04
+recruit_character = SP1110_SPR_05
+recruit_character = SP1110_SPR_06
+recruit_character = SP1110_SPR_08
+recruit_character = SP1110_SPR_09
+recruit_character = SP1110_SPR_10

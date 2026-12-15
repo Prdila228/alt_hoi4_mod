@@ -110,3 +110,15 @@ set_popularities = {
 }
 
 recruit_character = CPS_ratsadanay
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_CPS_01
+recruit_character = SP1110_CPS_02
+recruit_character = SP1110_CPS_03
+recruit_character = SP1110_CPS_04
+recruit_character = SP1110_CPS_05
+recruit_character = SP1110_CPS_06
+recruit_character = SP1110_CPS_07
+recruit_character = SP1110_CPS_08
+recruit_character = SP1110_CPS_09
+recruit_character = SP1110_CPS_10

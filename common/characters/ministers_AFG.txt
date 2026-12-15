@@ -1,4 +1,4 @@
 characters = {
- SP1106_AFG_muhammad_aziz_khan = { name = SP1106_AFG_muhammad_aziz_khan portraits = { civilian = { small = "GFX_idea_sp1106_afg_afg_muhammad_aziz_khan_0970e47" } } advisor = { slot = political_advisor idea_token = SP1106_AFG_muhammad_aziz_khan_advisor allowed = { original_tag = AFG } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_AFG_mohammed_kabir_ludin = { name = SP1106_AFG_mohammed_kabir_ludin portraits = { civilian = { small = "GFX_idea_sp1106_afg_afg_mohammed_kabir_ludin_3ede839" } } advisor = { slot = political_advisor idea_token = SP1106_AFG_mohammed_kabir_ludin_advisor allowed = { original_tag = AFG } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_AFG_muhammad_aziz_khan = { name = SP1106_AFG_muhammad_aziz_khan portraits = { civilian = {    small = "GFX_idea_sp1110_0970e47d5b71bf" }  army = {    small = "GFX_idea_sp1110_0970e47d5b71bf" }  navy = {  small = "GFX_idea_sp1110_0970e47d5b71bf" } } advisor = { slot = political_advisor idea_token = SP1106_AFG_muhammad_aziz_khan_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = AFG } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
 }

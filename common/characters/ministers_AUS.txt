@@ -1,6 +1,6 @@
 characters = {
- SP1106_AUS_eduard_heinl = { name = SP1106_AUS_eduard_heinl portraits = { civilian = { small = "GFX_idea_sp1106_aus_aus_eduard_heinl_1c30f08" } } advisor = { slot = political_advisor idea_token = SP1106_AUS_eduard_heinl_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_AUS_ernst_streeruwitz = { name = SP1106_AUS_ernst_streeruwitz portraits = { civilian = { small = "GFX_idea_sp1106_aus_aus_ernst_streeruwitz_a9d4de0" } } advisor = { slot = political_advisor idea_token = SP1106_AUS_ernst_streeruwitz_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_AUS_karl_renner = { name = SP1106_AUS_karl_renner portraits = { civilian = { small = "GFX_idea_sp1106_aus_aus_karl_renner_6cd6759" } } advisor = { slot = political_advisor idea_token = SP1106_AUS_karl_renner_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_AUS_otto_ender = { name = SP1106_AUS_otto_ender portraits = { civilian = { small = "GFX_idea_sp1106_aus_aus_otto_ender_edca930" } } advisor = { slot = political_advisor idea_token = SP1106_AUS_otto_ender_advisor allowed = { original_tag = AUS } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_AUS_eduard_heinl = { name = SP1106_AUS_eduard_heinl portraits = { civilian = {    small = "GFX_idea_sp1110_1c30f0866ef2dc" }  army = {    small = "GFX_idea_sp1110_1c30f0866ef2dc" }  navy = {  small = "GFX_idea_sp1110_1c30f0866ef2dc" } } advisor = { slot = political_advisor idea_token = SP1106_AUS_eduard_heinl_advisor   traits = { captain_of_industry } cost = 150   allowed = { original_tag = AUS } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
+ 
 }

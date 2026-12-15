@@ -1,4 +1,4 @@
-SOV = { set_autonomy = { target = UKR autonomy_state = autonomy_puppet freedom_level = 0.15 } }
+﻿SOV = { set_autonomy = { target = UKR autonomy_state = autonomy_puppet freedom_level = 0.15 } }
 capital = 202 #Kiev
 
 set_oob = "SP64_UKR_1936"
@@ -126,10 +126,16 @@ recruit_character = SP97_UKR_shulhyn
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_UKR_dmitri_doroshenko
-recruit_character = SP1106_UKR_isaak_mazepa
-recruit_character = SP1106_UKR_volodymyr_starosolskyi
+
+
 recruit_character = SP1106_UKR_mykhailo_tymofiiv
 recruit_character = SP1106_UKR_oleksander_hrekiv
 recruit_character = SP1106_UKR_mykola_kapustianskyi
 recruit_character = SP1106_UKR_mykhailo_bilynskyi
 recruit_character = SP1106_UKR_viktor_pavlenko
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_UKR_03
+recruit_character = SP1110_UKR_08
+recruit_character = SP1110_UKR_09
+recruit_character = SP1110_UKR_10

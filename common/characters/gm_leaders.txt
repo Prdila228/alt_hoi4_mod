@@ -9,8 +9,8 @@ characters = {
   name = GM_SOV_kerensky portraits = { civilian = { large = "GFX_SP55_portrait_GM_SOV_kerensky" } } country_leader = { ideology = liberalism expire = "1965.1.1" }
  }
  GM_WGR_adenauer = {
-  name = GM_WGR_adenauer portraits = { civilian = { large = "GFX_SP55_portrait_GM_WGR_adenauer" small = "GFX_idea_sp1106_ger_ger_konrad_adenauer_7422549" } } country_leader = { ideology = conservatism expire = "1965.1.1" }
-  advisor = { slot = political_advisor idea_token = SP1106_GM_WGR_adenauer_advisor allowed = { original_tag = WGR } available = { always = yes } traits = { captain_of_industry } cost = 150 ai_will_do = { factor = 1 } }
+  name = GM_WGR_adenauer portraits = { civilian = {  large = "GFX_SP55_portrait_GM_WGR_adenauer"   small = "GFX_idea_sp1110_7422549de8aba7" }  army = {    small = "GFX_idea_sp1110_7422549de8aba7" }  navy = {  small = "GFX_idea_sp1110_7422549de8aba7" } } country_leader = { ideology = conservatism expire = "1965.1.1" }
+  advisor = { slot = political_advisor idea_token = SP1106_GM_WGR_adenauer_advisor   traits = { captain_of_industry } cost = 150   allowed = { original_tag = WGR } available = { always = yes } ai_will_do = { factor = 1 } }
  }
  GM_ARM_khatissian = {
   name = GM_ARM_khatissian portraits = { civilian = { large = "GFX_SP55_portrait_GM_ARM_khatissian" } } country_leader = { ideology = conservatism expire = "1965.1.1" }

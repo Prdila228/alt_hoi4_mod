@@ -1,9 +1,0 @@
-SP68_disable_vanilla_paranoia = {
- if = { limit = { has_country_flag = SOV_paranoia_system_active_flag }
-  clr_country_flag = SOV_paranoia_system_active_flag
-  log = "SP68: blocked inherited Soviet paranoia activation"
- }
- clr_country_flag = SOV_debug_show_paranoia_system_flag
- clr_country_flag = SOV_paranoia_conducting_inspection_flag
- clr_country_flag = SOV_purge_event_unavoidable_flag
-}

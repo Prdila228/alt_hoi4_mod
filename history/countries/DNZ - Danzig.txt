@@ -138,3 +138,15 @@ create_country_leader = {
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_DNZ_01
+recruit_character = SP1110_DNZ_02
+recruit_character = SP1110_DNZ_03
+recruit_character = SP1110_DNZ_04
+recruit_character = SP1110_DNZ_05
+recruit_character = SP1110_DNZ_06
+recruit_character = SP1110_DNZ_07
+recruit_character = SP1110_DNZ_08
+recruit_character = SP1110_DNZ_09
+recruit_character = SP1110_DNZ_10

@@ -108,3 +108,15 @@ recruit_character = VGE_aleksander_heck
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_VGE_01
+recruit_character = SP1110_VGE_02
+recruit_character = SP1110_VGE_03
+recruit_character = SP1110_VGE_04
+recruit_character = SP1110_VGE_05
+recruit_character = SP1110_VGE_06
+recruit_character = SP1110_VGE_07
+recruit_character = SP1110_VGE_08
+recruit_character = SP1110_VGE_09
+recruit_character = SP1110_VGE_10

@@ -1,5 +1,5 @@
 characters = {
- SP1106_COS_otilio_ulate_blanco = { name = SP1106_COS_otilio_ulate_blanco portraits = { civilian = { small = "GFX_idea_sp1106_cos_cos_otilio_ulate_blanco_4647a48" } } advisor = { slot = political_advisor idea_token = SP1106_COS_otilio_ulate_blanco_advisor allowed = { original_tag = COS } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_COS_alberto_echandi_montero = { name = SP1106_COS_alberto_echandi_montero portraits = { civilian = { small = "GFX_idea_sp1106_cos_cos_alberto_echandi_montero_f7dd576" } } advisor = { slot = political_advisor idea_token = SP1106_COS_alberto_echandi_montero_advisor allowed = { original_tag = COS } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_COS_ricardo_castro_beeche = { name = SP1106_COS_ricardo_castro_beeche portraits = { civilian = { small = "GFX_idea_sp1106_cos_cos_ricardo_castro_beeche_f18c0d2" } } advisor = { slot = political_advisor idea_token = SP1106_COS_ricardo_castro_beeche_advisor allowed = { original_tag = COS } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_COS_otilio_ulate_blanco = { name = SP1106_COS_otilio_ulate_blanco portraits = { civilian = {    small = "GFX_idea_sp1110_4647a48e93b607" }  army = {    small = "GFX_idea_sp1110_4647a48e93b607" }  navy = {  small = "GFX_idea_sp1110_4647a48e93b607" } } advisor = { slot = political_advisor idea_token = SP1106_COS_otilio_ulate_blanco_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = COS } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
 }

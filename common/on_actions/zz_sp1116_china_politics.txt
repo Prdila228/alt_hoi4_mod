@@ -1,0 +1,3 @@
+on_actions = {
+ on_startup = { effect = { CHI = { if = { limit = { exists = yes NOT = { has_country_flag = SP1116_china_politics_initialized } } set_politics = { ruling_party = neutrality elections_allowed = no } set_popularities = { democratic = 0 fascism = 2 communism = 7 neutrality = 91 } set_country_flag = SP1116_china_politics_initialized } } } }
+}

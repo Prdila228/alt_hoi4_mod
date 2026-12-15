@@ -1,0 +1,8 @@
+SP112_AUS_finish_reconquest = {
+ if = { limit = { country_exists = HUN has_war_with = HUN }
+  annex_country = { target = HUN transfer_troops = no }
+  if = { limit = { owns_state = 43 } drop_cosmetic_tag = yes }
+  clr_country_flag = SP112_AUS_hungary_reconquest
+  add_stability = 0.05
+ }
+}

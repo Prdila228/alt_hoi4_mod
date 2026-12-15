@@ -1,5 +1,5 @@
 characters = {
- SP1106_PHI_quintin_paredes = { name = SP1106_PHI_quintin_paredes portraits = { civilian = { small = "GFX_idea_sp1106_phi_phi_quintin_paredes_9d4da7b" } } advisor = { slot = political_advisor idea_token = SP1106_PHI_quintin_paredes_advisor allowed = { original_tag = PHI } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_PHI_felix_pestana = { name = SP1106_PHI_felix_pestana portraits = { civilian = { small = "GFX_idea_sp1106_phi_phi_felix_pestana_090043b" } } advisor = { slot = political_advisor idea_token = SP1106_PHI_felix_pestana_advisor allowed = { original_tag = PHI } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_PHI_augusto_jurado = { name = SP1106_PHI_augusto_jurado portraits = { civilian = { small = "GFX_idea_sp1106_phi_phi_augusto_jurado_f4a0ded" } } advisor = { slot = political_advisor idea_token = SP1106_PHI_augusto_jurado_advisor allowed = { original_tag = PHI } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_PHI_quintin_paredes = { name = SP1106_PHI_quintin_paredes portraits = { civilian = {    small = "GFX_idea_sp1110_9d4da7bf35167c" }  army = {    small = "GFX_idea_sp1110_9d4da7bf35167c" }  navy = {  small = "GFX_idea_sp1110_9d4da7bf35167c" } } advisor = { slot = political_advisor idea_token = SP1106_PHI_quintin_paredes_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = PHI } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
 }

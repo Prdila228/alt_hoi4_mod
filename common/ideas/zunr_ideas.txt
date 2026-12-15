@@ -1,0 +1,55 @@
+ideas = {
+	country = {
+		ZUN_galician_army_idea = {
+			picture = GAL_Genshtab_idea
+			removal_cost = -1
+			modifier = {
+				experience_gain_army_factor = 0.15
+				land_reinforce_rate = 0.05
+			}
+		}
+		ZUN_fortification_idea = {
+			picture = GAL_the_last_battle_idea
+			removal_cost = -1
+			modifier = {
+				army_defence_factor = 0.10
+			}
+		}
+		ZUN_partisan_idea = {
+			picture = GAL_Partiz_idea
+			removal_cost = -1
+			modifier = {
+				resistance_growth_on_our_core = 0.25
+				equipment_capture_factor = 0.25
+			}
+		}
+		ZUN_central_rada_idea = {
+			picture = GAL_rada_idea
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.10
+				stability_factor = 0.05
+			}
+		}
+		ZUN_officer_shortage_idea = {
+			picture = GAL_Walc_idea
+			removal_cost = -1
+			modifier = {
+				army_org_factor = -0.20
+				army_org_regain = -0.25
+				land_reinforce_rate = -0.15
+				experience_gain_army_factor = -0.15
+				training_time_factor = 0.15
+			}
+		}
+		ZUN_intelligentsia_shortage_idea = {
+			picture = GAL_siln_kultur_idea
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = -0.10
+				political_power_gain = -0.10
+				stability_factor = -0.05
+			}
+		}
+	}
+}

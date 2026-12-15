@@ -573,3 +573,15 @@ if = {
 		}
 	}
 }
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_SPM_01
+recruit_character = SP1110_SPM_02
+recruit_character = SP1110_SPM_03
+recruit_character = SP1110_SPM_04
+recruit_character = SP1110_SPM_05
+recruit_character = SP1110_SPM_06
+recruit_character = SP1110_SPM_07
+recruit_character = SP1110_SPM_08
+recruit_character = SP1110_SPM_09
+recruit_character = SP1110_SPM_10

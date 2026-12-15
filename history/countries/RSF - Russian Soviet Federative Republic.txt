@@ -1,4 +1,4 @@
-# Dormant country history. No state ownership, release, war, or player switch.
+﻿# Dormant country history. No state ownership, release, war, or player switch.
 capital = 219
 set_research_slots = 3
 set_stability = 0.55
@@ -13,9 +13,9 @@ recruit_character = SP96_RSF_trotsky
 recruit_character = SP71_RSF_bukharin
 recruit_character = SP74_RSF_rykov
 recruit_character = SP74_RSF_tomsky
-recruit_character = SP74_RSF_sokolnikov
+
 recruit_character = SP74_RSF_kollontai
-recruit_character = SP74_RSF_tupolev
+
 recruit_character = SP74_RSF_tukhachevsky
 recruit_character = SP74_RSF_shaposhnikov
 recruit_character = SP74_RSF_zhukov
@@ -36,9 +36,12 @@ recruit_character = SP97_RSF_malinovsky
 recruit_character = SP97_RSF_vatutin
 
 # v1.10.6: national cabinet appointments
-recruit_character = SP1106_RSF_anatoly_lunacharsky
-recruit_character = SP1106_RSF_valerian_kuybyshev
+
+
 recruit_character = SP1106_RSF_ivan_isakov
 recruit_character = SP1106_RSF_vasily_khripin
-recruit_character = SP1106_RSF_karl_radek
-recruit_character = SP1106_RSF_aleksandr_shlyapnikov
+
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_RSF_10

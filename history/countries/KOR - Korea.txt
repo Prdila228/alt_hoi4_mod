@@ -36,5 +36,16 @@ recruit_character = KOR_pak_hon_yong
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_KOR_kim_gyu_sik
-recruit_character = SP1106_KOR_yuh_woon_hyung
-recruit_character = SP1106_KOR_kim_won_bong
+
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_KOR_02
+recruit_character = SP1110_KOR_03
+recruit_character = SP1110_KOR_04
+recruit_character = SP1110_KOR_05
+recruit_character = SP1110_KOR_06
+recruit_character = SP1110_KOR_07
+recruit_character = SP1110_KOR_08
+recruit_character = SP1110_KOR_09
+recruit_character = SP1110_KOR_10

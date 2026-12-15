@@ -1,5 +1,5 @@
 characters = {
- SP1106_PUE_antonio_rafael_barcelo = { name = SP1106_PUE_antonio_rafael_barcelo portraits = { civilian = { small = "GFX_idea_sp1106_pue_pue_antonio_rafael_barcelo_5c8fbe1" } } advisor = { slot = political_advisor idea_token = SP1106_PUE_antonio_rafael_barcelo_advisor allowed = { original_tag = PUE } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_PUE_santiago_iglesias_pantin = { name = SP1106_PUE_santiago_iglesias_pantin portraits = { civilian = { small = "GFX_idea_sp1106_pue_pue_santiago_iglesias_pantin_f1a9479" } } advisor = { slot = political_advisor idea_token = SP1106_PUE_santiago_iglesias_pantin_advisor allowed = { original_tag = PUE } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_PUE_luis_munoz_marin = { name = SP1106_PUE_luis_munoz_marin portraits = { civilian = { small = "GFX_idea_sp1106_pue_pue_luis_munoz_marin_fd43e64" } } advisor = { slot = political_advisor idea_token = SP1106_PUE_luis_munoz_marin_advisor allowed = { original_tag = PUE } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_PUE_antonio_rafael_barcelo = { name = SP1106_PUE_antonio_rafael_barcelo portraits = { civilian = {    small = "GFX_idea_sp1110_5c8fbe18a17499" }  army = {    small = "GFX_idea_sp1110_5c8fbe18a17499" }  navy = {  small = "GFX_idea_sp1110_5c8fbe18a17499" } } advisor = { slot = political_advisor idea_token = SP1106_PUE_antonio_rafael_barcelo_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = PUE } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
 }

@@ -653,10 +653,10 @@ russian_civilwar = {
 	
 	#Туркестанский фронт
 	ZKS = {
-		if = { limit = { country_exists = TMS NOT = { has_war_with = TMS } } declare_war_on = { target = TMS type = SP102_turkestan_annex } }
-		if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } } declare_war_on = { target = UZB type = SP102_turkestan_annex } }
-		if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } } declare_war_on = { target = KYR type = SP102_turkestan_annex } }
-		if = { limit = { country_exists = TSR NOT = { has_war_with = TSR } } declare_war_on = { target = TSR type = SP102_turkestan_annex } }
+		if = { limit = { country_exists = TMS NOT = { has_war_with = TMS } } SP112_threat_snapshot = yes create_wargoal = { target = TMS type = SP102_turkestan_annex expire = 30 } declare_war_on = { target = TMS type = SP102_turkestan_annex } SP112_threat_restore = yes }
+		if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } } SP112_threat_snapshot = yes create_wargoal = { target = UZB type = SP102_turkestan_annex expire = 30 } declare_war_on = { target = UZB type = SP102_turkestan_annex } SP112_threat_restore = yes }
+		if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } } SP112_threat_snapshot = yes create_wargoal = { target = KYR type = SP102_turkestan_annex expire = 30 } declare_war_on = { target = KYR type = SP102_turkestan_annex } SP112_threat_restore = yes }
+		if = { limit = { country_exists = TSR NOT = { has_war_with = TSR } } SP112_threat_snapshot = yes create_wargoal = { target = TSR type = SP102_turkestan_annex expire = 30 } declare_war_on = { target = TSR type = SP102_turkestan_annex } SP112_threat_restore = yes }
 		division_template = {
 			name = "Officery"
 			division_names_group = SOV_INF_01
@@ -721,9 +721,9 @@ russian_civilwar = {
 			ideology = communism
 			popularity = -0.3
 		}
-		if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } } declare_war_on = { target = UZB type = SP102_turkestan_annex } }
-		if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } } declare_war_on = { target = KYR type = SP102_turkestan_annex } }
-		if = { limit = { country_exists = TSR NOT = { has_war_with = TSR } } declare_war_on = { target = TSR type = SP102_turkestan_annex } }
+		if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } } SP112_threat_snapshot = yes create_wargoal = { target = UZB type = SP102_turkestan_annex expire = 30 } declare_war_on = { target = UZB type = SP102_turkestan_annex } SP112_threat_restore = yes }
+		if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } } SP112_threat_snapshot = yes create_wargoal = { target = KYR type = SP102_turkestan_annex expire = 30 } declare_war_on = { target = KYR type = SP102_turkestan_annex } SP112_threat_restore = yes }
+		if = { limit = { country_exists = TSR NOT = { has_war_with = TSR } } SP112_threat_snapshot = yes create_wargoal = { target = TSR type = SP102_turkestan_annex expire = 30 } declare_war_on = { target = TSR type = SP102_turkestan_annex } SP112_threat_restore = yes }
 		division_template = {
 			name = "Asker"
 			division_names_group = SOV_INF_01
@@ -768,8 +768,8 @@ russian_civilwar = {
 			ideology = communism
 			popularity = 0.1
 		}
-		if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } } declare_war_on = { target = UZB type = SP102_turkestan_annex } }
-		if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } } declare_war_on = { target = KYR type = SP102_turkestan_annex } }
+		if = { limit = { country_exists = UZB NOT = { has_war_with = UZB } } SP112_threat_snapshot = yes create_wargoal = { target = UZB type = SP102_turkestan_annex expire = 30 } declare_war_on = { target = UZB type = SP102_turkestan_annex } SP112_threat_restore = yes }
+		if = { limit = { country_exists = KYR NOT = { has_war_with = KYR } } SP112_threat_snapshot = yes create_wargoal = { target = KYR type = SP102_turkestan_annex expire = 30 } declare_war_on = { target = KYR type = SP102_turkestan_annex } SP112_threat_restore = yes }
 		division_template = {
 			name = "Krestiyanske Opolchenya"
 			division_names_group = SOV_INF_01

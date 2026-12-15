@@ -1,0 +1,3 @@
+characters = {
+ SP1110_RSF_10 = { name = SP1110_RSF_10 portraits = { civilian = { small = "GFX_idea_sp1110_1f042df867243d" } army = { small = "GFX_idea_sp1110_1f042df867243d" } navy = { small = "GFX_idea_sp1110_1f042df867243d" } } advisor = { slot = theorist ledger = army idea_token = SP1110_RSF_10_advisor allowed = { original_tag = RSF } available = { always = yes } traits = { military_theorist } cost = 150 ai_will_do = { factor = 1 } } }
+}

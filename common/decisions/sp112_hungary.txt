@@ -1,0 +1,9 @@
+SP112_AUS_reconquest_category = {
+ SP112_AUS_reclaim_hungary = {
+  icon = generic_prepare_civil_war cost = 50 fire_only_once = no
+  visible = { country_exists = HUN has_global_flag = SP39_hungarian_secession }
+  available = { has_war = no is_subject = no country_exists = HUN HUN = { has_war = no is_subject = no } NOT = { has_truce_with = HUN } NOT = { is_in_faction_with = HUN } }
+  ai_will_do = { factor = 50 modifier = { factor = 0 strength_ratio = { tag = HUN ratio < 0.85 } } }
+  complete_effect = { if = { limit = { has_war = no country_exists = HUN HUN = { has_war = no is_subject = no } NOT = { is_in_faction_with = HUN } NOT = { has_truce_with = HUN } } set_country_flag = SP112_AUS_hungary_reconquest create_wargoal = { target = HUN type = SP112_hungarian_reconquest expire = 30 } declare_war_on = { target = HUN type = SP112_hungarian_reconquest } } }
+ }
+}

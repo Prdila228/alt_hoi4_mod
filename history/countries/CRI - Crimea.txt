@@ -1,4 +1,4 @@
-capital = 137
+﻿capital = 137
 
 #oob = "CRI_1936"
 
@@ -114,5 +114,15 @@ recruit_character = SP101_CRI_bela_kun
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_CRI_jafer_seidamet
-recruit_character = SP1106_CRI_asan_sabri_ayvazov
-recruit_character = SP1106_CRI_ablyakim_ilmiy
+
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_CRI_03
+recruit_character = SP1110_CRI_04
+recruit_character = SP1110_CRI_05
+recruit_character = SP1110_CRI_06
+recruit_character = SP1110_CRI_07
+recruit_character = SP1110_CRI_08
+recruit_character = SP1110_CRI_09
+recruit_character = SP1110_CRI_10

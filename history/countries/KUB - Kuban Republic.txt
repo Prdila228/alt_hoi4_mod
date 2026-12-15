@@ -1,4 +1,4 @@
-capital = 234
+﻿capital = 234
 
 set_research_slots = 2
 
@@ -90,5 +90,14 @@ promote_character = { character = SP94_KUB_ivanys ideology = despotism }
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_KUB_luka_bych
-recruit_character = SP1106_KUB_kuzma_bezkrovnyi
-recruit_character = SP1106_KUB_daniil_skobtsov
+
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_KUB_02
+recruit_character = SP1110_KUB_03
+recruit_character = SP1110_KUB_05
+recruit_character = SP1110_KUB_06
+recruit_character = SP1110_KUB_08
+recruit_character = SP1110_KUB_09
+recruit_character = SP1110_KUB_10

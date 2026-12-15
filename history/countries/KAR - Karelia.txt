@@ -110,3 +110,15 @@ recruit_character = KAR_jalmari_takkinen
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_KAR_01
+recruit_character = SP1110_KAR_02
+recruit_character = SP1110_KAR_03
+recruit_character = SP1110_KAR_04
+recruit_character = SP1110_KAR_05
+recruit_character = SP1110_KAR_06
+recruit_character = SP1110_KAR_07
+recruit_character = SP1110_KAR_08
+recruit_character = SP1110_KAR_09
+recruit_character = SP1110_KAR_10

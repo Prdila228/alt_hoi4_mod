@@ -107,3 +107,15 @@ recruit_character = LAO_sisavang_vong
 recruit_character = LAO_kou_voravong
 recruit_character = LAO_souphanouvong
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_LAO_01
+recruit_character = SP1110_LAO_02
+recruit_character = SP1110_LAO_03
+recruit_character = SP1110_LAO_04
+recruit_character = SP1110_LAO_05
+recruit_character = SP1110_LAO_06
+recruit_character = SP1110_LAO_07
+recruit_character = SP1110_LAO_08
+recruit_character = SP1110_LAO_09
+recruit_character = SP1110_LAO_10

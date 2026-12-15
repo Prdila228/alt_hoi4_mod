@@ -58,7 +58,7 @@ if = {
 }
 recruit_character = KUR_qazi_muhamad
 recruit_character = KUR_mahmud_barzanji
-recruit_character = KUR_haji_baba
+
 recruit_character = KUR_seyid_riza
 recruit_character = GM_KUR_bedir
 set_politics = {
@@ -77,6 +77,16 @@ set_oob = "SP23_KUR_1936"
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_KUR_jaladat_ali_badirkhan
-recruit_character = SP1106_KUR_nuri_dersimi
-recruit_character = SP1106_KUR_sheikh_ahmad_barzani
+
+
 recruit_character = SP1106_KUR_mustapha_barzani
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_KUR_02
+recruit_character = SP1110_KUR_03
+recruit_character = SP1110_KUR_05
+recruit_character = SP1110_KUR_06
+recruit_character = SP1110_KUR_07
+recruit_character = SP1110_KUR_08
+recruit_character = SP1110_KUR_09
+recruit_character = SP1110_KUR_10

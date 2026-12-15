@@ -106,3 +106,15 @@ recruit_character = TRA_mt
 recruit_character = TRA_ai2
 recruit_character = TRA_coi
 recruit_character = TRA_acr
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_TRA_01
+recruit_character = SP1110_TRA_02
+recruit_character = SP1110_TRA_03
+recruit_character = SP1110_TRA_04
+recruit_character = SP1110_TRA_05
+recruit_character = SP1110_TRA_06
+recruit_character = SP1110_TRA_07
+recruit_character = SP1110_TRA_08
+recruit_character = SP1110_TRA_09
+recruit_character = SP1110_TRA_10

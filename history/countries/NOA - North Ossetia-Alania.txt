@@ -101,3 +101,15 @@ set_popularities = {
 recruit_character = NOA_vasily_lemayev
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_NOA_01
+recruit_character = SP1110_NOA_02
+recruit_character = SP1110_NOA_03
+recruit_character = SP1110_NOA_04
+recruit_character = SP1110_NOA_05
+recruit_character = SP1110_NOA_06
+recruit_character = SP1110_NOA_07
+recruit_character = SP1110_NOA_08
+recruit_character = SP1110_NOA_09
+recruit_character = SP1110_NOA_10

@@ -108,3 +108,15 @@ recruit_character = ALT_samuil_yufit
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_ALT_01
+recruit_character = SP1110_ALT_02
+recruit_character = SP1110_ALT_03
+recruit_character = SP1110_ALT_04
+recruit_character = SP1110_ALT_05
+recruit_character = SP1110_ALT_06
+recruit_character = SP1110_ALT_07
+recruit_character = SP1110_ALT_08
+recruit_character = SP1110_ALT_09
+recruit_character = SP1110_ALT_10

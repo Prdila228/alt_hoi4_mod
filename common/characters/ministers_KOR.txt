@@ -1,5 +1,5 @@
 characters = {
- SP1106_KOR_kim_gyu_sik = { name = SP1106_KOR_kim_gyu_sik portraits = { civilian = { small = "GFX_idea_sp1106_kor_kor_kim_gyu_sik_ffeaac3" } } advisor = { slot = political_advisor idea_token = SP1106_KOR_kim_gyu_sik_advisor allowed = { original_tag = KOR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_KOR_yuh_woon_hyung = { name = SP1106_KOR_yuh_woon_hyung portraits = { civilian = { small = "GFX_idea_sp1106_kor_kor_yuh_woon_hyung_4ffda5c" } } advisor = { slot = political_advisor idea_token = SP1106_KOR_yuh_woon_hyung_advisor allowed = { original_tag = KOR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_KOR_kim_won_bong = { name = SP1106_KOR_kim_won_bong portraits = { civilian = { small = "GFX_idea_sp1106_kor_kor_kim_won_bong_d5dae2c" } } advisor = { slot = political_advisor idea_token = SP1106_KOR_kim_won_bong_advisor allowed = { original_tag = KOR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_KOR_kim_gyu_sik = { name = SP1106_KOR_kim_gyu_sik portraits = { civilian = {    small = "GFX_idea_sp1110_ffeaac357c345a" }  army = {    small = "GFX_idea_sp1110_ffeaac357c345a" }  navy = {  small = "GFX_idea_sp1110_ffeaac357c345a" } } advisor = { slot = political_advisor idea_token = SP1106_KOR_kim_gyu_sik_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = KOR } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
 }

@@ -1,0 +1,7 @@
+# v1.11.0 — Staff audit and regional rollback
+
+Base: v1.10.8, with the v1.10.9 German reunification AI and four advisor removals retained. The six new regional faction tags, their civil wars, events, triggers, on-actions, flags, leaders, focuses, war goal and localisation are absent. Finland keeps its original political paths and has an independent reconstruction ending instead of Baltic federation or a new civil war. Belarus and Kazakhstan use their v1.10.8 trees. The Russian and Ukrainian wars are preserved.
+
+Staff: {"tags": 374, "roles": 3749, "retained": 268, "new": 3481, "named": 210, "generic": 3271, "art": 549, "removed": 0, "removed_characters": 0, "min": 10, "max": 12, "pol": 10, "pre": 10, "ger": 10}. Every existing mod-defined advisor role was checked against ministers.zip. Every retained/new appointment uses a new sprite converted directly from the original 64x64 PNG. Generic office holders use generic art from ministers.zip and are named by office rather than assigned invented historical names. A recurring whitelist audit removes vanilla and DLC advisor roles without retiring the underlying generals, admirals or leaders. The known vanilla generic-advisor history file is overridden. Other vanilla files are not available locally; legacy idea-based advisors or DLC-specific runtime behavior may still require an in-game check. No HOI4 runtime test was possible.
+
+See staff_audit_v1110.csv and removed_staff_v1110.csv for all entries. Start a new game.

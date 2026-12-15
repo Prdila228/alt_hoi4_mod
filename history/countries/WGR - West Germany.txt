@@ -163,5 +163,15 @@ add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 500 }
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_WGR_thomas_dehler
-recruit_character = SP1106_WGR_heinrich_bruening
-recruit_character = SP1106_WGR_carl_friedrich_goerdeler
+
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_WGR_03
+recruit_character = SP1110_WGR_04
+recruit_character = SP1110_WGR_05
+recruit_character = SP1110_WGR_06
+recruit_character = SP1110_WGR_07
+recruit_character = SP1110_WGR_08
+recruit_character = SP1110_WGR_09
+recruit_character = SP1110_WGR_10

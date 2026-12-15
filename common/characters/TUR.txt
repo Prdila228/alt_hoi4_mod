@@ -332,28 +332,7 @@ characters={
 				small="GFX_idea_tur_kazim_karabekir"
 			}
 		}
-		advisor={
-			cost = 150
-			slot = theorist
-			idea_token = TUR_kazim_karabekir
-			ledger = army
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				NOT = {
-					has_country_leader = {
-						character = TUR_mustafa_kemal_ataturk
-						ruling_only = yes
-					}
-				}
-			}
-			
-			traits = {
-				grand_battle_plan_expert
-			}
-		}
+		
 
 		corps_commander={
 			traits={ trait_cautious politically_connected desert_fox }
@@ -496,64 +475,24 @@ characters={
 
 	TUR_fakhri_pasha={
 		name=TUR_fakhri_pasha
-		portraits={
-			army = {
-				small = "GFX_idea_sp1106_ott_ott_ahmet_tevfik_pasha_adebf71"
+		portraits={ civilian = {    small = "GFX_idea_sp1110_adebf71ebe2beb" }  army = { 
+				
 				large = GFX_portrait_TUR_fakhri_pasha
-			}
-		 civilian = { small = "GFX_idea_sp1106_ott_ott_ahmet_tevfik_pasha_adebf71" } }
+			 small = "GFX_idea_sp1110_adebf71ebe2beb" }  navy = {  small = "GFX_idea_sp1110_adebf71ebe2beb" } }
 		advisor={
 			slot = army_chief
 			idea_token = TUR_fakhri_pasha
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			visible = {
-				has_country_flag = TUR_ottoman_officers_invited_back
-			}
+			
+			
 			traits = {
 				army_chief_offensive_2
 			}
 			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
+			
+		 allowed = { original_tag = TUR } available = { always = yes } ai_will_do = { factor = 1 } }
 	}
 
-	TUR_refet_bele={
-		name=TUR_refet_bele
-		portraits={
-			army={
-				small="GFX_idea_tur_refe_bele"
-			}
-		}
-		advisor={
-			slot = high_command
-			idea_token = TUR_refet_bele
-			ledger = army
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				NOT = {
-					has_country_leader = {
-						character = TUR_mustafa_kemal_ataturk
-						ruling_only = yes
-					}
-				}
-			}
-			traits = {
-				army_regrouping_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
-	}
+	
 
 	TUR_mehmet_ali_ulgen={
 		instance = {
@@ -630,31 +569,7 @@ characters={
 				large="GFX_portrait_tur_sukru_okan"
 			}
 		}
-		advisor={
-			slot = navy_chief
-			idea_token = TUR_sukru_okan
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				NOT = {
-					has_country_flag = TUR_ottoman_officers_invited_back
-				}
-			}
-			visible = {
-				NOT = {
-					has_country_flag = TUR_ottoman_officers_invited_back
-				}
-			}
-			traits = {
-				navy_chief_maneuver_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
+		
 
 		navy_leader={
 			traits={ navy_media_personality gentlemanly trait_TUR_kemalist_champion }
@@ -815,55 +730,9 @@ characters={
 		}
 	}
 
-	TUR_memduh_tagmac={
-		name=TUR_memduh_tagmac
-		portraits={
-			army={
-				small="GFX_idea_generic_air_europe_3"
-			}
-		}
-		advisor={
-			slot = air_chief
-			idea_token = TUR_memduh_tagmac
-			allowed = {
-				original_tag = TUR
-				NOT = {
-					has_dlc = "Battle for the Bosporus"
-				}
-			}
-			traits = {
-				air_chief_night_operations_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
-	}
+	
 
-	TUR_zeki_dogan={
-		name=TUR_zeki_dogan
-		portraits={
-			army={
-				small="GFX_idea_tur_zeki_dogan"
-			}
-		}
-		advisor={
-			slot = air_chief
-			idea_token = TUR_zeki_dogan
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			traits = {
-				air_chief_ground_support_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
-	}
+	
 
 	TUR_sabiha_gokcen={
 		instance = {
@@ -936,29 +805,7 @@ characters={
 		}
 	}
 
-	TUR_mehmet_gunaltay={
-		name=TUR_mehmet_gunaltay
-		portraits={
-			army={
-				small="GFX_idea_generic_army_europe_2"
-			}
-		}
-		advisor={
-			cost = 100	
-			slot = theorist
-			idea_token = TUR_mehmet_gunaltay
-			ledger = army
-			allowed = {
-				original_tag = TUR
-				NOT = {
-					has_dlc = "Battle for the Bosporus"
-				}
-			}
-			traits = {
-				military_theorist
-			}
-		}
-	}
+	
 
 	TUR_cemil_cahit_toydemir={
 		instance = {
@@ -1109,33 +956,7 @@ characters={
 	}
 
 
-	TUR_ali_ihsan_sabis={
-		name=TUR_ali_ihsan_sabis
-		portraits={
-			army={
-				small="GFX_idea_tur_ali_ihsan_sabis"
-			}
-		}
-		advisor={
-			slot = high_command
-			idea_token = TUR_ali_ihsan_sabis
-			ledger = army
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			visible = {
-				has_country_flag = TUR_ottoman_officers_invited_back
-			}
-			traits = {
-				army_logistics_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
-	}
+	
 
 	TUR_kazim_orbay={
 		instance = {
@@ -1277,56 +1098,9 @@ characters={
 		}
 	}
 
-	TUR_refik_saydam={
-		name=TUR_refik_saydam
-		portraits={
-			army={
-				small="GFX_idea_generic_political_advisor_europe_1"
-			}
-		}
-		advisor={
-			cost = 100
-			slot = theorist
-			idea_token = TUR_refik_saydam
-			ledger = air
-			allowed = {
-				original_tag = TUR
-				NOT = {
-					has_dlc = "Battle for the Bosporus"
-				}
-			}
-			traits = {
-				air_warfare_theorist
-			}
-		}
-	}
+	
 
-	TUR_erkan_gataly={
-		name=TUR_erkan_gataly
-		portraits={
-			army={
-				small="GFX_idea_generic_navy_europe_2"
-			}
-		}
-		advisor={
-			slot = high_command
-			idea_token = TUR_erkan_gataly
-			ledger = navy
-			allowed = {
-				original_tag = TUR
-				NOT = {
-					has_dlc = "Battle for the Bosporus"
-				}
-			}
-			traits = {
-				navy_fleet_logistics_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
-	}
+	
 
 	TUR_rauf_orbay={
 		instance = {
@@ -1400,63 +1174,9 @@ characters={
 		}
 	}
 
-	TUR_izzettin_calislar={
-		name=TUR_izzettin_calislar
-		portraits={
-			army={
-				small="GFX_idea_tur_izzettin_calislar"
-			}
-		}
-		advisor={
-			slot = high_command
-			idea_token = TUR_izzettin_calislar
-			ledger = army
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				NOT = {
-					has_country_flag = TUR_ottoman_officers_invited_back
-				}
-			}
-			visible = {
-				NOT = {
-					has_country_flag = TUR_ottoman_officers_invited_back
-				}
-			}
-			traits = {
-				army_regrouping_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
-	}
+	
 
-	TUR_ahmet_ali_celikten={
-		name=TUR_ahmet_ali_celikten
-		portraits={
-			army={
-				small="GFX_idea_tur_ahmet_ali_celikten"
-			}
-		}
-		advisor={
-			cost = 150
-			slot = theorist
-			idea_token = TUR_ahmet_ali_celikten
-			ledger = air
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			
-			traits = {
-				naval_aviation_pioneer
-			}
-		}
-	}
+	
 
 	TUR_abdurrahman_gurman={
 		instance = {
@@ -1511,81 +1231,11 @@ characters={
 		}
 	}
 
-	TUR_ali_orlungat={
-		name=TUR_ali_orlungat
-		portraits={
-			army={
-				small="GFX_idea_generic_air_europe_1"
-			}
-		}
-		advisor={
-			slot = air_chief
-			idea_token = TUR_ali_orlungat
-			allowed = {
-				original_tag = TUR
-				NOT = {
-					has_dlc = "Battle for the Bosporus"
-				}
-			}
-			traits = {
-				air_chief_ground_support_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
-	}
+	
 
-	TUR_mehmet_fahri_engin={
-		name=TUR_mehmet_fahri_engin
-		portraits={
-			army={
-				small="GFX_idea_tur_mehmet_fahri_engin"
-			}
-		}
-		advisor={
-			slot = high_command
-			idea_token = TUR_mehmet_fahri_engin
-			name = TUR_mehmet_fahri_engin
-			ledger = navy
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			traits = {
-				navy_fleet_logistics_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
-	}
+	
 
-	TUR_muzaffer_goksenin={
-		name=TUR_muzaffer_goksenin
-		portraits={
-			army={
-				small=GFX_portrait_TUR_muzaffer_goksenin_small
-			}
-		}
-		advisor={
-			slot = air_chief
-			idea_token = TUR_muzaffer_goksenin
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			traits = {
-				air_chief_reform_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
-	}
+	
 
 	TUR_sadik_altincan={
 		name=TUR_sadik_altincan
@@ -1595,22 +1245,7 @@ characters={
 				large="GFX_portrait_tur_sadik_altincan"
 			}
 		}
-		advisor={
-			slot = high_command
-			idea_token = TUR_sadik_altincan
-			ledger = navy
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			traits = {
-				navy_screen_2
-			}
-			cost = 100
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
+		
 
 		navy_leader={
 			traits={ navy_media_personality bold }
@@ -1631,31 +1266,7 @@ characters={
 				large="GFX_portrait_tur_fahrettin_altay"
 			}
 		}
-		advisor={
-			slot = army_chief
-			idea_token = TUR_fahrettin_altay
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				NOT = {
-					has_country_flag = TUR_ottoman_officers_invited_back
-				}
-			}
-			visible = {
-				NOT = {
-					has_country_flag = TUR_ottoman_officers_invited_back
-				}
-			}
-			traits = {
-				army_chief_maneuver_3
-			}
-			cost = 200
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
+		
 
 		corps_commander={
 			traits={ brilliant_strategist cavalry_officer war_hero trait_TUR_kemalist_champion hill_fighter }
@@ -1668,33 +1279,7 @@ characters={
 		}
 	}
 
-	TUR_halil_kut={
-		name=TUR_halil_kut
-		portraits={
-			army={
-				small="GFX_idea_tur_halil_kut"
-			}
-		}
-		advisor={
-			slot = high_command
-			idea_token = TUR_halil_kut
-			ledger = army
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			visible = {
-				has_country_flag = TUR_ottoman_officers_invited_back
-			}
-			traits = {
-				army_logistics_1
-			}
-			cost =  50
-			ai_will_do = {
-				factor = 1.000
-			}
-		}
-	}
+	
 
 	TUR_nazmi_solok={
 		name = TUR_nazmi_solok
@@ -1714,451 +1299,31 @@ characters={
 		}
 	}
 
-	TUR_hassan_saka={
-		name=TUR_hassan_saka
-		portraits={
-			army={
-				small="GFX_idea_generic_political_advisor_europe_2"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_hassan_saka
-			allowed = {
-				original_tag = TUR
-				NOT = {
-					has_dlc = "Battle for the Bosporus"
-				}
-			}
-			traits = {
-				ideological_crusader 
-			}
-		}		
-	}
-
-	TUR_riza_nur={
-		name=TUR_riza_nur
-		portraits={
-			army={
-				small="GFX_idea_tur_riza_nur"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_riza_nur
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				OR = {
-					has_government = fascism 
-					has_government = communism 
-					has_completed_focus = TUR_neu_sultanate_restoration 
-					has_country_leader = {
-						character = TUR_adnan_menderes
-						ruling_only = yes 
-					}
-				}
-			}
-			traits = {
-				irredentist_academic 
-			}
-		}
-	}
-
-	TUR_nejdet_sancar={
-		name=TUR_nejdet_sancar
-		portraits={
-			army={
-				small="GFX_idea_tur_nejdet_sancar"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_nejdet_sancar
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				has_completed_focus = TUR_claims_national_pact 
-			}
-			traits = {
-				avid_turanist 
-			}
-		}		
-	}
-
-	TUR_sukru_saracoglu_prime_minister={
-		name=TUR_sukru_saracoglu
-		portraits={
-			army={
-				small="GFX_idea_tur_sukru_saracoglu"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_sukru_saracoglu_prime_minister
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = TUR_can_only_have_one_prime_minister_tt
-					NOT = {
-						OR = {
-							has_idea = TUR_ismet_inonu 
-							has_idea = TUR_fevzi_cakmak_prime_minister
-							has_idea = TUR_celal_bayar 
-							has_idea = TUR_fethi_okyar 
-							has_idea = TUR_sevket_sureyya_aydemir 
-							has_idea = TUR_recep_peker 
-							has_idea = TUR_adnan_menderes 
-							has_idea = TUR_nuri_demirag_prime_minister 
-							has_idea = TUR_sefik_husnu 
-							has_idea = TUR_said_i_nursi 
-							has_idea = TUR_nihal_atsiz 
-						}
-					}
-				}
-				has_completed_focus = TUR_etatism_state_plan 
-			}
-			visible = {
-				has_government = neutrality 
-				NOT = {
-					OR = {
-						has_completed_focus = TUR_neu_sultanate_restoration 
-						has_completed_focus = TUR_state_defense_conglomerates 
-						has_completed_focus = TUR_five_year_industrial_autarky 
-					}
-				}
-			}
-			traits = {
-				prime_minister_saracoglu 
-			}
-		}
-	}
-
-	TUR_adnan_menderes={
-		name=TUR_adnan_menderes
-		portraits={
-			army={
-				small="GFX_idea_tur_adnan_menderes"
-				large="GFX_portrait_tur_adnan_menderes"
-			}
-			civilian = {
-				large = "GFX_portrait_tur_adnan_menderes"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_adnan_menderes
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = TUR_can_only_have_one_prime_minister_tt
-					NOT = {
-						OR = {
-							has_idea = TUR_ismet_inonu 
-							has_idea = TUR_fevzi_cakmak_prime_minister 
-							has_idea = TUR_sukru_saracoglu_prime_minister 
-							has_idea = TUR_celal_bayar 
-							has_idea = TUR_fethi_okyar 
-							has_idea = TUR_sevket_sureyya_aydemir 
-							has_idea = TUR_recep_peker 
-							has_idea = TUR_nuri_demirag_prime_minister 
-							has_idea = TUR_sefik_husnu 
-							has_idea = TUR_said_i_nursi 
-							has_idea = TUR_nihal_atsiz 
-						}
-					}
-				}
-			}
-			visible = {
-				and = {
-					has_completed_focus = TUR_dem_bastion_of_democracy 
-					NOT = {
-						has_country_leader = {
-							character = TUR_adnan_menderes
-							ruling_only = yes 
-						}
-					}
-				}
-			}
-			traits = {
-				prime_minister_menderes 
-			}
-		}	
-	}
-
-	TUR_nuri_demirag_prime_minister={
-		name=TUR_nuri_demirag
-		portraits={
-			army={
-				small="GFX_idea_tur_nuri_demirag"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_nuri_demirag_prime_minister
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = TUR_can_only_have_one_prime_minister_tt
-					NOT = {
-						OR = {
-							has_idea = TUR_ismet_inonu 
-							has_idea = TUR_fevzi_cakmak_prime_minister 
-							has_idea = TUR_sukru_saracoglu_prime_minister 
-							has_idea = TUR_celal_bayar 
-							has_idea = TUR_fethi_okyar 
-							has_idea = TUR_sevket_sureyya_aydemir 
-							has_idea = TUR_recep_peker 
-							has_idea = TUR_adnan_menderes 
-							has_idea = TUR_sefik_husnu 
-							has_idea = TUR_said_i_nursi 
-							has_idea = TUR_nihal_atsiz 
-						}
-					}
-				}
-			}
-			visible = {
-				OR = {
-					has_country_leader = {
-						character = TUR_adnan_menderes
-						ruling_only = yes 
-					}
-					has_country_leader = {
-						character = TUR_celal_bayar
-						ruling_only = yes 
-					}
-					has_country_leader = {
-						character = TUR_fevzi_cakmak
-						ruling_only = yes 
-					}
-				}
-			}
-			traits = {
-				prime_minister_demirag 
-			}
-		}
-	}
 	
-	TUR_hasan_saka={
-		name=TUR_hasan_saka
-		portraits={
-			army={
-				small="GFX_idea_tur_hasan_saka"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_hasan_saka
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				has_government = neutrality 
-			}
-			traits = {
-				ideological_crusader 
-			}
-		}		
-	}
 
-	TUR_kamil_tolon = {
-		name = TUR_kamil_tolon
-		portraits = {
-			civilian = {
-				small = GFX_idea_tur_kamil_tolon
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = TUR_kamil_tolon
-			cost = 75 
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				TUR_debt_council_has_no_sway = yes 
-			}
-			traits = {
-				inventive_genius 
-			}
-			on_add = {
-				hidden_effect = {
-					ROOT = {
-						add_ideas = {
-							TUR_inventive_genius_hidden_idea
-						}
-					}
-				}
-			}
-			on_remove = {
-				hidden_effect = {
-					ROOT = {
-						remove_ideas = {
-							TUR_inventive_genius_hidden_idea
-						}
-					}
-				}
-			}
-		}		
-	}
+	
 
-	TUR_hilmi_uran={
-		name=TUR_hilmi_uran
-		portraits={
-			army={
-				small="GFX_idea_tur_hilmi_uran"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_hilmi_uran
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			traits = {
-				silent_workhorse 
-			}
-		}
-	}
+	
 
-	TUR_fethi_okyar={
-		name=TUR_fethi_okyar
-		portraits={
-			civilian={
-				small="GFX_idea_tur_ali_fethi_okyar"
-			}
-			army={
-				small="GFX_idea_tur_ali_fethi_okyar"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_fethi_okyar
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = TUR_can_only_have_one_prime_minister_tt
-					NOT = {
-						OR = {
-							has_idea = TUR_ismet_inonu 
-							has_idea = TUR_fevzi_cakmak_prime_minister 
-							has_idea = TUR_sukru_saracoglu_prime_minister 
-							has_idea = TUR_celal_bayar 
-							has_idea = TUR_sevket_sureyya_aydemir 
-							has_idea = TUR_recep_peker 
-							has_idea = TUR_adnan_menderes 
-							has_idea = TUR_nuri_demirag_prime_minister 
-							has_idea = TUR_sefik_husnu 
-							has_idea = TUR_said_i_nursi 
-							has_idea = TUR_nihal_atsiz 
-						}
-					}
-				}
-			}
-			visible = {
-				has_completed_focus = TUR_five_year_industrial_autarky 
-				NOT = {
-					has_completed_focus = TUR_neu_sultanate_restoration 
-				}
-			}
-			traits = {
-				prime_minister_okyar 
-			}
-		}		
-	}
+	
 
-	TUR_elyesa_bazna={
-		name=TUR_elyesa_bazna
-		portraits={
-			army={
-				small="GFX_idea_tur_elyesa_bazna"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_elyesa_bazna
-			allowed = {
-				original_tag = TUR
-				and = {
-					has_dlc = "La Resistance"
-					has_dlc = "Battle for the Bosporus"
-				}
-			}
-			available = {
-				has_intelligence_agency = yes 
-			}
-			traits = {
-				head_of_intelligence 
-			}
-		}		
-	}
+	
 
-	TUR_sukru_saracoglu={ #MM: This guy is duplicated (TUR_sukru_saracoglu_prime_minister). Need to figure out if we want to treat him as a single char and make him show only once in the advisor list.
-		name=TUR_sukru_saracoglu
-		portraits={
-			army={
-				small="GFX_idea_tur_sukru_saracoglu"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_sukru_saracoglu
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			visible = {
-				NOT = {
-					has_idea = TUR_sukru_saracoglu_prime_minister 
-				}
-			}
-			traits = {
-				financial_expert 
-			}
-		}
-	}
+	
+	
+	
 
-	TUR_halide_edib_adivar={
-		name=TUR_halide_edib_adivar
-		portraits={
-			army={
-				small="GFX_idea_tur_halide_edib_adivar"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_halide_edib_adivar
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				has_completed_focus = TUR_dem_civic_education_network 
-			}
-			traits = {
-				feminist_ultranationalist 
-			}
-		}
-	}
+	
+
+	
+
+	
+
+	
+
+	
+
+	
 
 	TUR_kazim_ozalp={
 		instance = {
@@ -2222,185 +1387,32 @@ characters={
 
 	TUR_sevket_sureyya_aydemir={
 		name=TUR_sevket_sureyya_aydemir
-		portraits={
-			civilian = {
-				small = "GFX_idea_sp1106_ott_ott_sevket_sureyya_aydemir_123100e"
+		portraits={ civilian = { 
+				
 				large="GFX_portrait_tur_sevket_sureyya_aydemir"
-			}
-			army = {
-				small = "GFX_idea_sp1106_ott_ott_sevket_sureyya_aydemir_123100e"
+			 small = "GFX_idea_sp1110_123100ea250876" }  army = { 
+				
 				large="GFX_portrait_tur_sevket_sureyya_aydemir"
-			}
-		}
+			 small = "GFX_idea_sp1110_123100ea250876" }  navy = {  small = "GFX_idea_sp1110_123100ea250876" } }
 		advisor={
 			slot = political_advisor
 			idea_token = TUR_sevket_sureyya_aydemir
-			allowed = {
-				OR = {
-					original_tag = TUR
-					original_tag = SWE
-				}
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				OR = {
-					AND = {
-						has_completed_focus = TUR_com_collectivized_industry 
-						custom_trigger_tooltip = {
-							tooltip = TUR_can_only_have_one_prime_minister_tt
-							NOT = {
-								OR = {
-									has_idea = TUR_ismet_inonu 
-									has_idea = TUR_fevzi_cakmak_prime_minister 
-									has_idea = TUR_sukru_saracoglu_prime_minister 
-									has_idea = TUR_celal_bayar 
-									has_idea = TUR_fethi_okyar 
-									has_idea = TUR_recep_peker 
-									has_idea = TUR_adnan_menderes 
-									has_idea = TUR_nuri_demirag_prime_minister 
-									has_idea = TUR_sefik_husnu 
-									has_idea = TUR_said_i_nursi 
-									has_idea = TUR_nihal_atsiz 
-								}
-							}
-						}
-					}
-					SWE_refuge_for_revolutionaries_trigger = yes
-					CHL_hub_of_the_revolution_trigger = yes
-				}
-			}
-			visible = {
-				has_completed_focus = TUR_dem_anatolian_constitution 
-				NOT = {
-					has_completed_focus = TUR_dem_secular_civil_code 
-					has_country_leader = {
-						character = TUR_sevket_sureyya_aydemir
-						ruling_only = yes 
-					}
-				}
-			}
+			
+			
+			
 			traits = {
 				prime_minister_aydemir 
 			}
-		}
+		 allowed = { original_tag = TUR } available = { always = yes } ai_will_do = { factor = 1 } }
 	}
 
-	TUR_mehmet_emin_yurdakul={
-		name=TUR_mehmet_emin_yurdakul
-		portraits={
-			army={
-				small="GFX_idea_tur_mehmet_emin_yurdakul"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_mehmet_emin_yurdakul
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				OR = {
-					has_completed_focus = TUR_dem_anatolian_constitution 
-					has_completed_focus = TUR_claims_national_pact 
-				}
-			}
-			traits = {
-				vatan_ideologue 
-			}
-		}
-	}
+	
 
-	TUR_nuri_demirag={
-		name=TUR_nuri_demirag
-		portraits={
-			army={
-				small="GFX_idea_tur_nuri_demirag"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_nuri_demirag
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			traits = {
-				quartermaster_general 
-			}
-		}
-	}
+	
 
-	TUR_nuri_killigil={
-		name=TUR_nuri_killigil
-		portraits={
-			army={
-				small="GFX_idea_tur_nuri_killigil"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_nuri_killigil
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				OR = {
-					is_in_faction_with = GER
-					has_government = fascism 
-					has_completed_focus = TUR_neu_sultanate_restoration 
-					has_country_flag = TUR_sponsored_killigil_armaments_flag 
-				}
-			}
-			traits = {
-				war_industrialist 
-			}
-		}
-	}
+	
 
-	TUR_said_i_nursi={
-		name=TUR_said_i_nursi
-		portraits={
-			army={
-				small="GFX_idea_tur_said_i_nursi"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_said_i_nursi
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = TUR_can_only_have_one_prime_minister_tt
-					NOT = {
-						OR = {
-							has_idea = TUR_ismet_inonu 
-							has_idea = TUR_fevzi_cakmak_prime_minister 
-							has_idea = TUR_sukru_saracoglu_prime_minister 
-							has_idea = TUR_celal_bayar 
-							has_idea = TUR_fethi_okyar 
-							has_idea = TUR_sevket_sureyya_aydemir 
-							has_idea = TUR_recep_peker 
-							has_idea = TUR_adnan_menderes 
-							has_idea = TUR_nuri_demirag_prime_minister 
-							has_idea = TUR_sefik_husnu 
-							has_idea = TUR_nihal_atsiz 
-						}
-					}
-				}
-			}
-			visible = {
-				has_completed_focus = TUR_neu_sultanate_restoration 
-			}
-			traits = {
-				grand_vizier_nursi 
-			}
-		}
-	}
+	
 
 	TUR_mehmet_recep_peker={
 		name=TUR_mehmet_recep_peker
@@ -2412,47 +1424,7 @@ characters={
 				large="GFX_portrait_tur_recep_peker"
 			}
 		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_recep_peker
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				has_completed_focus = TUR_neu_imperial_divan 
-				custom_trigger_tooltip = {
-					tooltip = TUR_can_only_have_one_prime_minister_tt
-					NOT = {
-						OR = {
-							has_idea = TUR_ismet_inonu 
-							has_idea = TUR_fevzi_cakmak_prime_minister 
-							has_idea = TUR_sukru_saracoglu_prime_minister 
-							has_idea = TUR_celal_bayar 
-							has_idea = TUR_fethi_okyar 
-							has_idea = TUR_sevket_sureyya_aydemir 
-							has_idea = TUR_adnan_menderes 
-							has_idea = TUR_nuri_demirag_prime_minister 
-							has_idea = TUR_sefik_husnu 
-							has_idea = TUR_said_i_nursi 
-							has_idea = TUR_nihal_atsiz 
-						}
-					}
-				}
-			}
-			visible = {
-				has_completed_focus = TUR_dem_anatolian_constitution 
-				NOT = {
-					has_country_leader = {
-						character = TUR_mehmet_recep_peker
-						ruling_only = yes 
-					}
-				}
-			}
-			traits = {
-				prime_minister_peker 
-			}
-		}
+		
 
 		country_leader={
 			ideology=fascism_ideology
@@ -2514,118 +1486,11 @@ characters={
 		}
 	}
 
-	TUR_nihal_atsiz = {
-		name = TUR_nihal_atsiz
-		portraits = {
-			civilian = {
-				large = GFX_portrait_tur_nihal_atsiz
-				small = GFX_idea_tur_nihal_atsiz
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_nihal_atsiz
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				custom_trigger_tooltip = {
-					tooltip = TUR_can_only_have_one_prime_minister_tt
-					NOT = {
-						OR = {
-							has_idea = TUR_ismet_inonu 
-							has_idea = TUR_fevzi_cakmak_prime_minister 
-							has_idea = TUR_sukru_saracoglu_prime_minister 
-							has_idea = TUR_celal_bayar 
-							has_idea = TUR_fethi_okyar 
-							has_idea = TUR_sevket_sureyya_aydemir 
-							has_idea = TUR_recep_peker 
-							has_idea = TUR_adnan_menderes 
-							has_idea = TUR_nuri_demirag_prime_minister 
-							has_idea = TUR_sefik_husnu 
-							has_idea = TUR_said_i_nursi 
-						}
-					}
-				}
-				NOT = {
-					has_country_leader = {
-						ruling_only = yes
-						character = TUR_nihal_atsiz
-					}	
-				}
-			}
-			visible = {
-				has_completed_focus = TUR_claims_united_turkey 
-				NOT = {
-					has_country_leader = {
-						ruling_only = yes
-						character = TUR_nihal_atsiz
-					}	
-				}
-			}
-			traits = {
-				prime_minister_atsiz 
-			}
-		}
-	}
+	
 
-	TUR_zeki_velidi_togan={
-		name=TUR_zeki_velidi_togan
-		portraits={
-			army={
-				small="GFX_idea_tur_zeki_velidi_togan"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_zeki_velidi_togan
-			allowed = {
-				original_tag = TUR
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				OR = {
-					has_completed_focus = TUR_claims_eastern_provinces 
-					has_completed_focus = TUR_claims_national_pact 
-				}
-			}
-			traits = {
-				pan_turkic_doyen 
-			}
-		}
-	}
+	
 
-	TUR_nazim_hikmet={
-		name=TUR_nazim_hikmet
-		portraits={
-			army={
-				small="GFX_idea_tur_nazim_hikmet"
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = TUR_nazim_hikmet
-			allowed = {
-				OR = {
-					original_tag = SWE
-					original_tag = TUR
-					original_tag = CHL
-				}
-				has_dlc = "Battle for the Bosporus"
-			}
-			available = {
-				OR = {
-					has_government = communism 
-					SWE_refuge_for_revolutionaries_trigger = yes
-					CHL_hub_of_the_revolution_trigger = yes
-				}
-			}
-			traits = {
-				revolutionary_author 
-			}
-		}		
-	}
+	
 
 	TUR_halife_abdulmecid_efendi = { #This guy can become Country Leader via Event (Country Leader role added in the event)
 		name=TUR_halife_abdulmecid_efendi

@@ -1,4 +1,4 @@
-capital = 231
+﻿capital = 231
 
 oob = "GEO_1936"
 
@@ -109,4 +109,15 @@ set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_GEO_konstantine_kandelaki
-recruit_character = SP1106_GEO_akaki_chkhenkeli
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_GEO_02
+recruit_character = SP1110_GEO_03
+recruit_character = SP1110_GEO_04
+recruit_character = SP1110_GEO_05
+recruit_character = SP1110_GEO_06
+recruit_character = SP1110_GEO_07
+recruit_character = SP1110_GEO_08
+recruit_character = SP1110_GEO_09
+recruit_character = SP1110_GEO_10

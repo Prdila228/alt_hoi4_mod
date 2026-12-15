@@ -66,10 +66,7 @@ set_popularities = {
 
 ### VARIANTS ###
 # 1936 Start #
-IF = {
-	limit = { not = { has_dlc = "Man the Guns" } }
-	### Ship Variants ###
-}
+
 IF = {
 	limit = { has_dlc = "Man the Guns" }
 	create_equipment_variant = {
@@ -89,3 +86,15 @@ IF = {
 		}
 	}
 }
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_IAS_01
+recruit_character = SP1110_IAS_02
+recruit_character = SP1110_IAS_03
+recruit_character = SP1110_IAS_04
+recruit_character = SP1110_IAS_05
+recruit_character = SP1110_IAS_06
+recruit_character = SP1110_IAS_07
+recruit_character = SP1110_IAS_08
+recruit_character = SP1110_IAS_09
+recruit_character = SP1110_IAS_10

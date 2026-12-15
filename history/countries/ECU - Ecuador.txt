@@ -44,60 +44,11 @@ recruit_character = ECU_carlos_arosemena_tola
 recruit_character = ECU_carlos_arroyo_del_rio
 
 
-set_country_flag = monroe_doctrine
+
 set_war_support = 0.1
 set_convoys = 5
 
-1939.1.1 = {
 
-	add_political_power = 1198
-	add_command_power = 100
-	
-	#generic focuses
-	complete_national_focus = army_effort
-	complete_national_focus = equipment_effort
-	complete_national_focus = motorization_effort
-	complete_national_focus = aviation_effort
-	complete_national_focus = naval_effort
-	complete_national_focus = flexible_navy
-	complete_national_focus = industrial_effort
-	complete_national_focus = construction_effort
-	complete_national_focus = production_effort
-	
-	oob = "ECU_1939"
-	set_technology = {
-		gw_artillery = 1
-		infantry_weapons1 = 1
-		infantry_weapons2 = 1
-		support_weapons = 1
-		tech_trucks = 1
-
-		#doctrines
-		#air_superiority = 1
-
-		#electronics
-		electronic_mechanical_engineering = 1
-		radio = 1
-		mechanical_computing = 1
-
-		#industry
-		basic_machine_tools = 1
-		improved_machine_tools = 1
-		advanced_machine_tools = 1
-		construction1 = 1
-		construction2 = 1
-		dispersed_industry = 1
-		dispersed_industry2 = 1
-	}
-
-set_grand_doctrine = grand_battleplan
-set_grand_doctrine = new_fleet_in_being
-set_grand_doctrine = new_strategic_destruction
-
-	complete_special_project = {
-		project = sp:sp_air_radar
-	}
-}
 
 set_politics = {
 	ruling_party = democratic
@@ -109,13 +60,19 @@ set_popularities = {
 	democratic = 100
 }
 
-1939.1.1 = {
-	recruit_character = ECU_aurelio_mosquera
-	promote_character = ECU_aurelio_mosquera
-	retire_character = ECU_federico_páez
-}
+
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_ECU_jose_maria_velasco_ibarra
-recruit_character = SP1106_ECU_julio_moreno_penaherrera
+
 recruit_character = SP1106_ECU_neptali_bonifaz_ascasubi
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_ECU_03
+recruit_character = SP1110_ECU_04
+recruit_character = SP1110_ECU_05
+recruit_character = SP1110_ECU_06
+recruit_character = SP1110_ECU_07
+recruit_character = SP1110_ECU_08
+recruit_character = SP1110_ECU_09
+recruit_character = SP1110_ECU_10

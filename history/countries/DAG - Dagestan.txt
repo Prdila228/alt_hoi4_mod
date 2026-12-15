@@ -1,4 +1,4 @@
-capital = 232 #Machakala
+﻿capital = 232 #Machakala
 
 #oob = "DAG_1936"
 
@@ -107,5 +107,16 @@ recruit_character = DAG_adil_girey_takhtarov
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_DAG_portrait_mnt_kaplanov
-recruit_character = SP1106_DAG_portrait_mnt_korkmasov
-recruit_character = SP1106_DAG_portrait_mnt_takhogodi
+
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_DAG_02
+recruit_character = SP1110_DAG_03
+recruit_character = SP1110_DAG_04
+recruit_character = SP1110_DAG_05
+recruit_character = SP1110_DAG_06
+recruit_character = SP1110_DAG_07
+recruit_character = SP1110_DAG_08
+recruit_character = SP1110_DAG_09
+recruit_character = SP1110_DAG_10

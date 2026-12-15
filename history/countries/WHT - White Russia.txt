@@ -1,4 +1,4 @@
-# Dormant country history. No state ownership, release, war, or player switch.
+﻿# Dormant country history. No state ownership, release, war, or player switch.
 capital = 570
 set_research_slots = 3
 set_stability = 0.55
@@ -12,9 +12,9 @@ recruit_character = SP94_WHT_dieterichs
 recruit_character = SP65_WHT_leader
 recruit_character = SP74_WHT_struve
 recruit_character = SP74_WHT_maklakov
-recruit_character = SP74_WHT_prokopovich
+
 recruit_character = SP74_WHT_sikorsky
-recruit_character = SP74_WHT_avksentiev
+
 recruit_character = SP74_WHT_miller
 recruit_character = SP74_WHT_lukomsky
 recruit_character = SP74_WHT_voitsehovsky
@@ -28,8 +28,13 @@ set_party_name = { ideology = neutrality name = SP74_WHT_party long_name = SP74_
 oob = "SP74_WHT_templates"
 
 # v1.10.6: national cabinet appointments
-recruit_character = SP1106_WHT_vladimir_burtsev
-recruit_character = SP1106_WHT_ariadna_tyrkova_williams
-recruit_character = SP1106_WHT_ivan_erdeli
+
+
+
 recruit_character = SP1106_WHT_dmitry_verderevsky
 recruit_character = SP1106_WHT_aleksandr_kazakov
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_WHT_03
+recruit_character = SP1110_WHT_09
+recruit_character = SP1110_WHT_10

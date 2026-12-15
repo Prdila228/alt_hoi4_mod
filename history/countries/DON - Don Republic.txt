@@ -1,4 +1,4 @@
-capital = 218
+﻿capital = 218
 
 set_research_slots = 2
 
@@ -90,6 +90,15 @@ promote_character = { character = SP94_DON_krasnov ideology = despotism }
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_DON_nikolay_paramonov
-recruit_character = SP1106_DON_sergey_paleolog
+
 recruit_character = SP1106_DON_pyetr_k_popov
 recruit_character = SP1106_DON_aleksandr_cheryachukin
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_DON_02
+recruit_character = SP1110_DON_03
+recruit_character = SP1110_DON_05
+recruit_character = SP1110_DON_06
+recruit_character = SP1110_DON_08
+recruit_character = SP1110_DON_09
+recruit_character = SP1110_DON_10

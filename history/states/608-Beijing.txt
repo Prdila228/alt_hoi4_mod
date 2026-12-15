@@ -12,15 +12,7 @@ state={
 		add_core_of = CHI
 		add_core_of = PRC
 
-		1936.1.1 = {
-			IF = {
-				limit = {
-					has_dlc = "No Compromise, No Surrender"
-				}
-				transfer_state_to = HBC
-				add_core_of = HBC
-			}
-		}
+
 
 		buildings = {
 			infrastructure = 3 #was: 5
@@ -53,10 +45,7 @@ state={
 			12026 1 # Baoding
 		}
 
-		1938.10.25 = {
-			owner = CHI
-			controller = JAP
-		}
+		
 	}
 
 	provinces={

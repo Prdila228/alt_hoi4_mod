@@ -1,0 +1,1 @@
+zunr_check_radical_coup = { if = { limit = { check_variable = { var = ZUN_radical_support value = 5 compare = greater_than_or_equals } NOT = { has_country_flag = ZUN_radicals_in_power } NOT = { has_country_flag = ZUN_radical_coup_pending } } set_country_flag = ZUN_radical_coup_pending country_event = { id = ZUN_radicals.10 } } }

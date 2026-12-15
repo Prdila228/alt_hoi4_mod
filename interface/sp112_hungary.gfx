@@ -1,0 +1,30 @@
+spriteTypes = {
+ spriteType = { name = "GFX_idea_SP112_HUN_henrik_werth" texturefile = "gfx/interface/ministers/SP112_HUN_henrik_werth.dds" }
+ spriteType = { name = "GFX_portrait_SP112_HUN_henrik_werth" texturefile = "gfx/leaders/hungary/SP112_HUN_henrik_werth.dds" }
+ spriteType = { name = "GFX_idea_SP112_HUN_kalman_hardy" texturefile = "gfx/interface/ministers/SP112_HUN_kalman_hardy.dds" }
+ spriteType = { name = "GFX_portrait_SP112_HUN_kalman_hardy" texturefile = "gfx/leaders/hungary/SP112_HUN_kalman_hardy.dds" }
+ spriteType = { name = "GFX_idea_SP112_HUN_jeno_racz" texturefile = "gfx/interface/ministers/SP112_HUN_jeno_racz.dds" }
+ spriteType = { name = "GFX_portrait_SP112_HUN_jeno_racz" texturefile = "gfx/leaders/hungary/SP112_HUN_jeno_racz.dds" }
+ spriteType = { name = "GFX_idea_SP112_HUN_geza_lakatos_de_csikszentsimon" texturefile = "gfx/interface/ministers/SP112_HUN_geza_lakatos_de_csikszentsimon.dds" }
+ spriteType = { name = "GFX_portrait_SP112_HUN_geza_lakatos_de_csikszentsimon" texturefile = "gfx/leaders/hungary/SP112_HUN_geza_lakatos_de_csikszentsimon.dds" }
+ spriteType = { name = "GFX_idea_SP112_HUN_ferenc_szombathelyi" texturefile = "gfx/interface/ministers/SP112_HUN_ferenc_szombathelyi.dds" }
+ spriteType = { name = "GFX_portrait_SP112_HUN_ferenc_szombathelyi" texturefile = "gfx/leaders/hungary/SP112_HUN_ferenc_szombathelyi.dds" }
+ spriteType = { name = "GFX_idea_SP112_HUN_bela_miklos_de_dalnok" texturefile = "gfx/interface/ministers/SP112_HUN_bela_miklos_de_dalnok.dds" }
+ spriteType = { name = "GFX_portrait_SP112_HUN_bela_miklos_de_dalnok" texturefile = "gfx/leaders/hungary/SP112_HUN_bela_miklos_de_dalnok.dds" }
+ spriteType = { name = "GFX_idea_SP112_HUN_vilmos_nagy_de_nagybaczon" texturefile = "gfx/interface/ministers/SP112_HUN_vilmos_nagy_de_nagybaczon.dds" }
+ spriteType = { name = "GFX_portrait_SP112_HUN_vilmos_nagy_de_nagybaczon" texturefile = "gfx/leaders/hungary/SP112_HUN_vilmos_nagy_de_nagybaczon.dds" }
+ spriteType = { name = "GFX_idea_SP112_HUN_zoltan_tildy" texturefile = "gfx/interface/ministers/SP112_HUN_zoltan_tildy.dds" }
+ spriteType = { name = "GFX_portrait_SP112_HUN_zoltan_tildy" texturefile = "gfx/leaders/hungary/SP112_HUN_zoltan_tildy.dds" }
+ spriteType = { name = "GFX_idea_SP112_HUN_matyas_rakosi" texturefile = "gfx/interface/ministers/SP112_HUN_matyas_rakosi.dds" }
+ spriteType = { name = "GFX_portrait_SP112_HUN_matyas_rakosi" texturefile = "gfx/leaders/hungary/SP112_HUN_matyas_rakosi.dds" }
+ spriteType = { name = "GFX_idea_SP112_HUN_gyula_goemboes_de_jakfa" texturefile = "gfx/interface/ministers/SP112_HUN_gyula_goemboes_de_jakfa.dds" }
+ spriteType = { name = "GFX_portrait_SP112_HUN_gyula_goemboes_de_jakfa" texturefile = "gfx/leaders/hungary/SP112_HUN_gyula_goemboes_de_jakfa.dds" }
+ spriteType = { name = "GFX_idea_SP112_HUN_janos_voeroes" texturefile = "gfx/interface/ministers/SP112_HUN_janos_voeroes.dds" }
+ spriteType = { name = "GFX_portrait_SP112_HUN_janos_voeroes" texturefile = "gfx/leaders/hungary/SP112_HUN_janos_voeroes.dds" }
+ spriteType = { name = "GFX_idea_SP112_HUN_karoly_beregfy" texturefile = "gfx/interface/ministers/SP112_HUN_karoly_beregfy.dds" }
+ spriteType = { name = "GFX_portrait_SP112_HUN_karoly_beregfy" texturefile = "gfx/leaders/hungary/SP112_HUN_karoly_beregfy.dds" }
+ spriteType = { name = "GFX_idea_SP117_HUN_horthy" texturefile = "gfx/interface/ministers/SP117_HUN_horthy.dds" }
+ spriteType = { name = "GFX_portrait_SP117_HUN_horthy" texturefile = "gfx/leaders/hungary/SP117_HUN_horthy.dds" }
+ spriteType = { name = "GFX_idea_SP117_HUN_bethlen" texturefile = "gfx/interface/ministers/SP117_HUN_bethlen.dds" }
+ spriteType = { name = "GFX_portrait_SP117_HUN_bethlen" texturefile = "gfx/leaders/hungary/SP117_HUN_bethlen.dds" }
+}

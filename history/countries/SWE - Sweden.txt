@@ -35,16 +35,10 @@ set_research_slots = 3
 
 if = {
 	limit = { has_dlc = "Arms Against Tyranny" }
-	add_ideas = {
-#		SWE_historical_trade_with_Germany CUT
-		SWE_hungershield
-		SWE_severe_lack_of_ammunition
-		#SWE_standardized_equipment
-		SWE_gustaf_v_idea
-	}
+	
 
 
-	add_dynamic_modifier = { modifier = SWE_folkhemmet }
+	
 	set_stability = 0.47
 	set_war_support = 0.05
 }
@@ -52,10 +46,7 @@ if = {
 	limit = {
 		NOT = { has_dlc = "Arms Against Tyranny" }
 	}
-	add_ideas = { 
-		en_svensk_tiger 
-		neutrality_idea
-	}
+	
 	set_stability = 0.9
 	set_war_support = 0.1
 }
@@ -132,149 +123,7 @@ if = {
 	}
 }
 
-1939.1.1 = {
 
-	add_political_power = 1198
-	add_command_power = 100
-	
-	#generic focuses
-	if = {
-		limit = {
-			NOT = {
-				has_dlc = "Arms Against Tyranny"
-			}
-		}
-		complete_national_focus = army_effort
-		complete_national_focus = equipment_effort
-		complete_national_focus = motorization_effort
-		complete_national_focus = aviation_effort
-		complete_national_focus = naval_effort
-		complete_national_focus = large_navy
-		complete_national_focus = industrial_effort
-		complete_national_focus = construction_effort
-		complete_national_focus = production_effort
-	}
-	if = {
-		limit = {
-			has_dlc = "Arms Against Tyranny"
-		}
-		complete_national_focus = SWE_defense_act #35
-		complete_national_focus = SWE_urbanization #70
-		complete_national_focus = SWE_hygenic_housing #70
-		every_core_state = { #Apply effect from focus above
-			limit =  { is_fully_controlled_by = SWE }
-			add_dynamic_modifier = { modifier = SWE_hygenic_housing_output_bonus }
-		}
-
-		complete_national_focus = SWE_radiojanst #70
-		complete_national_focus = SWE_individual_liberty_and_prosperity_for_all #35
-		complete_national_focus = SWE_paid_holidays #35
-		complete_national_focus = SWE_saltsjobaden_agreement #70
-		complete_national_focus = SWE_research_slot_1 #70
-		complete_national_focus = SWE_education_reform #35
-		complete_national_focus = SWE_license_skf_ball_bearings #35
-		complete_national_focus = SWE_government_weapons_contract #35
-		complete_national_focus = SWE_husqvarna_vapenfabrik #70
-		complete_national_focus = SWE_norma_projektilfabrik #70
-		complete_national_focus = SWE_bofors_fly_swatter #35
-		complete_national_focus = SWE_form_saab #70
-		complete_national_focus = SWE_bofors_anti_tank_gun #70
-		complete_national_focus = SWE_gotaverken #70
-		complete_national_focus = SWE_refit_gotaverken_for_rapid_repairs #70
-		complete_national_focus = SWE_domestic_designs #70
-	}
-	
-	oob = "SWE_1939"
-	if = {
-		limit = { has_dlc = "Man the Guns" }
-			set_naval_oob = "SWE_1939_naval_mtg"
-		else = {
-			set_naval_oob = "SWE_1939_naval_legacy"
-		}
-	}
-	if = {
-		limit = { has_dlc = "By Blood Alone" }
-			set_air_oob = "SWE_1939_air_bba"
-		else = {
-			set_air_oob = "SWE_1939_air_legacy"
-			set_technology = {
-				early_bomber = 1
-				tactical_bomber1 = 1
-			}
-		}
-	}
-
-	set_technology = {
-		gw_artillery = 1
-		interwar_artillery = 1
-		infantry_weapons2 = 1
-		support_weapons = 1
-
-		#doctrines
-		#air_superiority = 1
-
-		#electronics
-		electronic_mechanical_engineering = 1
-		radio = 1
-		mechanical_computing = 1
-		computing_machine = 1
-
-		#industry
-		basic_machine_tools = 1
-		improved_machine_tools = 1
-		advanced_machine_tools = 1
-		synth_oil_experiments = 1
-		fuel_silos = 1
-		oil_processing = 1
-		improved_oil_processing = 1
-		construction1 = 1
-		construction2 = 1
-		dispersed_industry = 1
-		dispersed_industry2 = 1
-	}
-
-set_grand_doctrine = grand_battleplan
-set_grand_doctrine = new_fleet_in_being
-set_grand_doctrine = new_strategic_destruction
-
-	complete_special_project = {
-		project = sp:sp_air_radar
-	}
-	if = {
-		limit = {
-			NOT = { has_dlc = "No Step Back" }
-		}
-		set_technology = {
-			improved_light_tank = 1
-			basic_medium_tank = 1
-		}
-	}
-	if = {
-		limit = {
-			has_dlc = "No Step Back"
-		}
-		set_technology = {
-			
-			
-			improved_light_tank_chassis = 1
-			basic_medium_tank_chassis = 1
-		}
-	}
-	if = {
-		limit = { not = { has_dlc = "Man the Guns" } }
-		set_technology = {
-			basic_submarine = 1
-			early_carrier = 1
-		}
-	}
-	if = {
-		limit = { has_dlc = "Man the Guns" }
-		set_technology = {
-			basic_ship_hull_cruiser = 1
-			early_ship_hull_carrier = 1
-		}
-	}
-}
 
 set_politics = {
 	ruling_party = democratic
@@ -289,20 +138,7 @@ set_popularities = {
 	fascism = 3
 }
 
-1939.1.1 = {
-	set_politics = {
-		ruling_party = democratic
-		last_election = "1936.9.20"
-		election_frequency = 48
-		elections_allowed = yes
-	}
-	set_popularities = {
-		democratic = 85
-		neutrality = 10
-		communism = 4
-		fascism = 1
-	}
-}
+
 
 set_convoys = 25
 
@@ -607,39 +443,7 @@ if = {
 }
 
 # 1939 Start #
-1939.1.1 = {
-	if = {
-		limit = { not = { has_dlc = "Man the Guns" } }
-		# Ship variants #
-	}
-	if = {
-		limit = { has_dlc = "Man the Guns" }
-		# Submarines #
-		create_equipment_variant = {
-			name = "Delfinen Class"				
-			type = ship_hull_submarine_2
-			name_group = SWE_SS_HISTORICAL
-			parent_version = 0
-			modules = {
-				fixed_ship_torpedo_slot = ship_torpedo_sub_1
-				fixed_ship_engine_slot = sub_ship_engine_1
-				rear_1_custom_slot = ship_mine_layer_sub
-			}
-			obsolete = yes
-		}
-		create_equipment_variant = {
-			name = "Sjölejonet Class"				
-			type = ship_hull_submarine_2
-			name_group = SWE_SS_HISTORICAL
-			parent_version = 0
-			modules = {
-				fixed_ship_torpedo_slot = ship_torpedo_sub_2
-				fixed_ship_engine_slot = sub_ship_engine_2
-				rear_1_custom_slot = empty
-			}
-		}
-	}
-}
+
 
 add_equipment_to_stockpile = {
 	type = infantry_equipment
@@ -667,20 +471,20 @@ if = {
 		has_dlc = "Arms Against Tyranny"
 	}
 
-	add_ideas = neutrality_idea
-	set_variable = { hungershield_stability_threshold_1 = 0.68 } 
-	set_variable = { hungershield_stability_risk_1 = 0.12 }  #monthly risk if under _1 stability threshold 0.12
-	set_variable = { hungershield_stability_threshold_2 = 0.3 } 
-	set_variable = { hungershield_stability_risk_2 = 0.18 }   #monthly risk if under _2 stability threshold #0.2
+	
+	 
+	  #monthly risk if under _1 stability threshold 0.12
+	 
+	   #monthly risk if under _2 stability threshold #0.2
 
 
 
-	set_variable = { folkhemmet_war_support = -0.25 }
-	set_variable = { folkhemmet_stability = 0.25 }
-	set_variable = { folkhemmet_civ = 0.2 }
-	set_variable = { folkhemmet_infra = 0.2 }
-	set_variable = { folkhemmet_mil = -0.2 }
-	set_variable = { folkhemmet_dockyard = -0.2 }
+	
+	
+	
+	
+	
+	
 
 	#CUT
 	#Value for when Folkhemmet is at its max intactness, ei at its full power, the max value is assumed to be what the player starts with so is derived from the values above
@@ -708,31 +512,31 @@ if = {
 	#multiply_variable = { folkhemmet_max_intactness = 3 }
 	#set_variable = { folkhemmet_intactness =  folkhemmet_max_intactness }
 
-	set_variable = { SWE_train_the_sheltered_manpower_current_cap = 8000 }
-	set_variable = { SWE_train_the_sheltered_manpower_current_manpower = 0 }
-	set_variable = { SWE_train_the_sheltered_manpower_cap_increase = 6000 }
-	set_variable = { SWE_train_the_sheltered_manpower_gain_per_level_growth_base = 100 }
-	set_variable = { SWE_train_the_sheltered_manpower_gain_per_level_growth_spread_min = 0 }
-	set_variable = { SWE_train_the_sheltered_manpower_gain_per_level_growth_spread_max = 300 }
+	
+	
+	
+	
+	
+	
 
-	set_variable = { SWE_cross_we_bear_org_loss_at_low_org_factor = 0 }
-	set_variable = { SWE_cross_we_bear_org_loss_when_moving = 0 }
-	set_variable = { SWE_cross_we_bear_org_special_forces_cap = 0 }
-	set_variable = { SWE_cross_we_bear_coordination_bonus = 0 }
-	set_variable = { SWE_cross_we_bear_army_morale_factor = 0 }
-	set_variable = { SWE_cross_we_bear_conscription = 0 }
+	
+	
+	
+	
+	
+	
 
 
-	set_variable = { SWE_cross_we_bear_org_loss_at_low_org_factor_increase = 0.03 }
-	set_variable = { SWE_cross_we_bear_org_loss_when_moving_increase = -0.04 }
-	set_variable = { SWE_cross_we_bear_org_special_forces_cap_increase = 0.01 }
-	set_variable = { SWE_cross_we_bear_coordination_bonus_increase = 0.02 }
-	set_variable = { SWE_cross_we_bear_army_morale_factor_increase = 0.02 }
-	set_variable = { SWE_cross_we_bear_conscription_increase = 0.005 }
+	
+	
+	
+	
+	
+	
 
-	set_variable = { SWE_hygenic_housing_cooldown = 0 }
+	
 
-	set_variable = { SWE_civs_built = 0 }
+	
 
 
 	# Election/BoP Stuff
@@ -795,23 +599,18 @@ if = {
 	recruit_character = SWE_lise_meitner
 }
 
-if = {
-	limit = {
-		has_dlc = "La Resistance"
-		has_dlc = "Arms Against Tyranny"
-	}
 
-	create_operative_leader = {
-		name = "Raoul Wallenberg"
-		GFX = GFX_portrait_SWE_raoul_wallenberg
-		traits = { operative_seducer operative_infiltrator operative_tough }
-		bypass_recruitment = no
-		available_to_spy_master = yes
-		nationalities = { SWE HUN }
-	}
-}
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_SWE_gustav_cassel
 recruit_character = SP1106_SWE_richard_j_sandler
 recruit_character = SP1106_SWE_axel_gyllenkrok
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_SWE_03
+recruit_character = SP1110_SWE_04
+recruit_character = SP1110_SWE_05
+recruit_character = SP1110_SWE_06
+recruit_character = SP1110_SWE_08
+recruit_character = SP1110_SWE_09
+recruit_character = SP1110_SWE_10

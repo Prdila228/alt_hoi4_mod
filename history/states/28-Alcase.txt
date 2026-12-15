@@ -12,9 +12,7 @@ state={
 
 	history={
 		owner = FRA
-		add_dynamic_modifier = {
-			modifier = FRA_maginot_line_dynamic_modifier
-		}
+		
 		#victory_points = { 6529 1 }
 		#victory_points = { 549 1 }
 		victory_points = { 678 5 }
@@ -54,11 +52,7 @@ state={
 
 		}
 		add_core_of = FRA
-		1939.1.1 = {
-			buildings = {
-				industrial_complex = 4
-			}
-		}
+		
 	}
 
 	provinces={

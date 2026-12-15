@@ -1,5 +1,5 @@
 characters = {
- SP1106_LEB_ayoub_tabet = { name = SP1106_LEB_ayoub_tabet portraits = { civilian = { small = "GFX_idea_sp1106_leb_leb_ayoub_tabet_25502bc" } } advisor = { slot = political_advisor idea_token = SP1106_LEB_ayoub_tabet_advisor allowed = { original_tag = LEB } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_LEB_charles_corm = { name = SP1106_LEB_charles_corm portraits = { civilian = { small = "GFX_idea_sp1106_leb_leb_charles_corm_ae7b761" } } advisor = { slot = political_advisor idea_token = SP1106_LEB_charles_corm_advisor allowed = { original_tag = LEB } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_LEB_abdul_hamid_karami = { name = SP1106_LEB_abdul_hamid_karami portraits = { civilian = { small = "GFX_idea_sp1106_leb_leb_abdul_hamid_karami_b27ea97" } } advisor = { slot = political_advisor idea_token = SP1106_LEB_abdul_hamid_karami_advisor allowed = { original_tag = LEB } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_LEB_ayoub_tabet = { name = SP1106_LEB_ayoub_tabet portraits = { civilian = {    small = "GFX_idea_sp1110_25502bce888c6d" }  army = {    small = "GFX_idea_sp1110_25502bce888c6d" }  navy = {  small = "GFX_idea_sp1110_25502bce888c6d" } } advisor = { slot = political_advisor idea_token = SP1106_LEB_ayoub_tabet_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = LEB } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
 }

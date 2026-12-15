@@ -107,3 +107,15 @@ recruit_character = KKP_islam_sadyk
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_KKP_01
+recruit_character = SP1110_KKP_02
+recruit_character = SP1110_KKP_03
+recruit_character = SP1110_KKP_04
+recruit_character = SP1110_KKP_05
+recruit_character = SP1110_KKP_06
+recruit_character = SP1110_KKP_07
+recruit_character = SP1110_KKP_08
+recruit_character = SP1110_KKP_09
+recruit_character = SP1110_KKP_10

@@ -1,4 +1,4 @@
-capital = 221
+﻿capital = 221
 
 set_research_slots = 3
 
@@ -38,7 +38,16 @@ set_technology = { infantry_weapons1 = 1 basic_train = 1 tech_trucks = 1 basic_m
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_USR_mykola_skrypnyk
-recruit_character = SP1106_USR_oleksander_shumsky
+
 recruit_character = SP1106_USR_vlas_chubar
-recruit_character = SP1106_USR_hryhorii_hrynko
+
 recruit_character = SP1106_USR_emelian_volokh
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_USR_03
+recruit_character = SP1110_USR_04
+recruit_character = SP1110_USR_05
+recruit_character = SP1110_USR_06
+recruit_character = SP1110_USR_08
+recruit_character = SP1110_USR_09
+recruit_character = SP1110_USR_10

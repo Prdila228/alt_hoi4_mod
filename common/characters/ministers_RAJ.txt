@@ -1,5 +1,5 @@
 characters = {
- SP1106_RAJ_rajkumari_amrit_kaur = { name = SP1106_RAJ_rajkumari_amrit_kaur gender = female portraits = { civilian = { small = "GFX_idea_sp1106_inr_inr_rajkumari_amrit_kaur_c497037" } } advisor = { slot = political_advisor idea_token = SP1106_RAJ_rajkumari_amrit_kaur_advisor allowed = { original_tag = RAJ } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_RAJ_mahadev_desai = { name = SP1106_RAJ_mahadev_desai portraits = { civilian = { small = "GFX_idea_sp1106_inr_inr_mahadev_desai_857563a" } } advisor = { slot = political_advisor idea_token = SP1106_RAJ_mahadev_desai_advisor allowed = { original_tag = RAJ } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_RAJ_sarat_chandra_bose = { name = SP1106_RAJ_sarat_chandra_bose portraits = { civilian = { small = "GFX_idea_sp1106_inr_inr_sarat_chandra_bose_7479415" } } advisor = { slot = political_advisor idea_token = SP1106_RAJ_sarat_chandra_bose_advisor allowed = { original_tag = RAJ } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_RAJ_rajkumari_amrit_kaur = { name = SP1106_RAJ_rajkumari_amrit_kaur gender = female portraits = { civilian = {    small = "GFX_idea_sp1110_c4970370b055fd" }  army = {    small = "GFX_idea_sp1110_c4970370b055fd" }  navy = {  small = "GFX_idea_sp1110_c4970370b055fd" } } advisor = { slot = political_advisor idea_token = SP1106_RAJ_rajkumari_amrit_kaur_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = RAJ } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
 }

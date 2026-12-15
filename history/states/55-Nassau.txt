@@ -36,13 +36,7 @@ state = {
 			11560
 			2
 		}
-		1939.1.1 = {
-			buildings = {
-				air_base = 3
-				arms_factory = 4
-				industrial_complex = 4
-			}
-		}
+		
 	}
 	provinces = {
 		564

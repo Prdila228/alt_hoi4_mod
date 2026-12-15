@@ -1,0 +1,2 @@
+# The Sixtus Peace: national staff are defined and recruited in country history.
+# Vanilla generic advisor generation intentionally disabled.

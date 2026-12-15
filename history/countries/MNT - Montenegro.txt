@@ -92,3 +92,15 @@ recruit_character = MNT_blazo_dukanovic
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_MNT_01
+recruit_character = SP1110_MNT_02
+recruit_character = SP1110_MNT_03
+recruit_character = SP1110_MNT_04
+recruit_character = SP1110_MNT_05
+recruit_character = SP1110_MNT_06
+recruit_character = SP1110_MNT_07
+recruit_character = SP1110_MNT_08
+recruit_character = SP1110_MNT_09
+recruit_character = SP1110_MNT_10

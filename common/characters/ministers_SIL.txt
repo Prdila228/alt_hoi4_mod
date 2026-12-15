@@ -1,4 +1,4 @@
 characters = {
- SP1106_SIL_wladyslaw_folkierski = { name = SP1106_SIL_wladyslaw_folkierski portraits = { civilian = { small = "GFX_idea_sp1106_pol_pol_wladyslaw_folkierski_204a258" } } advisor = { slot = political_advisor idea_token = SP1106_SIL_wladyslaw_folkierski_advisor allowed = { original_tag = SIL } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_SIL_wladyslaw_studnicki = { name = SP1106_SIL_wladyslaw_studnicki portraits = { civilian = { small = "GFX_idea_sp1106_pol_pol_wladyslaw_studnicki_151f271" } } advisor = { slot = political_advisor idea_token = SP1106_SIL_wladyslaw_studnicki_advisor allowed = { original_tag = SIL } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_SIL_wladyslaw_folkierski = { name = SP1106_SIL_wladyslaw_folkierski portraits = { civilian = {    small = "GFX_idea_sp1110_204a2582a431c0" }  army = {    small = "GFX_idea_sp1110_204a2582a431c0" }  navy = {  small = "GFX_idea_sp1110_204a2582a431c0" } } advisor = { slot = political_advisor idea_token = SP1106_SIL_wladyslaw_folkierski_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = SIL } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
 }

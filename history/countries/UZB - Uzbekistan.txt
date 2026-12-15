@@ -1,4 +1,4 @@
-capital = 585
+﻿capital = 585
 
 #oob = ""
 
@@ -9,41 +9,7 @@ set_technology = {
 
 set_convoys = 5
 
-1939.1.1 = {
-	#generic focuses
-	complete_national_focus = army_effort
-	complete_national_focus = equipment_effort
-	complete_national_focus = motorization_effort
-	complete_national_focus = aviation_effort
-	complete_national_focus = naval_effort
-	complete_national_focus = flexible_navy
-	complete_national_focus = industrial_effort
-	complete_national_focus = construction_effort
-	complete_national_focus = production_effort
-	
-	set_technology = {
 
-		#electronics
-		electronic_mechanical_engineering = 1
-		radio = 1
-		mechanical_computing = 1
-
-		#industry
-		basic_machine_tools = 1
-		improved_machine_tools = 1
-		advanced_machine_tools = 1
-		construction1 = 1
-		construction2 = 1
-		dispersed_industry = 1
-		dispersed_industry2 = 1
-	}
-
-set_grand_doctrine = grand_battleplan
-
-	complete_special_project = {
-		project = sp:sp_air_radar
-	}
-}
 
 recruit_character = SP94_UZB_khodjaev
 set_politics = {
@@ -78,5 +44,16 @@ set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
 promote_character = SP94_UZB_khodjaev
 
 # v1.10.6: national cabinet appointments
-recruit_character = SP1106_UZB_abdurauf_fitrat
-recruit_character = SP1106_UZB_usman_hodzha
+
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_UZB_02
+recruit_character = SP1110_UZB_03
+recruit_character = SP1110_UZB_04
+recruit_character = SP1110_UZB_05
+recruit_character = SP1110_UZB_06
+recruit_character = SP1110_UZB_07
+recruit_character = SP1110_UZB_08
+recruit_character = SP1110_UZB_09
+recruit_character = SP1110_UZB_10

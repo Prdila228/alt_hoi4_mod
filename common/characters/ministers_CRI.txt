@@ -1,5 +1,5 @@
 characters = {
- SP1106_CRI_jafer_seidamet = { name = SP1106_CRI_jafer_seidamet portraits = { civilian = { small = "GFX_idea_sp1106_crm_crm_jafer_seidamet_742105c" } } advisor = { slot = political_advisor idea_token = SP1106_CRI_jafer_seidamet_advisor allowed = { original_tag = CRI } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_CRI_asan_sabri_ayvazov = { name = SP1106_CRI_asan_sabri_ayvazov portraits = { civilian = { small = "GFX_idea_sp1106_crm_crm_asan_sabri_ayvazov_484b454" } } advisor = { slot = political_advisor idea_token = SP1106_CRI_asan_sabri_ayvazov_advisor allowed = { original_tag = CRI } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_CRI_ablyakim_ilmiy = { name = SP1106_CRI_ablyakim_ilmiy portraits = { civilian = { small = "GFX_idea_sp1106_crm_crm_ablyakim_ilmiy_e820576" } } advisor = { slot = political_advisor idea_token = SP1106_CRI_ablyakim_ilmiy_advisor allowed = { original_tag = CRI } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_CRI_jafer_seidamet = { name = SP1106_CRI_jafer_seidamet portraits = { civilian = {    small = "GFX_idea_sp1110_742105c33ccd7c" }  army = {    small = "GFX_idea_sp1110_742105c33ccd7c" }  navy = {  small = "GFX_idea_sp1110_742105c33ccd7c" } } advisor = { slot = political_advisor idea_token = SP1106_CRI_jafer_seidamet_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = CRI } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
 }

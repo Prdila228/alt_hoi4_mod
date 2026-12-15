@@ -81,3 +81,15 @@ set_popularities = {
 	neutrality = 33
 	communism = 34
 }
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_BOS_01
+recruit_character = SP1110_BOS_02
+recruit_character = SP1110_BOS_03
+recruit_character = SP1110_BOS_04
+recruit_character = SP1110_BOS_05
+recruit_character = SP1110_BOS_06
+recruit_character = SP1110_BOS_07
+recruit_character = SP1110_BOS_08
+recruit_character = SP1110_BOS_09
+recruit_character = SP1110_BOS_10

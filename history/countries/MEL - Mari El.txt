@@ -101,3 +101,15 @@ set_popularities = {
 recruit_character = MEL_zinovy_zhadinov
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_MEL_01
+recruit_character = SP1110_MEL_02
+recruit_character = SP1110_MEL_03
+recruit_character = SP1110_MEL_04
+recruit_character = SP1110_MEL_05
+recruit_character = SP1110_MEL_06
+recruit_character = SP1110_MEL_07
+recruit_character = SP1110_MEL_08
+recruit_character = SP1110_MEL_09
+recruit_character = SP1110_MEL_10

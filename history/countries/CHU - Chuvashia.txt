@@ -101,3 +101,15 @@ set_popularities = {
 recruit_character = CHU_gerasim_ivanov
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_CHU_01
+recruit_character = SP1110_CHU_02
+recruit_character = SP1110_CHU_03
+recruit_character = SP1110_CHU_04
+recruit_character = SP1110_CHU_05
+recruit_character = SP1110_CHU_06
+recruit_character = SP1110_CHU_07
+recruit_character = SP1110_CHU_08
+recruit_character = SP1110_CHU_09
+recruit_character = SP1110_CHU_10

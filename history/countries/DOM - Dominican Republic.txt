@@ -31,57 +31,11 @@ recruit_character = DOM_manuel_de_jesus_troncoso
 recruit_character = DOM_jacinto_bienvenido_peynado
 
 
-set_country_flag = monroe_doctrine
+
 set_war_support = 0.1
 set_convoys = 5
 
-1939.1.1 = {
-	
-	add_political_power = 1198
-	add_command_power = 100
 
-	#generic focuses
-	complete_national_focus = army_effort
-	complete_national_focus = equipment_effort
-	complete_national_focus = motorization_effort
-	complete_national_focus = aviation_effort
-	complete_national_focus = naval_effort
-	complete_national_focus = flexible_navy
-	complete_national_focus = industrial_effort
-	complete_national_focus = construction_effort
-	complete_national_focus = production_effort
-	
-	oob = "DOM_1939"
-	set_technology = {
-		infantry_weapons1 = 1
-
-		#doctrines
-		#air_superiority = 1
-
-		#electronics
-		electronic_mechanical_engineering = 1
-		radio = 1
-		mechanical_computing = 1
-
-		#industry
-		basic_machine_tools = 1
-		improved_machine_tools = 1
-		advanced_machine_tools = 1
-		fuel_silos = 1
-		construction1 = 1
-		construction2 = 1
-		dispersed_industry = 1
-		dispersed_industry2 = 1
-	}
-
-set_grand_doctrine = grand_battleplan
-set_grand_doctrine = new_fleet_in_being
-set_grand_doctrine = new_strategic_destruction
-
-	complete_special_project = {
-		project = sp:sp_air_radar
-	}
-}
 
 set_politics = {
 	ruling_party = fascism
@@ -93,14 +47,21 @@ set_popularities = {
 	fascism = 100
 }
 
-1939.1.1 = {
-	recruit_character = DOM_jacinto_peynado
-	promote_character = DOM_jacinto_peynado
-	retire_character = DOM_rafael_trujillo
-}
+
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_DOM_fabio_fiallo_cabral
-recruit_character = SP1106_DOM_jose_eugenio_kunhardt
-recruit_character = SP1106_DOM_pedro_henriquez_urena
-recruit_character = SP1106_DOM_arturo_despradel
+
+
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_DOM_02
+recruit_character = SP1110_DOM_03
+recruit_character = SP1110_DOM_04
+recruit_character = SP1110_DOM_05
+recruit_character = SP1110_DOM_06
+recruit_character = SP1110_DOM_07
+recruit_character = SP1110_DOM_08
+recruit_character = SP1110_DOM_09
+recruit_character = SP1110_DOM_10

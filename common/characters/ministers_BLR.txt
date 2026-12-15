@@ -1,5 +1,5 @@
 characters = {
- SP1106_BLR_raman_skirmunt = { name = SP1106_BLR_raman_skirmunt portraits = { civilian = { small = "GFX_idea_sp1106_whr_whr_raman_skirmunt_6da2ede" } } advisor = { slot = political_advisor idea_token = SP1106_BLR_raman_skirmunt_advisor allowed = { original_tag = BLR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_BLR_vaclau_ivanouski = { name = SP1106_BLR_vaclau_ivanouski portraits = { civilian = { small = "GFX_idea_sp1106_whr_whr_vaclau_ivanouski_f5e1a6f" } } advisor = { slot = political_advisor idea_token = SP1106_BLR_vaclau_ivanouski_advisor allowed = { original_tag = BLR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_BLR_vasil_zacharka = { name = SP1106_BLR_vasil_zacharka portraits = { civilian = { small = "GFX_idea_sp1106_whr_whr_vasil_zacharka_62429ca" } } advisor = { slot = political_advisor idea_token = SP1106_BLR_vasil_zacharka_advisor allowed = { original_tag = BLR } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_BLR_raman_skirmunt = { name = SP1106_BLR_raman_skirmunt portraits = { civilian = {    small = "GFX_idea_sp1110_6da2ede3a54589" }  army = {    small = "GFX_idea_sp1110_6da2ede3a54589" }  navy = {  small = "GFX_idea_sp1110_6da2ede3a54589" } } advisor = { slot = political_advisor idea_token = SP1106_BLR_raman_skirmunt_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = BLR } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
 }

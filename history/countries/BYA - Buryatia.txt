@@ -108,3 +108,15 @@ recruit_character = BYA_bidia_dandaron
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_BYA_01
+recruit_character = SP1110_BYA_02
+recruit_character = SP1110_BYA_03
+recruit_character = SP1110_BYA_04
+recruit_character = SP1110_BYA_05
+recruit_character = SP1110_BYA_06
+recruit_character = SP1110_BYA_07
+recruit_character = SP1110_BYA_08
+recruit_character = SP1110_BYA_09
+recruit_character = SP1110_BYA_10

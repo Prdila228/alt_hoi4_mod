@@ -108,3 +108,15 @@ recruit_character = YAK_anatoly_pepelyayev
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_YAK_01
+recruit_character = SP1110_YAK_02
+recruit_character = SP1110_YAK_03
+recruit_character = SP1110_YAK_04
+recruit_character = SP1110_YAK_05
+recruit_character = SP1110_YAK_06
+recruit_character = SP1110_YAK_07
+recruit_character = SP1110_YAK_08
+recruit_character = SP1110_YAK_09
+recruit_character = SP1110_YAK_10

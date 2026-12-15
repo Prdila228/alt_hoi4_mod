@@ -1,0 +1,19 @@
+on_actions = {
+ on_startup = { effect = { if = { limit = { country_exists = POL } POL = { SP112_POL_no_automatic_allies = yes } } } }
+ on_daily_POL = { effect = {
+  if = { limit = { has_war_with = GGG has_global_flag = SP94_wupr_created } set_rule = { can_join_factions = no can_create_factions = no } }
+  else = { SP112_POL_no_automatic_allies = yes }
+  if = { limit = { has_global_flag = SP98_wupr_resolved is_ai = no has_war = no NOT = { has_country_flag = SP112_POL_rules_restored } } set_rule = { can_join_factions = yes can_create_factions = yes } set_country_flag = SP112_POL_rules_restored }
+ } }
+ on_daily_GGG = { effect = {
+  if = { limit = { has_global_flag = SP94_wupr_created has_war_with = POL POL = { controls_state = 89 controls_state = 91 } surrender_progress > 0.80 NOT = { has_global_flag = SP98_wupr_resolved } } set_global_flag = SP98_wupr_resolved POL = { annex_country = { target = GGG transfer_troops = no } } }
+ } }
+ on_daily_HUN = { effect = { SP112_HUN_initialize = yes } }
+ on_daily_AUS = { effect = {
+  if = { limit = { has_country_flag = SP112_AUS_hungary_reconquest NOT = { country_exists = HUN } owns_state = 43 } drop_cosmetic_tag = yes clr_country_flag = SP112_AUS_hungary_reconquest }
+  else_if = { limit = { has_country_flag = SP112_AUS_hungary_reconquest country_exists = HUN has_war_with = HUN HUN = { has_capitulated = yes } OR = { controls_state = 43 AND = { NOT = { 43 = { is_owned_by = HUN } } any_controlled_state = { is_owned_by = HUN } } } } SP112_AUS_finish_reconquest = yes }
+ } }
+ on_capitulation_immediate = { effect = {
+  if = { limit = { original_tag = HUN FROM = { original_tag = AUS has_country_flag = SP112_AUS_hungary_reconquest has_war_with = HUN } } AUS = { SP112_AUS_finish_reconquest = yes } }
+ } }
+}

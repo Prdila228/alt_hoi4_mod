@@ -1,4 +1,4 @@
-capital = 1088
+﻿capital = 1088
 
 set_research_slots = 3
 
@@ -38,3 +38,12 @@ set_technology = { infantry_weapons1 = 1 basic_train = 1 tech_trucks = 1 basic_m
 recruit_character = SP1106_ZKS_pavel_nazarov
 recruit_character = SP1106_ZKS_ivan_zaitsev
 recruit_character = SP1106_ZKS_konstantin_osipov
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_ZKS_02
+recruit_character = SP1110_ZKS_03
+recruit_character = SP1110_ZKS_05
+recruit_character = SP1110_ZKS_06
+recruit_character = SP1110_ZKS_08
+recruit_character = SP1110_ZKS_09
+recruit_character = SP1110_ZKS_10

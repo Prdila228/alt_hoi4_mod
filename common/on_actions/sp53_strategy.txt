@@ -1,5 +1,5 @@
 on_actions = { on_daily_GER = { effect = {
- if = { limit = { OR = { is_ai = yes has_completed_focus = SP29_GER_delegates } SP91_GER_peaceful_reunification = yes } SP91_GER_send_next_offer = yes }
+ if = { limit = { has_completed_focus = SP29_GER_delegates SP91_GER_peaceful_reunification = yes } SP91_GER_send_next_offer = yes }
  if = { limit = { has_war_with = AUS AUS = { has_capitulated = yes } } set_country_flag = SP53_austria_defeated }
  if = { limit = { has_war_with = FRA NOT = { has_country_flag = SP53_french_war_started } } set_country_flag = SP53_french_war_started set_country_flag = { flag = SP53_french_war_timer days = 183 } }
  if = { limit = { has_country_flag = SP53_french_war_started OR = { FRA = { has_capitulated = yes } NOT = { country_exists = FRA } } } set_country_flag = SP53_france_defeated }

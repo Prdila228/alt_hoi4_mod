@@ -1,0 +1,18 @@
+ideas = { country = {
+ SP115_CHI_army_1 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { army_attack_factor = -0.350 army_defence_factor = -0.250 army_org_factor = -0.250 training_time_army_factor = 0.250 } }
+ SP115_CHI_army_2 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { army_attack_factor = -0.234 army_defence_factor = -0.168 army_org_factor = -0.168 training_time_army_factor = 0.168 } }
+ SP115_CHI_army_3 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { army_attack_factor = -0.140 army_defence_factor = -0.100 army_org_factor = -0.100 training_time_army_factor = 0.100 } }
+ SP115_CHI_army_4 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { army_attack_factor = -0.070 army_defence_factor = -0.050 army_org_factor = -0.050 training_time_army_factor = 0.050 } }
+ SP115_CHI_industry_1 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = -0.400 production_speed_buildings_factor = -0.350 production_factory_efficiency_gain_factor = -0.300 consumer_goods_factor = 0.250 } }
+ SP115_CHI_industry_2 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = -0.268 production_speed_buildings_factor = -0.234 production_factory_efficiency_gain_factor = -0.201 consumer_goods_factor = 0.168 } }
+ SP115_CHI_industry_3 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = -0.160 production_speed_buildings_factor = -0.140 production_factory_efficiency_gain_factor = -0.120 consumer_goods_factor = 0.100 } }
+ SP115_CHI_industry_4 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = -0.080 production_speed_buildings_factor = -0.070 production_factory_efficiency_gain_factor = -0.060 consumer_goods_factor = 0.050 } }
+ SP115_CHI_administration_1 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { political_power_factor = -0.350 stability_factor = -0.120 research_speed_factor = -0.200 } }
+ SP115_CHI_administration_2 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { political_power_factor = -0.234 stability_factor = -0.080 research_speed_factor = -0.134 } }
+ SP115_CHI_administration_3 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { political_power_factor = -0.140 stability_factor = -0.048 research_speed_factor = -0.080 } }
+ SP115_CHI_administration_4 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { political_power_factor = -0.070 stability_factor = -0.024 research_speed_factor = -0.040 } }
+ SP115_CHI_logistics_1 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { supply_consumption_factor = 0.350 army_speed_factor = -0.150 attrition = 0.200 } }
+ SP115_CHI_logistics_2 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { supply_consumption_factor = 0.234 army_speed_factor = -0.101 attrition = 0.134 } }
+ SP115_CHI_logistics_3 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { supply_consumption_factor = 0.140 army_speed_factor = -0.060 attrition = 0.080 } }
+ SP115_CHI_logistics_4 = { picture = SP95_ef747f3c3dc8 allowed = { always = no } removal_cost = -1 modifier = { supply_consumption_factor = 0.070 army_speed_factor = -0.030 attrition = 0.040 } }
+} }

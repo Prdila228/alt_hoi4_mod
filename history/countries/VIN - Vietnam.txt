@@ -127,3 +127,15 @@ recruit_character = VIN_ho_chi_minh
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_VIN_01
+recruit_character = SP1110_VIN_02
+recruit_character = SP1110_VIN_03
+recruit_character = SP1110_VIN_04
+recruit_character = SP1110_VIN_05
+recruit_character = SP1110_VIN_06
+recruit_character = SP1110_VIN_07
+recruit_character = SP1110_VIN_08
+recruit_character = SP1110_VIN_09
+recruit_character = SP1110_VIN_10

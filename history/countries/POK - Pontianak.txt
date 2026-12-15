@@ -1,4 +1,4 @@
-capital = 334 #Kalimantan Barat
+﻿capital = 334 #Kalimantan Barat
 
 recruit_character = INS_syarif_muhammad_alkadrie
 
@@ -54,3 +54,15 @@ set_popularities = {
 }
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_POK_01
+recruit_character = SP1110_POK_02
+recruit_character = SP1110_POK_03
+recruit_character = SP1110_POK_04
+recruit_character = SP1110_POK_05
+recruit_character = SP1110_POK_06
+recruit_character = SP1110_POK_07
+recruit_character = SP1110_POK_08
+recruit_character = SP1110_POK_09
+recruit_character = SP1110_POK_10

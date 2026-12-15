@@ -1,24 +1,24 @@
 ﻿capital = 760 #Hami in Dabancheng
 
-set_variable = { CHI_warlord_army_political_power_gain = 0 }
-set_variable = { CHI_warlord_army_army_core_attack_factor = 0 }
-set_variable = { CHI_warlord_army_army_core_defence_factor = 0 }
-set_variable = { CHI_warlord_army_production_speed_buildings_factor = 0 }
-set_variable = { CHI_warlord_army_army_infantry_attack_factor = 0 }
-set_variable = { CHI_warlord_army_army_infantry_defence_factor = 0 }
-set_variable = { CHI_warlord_army_special_forces_cap = 0 }
-set_variable = { CHI_warlord_army_special_forces_out_of_supply_factor = 0 }
-set_variable = { warlord_faction_influence_war_score_factor = 0 }
-set_variable = { warlord_faction_influence_contribution_factor = 0 }
 
-set_variable = { RNG_state_shintoism_surrender_limit = 0 }
-set_variable = { RNG_state_shintoism_war_support_factor = 0 }
-set_variable = { RNG_state_shintoism_pocket_penalty = 0 }
-set_variable = { RNG_state_shintoism_stability_factor = 0 }
-set_variable = { RNG_state_shintoism_army_core_defence_factor = 0 }
-set_variable = { RNG_state_shintoism_research_speed_factor = 0 }
-set_variable = { RNG_state_shintoism_recruitable_population_factor = 0 }
-set_variable = { RNG_state_shintoism_political_power_gain = 0 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 set_research_slots = 2
 
@@ -27,9 +27,7 @@ IF = {
 		has_dlc = "No Compromise, No Surrender"
 	}
 	recruit_character = KUM_yulbars_khan
-	add_ideas = {
-		CHI_warlord_looting_idea
-	}
+	
 }
 
 # Starting tech
@@ -41,11 +39,7 @@ set_technology = {
 	gw_artillery = 1
 }
 
-add_ideas = {
-	PRC_government_corruption
-	CHI_ineffective_bureaucracy_warlord
-	CHI_warlord_state_idea
-}
+
 
 set_grand_doctrine = mass_assault
 set_grand_doctrine = new_fleet_in_being
@@ -129,3 +123,15 @@ set_popularities = {
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_KUM_01
+recruit_character = SP1110_KUM_02
+recruit_character = SP1110_KUM_03
+recruit_character = SP1110_KUM_04
+recruit_character = SP1110_KUM_05
+recruit_character = SP1110_KUM_06
+recruit_character = SP1110_KUM_07
+recruit_character = SP1110_KUM_08
+recruit_character = SP1110_KUM_09
+recruit_character = SP1110_KUM_10

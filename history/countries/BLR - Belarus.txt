@@ -1,4 +1,4 @@
-capital = 206
+﻿capital = 206
 
 oob = "BLR_1936"
 
@@ -115,5 +115,15 @@ set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_BLR_raman_skirmunt
-recruit_character = SP1106_BLR_vaclau_ivanouski
-recruit_character = SP1106_BLR_vasil_zacharka
+
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_BLR_02
+recruit_character = SP1110_BLR_03
+recruit_character = SP1110_BLR_05
+recruit_character = SP1110_BLR_06
+recruit_character = SP1110_BLR_07
+recruit_character = SP1110_BLR_08
+recruit_character = SP1110_BLR_09
+recruit_character = SP1110_BLR_10

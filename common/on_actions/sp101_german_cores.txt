@@ -1,1 +1,15 @@
-on_actions = { on_startup = { effect = { 86 = { add_core_of = GER } 807 = { add_core_of = GER } } } }
+# Posen and Gdynia are historical claims of the Prussian state, independent of ownership.
+on_actions = {
+ on_startup = { effect = {
+  86 = { add_core_of = GER add_core_of = PRE }
+  807 = { add_core_of = GER add_core_of = PRE }
+ } }
+ on_daily_GER = { effect = {
+  if = { limit = { 86 = { NOT = { is_core_of = GER } } } add_state_core = 86 }
+  if = { limit = { 807 = { NOT = { is_core_of = GER } } } add_state_core = 807 }
+ } }
+ on_daily_PRE = { effect = {
+  if = { limit = { 86 = { NOT = { is_core_of = PRE } } } add_state_core = 86 }
+  if = { limit = { 807 = { NOT = { is_core_of = PRE } } } add_state_core = 807 }
+ } }
+}

@@ -17,22 +17,11 @@ IF = {
 	recruit_character = CHI_song_zheyuan
 	recruit_character = CHI_wan_fulin
 	recruit_character = HBC_wu_peifu
-	add_ideas = {
-		CHI_warlord_looting_idea
-	}
+	
 }
 
 
-if = { 
-	limit = {
-		has_dlc = "Waking the Tiger"
-	}
-	add_ideas = {
-		PRC_government_corruption
-		CHI_ineffective_bureaucracy_warlord
-		CHI_warlord_state_idea
-	}
-}
+
 
 # Should not exist in the 1939 scenario 
 #1939.1.1 = {
@@ -133,3 +122,14 @@ set_politics = {
 set_popularities = {
 	neutrality = 100
 }
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_HBC_01
+recruit_character = SP1110_HBC_02
+recruit_character = SP1110_HBC_03
+recruit_character = SP1110_HBC_04
+recruit_character = SP1110_HBC_05
+recruit_character = SP1110_HBC_06
+recruit_character = SP1110_HBC_07
+recruit_character = SP1110_HBC_08
+recruit_character = SP1110_HBC_09
+recruit_character = SP1110_HBC_10

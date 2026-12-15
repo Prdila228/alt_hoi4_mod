@@ -121,26 +121,11 @@ if = {
 			
 			
 		}
-		add_opinion_modifier = {
-			target = GRE
-			modifier = BFTB_balkan_pact_ally
-		}
-		add_opinion_modifier = {
-			target = ROM
-			modifier = BFTB_balkan_pact_ally
-		}
-		add_opinion_modifier = {
-			target = YUG
-			modifier = BFTB_balkan_pact_ally
-		}
-		add_opinion_modifier = {
-			target = BUL
-			modifier = BFTB_balkan_pact_enemy
-		}
-		add_opinion_modifier = {
-			target = HUN
-			modifier = BFTB_balkan_pact_enemy
-		}
+		
+		
+		
+		
+		
 	}
 	if = {
 		limit = {
@@ -181,40 +166,40 @@ if = {
 	recruit_character = TUR_mehmet_ali_ulgen
 	recruit_character = TUR_abdurrahman_gurman
 	recruit_character = TUR_fakhri_pasha
-	recruit_character = TUR_refet_bele
-	recruit_character = TUR_zeki_dogan
+	
+	
 	recruit_character = TUR_sabiha_gokcen
 	recruit_character = TUR_ali_fuat_cebesoy
 	recruit_character = TUR_vecihi_hurkus
-	recruit_character = TUR_ali_ihsan_sabis
+	
 	recruit_character = TUR_rauf_orbay
-	recruit_character = TUR_izzettin_calislar
-	recruit_character = TUR_ahmet_ali_celikten
-	recruit_character = TUR_mehmet_fahri_engin
-	recruit_character = TUR_muzaffer_goksenin
-	recruit_character = TUR_halil_kut
+	
+	
+	
+	
+	
 	recruit_character = TUR_mumtaz_okmen
-	recruit_character = TUR_riza_nur
-	recruit_character = TUR_nejdet_sancar
+	
+	
 	recruit_character = TUR_kazim_ozalp
-	recruit_character = TUR_sukru_saracoglu_prime_minister
-	recruit_character = TUR_adnan_menderes
-	recruit_character = TUR_nuri_demirag_prime_minister
-	recruit_character = TUR_hasan_saka
-	recruit_character = TUR_hilmi_uran
-	recruit_character = TUR_fethi_okyar
-	recruit_character = TUR_sukru_saracoglu
-	recruit_character = TUR_halide_edib_adivar
+	
+	
+	
+	
+	
+	
+	
+	
 	recruit_character = TUR_sevket_sureyya_aydemir
-	recruit_character = TUR_mehmet_emin_yurdakul
-	recruit_character = TUR_nuri_demirag
-	recruit_character = TUR_nuri_killigil
-	recruit_character = TUR_said_i_nursi
+	
+	
+	
+	
 	recruit_character = TUR_ismet_inonu
-	recruit_character = TUR_nihal_atsiz
-	recruit_character = TUR_zeki_velidi_togan
-	recruit_character = TUR_nazim_hikmet
-	recruit_character = TUR_kamil_tolon
+	
+	
+	
+	
 	recruit_character = TUR_ahmet_fevzi_pasha
 	recruit_character = TUR_refet_pasha
 	recruit_character = TUR_mehmet_esat_pasha
@@ -239,47 +224,23 @@ if = {
 	recruit_character = TUR_fevzi_cakmak
 	recruit_character = TUR_cemil_cahit_toydemir
 	recruit_character = TUR_rauf_orbay
-	recruit_character = TUR_memduh_tagmac
+	
 	recruit_character = TUR_abdurrahman_gurman
 	recruit_character = TUR_mehmet_ali_ulgen
 	recruit_character = TUR_sabiha_gokcen
-	recruit_character = TUR_mehmet_gunaltay
+	
 	recruit_character = TUR_ali_fuat_cebesoy
-	recruit_character = TUR_refik_saydam
-	recruit_character = TUR_erkan_gataly
-	recruit_character = TUR_ali_orlungat
+	
+	
+	
 	recruit_character = TUR_mehmet_salih_omurtak
 	recruit_character = TUR_nazmi_solok
-	recruit_character = TUR_hassan_saka
+	
 	recruit_character = TUR_kazim_ozalp
 	recruit_character = TUR_mumtaz_okmen
 	recruit_character = TUR_kazim_orbay
 }
-if = {
-	limit = {
-		AND = {
-			has_dlc = "La Resistance"
-			has_dlc = "Battle for the Bosporus"
-		}
-	}
-	recruit_character = TUR_elyesa_bazna
-	create_operative_leader = {
-		name = "Ruzi Nazar"
-		GFX = "GFX_portrait_tur_ruzi_nazar"
-		traits = {
-			operative_tough
-			operative_commando
-		}
-		bypass_recruitment = no
-		available_to_spy_master = yes
-		female = no
-		nationalities = {
-			TUR
-			SOV
-			KAZ
-		}
-	}
-}
+
 if = {
 	limit = {
 		not = {
@@ -463,6 +424,14 @@ set_stability = 0.38
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_TUR_mustafa_abduelhalik_pasa
 recruit_character = SP1106_TUR_hueseyin_rauf_pasa
-recruit_character = SP1106_TUR_ali_fethi_pasa
+
 recruit_character = SP1106_TUR_musa_kazim_karabekir_pasa
 recruit_character = SP1106_TUR_mehmed_vehip_pasa
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_TUR_03
+recruit_character = SP1110_TUR_05
+recruit_character = SP1110_TUR_06
+recruit_character = SP1110_TUR_08
+recruit_character = SP1110_TUR_09
+recruit_character = SP1110_TUR_10

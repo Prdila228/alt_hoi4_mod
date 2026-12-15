@@ -1,5 +1,5 @@
 characters = {
- SP1106_NGA_herbert_macaulay = { name = SP1106_NGA_herbert_macaulay portraits = { civilian = { small = "GFX_idea_sp1106_ngr_ngr_herbert_macaulay_47c1dae" } } advisor = { slot = political_advisor idea_token = SP1106_NGA_herbert_macaulay_advisor allowed = { original_tag = NGA } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_NGA_kofo_abayomi = { name = SP1106_NGA_kofo_abayomi portraits = { civilian = { small = "GFX_idea_sp1106_ngr_ngr_kofo_abayomi_f1439ce" } } advisor = { slot = political_advisor idea_token = SP1106_NGA_kofo_abayomi_advisor allowed = { original_tag = NGA } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_NGA_h_o_davies = { name = SP1106_NGA_h_o_davies portraits = { civilian = { small = "GFX_idea_sp1106_ngr_ngr_h_o_davies_4514201" } } advisor = { slot = political_advisor idea_token = SP1106_NGA_h_o_davies_advisor allowed = { original_tag = NGA } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_NGA_herbert_macaulay = { name = SP1106_NGA_herbert_macaulay portraits = { civilian = {    small = "GFX_idea_sp1110_47c1dae3755f22" }  army = {    small = "GFX_idea_sp1110_47c1dae3755f22" }  navy = {  small = "GFX_idea_sp1110_47c1dae3755f22" } } advisor = { slot = political_advisor idea_token = SP1106_NGA_herbert_macaulay_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = NGA } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
 }

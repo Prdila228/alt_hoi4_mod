@@ -126,3 +126,15 @@ create_country_leader = { #Chose a SDP guy who wouldn't cause a clone
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_SDL_01
+recruit_character = SP1110_SDL_02
+recruit_character = SP1110_SDL_03
+recruit_character = SP1110_SDL_04
+recruit_character = SP1110_SDL_05
+recruit_character = SP1110_SDL_06
+recruit_character = SP1110_SDL_07
+recruit_character = SP1110_SDL_08
+recruit_character = SP1110_SDL_09
+recruit_character = SP1110_SDL_10

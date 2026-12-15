@@ -1,7 +1,16 @@
 SP98_wupr_white_peace = {
  if = { limit = { has_war_with = POL country_exists = POL }
-  set_global_flag = SP98_wupr_resolved
   white_peace = { tag = POL }
+  if = { limit = { POL = { owns_state = 1089 } } transfer_state = 1089 }
+  if = { limit = { POL = { owns_state = 1090 } } transfer_state = 1090 }
+  add_state_core = 1089
+  add_state_core = 1090
+  add_stability = 0.10
+  add_war_support = 0.10
+  add_political_power = 100
+  country_event = { id = sp103.2 }
+  set_global_flag = SP98_wupr_resolved
+  set_truce = { target = POL days = 365 }
  }
 }
 SP98_white_split_effect = {

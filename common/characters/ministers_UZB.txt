@@ -1,4 +1,0 @@
-characters = {
- SP1106_UZB_abdurauf_fitrat = { name = SP1106_UZB_abdurauf_fitrat portraits = { civilian = { small = "GFX_idea_sp1106_uzb_uzb_abdurauf_fitrat_d1de9fc" } } advisor = { slot = political_advisor idea_token = SP1106_UZB_abdurauf_fitrat_advisor allowed = { original_tag = UZB } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_UZB_usman_hodzha = { name = SP1106_UZB_usman_hodzha portraits = { civilian = { small = "GFX_idea_sp1106_uzb_uzb_usman_hodzha_739150c" } } advisor = { slot = political_advisor idea_token = SP1106_UZB_usman_hodzha_advisor allowed = { original_tag = UZB } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
-}

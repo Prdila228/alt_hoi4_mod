@@ -25,55 +25,7 @@ set_convoys = 5
 
 set_cosmetic_tag = SYR_mandate
 
-1939.1.1 = {
 
-	add_political_power = 1198
-	add_command_power = 100
-	
-	#generic focuses
-	complete_national_focus = army_effort
-	complete_national_focus = equipment_effort
-	complete_national_focus = motorization_effort
-	complete_national_focus = aviation_effort
-	complete_national_focus = naval_effort
-	complete_national_focus = large_navy
-	complete_national_focus = industrial_effort
-	complete_national_focus = construction_effort
-	complete_national_focus = production_effort
-	
-	set_technology = {
-		tech_support = 1
-		tech_recon = 1
-		support_weapons = 1
-		gw_artillery = 1
-
-		#doctrines
-		#air_superiority = 1
-
-		#electronics
-		electronic_mechanical_engineering = 1
-		radio = 1
-		mechanical_computing = 1
-		computing_machine = 1
-
-		#industry
-		basic_machine_tools = 1
-		improved_machine_tools = 1
-		advanced_machine_tools = 1
-		construction1 = 1
-		construction2 = 1
-		dispersed_industry = 1
-		dispersed_industry2 = 1
-	}
-
-set_grand_doctrine = grand_battleplan
-set_grand_doctrine = new_fleet_in_being
-set_grand_doctrine = new_strategic_destruction
-
-	complete_special_project = {
-		project = sp:sp_air_radar
-	}
-}
 
 
 set_politics = {
@@ -115,5 +67,16 @@ create_country_leader = {
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_SYR_faris_al_khoury
-recruit_character = SP1106_SYR_muhammad_kurd_ali
-recruit_character = SP1106_SYR_ibrahim_hananu
+
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_SYR_02
+recruit_character = SP1110_SYR_03
+recruit_character = SP1110_SYR_04
+recruit_character = SP1110_SYR_05
+recruit_character = SP1110_SYR_06
+recruit_character = SP1110_SYR_07
+recruit_character = SP1110_SYR_08
+recruit_character = SP1110_SYR_09
+recruit_character = SP1110_SYR_10

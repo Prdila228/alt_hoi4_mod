@@ -101,3 +101,15 @@ set_popularities = {
 recruit_character = UDM_boris
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_UDM_01
+recruit_character = SP1110_UDM_02
+recruit_character = SP1110_UDM_03
+recruit_character = SP1110_UDM_04
+recruit_character = SP1110_UDM_05
+recruit_character = SP1110_UDM_06
+recruit_character = SP1110_UDM_07
+recruit_character = SP1110_UDM_08
+recruit_character = SP1110_UDM_09
+recruit_character = SP1110_UDM_10

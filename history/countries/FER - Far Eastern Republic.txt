@@ -88,7 +88,7 @@ if = {
 }
 recruit_character = SP84_FER_serebrennikov
 recruit_character = SP84_FER_milyukov
-recruit_character = SP84_FER_gins
+
 recruit_character = SP84_FER_shatilov
 recruit_character = SP84_FER_lampe
 recruit_character = SP84_FER_ulagaj
@@ -106,5 +106,14 @@ set_popularities = {
 }
 
 # v1.10.6: national cabinet appointments
-recruit_character = SP1106_FER_pyetr_savitskiy
-recruit_character = SP1106_FER_nikolay_nekrasov
+
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_FER_02
+recruit_character = SP1110_FER_03
+recruit_character = SP1110_FER_05
+recruit_character = SP1110_FER_06
+recruit_character = SP1110_FER_08
+recruit_character = SP1110_FER_09
+recruit_character = SP1110_FER_10

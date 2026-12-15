@@ -1,11 +1,7 @@
 ﻿capital = 302
 
 oob = "BOL_1936"
-every_core_state = {
-	ROOT = {
-		add_to_array = { cores_at_game_start = PREV }
-	}
-}
+
 IF = {
 	limit = { has_dlc = "By Blood Alone" }
 		set_air_oob = "BOL_1936_air_bba"
@@ -17,20 +13,7 @@ IF = {
 	}
 }
 
-IF = {
-	limit = {
-		has_dlc = "Trial of Allegiance"
-	}
 
-	add_timed_idea = {
-		idea = BOL_toll_of_the_chaco_war
-		days = 1400
-	}
-
-	add_ideas = BOL_era_of_national_regression
-
-	JUNO_set_shared_military_branch_defaults = yes
-}
 
 # Starting tech
 set_technology = {
@@ -115,84 +98,21 @@ IF = {
 }
 
 
-set_country_flag = monroe_doctrine
 
 
-1939.1.1 = {
 
-	add_political_power = 1198
-	add_command_power = 100
-	
-	#generic focuses
-	complete_national_focus = army_effort
-	complete_national_focus = equipment_effort
-	complete_national_focus = motorization_effort
-	complete_national_focus = aviation_effort
-	complete_national_focus = construction_effort_2
-	complete_national_focus = production_effort_2
-	complete_national_focus = infrastructure_effort
-	complete_national_focus = industrial_effort
-	complete_national_focus = construction_effort
-	complete_national_focus = production_effort
-	
-	oob = "BOL_1939"
 
-	IF = {
-		limit = { has_dlc = "By Blood Alone" }
-			set_air_oob = "BOL_1939_air_bba"
-		ELSE = {
-			set_air_oob = "BOL_1939_air_legacy"
-		}
-	}
-
-	set_technology = {
-
-		interwar_artillery = 1
-		infantry_weapons1 = 1
-		infantry_weapons2 = 1
-		support_weapons = 1
-
-		#doctrines
-		#air_superiority = 1
-
-		#electronics
-		electronic_mechanical_engineering = 1
-		radio = 1
-		mechanical_computing = 1
-		computing_machine = 1
-
-		#industry
-		basic_machine_tools = 1
-		improved_machine_tools = 1
-		advanced_machine_tools = 1
-		fuel_refining = 1
-		construction1 = 1
-		construction2 = 1
-		dispersed_industry = 1
-		dispersed_industry2 = 1
-
-	}
-
-set_grand_doctrine = grand_battleplan
-set_grand_doctrine = new_fleet_in_being
-set_grand_doctrine = new_strategic_destruction
-
-	complete_special_project = {
-		project = sp:sp_air_radar
-	}
-
-	set_politics = {
-		ruling_party = neutrality
-		last_election = "1934.11.11"
-		election_frequency = 72
-		elections_allowed = yes
-	}
-
-	set_popularities = {
-		neutrality = 100
-	}
-}
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_BOL_luis_guachalla_solares
 recruit_character = SP1106_BOL_moritz_hochschild
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_BOL_03
+recruit_character = SP1110_BOL_04
+recruit_character = SP1110_BOL_05
+recruit_character = SP1110_BOL_06
+recruit_character = SP1110_BOL_07
+recruit_character = SP1110_BOL_08
+recruit_character = SP1110_BOL_09
+recruit_character = SP1110_BOL_10

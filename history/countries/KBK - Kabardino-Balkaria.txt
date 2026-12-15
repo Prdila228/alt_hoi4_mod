@@ -101,3 +101,15 @@ set_popularities = {
 recruit_character = KBK_betal_kalmyk
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_KBK_01
+recruit_character = SP1110_KBK_02
+recruit_character = SP1110_KBK_03
+recruit_character = SP1110_KBK_04
+recruit_character = SP1110_KBK_05
+recruit_character = SP1110_KBK_06
+recruit_character = SP1110_KBK_07
+recruit_character = SP1110_KBK_08
+recruit_character = SP1110_KBK_09
+recruit_character = SP1110_KBK_10

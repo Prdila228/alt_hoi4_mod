@@ -1,5 +1,5 @@
 characters = {
- SP1106_YEM_sheikh_abdullah_al_hakimi = { name = SP1106_YEM_sheikh_abdullah_al_hakimi portraits = { civilian = { small = "GFX_idea_sp1106_yem_yem_sheikh_abdullah_al_hakimi_40c5b70" } } advisor = { slot = political_advisor idea_token = SP1106_YEM_sheikh_abdullah_al_hakimi_advisor allowed = { original_tag = YEM } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_YEM_abdullah_al_wazir = { name = SP1106_YEM_abdullah_al_wazir portraits = { civilian = { small = "GFX_idea_sp1106_yem_yem_abdullah_al_wazir_17d741e" } } advisor = { slot = political_advisor idea_token = SP1106_YEM_abdullah_al_wazir_advisor allowed = { original_tag = YEM } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_YEM_carl_rathjens = { name = SP1106_YEM_carl_rathjens portraits = { civilian = { small = "GFX_idea_sp1106_yem_yem_carl_rathjens_da10cba" } } advisor = { slot = political_advisor idea_token = SP1106_YEM_carl_rathjens_advisor allowed = { original_tag = YEM } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_YEM_sheikh_abdullah_al_hakimi = { name = SP1106_YEM_sheikh_abdullah_al_hakimi portraits = { civilian = {    small = "GFX_idea_sp1110_40c5b7070d5589" }  army = {    small = "GFX_idea_sp1110_40c5b7070d5589" }  navy = {  small = "GFX_idea_sp1110_40c5b7070d5589" } } advisor = { slot = political_advisor idea_token = SP1106_YEM_sheikh_abdullah_al_hakimi_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = YEM } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
+ 
 }

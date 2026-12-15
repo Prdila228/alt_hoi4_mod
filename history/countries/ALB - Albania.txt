@@ -50,5 +50,16 @@ set_convoys = 5
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_ALB_idhomene_kosturi
-recruit_character = SP1106_ALB_fan_noli
-recruit_character = SP1106_ALB_maliq_bushati
+
+
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_ALB_02
+recruit_character = SP1110_ALB_03
+recruit_character = SP1110_ALB_04
+recruit_character = SP1110_ALB_05
+recruit_character = SP1110_ALB_06
+recruit_character = SP1110_ALB_07
+recruit_character = SP1110_ALB_08
+recruit_character = SP1110_ALB_09
+recruit_character = SP1110_ALB_10

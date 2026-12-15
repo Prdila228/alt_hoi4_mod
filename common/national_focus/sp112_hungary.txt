@@ -1,0 +1,155 @@
+focus_tree = {
+ id = sp112_HUN_tree
+ country = { factor = 0 modifier = { add = 2000000 original_tag = HUN } }
+ default = no
+ reset_on_civilwar = no
+ continuous_focus_position = { x = 0 y = 1500 }
+ focus = { id = SP112_HUN_f_emergency icon = GFX_SP40_goal_GEN_political_debate x = 15 y = 0 cost = 3
+  ai_will_do = { factor = 100 } completion_reward = { add_political_power = 100 add_stability = 0.03 }
+ }
+ focus = { id = SP112_HUN_f_constitution icon = GFX_SP40_goal_GEN_civil_service x = 15 y = 1 cost = 3
+  prerequisite = { focus = SP112_HUN_f_emergency }
+  ai_will_do = { factor = 100 } completion_reward = { add_political_power = 50 }
+ }
+ focus = { id = SP112_HUN_f_regency icon = GFX_SP40_goal_GEN_choose_neutrality x = 9 y = 2 cost = 5
+  prerequisite = { focus = SP112_HUN_f_constitution }
+  mutually_exclusive = { focus = SP112_HUN_f_republic focus = SP112_HUN_f_workers focus = SP112_HUN_f_national }
+  ai_will_do = { factor = 60 } completion_reward = { set_politics = { ruling_party = neutrality elections_allowed = no } promote_character = SP117_HUN_bethlen add_ideas = SP112_HUN_regency add_popularity = { ideology = neutrality popularity = 0.20 } }
+ }
+ focus = { id = SP112_HUN_f_republic icon = GFX_SP40_goal_GEN_choose_democratic x = 13 y = 2 cost = 5
+  prerequisite = { focus = SP112_HUN_f_constitution }
+  mutually_exclusive = { focus = SP112_HUN_f_regency focus = SP112_HUN_f_workers focus = SP112_HUN_f_national }
+  ai_will_do = { factor = 25 } completion_reward = { set_politics = { ruling_party = democratic elections_allowed = yes } promote_character = SP112_HUN_tildy add_ideas = SP112_HUN_republic add_popularity = { ideology = democratic popularity = 0.20 } }
+ }
+ focus = { id = SP112_HUN_f_workers icon = GFX_SP40_goal_GEN_choose_communism x = 17 y = 2 cost = 5
+  prerequisite = { focus = SP112_HUN_f_constitution }
+  mutually_exclusive = { focus = SP112_HUN_f_regency focus = SP112_HUN_f_republic focus = SP112_HUN_f_national }
+  ai_will_do = { factor = 25 } completion_reward = { set_politics = { ruling_party = communism elections_allowed = no } promote_character = SP112_HUN_rakosi add_ideas = SP112_HUN_workers add_popularity = { ideology = communism popularity = 0.20 } }
+ }
+ focus = { id = SP112_HUN_f_national icon = GFX_SP40_goal_GEN_choose_fascism x = 21 y = 2 cost = 5
+  prerequisite = { focus = SP112_HUN_f_constitution }
+  mutually_exclusive = { focus = SP112_HUN_f_regency focus = SP112_HUN_f_republic focus = SP112_HUN_f_workers }
+  ai_will_do = { factor = 25 } completion_reward = { set_politics = { ruling_party = fascism elections_allowed = no } promote_character = SP112_HUN_gombos add_ideas = SP112_HUN_national add_popularity = { ideology = fascism popularity = 0.20 } }
+ }
+ focus = { id = SP112_HUN_f_regency2 icon = GFX_SP40_goal_GEN_executive_authority x = 9 y = 3 cost = 5
+  prerequisite = { focus = SP112_HUN_f_regency }
+  ai_will_do = { factor = 30 } completion_reward = { add_stability = 0.05 add_political_power = 75 }
+ }
+ focus = { id = SP112_HUN_f_republic2 icon = GFX_SP40_goal_GEN_parliament_reform x = 13 y = 3 cost = 5
+  prerequisite = { focus = SP112_HUN_f_republic }
+  ai_will_do = { factor = 30 } completion_reward = { add_stability = 0.08 add_political_power = 50 }
+ }
+ focus = { id = SP112_HUN_f_workers2 icon = GFX_SP40_goal_GEN_workers_power x = 17 y = 3 cost = 5
+  prerequisite = { focus = SP112_HUN_f_workers }
+  ai_will_do = { factor = 30 } completion_reward = { add_stability = 0.05 add_manpower = 10000 }
+ }
+ focus = { id = SP112_HUN_f_national2 icon = GFX_SP40_goal_GEN_strong_state x = 21 y = 3 cost = 5
+  prerequisite = { focus = SP112_HUN_f_national }
+  ai_will_do = { factor = 30 } completion_reward = { add_war_support = 0.08 add_political_power = 50 }
+ }
+ focus = { id = SP112_HUN_f_regency3 icon = GFX_SP40_goal_GEN_civil_service x = 9 y = 4 cost = 5
+  prerequisite = { focus = SP112_HUN_f_regency2 }
+  ai_will_do = { factor = 30 } completion_reward = { add_political_power = 75 army_experience = 10 }
+ }
+ focus = { id = SP112_HUN_f_republic3 icon = GFX_SP40_goal_GEN_civil_rights x = 13 y = 4 cost = 5
+  prerequisite = { focus = SP112_HUN_f_republic2 }
+  ai_will_do = { factor = 30 } completion_reward = { add_stability = 0.05 }
+ }
+ focus = { id = SP112_HUN_f_workers3 icon = GFX_SP40_goal_GEN_planned_economy x = 17 y = 4 cost = 5
+  prerequisite = { focus = SP112_HUN_f_workers2 }
+  ai_will_do = { factor = 30 } completion_reward = { if = { limit = { any_owned_state = { is_core_of = HUN is_controlled_by = HUN } } random_owned_controlled_state = { limit = { is_core_of = HUN } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } }
+ }
+ focus = { id = SP112_HUN_f_national3 icon = GFX_SP40_goal_GEN_fas_war_staff x = 21 y = 4 cost = 5
+  prerequisite = { focus = SP112_HUN_f_national2 }
+  ai_will_do = { factor = 30 } completion_reward = { army_experience = 20 add_war_support = 0.05 }
+ }
+ focus = { id = SP112_HUN_f_consolidation icon = GFX_SP40_goal_GEN_stable_order x = 15 y = 5 cost = 5
+  prerequisite = { focus = SP112_HUN_f_regency3 focus = SP112_HUN_f_republic3 focus = SP112_HUN_f_workers3 focus = SP112_HUN_f_national3 }
+  ai_will_do = { factor = 60 } completion_reward = { remove_ideas = SP112_HUN_breakaway add_stability = 0.05 }
+ }
+ focus = { id = SP112_HUN_f_foreign icon = GFX_SP40_goal_GEN_neu_mediation x = 15 y = 6 cost = 5
+  prerequisite = { focus = SP112_HUN_f_consolidation }
+  ai_will_do = { factor = 30 } completion_reward = { add_political_power = 75 }
+ }
+ focus = { id = SP112_HUN_f_vienna icon = GFX_SP40_goal_GEN_neu_frontier x = 12 y = 7 cost = 5
+  prerequisite = { focus = SP112_HUN_f_foreign }
+  available = { country_exists = AUS } cancel_if_invalid = yes
+  ai_will_do = { factor = 30 } completion_reward = { add_war_support = 0.10 army_experience = 15 }
+ }
+ focus = { id = SP112_HUN_f_danube icon = GFX_SP40_goal_GEN_neu_open_trade x = 18 y = 7 cost = 5
+  prerequisite = { focus = SP112_HUN_f_foreign }
+  ai_will_do = { factor = 30 } completion_reward = { add_ideas = SP112_HUN_recovery }
+ }
+ focus = { id = SP112_HUN_f_borders icon = GFX_SP40_goal_GEN_neu_fortress x = 12 y = 8 cost = 5
+  prerequisite = { focus = SP112_HUN_f_vienna }
+  ai_will_do = { factor = 30 } completion_reward = { if = { limit = { owns_state = 155 controls_state = 155 } 155 = { add_building_construction = { type = bunker level = 1 instant_build = yes } } } add_manpower = 10000 }
+ }
+ focus = { id = SP112_HUN_f_economic icon = GFX_SP40_goal_GEN_economic_program x = 3 y = 0 cost = 4
+  ai_will_do = { factor = 30 } completion_reward = { add_political_power = 50 }
+ }
+ focus = { id = SP112_HUN_f_agriculture icon = GFX_SP40_goal_GEN_agriculture_program x = 1 y = 1 cost = 5
+  prerequisite = { focus = SP112_HUN_f_economic }
+  ai_will_do = { factor = 30 } completion_reward = { add_manpower = 15000 if = { limit = { any_owned_state = { is_core_of = HUN is_controlled_by = HUN } } random_owned_controlled_state = { limit = { is_core_of = HUN } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } }
+ }
+ focus = { id = SP112_HUN_f_industry icon = GFX_SP40_goal_GEN_industry_drive x = 5 y = 1 cost = 5
+  prerequisite = { focus = SP112_HUN_f_economic }
+  ai_will_do = { factor = 30 } completion_reward = { if = { limit = { any_owned_state = { is_core_of = HUN is_controlled_by = HUN } } random_owned_controlled_state = { limit = { is_core_of = HUN } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } }
+ }
+ focus = { id = SP112_HUN_f_roads icon = GFX_SP40_goal_GEN_infrastructure_program x = 1 y = 2 cost = 5
+  prerequisite = { focus = SP112_HUN_f_agriculture }
+  ai_will_do = { factor = 30 } completion_reward = { if = { limit = { owns_state = 43 controls_state = 43 } 43 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } } add_equipment_to_stockpile = { type = train_equipment_1 amount = 20 producer = HUN } }
+ }
+ focus = { id = SP112_HUN_f_heavy icon = GFX_SP40_goal_GEN_heavy_industry x = 5 y = 2 cost = 5
+  prerequisite = { focus = SP112_HUN_f_industry }
+  ai_will_do = { factor = 30 } completion_reward = { if = { limit = { any_owned_state = { is_core_of = HUN is_controlled_by = HUN } } random_owned_controlled_state = { limit = { is_core_of = HUN } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } }
+ }
+ focus = { id = SP112_HUN_f_factories icon = GFX_SP40_goal_GEN_factories_program x = 5 y = 3 cost = 5
+  prerequisite = { focus = SP112_HUN_f_heavy }
+  ai_will_do = { factor = 30 } completion_reward = { if = { limit = { any_owned_state = { is_core_of = HUN is_controlled_by = HUN } } random_owned_controlled_state = { limit = { is_core_of = HUN } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } } } }
+ }
+ focus = { id = SP112_HUN_f_research icon = GFX_SP40_goal_GEN_research_program x = 3 y = 4 cost = 7
+  prerequisite = { focus = SP112_HUN_f_roads }
+  prerequisite = { focus = SP112_HUN_f_factories }
+  ai_will_do = { factor = 30 } completion_reward = { add_research_slot = 1 }
+ }
+ focus = { id = SP112_HUN_f_mobilise icon = GFX_SP40_goal_GEN_economic_mobilization x = 3 y = 5 cost = 5
+  prerequisite = { focus = SP112_HUN_f_research }
+  ai_will_do = { factor = 30 } completion_reward = { if = { limit = { any_owned_state = { is_core_of = HUN is_controlled_by = HUN } } random_owned_controlled_state = { limit = { is_core_of = HUN } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } add_war_support = 0.05 }
+ }
+ focus = { id = SP112_HUN_f_army icon = GFX_SP40_goal_GEN_army_doctrine x = 27 y = 0 cost = 4
+  ai_will_do = { factor = 30 } completion_reward = { army_experience = 25 add_manpower = 10000 }
+ }
+ focus = { id = SP112_HUN_f_infantry icon = GFX_SP40_goal_GEN_infantry_school x = 25 y = 1 cost = 5
+  prerequisite = { focus = SP112_HUN_f_army }
+  ai_will_do = { factor = 30 } completion_reward = { army_experience = 20 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1500 producer = HUN } }
+ }
+ focus = { id = SP112_HUN_f_artillery icon = GFX_SP40_goal_GEN_artillery_school x = 29 y = 1 cost = 5
+  prerequisite = { focus = SP112_HUN_f_army }
+  ai_will_do = { factor = 30 } completion_reward = { add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 180 producer = HUN } army_experience = 10 }
+ }
+ focus = { id = SP112_HUN_f_staff icon = GFX_SP40_goal_GEN_staff_college x = 25 y = 2 cost = 5
+  prerequisite = { focus = SP112_HUN_f_infantry }
+  ai_will_do = { factor = 30 } completion_reward = { army_experience = 25 }
+ }
+ focus = { id = SP112_HUN_f_motor icon = GFX_SP40_goal_GEN_motorised_corps x = 29 y = 2 cost = 5
+  prerequisite = { focus = SP112_HUN_f_artillery }
+  ai_will_do = { factor = 30 } completion_reward = { add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 150 producer = HUN } army_experience = 10 }
+ }
+ focus = { id = SP112_HUN_f_supply icon = GFX_SP40_goal_GEN_supply_depots x = 25 y = 3 cost = 5
+  prerequisite = { focus = SP112_HUN_f_staff }
+  ai_will_do = { factor = 30 } completion_reward = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 2000 producer = HUN } add_manpower = 10000 }
+ }
+ focus = { id = SP112_HUN_f_air icon = GFX_SP40_goal_GEN_air_program x = 29 y = 3 cost = 5
+  prerequisite = { focus = SP112_HUN_f_motor }
+  ai_will_do = { factor = 30 } completion_reward = { air_experience = 25 if = { limit = { owns_state = 43 controls_state = 43 } 43 = { add_building_construction = { type = air_base level = 1 instant_build = yes } } } }
+ }
+ focus = { id = SP112_HUN_f_joint icon = GFX_SP40_goal_GEN_joint_planning x = 27 y = 4 cost = 5
+  prerequisite = { focus = SP112_HUN_f_supply }
+  prerequisite = { focus = SP112_HUN_f_air }
+  ai_will_do = { factor = 30 } completion_reward = { army_experience = 30 air_experience = 10 }
+ }
+ focus = { id = SP112_HUN_f_modern icon = GFX_SP40_goal_GEN_modern_army x = 27 y = 5 cost = 5
+  prerequisite = { focus = SP112_HUN_f_joint }
+  ai_will_do = { factor = 30 } completion_reward = { army_experience = 30 add_manpower = 20000 if = { limit = { any_owned_state = { is_core_of = HUN is_controlled_by = HUN } } random_owned_controlled_state = { limit = { is_core_of = HUN } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } } } }
+ }
+}

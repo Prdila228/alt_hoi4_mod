@@ -53,3 +53,15 @@ set_popularities = {
 	neutrality = 2
 }
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_GRN_01
+recruit_character = SP1110_GRN_02
+recruit_character = SP1110_GRN_03
+recruit_character = SP1110_GRN_04
+recruit_character = SP1110_GRN_05
+recruit_character = SP1110_GRN_06
+recruit_character = SP1110_GRN_07
+recruit_character = SP1110_GRN_08
+recruit_character = SP1110_GRN_09
+recruit_character = SP1110_GRN_10

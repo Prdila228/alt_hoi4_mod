@@ -1,4 +1,4 @@
 characters = {
- SP1106_KEN_james_gichuru = { name = SP1106_KEN_james_gichuru portraits = { civilian = { small = "GFX_idea_sp1106_ken_ken_james_gichuru_32ebe22" } } advisor = { slot = political_advisor idea_token = SP1106_KEN_james_gichuru_advisor allowed = { original_tag = KEN } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_KEN_paul_kiplimo_boit = { name = SP1106_KEN_paul_kiplimo_boit portraits = { civilian = { small = "GFX_idea_sp1106_ken_ken_paul_kiplimo_boit_c1ab164" } } advisor = { slot = political_advisor idea_token = SP1106_KEN_paul_kiplimo_boit_advisor allowed = { original_tag = KEN } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_KEN_james_gichuru = { name = SP1106_KEN_james_gichuru portraits = { civilian = {    small = "GFX_idea_sp1110_32ebe22cc5ea19" }  army = {    small = "GFX_idea_sp1110_32ebe22cc5ea19" }  navy = {  small = "GFX_idea_sp1110_32ebe22cc5ea19" } } advisor = { slot = political_advisor idea_token = SP1106_KEN_james_gichuru_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = KEN } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
 }

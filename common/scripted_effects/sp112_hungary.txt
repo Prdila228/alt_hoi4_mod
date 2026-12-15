@@ -1,0 +1,21 @@
+SP112_HUN_initialize = {
+ if = { limit = { original_tag = HUN NOT = { has_country_flag = SP112_HUN_initialized } }
+  set_country_flag = SP112_HUN_initialized
+  if = { limit = { has_government = neutrality } promote_character = SP117_HUN_bethlen }
+  set_research_slots = 3
+  set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 tech_support = 1 gw_artillery = 1 tech_trucks = 1 basic_train = 1 }
+  add_political_power = 75
+  add_manpower = 20000
+  add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3500 producer = HUN }
+  add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 120 producer = HUN }
+  add_ideas = SP112_HUN_breakaway
+  division_template = { name = "Honved Infantry" regiments = { infantry = { x = 0 y = 0 } infantry = { x = 0 y = 1 } infantry = { x = 0 y = 2 } infantry = { x = 1 y = 0 } infantry = { x = 1 y = 1 } infantry = { x = 1 y = 2 } } }
+  division_template = { name = "Hussar Brigade" regiments = { cavalry = { x = 0 y = 0 } cavalry = { x = 0 y = 1 } cavalry = { x = 0 y = 2 } cavalry = { x = 1 y = 0 } } }
+  if = { limit = { 43 = { is_owned_by = HUN is_controlled_by = HUN } } 43 = { create_unit = { division = "name = \"Budapest Honved\" division_template = \"Honved Infantry\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = HUN count = 3 } } }
+  if = { limit = { 154 = { is_owned_by = HUN is_controlled_by = HUN } } 154 = { create_unit = { division = "name = \"Alfold Honved\" division_template = \"Honved Infantry\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = HUN count = 2 } } }
+  if = { limit = { 155 = { is_owned_by = HUN is_controlled_by = HUN } } 155 = { create_unit = { division = "name = \"Western Honved\" division_template = \"Honved Infantry\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = HUN count = 2 } } }
+  if = { limit = { 973 = { is_owned_by = HUN is_controlled_by = HUN } } 973 = { create_unit = { division = "name = \"Bacs Honved\" division_template = \"Honved Infantry\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = HUN count = 1 } } }
+  if = { limit = { 974 = { is_owned_by = HUN is_controlled_by = HUN } } 974 = { create_unit = { division = "name = \"Danube Hussars\" division_template = \"Hussar Brigade\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = HUN count = 1 } } }
+  if = { limit = { 76 = { is_owned_by = HUN is_controlled_by = HUN } } 76 = { create_unit = { division = "name = \"Transylvanian Hussars\" division_template = \"Hussar Brigade\" start_equipment_factor = 0.85 start_experience_factor = 0.15" owner = HUN count = 1 } } }
+ }
+}

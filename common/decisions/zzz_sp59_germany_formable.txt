@@ -99,6 +99,8 @@ germany_formable_category = {
                 custom_effect_tooltip = declare_germany_reunified_decision_tt
                 hidden_effect = {
                     909 = { add_core_of = ROOT }
+                    86 = { add_core_of = ROOT }
+                    807 = { add_core_of = ROOT }
                     58 = { add_core_of = ROOT }
                     61 = { add_core_of = ROOT }
                     62 = { add_core_of = ROOT }

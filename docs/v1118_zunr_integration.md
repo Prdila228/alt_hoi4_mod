@@ -1,0 +1,7 @@
+# v1.11.8 — Galician Expansion
+Merged ZUNR.zip into v1.11.7 without overwriting unrelated country histories, units, shared sprite definitions, or the repaired Polish war decision.
+- Three new states: 1089 Lemkovshchyna 160,000; 1090 Przemyśl 230,000; 1091 Khotyn 180,000. Population is an estimate for gameplay, not verified historical census data. Deducted/redistributed neighbouring state manpower; global population unchanged.
+- Four new provinces, changed province bitmap and strategic regions; moved 30 existing building placements by province ownership where applicable. Corrected invalid VP 10359 in Lemkovshchyna and removed duplicate VP 9494 from Kielce.
+- Preserved original pre-revolution governorate focuses; replaced the previous short WUPR branch with 56 supplied focuses (including a subject-only governorate branch). Shortened first 19 for the existing Polish war timeline. All independent focuses require WUPR independence. Existing Polish attack decision and 300-day timer retained; peace can award 1089 and 1090 if Poland owns them. No duplicate automatic declaration.
+- Corrected Zakarpattia event state from 123 to 73 and added agreement flag. Added missing radical coup check (5 support), fascist leader with supplied minister portrait, and six idea icons adapted from the provided focus art.
+- English and Russian localisation, state and VP names included. Translation adapted to actual mechanics. No in-game testing; map rendering, generated building positions, and balance still need playtesting.

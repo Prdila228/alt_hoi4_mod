@@ -107,68 +107,7 @@ recruit_character = RKH_jaroslav_eminger
 set_research_slots = 2
 set_convoys = 0
 
-1939.1.1 = {
-	load_oob = "RKH_1939"
-	#1939 puppet setup is in the Germany History File
 
-	add_political_power = 1197
-	add_command_power = 100
-
-	#Generic focuses
-	complete_national_focus = political_effort
-	complete_national_focus = collectivist_ethos
-	complete_national_focus = nationalism_focus
-
-	set_technology = {
-		interwar_artillery = 1
-		interwar_antitank = 1
-		infantry_weapons1 = 1
-		infantry_weapons2 = 1
-		improved_infantry_weapons = 1
-		support_weapons = 1
-		support_weapons2 = 1
-		paratroopers = 1
-
-		#doctrines
-		#delay = 1
-		#elastic_defence = 1
-		#armored_spearhead = 1
-		#schwerpunk = 1
-		#blitzkrieg = 1
-
-		#electronics
-		electronic_mechanical_engineering = 1
-		radio = 1
-		cavity_magnatron = 1
-		mechanical_computing = 1
-		computing_machine = 1
-		basic_encryption = 1
-		basic_decryption = 1
-
-		#industry
-		basic_machine_tools = 1
-		improved_machine_tools = 1
-		advanced_machine_tools = 1
-		construction1 = 1
-		construction2 = 1
-		construction3 = 1
-		dispersed_industry = 1
-		dispersed_industry2 = 1
-		dispersed_industry3 = 1
-
-
-		tech_military_police = 1
-		tech_military_police2 = 1
-	}
-
-set_grand_doctrine = new_mobile_warfare
-set_grand_doctrine = new_convoy_raiding
-set_grand_doctrine = new_battlefield_support
-
-	complete_special_project = {
-		project = sp:sp_air_radar
-	}
-}
 
 set_politics = {
 	ruling_party = fascism
@@ -192,3 +131,15 @@ add_ideas = {
 
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_RKH_01
+recruit_character = SP1110_RKH_02
+recruit_character = SP1110_RKH_03
+recruit_character = SP1110_RKH_04
+recruit_character = SP1110_RKH_05
+recruit_character = SP1110_RKH_06
+recruit_character = SP1110_RKH_07
+recruit_character = SP1110_RKH_08
+recruit_character = SP1110_RKH_09
+recruit_character = SP1110_RKH_10

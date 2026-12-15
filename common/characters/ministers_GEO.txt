@@ -1,4 +1,4 @@
 characters = {
- SP1106_GEO_konstantine_kandelaki = { name = SP1106_GEO_konstantine_kandelaki portraits = { civilian = { small = "GFX_idea_sp1106_geo_geo_konstantine_kandelaki_84677d9" } } advisor = { slot = political_advisor idea_token = SP1106_GEO_konstantine_kandelaki_advisor allowed = { original_tag = GEO } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
- SP1106_GEO_akaki_chkhenkeli = { name = SP1106_GEO_akaki_chkhenkeli portraits = { civilian = { small = "GFX_idea_sp1106_geo_geo_akaki_chkhenkeli_5d5be94" } } advisor = { slot = political_advisor idea_token = SP1106_GEO_akaki_chkhenkeli_advisor allowed = { original_tag = GEO } available = { always = yes } traits = { silent_workhorse } cost = 150 ai_will_do = { factor = 1 } } }
+ SP1106_GEO_konstantine_kandelaki = { name = SP1106_GEO_konstantine_kandelaki portraits = { civilian = {    small = "GFX_idea_sp1110_84677d9b03625b" }  army = {    small = "GFX_idea_sp1110_84677d9b03625b" }  navy = {  small = "GFX_idea_sp1110_84677d9b03625b" } } advisor = { slot = political_advisor idea_token = SP1106_GEO_konstantine_kandelaki_advisor   traits = { silent_workhorse } cost = 150   allowed = { original_tag = GEO } available = { always = yes } ai_will_do = { factor = 1 } } }
+ 
 }

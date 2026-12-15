@@ -1,4 +1,4 @@
-capital = 673 #Sulawesi
+﻿capital = 673 #Sulawesi
 
 recruit_character = INS_sultan_muhibuddin
 
@@ -54,3 +54,15 @@ set_popularities = {
 }
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_GOW_01
+recruit_character = SP1110_GOW_02
+recruit_character = SP1110_GOW_03
+recruit_character = SP1110_GOW_04
+recruit_character = SP1110_GOW_05
+recruit_character = SP1110_GOW_06
+recruit_character = SP1110_GOW_07
+recruit_character = SP1110_GOW_08
+recruit_character = SP1110_GOW_09
+recruit_character = SP1110_GOW_10

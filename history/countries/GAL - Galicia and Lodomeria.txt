@@ -107,3 +107,15 @@ set_popularities = {	#chosen based on a max of CZE/POL/UKR popularities
 }
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_GAL_01
+recruit_character = SP1110_GAL_02
+recruit_character = SP1110_GAL_03
+recruit_character = SP1110_GAL_04
+recruit_character = SP1110_GAL_05
+recruit_character = SP1110_GAL_06
+recruit_character = SP1110_GAL_07
+recruit_character = SP1110_GAL_08
+recruit_character = SP1110_GAL_09
+recruit_character = SP1110_GAL_10

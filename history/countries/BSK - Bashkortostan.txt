@@ -101,3 +101,15 @@ set_popularities = {
 recruit_character = BSK_yakov_bykin
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_BSK_01
+recruit_character = SP1110_BSK_02
+recruit_character = SP1110_BSK_03
+recruit_character = SP1110_BSK_04
+recruit_character = SP1110_BSK_05
+recruit_character = SP1110_BSK_06
+recruit_character = SP1110_BSK_07
+recruit_character = SP1110_BSK_08
+recruit_character = SP1110_BSK_09
+recruit_character = SP1110_BSK_10

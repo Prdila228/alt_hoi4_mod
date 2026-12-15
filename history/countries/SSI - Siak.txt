@@ -1,4 +1,4 @@
-capital = 1049 #Medan and Riouw
+﻿capital = 1049 #Medan and Riouw
 
 recruit_character = INS_syarif_kasim
 
@@ -54,3 +54,15 @@ set_popularities = {
 }
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_SSI_01
+recruit_character = SP1110_SSI_02
+recruit_character = SP1110_SSI_03
+recruit_character = SP1110_SSI_04
+recruit_character = SP1110_SSI_05
+recruit_character = SP1110_SSI_06
+recruit_character = SP1110_SSI_07
+recruit_character = SP1110_SSI_08
+recruit_character = SP1110_SSI_09
+recruit_character = SP1110_SSI_10

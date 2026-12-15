@@ -1,13 +1,13 @@
 ﻿capital = 613 # Shanghai 
 
-set_variable = { RNG_state_shintoism_surrender_limit = 0 }
-set_variable = { RNG_state_shintoism_war_support_factor = 0 }
-set_variable = { RNG_state_shintoism_pocket_penalty = 0 }
-set_variable = { RNG_state_shintoism_stability_factor = 0 }
-set_variable = { RNG_state_shintoism_army_core_defence_factor = 0 }
-set_variable = { RNG_state_shintoism_research_speed_factor = 0 }
-set_variable = { RNG_state_shintoism_recruitable_population_factor = 0 }
-set_variable = { RNG_state_shintoism_political_power_gain = 0 }
+
+
+
+
+
+
+
+
 
 set_stability = 0.4
 set_war_support = 0.4
@@ -55,14 +55,7 @@ IF = {
 	}
 }
 
-add_ideas = {
-	CHI_nine_power_treaty
-	CHI_army_corruption_1
-	CHI_ineffective_bureaucracy
-	CHI_incompetent_officers
-	free_trade
-	CHI_hyper_inflation_1
-}
+add_ideas = { free_trade }
 
 set_convoys = 10
 
@@ -79,3 +72,15 @@ set_popularities = {
 
 recruit_character = RNG_sun_dianying
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_RNG_01
+recruit_character = SP1110_RNG_02
+recruit_character = SP1110_RNG_03
+recruit_character = SP1110_RNG_04
+recruit_character = SP1110_RNG_05
+recruit_character = SP1110_RNG_06
+recruit_character = SP1110_RNG_07
+recruit_character = SP1110_RNG_08
+recruit_character = SP1110_RNG_09
+recruit_character = SP1110_RNG_10

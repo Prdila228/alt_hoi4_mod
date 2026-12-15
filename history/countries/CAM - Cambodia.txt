@@ -128,3 +128,15 @@ recruit_character = CAM_son_ngoc_thanh
 recruit_character = CAM_tou_samouth
 
 
+
+# v1.11.0 verified government and military staff
+recruit_character = SP1110_CAM_01
+recruit_character = SP1110_CAM_02
+recruit_character = SP1110_CAM_03
+recruit_character = SP1110_CAM_04
+recruit_character = SP1110_CAM_05
+recruit_character = SP1110_CAM_06
+recruit_character = SP1110_CAM_07
+recruit_character = SP1110_CAM_08
+recruit_character = SP1110_CAM_09
+recruit_character = SP1110_CAM_10
