@@ -1,0 +1,2 @@
+SP126_GER_no_italian_alliance = { allowed = { original_tag = GER } enable = { has_government = fascism } abort_when_not_enabled = yes ai_strategy = { type = alliance id = ITA value = -1000 } }
+SP126_ITA_no_fascist_german_alliance = { allowed = { original_tag = ITA } enable = { GER = { has_government = fascism } } abort_when_not_enabled = yes ai_strategy = { type = alliance id = GER value = -1000 } }

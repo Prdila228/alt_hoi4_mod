@@ -1,0 +1,2 @@
+add_namespace = sp126
+country_event = { id = sp126.1 title = sp126.1.t desc = sp126.1.d is_triggered_only = yes option = { name = sp126.1.a add_political_power = 25 } }

@@ -400,8 +400,9 @@ country_event = {
  is_triggered_only = yes
  option = {
   name = sp26_story.1030.a
+  trigger = { has_government = neutrality has_completed_focus = SP122_GER_imperial_proclamation }
   ai_chance = { factor = 55 }
-  add_opinion_modifier = { target = ITA modifier = SP26_mutual_recognition } ITA = { add_opinion_modifier = { target = GER modifier = SP26_mutual_recognition } set_country_flag = SP26_ITA_GER_accepted country_event = { id = sp26_story.1028 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } ITA = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } if = { limit = { is_faction_leader = yes ITA = { is_in_faction = no } } add_to_faction = ITA }
+  add_opinion_modifier = { target = ITA modifier = SP26_mutual_recognition } ITA = { add_opinion_modifier = { target = GER modifier = SP26_mutual_recognition } set_country_flag = SP26_ITA_GER_accepted country_event = { id = sp26_story.1028 days = 2 } } add_timed_idea = { idea = SP26_security_protocol days = 240 } ITA = { add_timed_idea = { idea = SP26_security_protocol days = 240 } } if = { limit = { is_faction_leader = yes ITA = { is_in_faction = no } } set_country_flag = SP126_tyrol_promised set_country_flag = SP39_italian_pact ITA = { set_country_flag = SP39_italian_pact } add_to_faction = ITA }
  }
  option = {
   name = sp26_story.1030.b

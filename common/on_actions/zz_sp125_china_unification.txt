@@ -1,0 +1,4 @@
+on_actions = {
+ on_startup = { effect = { if = { limit = { country_exists = CHI } CHI = { SP125_integrate_starting_warlords = yes } } } }
+ on_daily_CHI = { effect = { if = { limit = { date < 1936.2.1 exists = yes } SP125_integrate_starting_warlords = yes } } }
+}

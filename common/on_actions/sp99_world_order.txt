@@ -1,7 +1,19 @@
 on_actions = {
  on_daily_GER = { effect = {
-  if = { limit = { has_country_flag = SP99_austrian_integration } 
-   if = { limit = { controls_state = 4 NOT = { 4 = { is_core_of = GER } } } add_state_core = 4 } if = { limit = { controls_state = 152 NOT = { 152 = { is_core_of = GER } } } add_state_core = 152 } if = { limit = { controls_state = 153 NOT = { 153 = { is_core_of = GER } } } add_state_core = 153 } if = { limit = { controls_state = 848 NOT = { 848 = { is_core_of = GER } } } add_state_core = 848 } if = { limit = { controls_state = 975 NOT = { 975 = { is_core_of = GER } } } add_state_core = 975 } if = { limit = { controls_state = 976 NOT = { 976 = { is_core_of = GER } } } add_state_core = 976 } if = { limit = { controls_state = 39 NOT = { 39 = { is_core_of = GER } } } add_state_core = 39 }
+  if = { limit = { has_country_flag = SP99_austrian_integration }
+   if = { limit = { owns_state = 4 NOT = { 4 = { is_core_of = GER } } } add_state_core = 4 }
+   if = { limit = { owns_state = 152 NOT = { 152 = { is_core_of = GER } } } add_state_core = 152 }
+   if = { limit = { owns_state = 153 NOT = { 153 = { is_core_of = GER } } } add_state_core = 153 }
+   if = { limit = { owns_state = 848 NOT = { 848 = { is_core_of = GER } } } add_state_core = 848 }
+   if = { limit = { owns_state = 975 NOT = { 975 = { is_core_of = GER } } } add_state_core = 975 }
+   if = { limit = { owns_state = 976 NOT = { 976 = { is_core_of = GER } } } add_state_core = 976 }
+   if = { limit = { OR = { has_government = fascism NOT = { has_country_flag = SP126_tyrol_promised } } owns_state = 39 NOT = { 39 = { is_core_of = GER } } } add_state_core = 39 }
+  }
+  if = { limit = { has_country_flag = SP126_sudeten_integration }
+   if = { limit = { owns_state = 69 NOT = { 69 = { is_core_of = GER } } } add_state_core = 69 }
+   if = { limit = { owns_state = 74 NOT = { 74 = { is_core_of = GER } } } add_state_core = 74 }
+   if = { limit = { owns_state = 972 NOT = { 972 = { is_core_of = GER } } } add_state_core = 972 }
+   if = { limit = { owns_state = 72 NOT = { 72 = { is_core_of = GER } } } add_state_core = 72 }
   }
  } }
 }

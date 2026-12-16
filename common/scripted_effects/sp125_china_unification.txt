@@ -1,0 +1,59 @@
+# Executed in CHI scope. No other Chinese or neighbouring tags are targeted.
+SP125_integrate_starting_warlords = {
+ if = { limit = { country_exists = GDC }
+  GDC = { every_owned_state = { add_core_of = CHI remove_core_of = GDC } }
+  annex_country = { target = GDC transfer_troops = no }
+ }
+ if = { limit = { country_exists = GSM }
+  GSM = { every_owned_state = { add_core_of = CHI remove_core_of = GSM } }
+  annex_country = { target = GSM transfer_troops = no }
+ }
+ if = { limit = { country_exists = GXC }
+  GXC = { every_owned_state = { add_core_of = CHI remove_core_of = GXC } }
+  annex_country = { target = GXC transfer_troops = no }
+ }
+ if = { limit = { country_exists = HBC }
+  HBC = { every_owned_state = { add_core_of = CHI remove_core_of = HBC } }
+  annex_country = { target = HBC transfer_troops = no }
+ }
+ if = { limit = { country_exists = KHM }
+  KHM = { every_owned_state = { add_core_of = CHI remove_core_of = KHM } }
+  annex_country = { target = KHM transfer_troops = no }
+ }
+ if = { limit = { country_exists = KUM }
+  KUM = { every_owned_state = { add_core_of = CHI remove_core_of = KUM } }
+  annex_country = { target = KUM transfer_troops = no }
+ }
+ if = { limit = { country_exists = NXM }
+  NXM = { every_owned_state = { add_core_of = CHI remove_core_of = NXM } }
+  annex_country = { target = NXM transfer_troops = no }
+ }
+ if = { limit = { country_exists = SHX }
+  SHX = { every_owned_state = { add_core_of = CHI remove_core_of = SHX } }
+  annex_country = { target = SHX transfer_troops = no }
+ }
+ if = { limit = { country_exists = SIC }
+  SIC = { every_owned_state = { add_core_of = CHI remove_core_of = SIC } }
+  annex_country = { target = SIC transfer_troops = no }
+ }
+ if = { limit = { country_exists = SIK }
+  SIK = { every_owned_state = { add_core_of = CHI remove_core_of = SIK } }
+  annex_country = { target = SIK transfer_troops = no }
+ }
+ if = { limit = { country_exists = SND }
+  SND = { every_owned_state = { add_core_of = CHI remove_core_of = SND } }
+  annex_country = { target = SND transfer_troops = no }
+ }
+ if = { limit = { country_exists = XIC }
+  XIC = { every_owned_state = { add_core_of = CHI remove_core_of = XIC } }
+  annex_country = { target = XIC transfer_troops = no }
+ }
+ if = { limit = { country_exists = XSM }
+  XSM = { every_owned_state = { add_core_of = CHI remove_core_of = XSM } }
+  annex_country = { target = XSM transfer_troops = no }
+ }
+ if = { limit = { country_exists = YUN }
+  YUN = { every_owned_state = { add_core_of = CHI remove_core_of = YUN } }
+  annex_country = { target = YUN transfer_troops = no }
+ }
+}

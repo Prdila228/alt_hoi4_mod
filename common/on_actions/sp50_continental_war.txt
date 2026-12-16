@@ -5,6 +5,6 @@ on_actions = {
   if = { limit = { has_government = democratic country_exists = ITA has_war_with = GER ITA = { has_war_with = AUS } has_country_flag = SP50_paris_vienna NOT = { has_war_with = ITA } NOT = { is_in_faction_with = ITA } is_ai = yes } declare_war_on = { target = ITA type = annex_everything } }
  } }
  on_daily_ITA = { effect = {
-  if = { limit = { country_exists = GER country_exists = AUS GER = { has_war_with = AUS } has_country_flag = SP39_italian_pact OR = { has_government = fascism has_government = neutrality } NOT = { has_country_flag = SP50_war_answered } NOT = { has_war_with = AUS } NOT = { is_in_faction_with = AUS } } set_country_flag = SP50_war_answered country_event = { id = sp50.4 } }
+  if = { limit = { country_exists = GER country_exists = AUS GER = { has_war_with = AUS has_government = neutrality } has_country_flag = SP39_italian_pact OR = { has_government = fascism has_government = neutrality } NOT = { has_country_flag = SP50_war_answered } NOT = { has_war_with = AUS } NOT = { is_in_faction_with = AUS } } set_country_flag = SP50_war_answered country_event = { id = sp50.4 } }
  } }
 }

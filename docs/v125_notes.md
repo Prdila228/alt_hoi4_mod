@@ -1,0 +1,7 @@
+# v1.12.5 — Laws, China and Imperial Diplomacy
+
+- Moved the existing custom law definitions into `_economic.txt` and `_manpower.txt`, which shadow the matching base-game filenames. Deleted the previous custom law file. Removed escalating `level` values from economy and trade laws, leaving conscription levels intact. Retained all 18 law IDs and their modifiers. The missing-law check now also runs weekly for existing countries, without replacing an already active law.
+- Removed DLC-specific KHM transfers from state 287, 759 and 1042. Added an initial CHI-only annexation safeguard for all 14 retired warlord tags, checked at startup and daily until February 1936. It does not absorb PRC, TIB, MAN, or MEN and leaves the integration reform system intact. No later forced annexation.
+- Added two non-aligned national focuses: a diplomatic proposal to Italy (existing acceptance/refusal event) and a separate Austrian annexation war goal. Neither requires fascism. No automatic declaration by the new war focus.
+- The archive includes an optional launcher `.mod` descriptor matching the bundled `descriptor.mod`. If installing manually, place the folder and launcher descriptor in the Hearts of Iron IV mod directory, adjusting the path if you renamed the folder. Do not enable a second copy of this mod.
+- Static verification only; the engine, installed DLC and GUI were not available for live testing.
