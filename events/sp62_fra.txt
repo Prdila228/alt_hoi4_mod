@@ -5,65 +5,14 @@ add_namespace = sp94_fra_entente
 add_namespace = sp94_fra_rhein
 
 country_event = {
-    id = sp94_fra_rhein.1
-    title = FRA_rhein_title
-    desc = FRA_rhein_desc
-    is_triggered_only = yes
-
-    # Ультиматум Рейнской конфедерации
-    option = {
-        name = sp94_fra_rhein.2
-		ai_chance = {
-			factor = 50
-			}
-        RHI = {
-            country_event = {
-                id = sp94_fra_rhein.2
-                days = 1
-            }
-        }
-    }
-
-    # Гарантии независимости
-    option = {
-        name = sp94_fra_rhein.3
-		ai_chance = {
-			factor = 50
-			}
-		give_guarantee = RHI
-        RHI = { add_stability = 0.05 }
-    }
+ id = sp94_fra_rhein.1 title = FRA_rhein_title desc = FRA_rhein_desc is_triggered_only = yes
+ trigger = { has_global_flag = SP122_successor_pact_collapsed country_exists = RHI }
+ option = { name = sp122.1.a SP122_impose_rhenish_protectorate = yes }
 }
 country_event = {
-    id = sp94_fra_rhein.2
-    title = FRA_ultimatum_title
-    desc = FRA_ultimatum_desc
-    is_triggered_only = yes
-
-    # Принять ультиматум
-    option = {
-        name = FRA_ultimatum_accept
-		add_ideas = FRA_rhine_france_occupation
-
-        FROM = {
-            if = { limit = { ROOT = { is_subject_of = FRA } } set_autonomy = { target = ROOT autonomy_state = autonomy_free end_wars = no } }
-            give_guarantee = ROOT
-        }
-    }
-
-    # Отклонить ультиматум
-    option = {
-        name = FRA_ultimatum_reject
-
-        FROM = {
-            create_wargoal = {
-                type = puppet_wargoal_focus
-                target = ROOT
-             expiry = 3650}
-        }
-
-        add_stability = -0.05
-    }
+ id = sp94_fra_rhein.2 title = FRA_ultimatum_title desc = FRA_ultimatum_desc is_triggered_only = yes
+ trigger = { has_global_flag = SP122_successor_pact_collapsed is_subject_of = FRA }
+ option = { name = sp122.2.a }
 }
 country_event = {
     id = sp94_fra.1000

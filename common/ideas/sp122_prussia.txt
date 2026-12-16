@@ -1,0 +1,9 @@
+ideas = { country = {
+SP122_GER_royal_government = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.08 stability_factor = 0.05 } }
+SP122_GER_centralised_state = { picture = SP31_GEN_people_idea allowed = { always = no } removal_cost = -1 modifier = { war_support_factor = 0.08 stability_factor = -0.04 political_power_gain = 0.05 } }
+SP122_GER_industrial_recovery = { picture = SP31_WGR_factory_idea allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.06 production_speed_buildings_factor = 0.06 } }
+SP122_GER_imperial_constitution = { picture = SP36_idea_277245a7efa711 allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.08 political_power_gain = 0.05 } }
+SP122_GER_revanchism = { picture = SP31_GEN_people_idea allowed = { always = no } removal_cost = -1 modifier = { war_support_factor = 0.1 army_org_factor = 0.04 } }
+SP122_GER_pan_german_state = { picture = SP31_GEN_people_idea allowed = { always = no } removal_cost = -1 modifier = { army_attack_factor = 0.05 training_time_army_factor = -0.05 stability_factor = -0.03 } }
+SP122_GER_postwar_order = { picture = SP36_idea_277245a7efa711 allowed = { always = no } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.08 political_power_gain = 0.05 } }
+} }

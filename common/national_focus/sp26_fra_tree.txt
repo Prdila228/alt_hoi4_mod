@@ -2340,9 +2340,7 @@ focus = {
         x = 51
         y = 0
         cost = 10
-		available = {
-			has_global_flag = SP29_rhine_collapsed
-			}
+		available = { has_global_flag = SP122_successor_pact_collapsed country_exists = RHI }
         completion_reward = {
 			set_country_flag = SP29_rhine_occupation
 			if = { limit = { country_exists = RHI } country_event = { id = sp94_fra_rhein.1 } }
@@ -2466,7 +2464,7 @@ focus = {
             if = {
                 limit = {
                     is_in_faction = yes
-                    RHI = { exists = yes NOT = { is_in_faction = yes } }
+                    RHI = { exists = yes is_subject_of = FRA NOT = { is_in_faction = yes } }
                 }
                 add_to_faction = RHI
             }

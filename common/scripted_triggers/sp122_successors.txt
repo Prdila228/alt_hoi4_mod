@@ -1,0 +1,19 @@
+SP122_successor_pact_active = {
+ OR = {
+ AND = { country_exists = BAY country_exists = WUR BAY = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = WUR } WUR = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = BAY country_exists = HES BAY = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = HES } HES = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = BAY country_exists = HAN BAY = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = HAN } HAN = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = BAY country_exists = THU BAY = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = THU } THU = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = BAY country_exists = RHI BAY = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = RHI } RHI = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = WUR country_exists = HES WUR = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = HES } HES = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = WUR country_exists = HAN WUR = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = HAN } HAN = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = WUR country_exists = THU WUR = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = THU } THU = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = WUR country_exists = RHI WUR = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = RHI } RHI = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = HES country_exists = HAN HES = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = HAN } HAN = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = HES country_exists = THU HES = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = THU } THU = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = HES country_exists = RHI HES = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = RHI } RHI = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = HAN country_exists = THU HAN = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = THU } THU = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = HAN country_exists = RHI HAN = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = RHI } RHI = { has_capitulated = no is_subject = no } }
+ AND = { country_exists = THU country_exists = RHI THU = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no is_in_faction_with = RHI } RHI = { has_capitulated = no is_subject = no } }
+ }
+}

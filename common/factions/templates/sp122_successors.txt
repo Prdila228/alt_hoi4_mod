@@ -1,0 +1,8 @@
+faction_template_sp122_successor_pact = {
+ name = SP122_successor_pact
+ icon = GFX_faction_logo_generic
+ manifest = faction_manifest_strength_in_unity
+ can_leader_join_other_factions = no
+ visible = { always = no }
+ default_rules = { sp122_successor_joining_rule }
+}

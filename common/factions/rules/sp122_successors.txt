@@ -1,0 +1,8 @@
+sp122_successor_joining_rule = {
+ type = joining_rule
+ visible = { has_faction_template = faction_template_sp122_successor_pact }
+ available = { has_faction_template = faction_template_sp122_successor_pact }
+ can_remove = { always = no }
+ trigger = { OR = { original_tag = BAY original_tag = WUR original_tag = HES original_tag = HAN original_tag = THU original_tag = RHI } }
+ ai_will_do = { factor = 100 }
+}

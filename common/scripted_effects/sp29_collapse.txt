@@ -21,6 +21,7 @@ if = { limit = { country_exists = THU } THU = { set_capital = { state = 60 remem
 if = { limit = { 42 = { is_owned_by = WGR } } RHI = { transfer_state = 42 add_state_core = 42 } }
 if = { limit = { 51 = { is_owned_by = WGR } } RHI = { transfer_state = 51 add_state_core = 51 } }
 if = { limit = { country_exists = RHI } RHI = { add_ideas = SP29_successors add_stability = -0.05 SP109_RHI_starting_army = yes } }
- if = { limit = { country_exists = RHI } RHI = { add_ideas = { RHI_idled_production RHI_power_strugle RHI_mass_strikes } load_focus_tree = Rhi_start_tree } if = { limit = { country_exists = FRA } FRA = { country_event = { id = sp106_rhi.1 days = 1 } } } }
+ if = { limit = { country_exists = RHI } RHI = { add_ideas = { RHI_idled_production RHI_power_strugle RHI_mass_strikes } load_focus_tree = Rhi_start_tree }  }
+ SP122_create_successor_pact = yes
  }
 }
