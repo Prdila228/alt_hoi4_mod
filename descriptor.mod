@@ -1,9 +1,9 @@
-version="1.12.2"
+version="1.12.4"
 tags={
  "Alternative History"
  "Gameplay"
 }
-name="The Sixtus Peace: 1936 (v1.12.2 German Question)"
+name="The Sixtus Peace: 1936 (v1.12.4 Territorial Integration)"
 supported_version="1.20.*"
 replace_path="common/national_focus"
 replace_path="common/ideas"

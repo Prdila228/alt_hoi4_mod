@@ -1,1 +1,1 @@
-spriteTypes = { spriteType = { name = "GFX_autonomy_sp122_rhenish_protectorate_icon" texturefile = "gfx/interface/ideas/SP31_WGR_coins_idea.dds" } }
+spriteTypes = { spriteType = { name = "GFX_autonomy_sp122_rhenish_protectorate_icon" texturefile = "gfx/interface/autonomy/sp123_rhenish.dds" } }

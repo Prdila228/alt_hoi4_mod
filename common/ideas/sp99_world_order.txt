@@ -1,6 +1,4 @@
 ideas = { country = {
-SP99_FRA_reparations = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { civilian_factory_use = 3 } }
-SP99_GER_reparations = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.05 } }
 SP99_ENG_industry = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.10 industrial_capacity_factory = 0.10 production_factory_efficiency_gain_factor = 0.05 } }
 SP99_ENG_army = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.08 army_morale_factor = 0.08 supply_consumption_factor = -0.08 } }
 SP99_ENG_fleet = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_dockyard = 0.12 navy_org_factor = 0.08 } }

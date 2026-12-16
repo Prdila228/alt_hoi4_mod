@@ -1,0 +1,1 @@
+# Vanilla German-specific decisions disabled; Sixtus Peace uses its own campaign decisions.

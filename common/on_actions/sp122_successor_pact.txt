@@ -1,5 +1,10 @@
 on_actions = {
  on_daily_GER = { effect = { SP122_end_successor_pact = yes } }
- on_daily_RHI = { effect = { SP122_end_successor_pact = yes } }
- on_daily_FRA = { effect = { SP122_end_successor_pact = yes SP122_impose_rhenish_protectorate = yes } }
+ on_daily_FRA = { effect = { SP122_impose_rhenish_protectorate = yes } }
+ on_daily_BAY = { effect = { SP123_repair_successor_pact = yes } }
+ on_daily_WUR = { effect = { SP123_repair_successor_pact = yes } }
+ on_daily_HES = { effect = { SP123_repair_successor_pact = yes } }
+ on_daily_HAN = { effect = { SP123_repair_successor_pact = yes } }
+ on_daily_THU = { effect = { SP123_repair_successor_pact = yes } }
+ on_daily_RHI = { effect = { SP123_repair_successor_pact = yes } }
 }

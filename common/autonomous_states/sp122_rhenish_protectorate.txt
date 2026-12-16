@@ -13,7 +13,7 @@ autonomy_state = {
   extra_trade_to_overlord_factor = 1.0
   overlord_trade_cost_factor = -0.85
  }
- allowed = { tag = RHI has_global_flag = SP122_successor_pact_collapsed OR = { is_subject = no OVERLORD = { tag = FRA } } }
+ allowed = { tag = RHI has_country_flag = SP122_RHI_protectorate_created OR = { is_subject = no OVERLORD = { tag = FRA } } }
  ai_subject_wants_higher = { factor = 0 }
  ai_overlord_wants_lower = { factor = 0 }
  can_take_level = { always = no }

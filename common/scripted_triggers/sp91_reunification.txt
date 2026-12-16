@@ -1,7 +1,7 @@
 SP91_GER_peaceful_reunification = {
  original_tag = GER
  # Both the player and AI must unlock the diplomatic reunification path.
- has_completed_focus = SP29_GER_delegates
+ OR = { has_completed_focus = SP29_GER_delegates has_country_flag = SP123_delegates_invited }
  has_global_flag = SP29_rhine_collapsed
  NOT = { country_exists = WGR }
  is_subject = no

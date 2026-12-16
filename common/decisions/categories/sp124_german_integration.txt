@@ -1,0 +1,14 @@
+SP124_GER_territorial_integration = {
+ allowed = { OR = { original_tag = GER original_tag = PRE } }
+ visible = {
+  OR = {
+   AND = { owns_state = 98 NOT = { 98 = { is_core_of = ROOT } } }
+   AND = { owns_state = 87 NOT = { 87 = { is_core_of = ROOT } } }
+   AND = { owns_state = 28 NOT = { 28 = { is_core_of = ROOT } } }
+   AND = { owns_state = 8 NOT = { 8 = { is_core_of = ROOT } } }
+   AND = { owns_state = 102 NOT = { 102 = { is_core_of = ROOT } } }
+   AND = { owns_state = 9 NOT = { 9 = { is_core_of = ROOT } } }
+   AND = { owns_state = 75 NOT = { 75 = { is_core_of = ROOT } } }
+  }
+ }
+}

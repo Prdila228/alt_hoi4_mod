@@ -1,0 +1,1 @@
+on_actions = { on_daily_POL = { effect = { if = { limit = { is_ai = yes SP123_galician_war_ready = yes } SP123_start_galician_war = yes } } } }

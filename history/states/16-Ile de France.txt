@@ -34,7 +34,9 @@ state = {
 				# The Renault factories on Île Seguin in Billancourt
 				land_facility = 1
 			}
-		}
+		
+            11506 = { air_facility = 1 }
+        }
 		
 		
 	}

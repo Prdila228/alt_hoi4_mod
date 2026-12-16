@@ -365,23 +365,7 @@ focus_tree = {
         y = 7
         cost = 5
         ai_will_do = { factor = 60 }
-        completion_reward = {
-            if = {
-                limit = { is_subject = yes }
-                OVERLORD = {
-                    set_autonomy = {
-                        target = RHI
-                        autonomy_state = autonomy_free
-                    }
-                }
-            }
-            if = { limit = { is_in_faction = yes } leave_faction = yes }
-            set_country_flag = SP122_RHI_protectorate_ended
-            remove_ideas = FRA_rhine_france_presence
-            remove_ideas = FRA_rhine_france_occupation
-            add_stability = 0.05
-            add_war_support = 0.10
-        }
+        completion_reward = { add_stability = 0.05 add_political_power = 50 if = { limit = { is_subject = no } remove_ideas = { FRA_rhine_france_presence FRA_rhine_france_occupation } } }
     
  available = { OR = { has_global_flag = SP122_successor_pact_collapsed NOT = { has_global_flag = SP122_successor_pact_formed } } }
 }
@@ -393,18 +377,14 @@ focus_tree = {
         x = 11
         y = 8
         cost = 7
-        available = {
+        available = { is_subject = no has_war = no 
             country_exists = LUX
         }
         bypass = {
             NOT = { country_exists = LUX }
         }
         ai_will_do = { factor = 60 }
-        completion_reward = {
-            LUX = {
-                country_event = { id = rhein_lux.1 days = 1 }
-            }
-        }
+        completion_reward = { if = { limit = { country_exists = LUX NOT = { is_in_faction_with = LUX } 8 = { is_owned_by = LUX } } add_state_claim = 8 create_wargoal = { type = take_state_focus target = LUX generator = { 8 } expiry = 3650 } } }
     }
     focus = {
         id = RHI_alsace_lorraine_request
@@ -413,18 +393,14 @@ focus_tree = {
         x = 13
         y = 7
         cost = 7
-        available = {
+        available = { is_subject = no has_war = no 
             country_exists = FRA
         }
         bypass = {
             NOT = { country_exists = FRA }
         }
         ai_will_do = { factor = 60 }
-        completion_reward = {
-            FRA = {
-                country_event = { id = rhein_fra.1 days = 1 }
-            }
-        }
+        completion_reward = { if = { limit = { country_exists = FRA NOT = { is_in_faction_with = FRA } 28 = { is_owned_by = FRA } } add_state_claim = 28 create_wargoal = { type = take_state_focus target = FRA generator = { 28 } expiry = 3650 } } }
     }
     focus = {
         id = RHI_citizen_mobilization
@@ -521,26 +497,7 @@ focus_tree = {
         y = 6
         cost = 7
         ai_will_do = { factor = 60 }
-        completion_reward = {
-            if = {
-                limit = { is_subject = yes }
-                OVERLORD = {
-                    set_autonomy = {
-                        target = RHI
-                        autonomy_state = autonomy_free
-                    }
-                }
-            }
-            if = {
-                limit = { is_in_faction = yes }
-                leave_faction = yes
-            }
-            set_country_flag = SP122_RHI_protectorate_ended
-            remove_ideas = FRA_rhine_france_presence
-            remove_ideas = FRA_rhine_france_occupation
-            add_stability = 0.05
-            add_war_support = 0.10
-        }
+        completion_reward = { add_stability = 0.05 add_political_power = 50 if = { limit = { is_subject = no } remove_ideas = { FRA_rhine_france_presence FRA_rhine_france_occupation } } }
     
  available = { OR = { has_global_flag = SP122_successor_pact_collapsed NOT = { has_global_flag = SP122_successor_pact_formed } } }
 }

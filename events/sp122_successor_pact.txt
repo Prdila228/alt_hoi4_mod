@@ -1,6 +1,6 @@
 add_namespace = sp122
 country_event = {
  id = sp122.2 title = sp122.2.t desc = sp122.2.d is_triggered_only = yes
- trigger = { has_global_flag = SP122_successor_pact_collapsed is_subject_of = FRA }
+ trigger = { has_country_flag = SP122_RHI_protectorate_created is_subject_of = FRA }
  option = { name = sp122.2.a }
 }

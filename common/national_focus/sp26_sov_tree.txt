@@ -1,6 +1,6 @@
 focus_tree = { id = sp26_sov_tree country = { factor = 0 modifier = { add = 1000000 original_tag = SOV } } default = no reset_on_civilwar = no continuous_focus_position = { x = 0 y = 2450 }
- focus = { id = SP64_RUS_congress icon = GFX_SP100_goal_7e7f10beb1e5d7 x = 26 y = 0 cost = 2.143 available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 150 } completion_reward = { set_country_flag = SP65_reforms_open add_ideas = SP65_admin } }
- focus = { id = SP64_RUS_junta icon = GFX_SP100_goal_4915d5da84bcb0 x = 20 y = 1 cost = 10 prerequisite = { focus = SP64_RUS_congress } mutually_exclusive = { focus = SP64_RUS_underground } available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 120 } completion_reward = { set_country_flag = SP64_junta_route add_war_support = 0.05 } }
+ focus = { id = SP64_RUS_congress icon = GFX_SP100_goal_7e7f10beb1e5d7 x = 26 y = 0 cost = 2.143 available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 150 } completion_reward = { if = { limit = { is_ai = yes } random_list = { 75 = { set_country_flag = SP123_RUS_revolution_route } 25 = { set_country_flag = SP123_RUS_junta_route } } } set_country_flag = SP65_reforms_open add_ideas = SP65_admin } }
+ focus = { id = SP64_RUS_junta icon = GFX_SP100_goal_4915d5da84bcb0 x = 20 y = 1 cost = 10 prerequisite = { focus = SP64_RUS_congress } mutually_exclusive = { focus = SP64_RUS_underground } available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 120 modifier = { factor = 0 has_country_flag = SP123_RUS_revolution_route } } completion_reward = { set_country_flag = SP64_junta_route add_war_support = 0.05 } }
  focus = { id = SP65_RUS_audit icon = GFX_SP100_goal_36528904cba222 x = 20 y = 2 cost = 10 prerequisite = { focus = SP64_RUS_junta } available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 70 } completion_reward = { set_country_flag = SP65_districts army_experience = 10 add_command_power = 15 army_experience = 15 } }
  focus = { id = SP65_RUS_governors icon = GFX_SP100_goal_a6804207bae59e x = 20 y = 3 cost = 10 prerequisite = { focus = SP65_RUS_audit } available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 70 } completion_reward = { add_ideas = SP65_land set_country_flag = SP65_governors add_manpower = 12000 } }
  focus = { id = SP65_RUS_assembly icon = GFX_SP100_goal_63405fbc1454de x = 20 y = 4 cost = 10 prerequisite = { focus = SP65_RUS_governors } available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 70 } completion_reward = { add_ideas = SP65_officers army_experience = 20 } }
@@ -42,7 +42,7 @@ focus_tree = { id = sp26_sov_tree country = { factor = 0 modifier = { add = 1000
  focus = { id = SP65_RUS_doctrine icon = GFX_SP100_goal_3ad6fd0a261a2a x = 30 y = 8 cost = 10 prerequisite = { focus = SP65_RUS_air } available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 70 } completion_reward = { add_ideas = SP65_border_service army_experience = 45 } }
 
  # Second October calls the supplied russian_civilwar effect directly.
- focus = { id = SP64_RUS_underground icon = GFX_SP100_goal_ebc65ebbf2a7b4 x = 38 y = 1 cost = 2.143 prerequisite = { focus = SP64_RUS_congress } mutually_exclusive = { focus = SP64_RUS_junta } available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 0 } completion_reward = { add_ideas = SP65_workers add_popularity = { ideology = communism popularity = 0.08 } } }
+ focus = { id = SP64_RUS_underground icon = GFX_SP100_goal_ebc65ebbf2a7b4 x = 38 y = 1 cost = 2.143 prerequisite = { focus = SP64_RUS_congress } mutually_exclusive = { focus = SP64_RUS_junta } available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 120 modifier = { factor = 0 has_country_flag = SP123_RUS_junta_route } } completion_reward = { add_ideas = SP65_workers add_popularity = { ideology = communism popularity = 0.08 } } }
  focus = { id = SP65_RUS_press icon = GFX_SP100_goal_31980bc9b90ffc x = 38 y = 2 cost = 2.143 prerequisite = { focus = SP64_RUS_underground } available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 70 } completion_reward = { add_popularity = { ideology = communism popularity = 0.08 } set_country_flag = SP65_red_press custom_effect_tooltip = SP65_unlock_press_tt } }
  focus = { id = SP65_RUS_unions icon = GFX_SP100_goal_a860eb1a97d6eb x = 38 y = 3 cost = 2.143 prerequisite = { focus = SP65_RUS_press } available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 70 } completion_reward = { add_ideas = SP65_cells set_country_flag = SP65_red_network custom_effect_tooltip = SP65_unlock_network_tt } }
  focus = { id = SP64_RUS_cells icon = GFX_SP100_goal_15174f22924151 x = 38 y = 4 cost = 2.143 prerequisite = { focus = SP65_RUS_unions } available = { has_government = neutrality } cancel_if_invalid = yes ai_will_do = { factor = 70 } completion_reward = { add_popularity = { ideology = communism popularity = 0.10 } set_country_flag = SP65_red_arms custom_effect_tooltip = SP65_unlock_arms_tt } }
@@ -57,7 +57,7 @@ focus = {
 		x = 4
 		y = 0
 		cost = 10
-		ai_will_do = { factor = 20 }
+		ai_will_do = { factor = 20 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
 		completion_reward = {
 			add_ideas = GM_industrial_policy
 		}
@@ -68,7 +68,7 @@ focus = {
 		y = 1
 		cost = 10
 		prerequisite = { focus = SP26_SOV_expand_industry }
-		ai_will_do = { factor = 20 }
+		ai_will_do = { factor = 20 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
 		completion_reward = {
 			add_research_slot = 1
 		}
@@ -79,7 +79,7 @@ focus = {
 		y = 1
 		cost = 10
 		prerequisite = { focus = SP26_SOV_expand_industry }
-		ai_will_do = { factor = 20 }
+		ai_will_do = { factor = 20 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
 		completion_reward = {
 			add_ideas = GM_infrastructure_drive
 		}
@@ -91,7 +91,7 @@ focus = {
 		cost = 10
 		prerequisite = { focus = SP26_SOV_research_funding }
 		prerequisite = { focus = SP26_SOV_infrastructure_drive }
-		ai_will_do = { factor = 20 }
+		ai_will_do = { factor = 20 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
 		completion_reward = {
 			add_ideas = GM_economic_mobilization
 		}
@@ -101,7 +101,7 @@ focus = {
 		x = 48
 		y = 0
 		cost = 10
-		ai_will_do = { factor = 8 }
+		ai_will_do = { factor = 8 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
 		completion_reward = {
 			army_experience = 25
 			add_ideas = GM_army_reform
@@ -113,7 +113,7 @@ focus = {
 		y = 1
 		cost = 10
 		prerequisite = { focus = SP26_SOV_army_reform }
-		ai_will_do = { factor = 8 }
+		ai_will_do = { factor = 8 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
 		completion_reward = {
 			add_ideas = GM_conscription_drive
 		}
@@ -124,7 +124,7 @@ focus = {
 		y = 1
 		cost = 10
 		prerequisite = { focus = SP26_SOV_army_reform }
-		ai_will_do = { factor = 2 }
+		ai_will_do = { factor = 2 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
 		completion_reward = {
 			navy_experience = 50
 		}
@@ -136,7 +136,7 @@ focus = {
 		cost = 10
 		prerequisite = { focus = SP26_SOV_conscription_drive }
 		prerequisite = { focus = SP26_SOV_naval_program }
-		ai_will_do = { factor = 8 }
+		ai_will_do = { factor = 8 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
 		completion_reward = {
 			air_experience = 50
 			add_war_support = 0.03
@@ -148,7 +148,7 @@ focus = {
  y = 3
  cost = 10
  prerequisite = { focus = SP26_SOV_economic_mobilization } 
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 10 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
  completion_reward = { add_offsite_building = { type = industrial_complex level = 1 } add_stability = 0.02 }
     }
 focus = {
@@ -157,7 +157,7 @@ focus = {
  y = 3
  cost = 10
  prerequisite = { focus = SP26_SOV_economic_mobilization } 
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 10 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
  completion_reward = { add_offsite_building = { type = arms_factory level = 1 } }
     }
 focus = {
@@ -166,7 +166,7 @@ focus = {
  y = 4
  cost = 10
  prerequisite = { focus = SP26_SOV_public_works } prerequisite = { focus = SP26_SOV_machine_tools } 
- ai_will_do = { factor = 10 }
+ ai_will_do = { factor = 10 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
  completion_reward = { add_research_slot = 1 }
     }
 focus = {
@@ -175,7 +175,7 @@ focus = {
  y = 3
  cost = 10
  prerequisite = { focus = SP26_SOV_air_program } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 5 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
  completion_reward = { army_experience = 30 }
     }
 focus = {
@@ -184,7 +184,7 @@ focus = {
  y = 3
  cost = 10
  prerequisite = { focus = SP26_SOV_air_program } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 5 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
  completion_reward = { add_offsite_building = { type = arms_factory level = 1 } add_manpower = 10000 }
     }
 focus = {
@@ -193,7 +193,7 @@ focus = {
  y = 4
  cost = 10
  prerequisite = { focus = SP26_SOV_staff_college } prerequisite = { focus = SP26_SOV_supply_depots } 
- ai_will_do = { factor = 5 }
+ ai_will_do = { factor = 5 modifier = { factor = 0 NOT = { OR = { has_completed_focus = SP64_RUS_monarchy has_completed_focus = SP64_RUS_dictatorship has_global_flag = SP94_revolution_started } } } }
  completion_reward = { army_experience = 20 navy_experience = 15 air_experience = 15 }
     }
 

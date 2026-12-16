@@ -1,0 +1,8 @@
+SP123_start_galician_war = {
+ if = { limit = { SP123_galician_war_ready = yes }
+  SP112_POL_local_war = yes GGG = { SP112_GGG_local_war = yes }
+  create_wargoal = { target = GGG type = SP112_galician_war expire = 30 }
+  declare_war_on = { target = GGG type = SP112_galician_war }
+  if = { limit = { has_war_with = GGG } set_global_flag = SP98_wupr_war }
+ }
+}

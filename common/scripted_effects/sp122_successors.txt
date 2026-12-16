@@ -1,72 +1,73 @@
 SP122_create_successor_pact = {
  if = { limit = { NOT = { has_global_flag = SP122_successor_pact_formed } }
   set_global_flag = SP122_successor_pact_formed
+  set_global_flag = { flag = SP123_pact_assembly days = 30 }
   if = { limit = { country_exists = BAY BAY = { is_subject = no is_in_faction = no } }
-   BAY = { set_rule = { can_create_factions = yes can_join_factions = yes } create_faction_from_template = faction_template_sp122_successor_pact }
-   if = { limit = { country_exists = WUR WUR = { is_subject = no is_in_faction = no } } WUR = { set_rule = { can_join_factions = yes } } BAY = { add_to_faction = WUR } }
-   if = { limit = { country_exists = HES HES = { is_subject = no is_in_faction = no } } HES = { set_rule = { can_join_factions = yes } } BAY = { add_to_faction = HES } }
-   if = { limit = { country_exists = HAN HAN = { is_subject = no is_in_faction = no } } HAN = { set_rule = { can_join_factions = yes } } BAY = { add_to_faction = HAN } }
-   if = { limit = { country_exists = THU THU = { is_subject = no is_in_faction = no } } THU = { set_rule = { can_join_factions = yes } } BAY = { add_to_faction = THU } }
-   if = { limit = { country_exists = RHI RHI = { is_subject = no is_in_faction = no } } RHI = { set_rule = { can_join_factions = yes } } BAY = { add_to_faction = RHI } }
+   BAY = { set_rule = { can_create_factions = yes can_join_factions = yes can_join_opposite_factions = yes } create_faction_from_template = faction_template_sp122_successor_pact }
+   if = { limit = { country_exists = WUR WUR = { is_subject = no is_in_faction = no } } WUR = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } BAY = { add_to_faction = WUR } }
+   if = { limit = { country_exists = HES HES = { is_subject = no is_in_faction = no } } HES = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } BAY = { add_to_faction = HES } }
+   if = { limit = { country_exists = HAN HAN = { is_subject = no is_in_faction = no } } HAN = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } BAY = { add_to_faction = HAN } }
+   if = { limit = { country_exists = THU THU = { is_subject = no is_in_faction = no } } THU = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } BAY = { add_to_faction = THU } }
+   if = { limit = { country_exists = RHI RHI = { is_subject = no is_in_faction = no } } RHI = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } BAY = { add_to_faction = RHI } }
   }
   else_if = { limit = { country_exists = WUR WUR = { is_subject = no is_in_faction = no } }
-   WUR = { set_rule = { can_create_factions = yes can_join_factions = yes } create_faction_from_template = faction_template_sp122_successor_pact }
-   if = { limit = { country_exists = BAY BAY = { is_subject = no is_in_faction = no } } BAY = { set_rule = { can_join_factions = yes } } WUR = { add_to_faction = BAY } }
-   if = { limit = { country_exists = HES HES = { is_subject = no is_in_faction = no } } HES = { set_rule = { can_join_factions = yes } } WUR = { add_to_faction = HES } }
-   if = { limit = { country_exists = HAN HAN = { is_subject = no is_in_faction = no } } HAN = { set_rule = { can_join_factions = yes } } WUR = { add_to_faction = HAN } }
-   if = { limit = { country_exists = THU THU = { is_subject = no is_in_faction = no } } THU = { set_rule = { can_join_factions = yes } } WUR = { add_to_faction = THU } }
-   if = { limit = { country_exists = RHI RHI = { is_subject = no is_in_faction = no } } RHI = { set_rule = { can_join_factions = yes } } WUR = { add_to_faction = RHI } }
+   WUR = { set_rule = { can_create_factions = yes can_join_factions = yes can_join_opposite_factions = yes } create_faction_from_template = faction_template_sp122_successor_pact }
+   if = { limit = { country_exists = BAY BAY = { is_subject = no is_in_faction = no } } BAY = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } WUR = { add_to_faction = BAY } }
+   if = { limit = { country_exists = HES HES = { is_subject = no is_in_faction = no } } HES = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } WUR = { add_to_faction = HES } }
+   if = { limit = { country_exists = HAN HAN = { is_subject = no is_in_faction = no } } HAN = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } WUR = { add_to_faction = HAN } }
+   if = { limit = { country_exists = THU THU = { is_subject = no is_in_faction = no } } THU = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } WUR = { add_to_faction = THU } }
+   if = { limit = { country_exists = RHI RHI = { is_subject = no is_in_faction = no } } RHI = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } WUR = { add_to_faction = RHI } }
   }
   else_if = { limit = { country_exists = HES HES = { is_subject = no is_in_faction = no } }
-   HES = { set_rule = { can_create_factions = yes can_join_factions = yes } create_faction_from_template = faction_template_sp122_successor_pact }
-   if = { limit = { country_exists = BAY BAY = { is_subject = no is_in_faction = no } } BAY = { set_rule = { can_join_factions = yes } } HES = { add_to_faction = BAY } }
-   if = { limit = { country_exists = WUR WUR = { is_subject = no is_in_faction = no } } WUR = { set_rule = { can_join_factions = yes } } HES = { add_to_faction = WUR } }
-   if = { limit = { country_exists = HAN HAN = { is_subject = no is_in_faction = no } } HAN = { set_rule = { can_join_factions = yes } } HES = { add_to_faction = HAN } }
-   if = { limit = { country_exists = THU THU = { is_subject = no is_in_faction = no } } THU = { set_rule = { can_join_factions = yes } } HES = { add_to_faction = THU } }
-   if = { limit = { country_exists = RHI RHI = { is_subject = no is_in_faction = no } } RHI = { set_rule = { can_join_factions = yes } } HES = { add_to_faction = RHI } }
+   HES = { set_rule = { can_create_factions = yes can_join_factions = yes can_join_opposite_factions = yes } create_faction_from_template = faction_template_sp122_successor_pact }
+   if = { limit = { country_exists = BAY BAY = { is_subject = no is_in_faction = no } } BAY = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } HES = { add_to_faction = BAY } }
+   if = { limit = { country_exists = WUR WUR = { is_subject = no is_in_faction = no } } WUR = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } HES = { add_to_faction = WUR } }
+   if = { limit = { country_exists = HAN HAN = { is_subject = no is_in_faction = no } } HAN = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } HES = { add_to_faction = HAN } }
+   if = { limit = { country_exists = THU THU = { is_subject = no is_in_faction = no } } THU = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } HES = { add_to_faction = THU } }
+   if = { limit = { country_exists = RHI RHI = { is_subject = no is_in_faction = no } } RHI = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } HES = { add_to_faction = RHI } }
   }
   else_if = { limit = { country_exists = HAN HAN = { is_subject = no is_in_faction = no } }
-   HAN = { set_rule = { can_create_factions = yes can_join_factions = yes } create_faction_from_template = faction_template_sp122_successor_pact }
-   if = { limit = { country_exists = BAY BAY = { is_subject = no is_in_faction = no } } BAY = { set_rule = { can_join_factions = yes } } HAN = { add_to_faction = BAY } }
-   if = { limit = { country_exists = WUR WUR = { is_subject = no is_in_faction = no } } WUR = { set_rule = { can_join_factions = yes } } HAN = { add_to_faction = WUR } }
-   if = { limit = { country_exists = HES HES = { is_subject = no is_in_faction = no } } HES = { set_rule = { can_join_factions = yes } } HAN = { add_to_faction = HES } }
-   if = { limit = { country_exists = THU THU = { is_subject = no is_in_faction = no } } THU = { set_rule = { can_join_factions = yes } } HAN = { add_to_faction = THU } }
-   if = { limit = { country_exists = RHI RHI = { is_subject = no is_in_faction = no } } RHI = { set_rule = { can_join_factions = yes } } HAN = { add_to_faction = RHI } }
+   HAN = { set_rule = { can_create_factions = yes can_join_factions = yes can_join_opposite_factions = yes } create_faction_from_template = faction_template_sp122_successor_pact }
+   if = { limit = { country_exists = BAY BAY = { is_subject = no is_in_faction = no } } BAY = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } HAN = { add_to_faction = BAY } }
+   if = { limit = { country_exists = WUR WUR = { is_subject = no is_in_faction = no } } WUR = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } HAN = { add_to_faction = WUR } }
+   if = { limit = { country_exists = HES HES = { is_subject = no is_in_faction = no } } HES = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } HAN = { add_to_faction = HES } }
+   if = { limit = { country_exists = THU THU = { is_subject = no is_in_faction = no } } THU = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } HAN = { add_to_faction = THU } }
+   if = { limit = { country_exists = RHI RHI = { is_subject = no is_in_faction = no } } RHI = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } HAN = { add_to_faction = RHI } }
   }
   else_if = { limit = { country_exists = THU THU = { is_subject = no is_in_faction = no } }
-   THU = { set_rule = { can_create_factions = yes can_join_factions = yes } create_faction_from_template = faction_template_sp122_successor_pact }
-   if = { limit = { country_exists = BAY BAY = { is_subject = no is_in_faction = no } } BAY = { set_rule = { can_join_factions = yes } } THU = { add_to_faction = BAY } }
-   if = { limit = { country_exists = WUR WUR = { is_subject = no is_in_faction = no } } WUR = { set_rule = { can_join_factions = yes } } THU = { add_to_faction = WUR } }
-   if = { limit = { country_exists = HES HES = { is_subject = no is_in_faction = no } } HES = { set_rule = { can_join_factions = yes } } THU = { add_to_faction = HES } }
-   if = { limit = { country_exists = HAN HAN = { is_subject = no is_in_faction = no } } HAN = { set_rule = { can_join_factions = yes } } THU = { add_to_faction = HAN } }
-   if = { limit = { country_exists = RHI RHI = { is_subject = no is_in_faction = no } } RHI = { set_rule = { can_join_factions = yes } } THU = { add_to_faction = RHI } }
+   THU = { set_rule = { can_create_factions = yes can_join_factions = yes can_join_opposite_factions = yes } create_faction_from_template = faction_template_sp122_successor_pact }
+   if = { limit = { country_exists = BAY BAY = { is_subject = no is_in_faction = no } } BAY = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } THU = { add_to_faction = BAY } }
+   if = { limit = { country_exists = WUR WUR = { is_subject = no is_in_faction = no } } WUR = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } THU = { add_to_faction = WUR } }
+   if = { limit = { country_exists = HES HES = { is_subject = no is_in_faction = no } } HES = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } THU = { add_to_faction = HES } }
+   if = { limit = { country_exists = HAN HAN = { is_subject = no is_in_faction = no } } HAN = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } THU = { add_to_faction = HAN } }
+   if = { limit = { country_exists = RHI RHI = { is_subject = no is_in_faction = no } } RHI = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } THU = { add_to_faction = RHI } }
   }
   else_if = { limit = { country_exists = RHI RHI = { is_subject = no is_in_faction = no } }
-   RHI = { set_rule = { can_create_factions = yes can_join_factions = yes } create_faction_from_template = faction_template_sp122_successor_pact }
-   if = { limit = { country_exists = BAY BAY = { is_subject = no is_in_faction = no } } BAY = { set_rule = { can_join_factions = yes } } RHI = { add_to_faction = BAY } }
-   if = { limit = { country_exists = WUR WUR = { is_subject = no is_in_faction = no } } WUR = { set_rule = { can_join_factions = yes } } RHI = { add_to_faction = WUR } }
-   if = { limit = { country_exists = HES HES = { is_subject = no is_in_faction = no } } HES = { set_rule = { can_join_factions = yes } } RHI = { add_to_faction = HES } }
-   if = { limit = { country_exists = HAN HAN = { is_subject = no is_in_faction = no } } HAN = { set_rule = { can_join_factions = yes } } RHI = { add_to_faction = HAN } }
-   if = { limit = { country_exists = THU THU = { is_subject = no is_in_faction = no } } THU = { set_rule = { can_join_factions = yes } } RHI = { add_to_faction = THU } }
+   RHI = { set_rule = { can_create_factions = yes can_join_factions = yes can_join_opposite_factions = yes } create_faction_from_template = faction_template_sp122_successor_pact }
+   if = { limit = { country_exists = BAY BAY = { is_subject = no is_in_faction = no } } BAY = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } RHI = { add_to_faction = BAY } }
+   if = { limit = { country_exists = WUR WUR = { is_subject = no is_in_faction = no } } WUR = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } RHI = { add_to_faction = WUR } }
+   if = { limit = { country_exists = HES HES = { is_subject = no is_in_faction = no } } HES = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } RHI = { add_to_faction = HES } }
+   if = { limit = { country_exists = HAN HAN = { is_subject = no is_in_faction = no } } HAN = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } RHI = { add_to_faction = HAN } }
+   if = { limit = { country_exists = THU THU = { is_subject = no is_in_faction = no } } THU = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } RHI = { add_to_faction = THU } }
   }
  }
 }
 SP122_end_successor_pact = {
- if = { limit = { has_global_flag = SP122_successor_pact_formed NOT = { has_global_flag = SP122_successor_pact_collapsed } NOT = { SP122_successor_pact_active = yes } }
+ if = { limit = { has_global_flag = SP122_successor_pact_formed NOT = { has_global_flag = SP123_pact_assembly } NOT = { has_global_flag = SP122_successor_pact_collapsed } NOT = { SP122_successor_pact_active = yes } }
   set_global_flag = SP122_successor_pact_collapsed
   every_country = { limit = { is_faction_leader = yes has_faction_template = faction_template_sp122_successor_pact } dismantle_faction = yes }
-  if = { limit = { country_exists = FRA country_exists = RHI FRA = { has_capitulated = no } RHI = { is_subject = no } }
-   FRA = { SP122_impose_rhenish_protectorate = yes country_event = { id = sp106_rhi.1 } }
-  }
  }
 }
 SP122_impose_rhenish_protectorate = {
- if = { limit = { tag = FRA has_capitulated = no has_global_flag = SP122_successor_pact_collapsed country_exists = RHI RHI = { is_subject = no NOT = { has_country_flag = SP122_RHI_protectorate_ended } NOT = { has_country_flag = SP122_RHI_protectorate_created } } NOT = { has_war_with = RHI } }
-  if = { limit = { RHI = { is_faction_leader = yes } } RHI = { dismantle_faction = yes } }
-  else_if = { limit = { RHI = { is_in_faction = yes } } RHI = { leave_faction = yes } }
-  set_autonomy = { target = RHI autonomy_state = autonomy_sp122_rhenish_protectorate end_wars = no }
-  RHI = { add_ideas = FRA_rhine_france_presence set_country_flag = SP122_RHI_protectorate_created country_event = { id = sp122.2 } }
-  give_guarantee = RHI
+ if = { limit = { tag = FRA has_capitulated = no country_exists = RHI country_exists = GER NOT = { has_war_with = GER } NOT = { has_war_with = RHI } RHI = { is_subject = no has_war_with = GER has_capitulated = no surrender_progress > 0.79 surrender_progress < 1 NOT = { has_country_flag = SP122_RHI_protectorate_created } } }
+  RHI = {
+   SP122_successor_handover = yes
+   if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
+   else_if = { limit = { is_in_faction = yes } leave_faction = yes }
+   white_peace = { tag = GER }
+   set_truce = { target = GER days = 365 }
+  }
+  if = { limit = { RHI = { NOT = { has_war_with = GER } } } RHI = { set_country_flag = SP122_RHI_protectorate_created set_country_flag = { flag = SP123_protectorate_lock days = 365 } } set_autonomy = { target = RHI autonomy_state = autonomy_sp122_rhenish_protectorate end_wars = no } RHI = { add_ideas = FRA_rhine_france_presence country_event = { id = sp122.2 } } }
  }
 }
 
@@ -78,5 +79,16 @@ SP122_successor_handover = {
   else_if = { limit = { NOT = { tag = HAN } country_exists = HAN HAN = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no } } HAN = { set_faction_leader = yes } }
   else_if = { limit = { NOT = { tag = THU } country_exists = THU THU = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no } } THU = { set_faction_leader = yes } }
   else_if = { limit = { NOT = { tag = RHI } country_exists = RHI RHI = { has_faction_template = faction_template_sp122_successor_pact has_capitulated = no is_subject = no } } RHI = { set_faction_leader = yes } }
+ }
+}
+
+SP123_repair_successor_pact = {
+ if = { limit = { has_global_flag = SP123_pact_assembly is_faction_leader = yes has_faction_template = faction_template_sp122_successor_pact }
+  if = { limit = { country_exists = BAY NOT = { tag = BAY } BAY = { is_subject = no has_capitulated = no is_in_faction = no NOT = { has_country_flag = SP122_RHI_protectorate_created } } NOT = { has_war_with = BAY } } BAY = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } add_to_faction = BAY }
+  if = { limit = { country_exists = WUR NOT = { tag = WUR } WUR = { is_subject = no has_capitulated = no is_in_faction = no NOT = { has_country_flag = SP122_RHI_protectorate_created } } NOT = { has_war_with = WUR } } WUR = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } add_to_faction = WUR }
+  if = { limit = { country_exists = HES NOT = { tag = HES } HES = { is_subject = no has_capitulated = no is_in_faction = no NOT = { has_country_flag = SP122_RHI_protectorate_created } } NOT = { has_war_with = HES } } HES = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } add_to_faction = HES }
+  if = { limit = { country_exists = HAN NOT = { tag = HAN } HAN = { is_subject = no has_capitulated = no is_in_faction = no NOT = { has_country_flag = SP122_RHI_protectorate_created } } NOT = { has_war_with = HAN } } HAN = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } add_to_faction = HAN }
+  if = { limit = { country_exists = THU NOT = { tag = THU } THU = { is_subject = no has_capitulated = no is_in_faction = no NOT = { has_country_flag = SP122_RHI_protectorate_created } } NOT = { has_war_with = THU } } THU = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } add_to_faction = THU }
+  if = { limit = { country_exists = RHI NOT = { tag = RHI } RHI = { is_subject = no has_capitulated = no is_in_faction = no NOT = { has_country_flag = SP122_RHI_protectorate_created } } NOT = { has_war_with = RHI } } RHI = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } add_to_faction = RHI }
  }
 }

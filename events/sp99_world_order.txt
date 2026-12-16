@@ -1,6 +1,4 @@
 add_namespace = sp99
-country_event = { id = sp99.1 title = sp99.1.t desc = sp99.1.d picture = GFX_report_event_generic is_triggered_only = yes option = { name = sp99.1.a } }
-country_event = { id = sp99.2 title = sp99.2.t desc = sp99.2.d picture = GFX_report_event_generic is_triggered_only = yes option = { name = sp99.2.a } }
 country_event = { id = sp99.3 title = sp99.3.t desc = sp99.3.d picture = GFX_report_event_generic is_triggered_only = yes
  option = { name = sp99.3.a ai_chance = { factor = 100 } trigger = { country_exists = UKR has_war = no is_subject = no UKR = { has_war = no is_subject = no } }
   every_owned_state = { add_core_of = UKR } UKR = { annex_country = { target = GGG transfer_troops = yes } add_stability = 0.05 } }

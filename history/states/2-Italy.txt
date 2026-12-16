@@ -31,6 +31,8 @@ state = {
                         has_dlc = "Gotterdammerung"
                     }
                 }
+            
+                land_facility = 1
             }
 		}
 		add_core_of = ITA

@@ -1,14 +1,7 @@
 on_actions = {
  on_daily_GER = { effect = {
-  SP99_paris_treaty_effect = yes
   if = { limit = { has_country_flag = SP99_austrian_integration } 
    if = { limit = { controls_state = 4 NOT = { 4 = { is_core_of = GER } } } add_state_core = 4 } if = { limit = { controls_state = 152 NOT = { 152 = { is_core_of = GER } } } add_state_core = 152 } if = { limit = { controls_state = 153 NOT = { 153 = { is_core_of = GER } } } add_state_core = 153 } if = { limit = { controls_state = 848 NOT = { 848 = { is_core_of = GER } } } add_state_core = 848 } if = { limit = { controls_state = 975 NOT = { 975 = { is_core_of = GER } } } add_state_core = 975 } if = { limit = { controls_state = 976 NOT = { 976 = { is_core_of = GER } } } add_state_core = 976 } if = { limit = { controls_state = 39 NOT = { 39 = { is_core_of = GER } } } add_state_core = 39 }
-  }
- } }
- on_daily_FRA = { effect = {
-  if = { limit = { has_country_flag = SP99_reparations_due country_exists = GER NOT = { has_war_with = GER } NOT = { has_country_flag = SP99_reparation_month } }
-   set_country_flag = { flag = SP99_reparation_month days = 30 }
-   if = { limit = { has_equipment = { infantry_equipment > 499 } } add_equipment_to_stockpile = { type = infantry_equipment amount = -500 } GER = { add_equipment_to_stockpile = { type = infantry_equipment amount = 500 producer = FRA } } }
   }
  } }
 }

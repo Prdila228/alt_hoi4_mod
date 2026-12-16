@@ -1,9 +1,9 @@
 SP94_POL_wupr_category = {
  SP94_POL_attack_wupr = {
   icon = generic_political_discourse allowed = { original_tag = POL }
-  visible = { has_completed_focus = SP45_POL_eastern_staff has_global_flag = SP94_wupr_created country_exists = GGG NOT = { has_global_flag = SP94_wupr_wait } NOT = { has_global_flag = SP98_wupr_resolved } }
-  available = { has_completed_focus = SP45_POL_eastern_staff has_war = no is_subject = no country_exists = GGG GGG = { OR = { owns_state = 89 owns_state = 91 owns_state = 80 } is_subject = no has_war = no } NOT = { has_truce_with = GGG } NOT = { is_in_faction_with = GGG } }
+  visible = { SP123_galician_war_ready = yes }
+  available = { SP123_galician_war_ready = yes }
   cost = 0 fire_only_once = yes ai_will_do = { factor = 1000 }
-  complete_effect = { if = { limit = { has_war = no country_exists = GGG GGG = { has_war = no is_subject = no } } SP112_POL_local_war = yes GGG = { SP112_GGG_local_war = yes } set_global_flag = SP98_wupr_war create_wargoal = { target = GGG type = SP112_galician_war expire = 30 } declare_war_on = { target = GGG type = SP112_galician_war } } }
+  complete_effect = { SP123_start_galician_war = yes }
  }
 }

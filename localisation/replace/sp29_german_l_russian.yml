@@ -96,7 +96,7 @@
  SP29_GER_fractured:0 "Германское междуцарствие"
  SP29_GER_fractured_desc:0 "The federal government has collapsed. Berlin abandons the old bilateral strategy and turns to the successor states."
  SP29_GER_delegates:0 "Пригласить делегатов государств-преемников"
- SP29_GER_delegates_desc:0 "Offer separate treaties to the former Rhenish states."
+ SP29_GER_delegates_desc:0 "Направить предложения об объединении Баварии, Вюртембергу, Гессену, Ганноверу и Тюрингии. Каждое государство может принять предложение или отказаться."
  SP29_GER_coercion:0 "Пограничные ультиматумы"
  SP29_GER_coercion_desc:0 "A nationalist government may pursue coercive reunification against the independent successors."
  SP29_GER_union:0 "Воссоединить Германию"
@@ -228,7 +228,7 @@
  sp29.31.a1:0 "Prioritise industrial investment."
 
  SP32_GER_remaining_claims:0 "Урегулировать оставшиеся претензии"
- SP32_GER_remaining_claims_desc:0 "The invitation has not secured every successor state. Berlin can now press its remaining claims by force."
+ SP32_GER_remaining_claims_desc:0 "Урегулировать претензии к оставшимся государствам-преемникам, включая Тюрингию, при необходимости силой."
 
  SP35_WGR_hanover:0 "Интегрировать Ганновер"
  SP35_WGR_hanover_desc:0 "The northern provinces connect the Confederation to the North Sea. A common railway administration and investment in Hanover will bind the region to the federal settlement."

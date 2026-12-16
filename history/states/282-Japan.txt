@@ -33,7 +33,9 @@ state = {
 				    }
 				}
 				
-			}
+			
+                air_facility = 1
+            }
 
 		}
 

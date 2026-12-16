@@ -158,23 +158,7 @@ country_event = {
 
     is_triggered_only = yes
 
-    option = {
-        name = rhein_fra.2.a
-        
-        # Делаем регион 28 (Эльзас-Лотарингия) национальным для Рейна
-        28 = {
-            add_core_of = RHI
-        }
-        
-        # Передаём регион 28 под контроль и владение Рейна
-        if = { limit = { 28 = { is_owned_by = FRA } } RHI = { transfer_state = 28 } }
-        
-        # Повышаем мировую напряжённость
-        add_named_threat = {
-            threat = 3
-            name = rhein_fra.2.t
-        }
-    }
+    option = { name = rhein_fra.2.a add_political_power = 25 }
 }
 
 # Событие 3: Ответ для Рейна — Франция отказалась
@@ -287,21 +271,7 @@ country_event = {
 
     is_triggered_only = yes
 
-    option = {
-        name = rhein_lux.2.a
-        
-        # Рейн аннексирует Люксембург вместе с его армией
-        annex_country = {
-            target = LUX
-            transfer_troops = yes
-        }
-        
-        # Делаем регионы Люксембурга национальными (корками) для Рейна
-        every_state = {
-            limit = { is_core_of = LUX }
-            add_core_of = RHI
-        }
-    }
+    option = { name = rhein_lux.2.a add_political_power = 25 }
 }
 
 # Событие 3: Ответ для Рейна — Люксембург отказался

@@ -20,7 +20,9 @@ victory_points = {
 			3151 ={
 				naval_base = 10
 				coastal_bunker = 5
-			}
+			
+                naval_facility = 1
+            }
 		}
 		add_core_of = SOV
 		

@@ -1,14 +1,14 @@
 SP65_german_frontier = {
- SP65_demand_86 = { icon = generic_political_discourse cost = 50 fire_only_once = no days_re_enable = 120
- visible = { 86 = { is_owned_by = POL } }
+ SP65_demand_86 = { icon = generic_political_discourse cost = 50 fire_only_once = yes
+ visible = { NOT = { has_country_flag = SP123_demanded_86 } 86 = { is_owned_by = POL } }
  available = { SP84_prussia_poland_allowed = yes OR = { AND = { original_tag = GER OR = { has_completed_focus = SP29_GER_charter has_completed_focus = SP29_GER_programme } } original_tag = PRE AND = { original_tag = WGR has_completed_focus = SP49_WGR_europe } } has_war = no NOT = { has_truce_with = POL } NOT = { is_in_faction_with = POL } 86 = { is_owned_by = POL is_controlled_by = POL NOT = { has_state_flag = SP65_pending_86 } } }
- complete_effect = { 86 = { set_state_flag = SP65_pending_86 } POL = { country_event = { id = sp65.1 } } }
+ complete_effect = { set_country_flag = SP123_demanded_86 86 = { set_state_flag = SP65_pending_86 } POL = { country_event = { id = sp65.1 } } }
  ai_will_do = { factor = 80 modifier = { factor = 0 strength_ratio = { tag = POL ratio < 0.65 } } }
  }
- SP65_demand_807 = { icon = generic_political_discourse cost = 50 fire_only_once = no days_re_enable = 120
- visible = { 807 = { is_owned_by = POL } }
+ SP65_demand_807 = { icon = generic_political_discourse cost = 50 fire_only_once = yes
+ visible = { NOT = { has_country_flag = SP123_demanded_807 } 807 = { is_owned_by = POL } }
  available = { SP84_prussia_poland_allowed = yes OR = { AND = { original_tag = GER OR = { has_completed_focus = SP29_GER_charter has_completed_focus = SP29_GER_programme } } original_tag = PRE AND = { original_tag = WGR has_completed_focus = SP49_WGR_europe } } has_war = no NOT = { has_truce_with = POL } NOT = { is_in_faction_with = POL } 807 = { is_owned_by = POL is_controlled_by = POL NOT = { has_state_flag = SP65_pending_807 } } }
- complete_effect = { 807 = { set_state_flag = SP65_pending_807 } POL = { country_event = { id = sp65.2 } } }
+ complete_effect = { set_country_flag = SP123_demanded_807 807 = { set_state_flag = SP65_pending_807 } POL = { country_event = { id = sp65.2 } } }
  ai_will_do = { factor = 80 modifier = { factor = 0 strength_ratio = { tag = POL ratio < 0.65 } } }
  }
 }

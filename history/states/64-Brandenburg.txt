@@ -37,6 +37,8 @@ state = {
                         has_dlc = "Gotterdammerung"
                     }
                 }
+            
+                air_facility = 1
             }
             3499 = {
                 land_facility = 1 #Representing Kommersdorf's Research Facilities

@@ -57,7 +57,7 @@ focus_tree = {
   available = { has_government = neutrality has_country_flag = SP29_junta_confirmed } cancel_if_invalid = yes
   
   ai_will_do = { factor = 120 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { promote_character = SP26_GER_crown_leader remove_ideas = SP29_junta_reformed add_ideas = SP122_GER_royal_government add_stability = 0.05 }
+  completion_reward = { remove_ideas = SP29_junta_reformed add_ideas = SP122_GER_royal_government add_stability = 0.05 }
  }
  focus = {
   id = SP122_GER_federal_charter
@@ -189,7 +189,7 @@ focus_tree = {
   available = { has_global_flag = SP29_rhine_collapsed } cancel_if_invalid = yes
   
   ai_will_do = { factor = 90 modifier = { factor = 3 has_government = neutrality } modifier = { factor = 0.25 has_government = fascism } modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { SP91_GER_send_next_offer = yes }
+  completion_reward = { custom_effect_tooltip = SP123_delegate_tt hidden_effect = { set_country_flag = SP123_delegates_invited if = { limit = { SP91_GER_can_offer_BAY = yes } set_country_flag = SP91_GER_offered_BAY BAY = { country_event = { id = sp29.40 days = 1 } } } if = { limit = { SP91_GER_can_offer_WUR = yes } set_country_flag = SP91_GER_offered_WUR WUR = { country_event = { id = sp29.41 days = 1 } } } if = { limit = { SP91_GER_can_offer_HES = yes } set_country_flag = SP91_GER_offered_HES HES = { country_event = { id = sp29.42 days = 1 } } } if = { limit = { SP91_GER_can_offer_HAN = yes } set_country_flag = SP91_GER_offered_HAN HAN = { country_event = { id = sp29.43 days = 1 } } } if = { limit = { SP91_GER_can_offer_THU = yes } set_country_flag = SP91_GER_offered_THU THU = { country_event = { id = sp29.45 days = 1 } } } } }
  }
  focus = {
   id = SP29_GER_coercion
@@ -200,30 +200,20 @@ focus_tree = {
   available = { has_global_flag = SP29_rhine_collapsed has_government = fascism has_country_flag = SP29_nationalists_win } cancel_if_invalid = yes
   
   ai_will_do = { factor = 160 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { if = { limit = { country_exists = BAY NOT = { has_war_with = BAY } } create_wargoal = { type = annex_everything target = BAY expiry = 3650 } } if = { limit = { country_exists = WUR NOT = { has_war_with = WUR } } create_wargoal = { type = annex_everything target = WUR expiry = 3650 } } if = { limit = { country_exists = HES NOT = { has_war_with = HES } } create_wargoal = { type = annex_everything target = HES expiry = 3650 } } if = { limit = { country_exists = HAN NOT = { has_war_with = HAN } } create_wargoal = { type = annex_everything target = HAN expiry = 3650 } } if = { limit = { country_exists = THU NOT = { has_war_with = THU } } create_wargoal = { type = annex_everything target = THU expiry = 3650 } } }
+  completion_reward = { add_war_support = 0.05 custom_effect_tooltip = SP123_coercion_tt }
  }
  focus = {
   id = SP32_GER_remaining_claims
   icon = GFX_SP55_goal_abe7838e9ddc3d
-  x = 23 y = 9 cost = 3
-  prerequisite = { focus = SP29_GER_delegates }
+  x = 25 y = 9 cost = 3
+  prerequisite = { focus = SP29_GER_delegates focus = SP29_GER_coercion }
   
-  available = { has_global_flag = SP29_rhine_collapsed OR = { AND = { country_exists = BAY has_country_flag = SP109_refused_BAY NOT = { has_war_with = BAY } } AND = { country_exists = WUR has_country_flag = SP109_refused_WUR NOT = { has_war_with = WUR } } AND = { country_exists = HES has_country_flag = SP109_refused_HES NOT = { has_war_with = HES } } AND = { country_exists = HAN has_country_flag = SP109_refused_HAN NOT = { has_war_with = HAN } } AND = { country_exists = THU has_country_flag = SP109_refused_THU NOT = { has_war_with = THU } } } } cancel_if_invalid = yes
+  available = { has_global_flag = SP29_rhine_collapsed OR = { AND = { country_exists = BAY NOT = { has_war_with = BAY } OR = { has_completed_focus = SP29_GER_coercion has_country_flag = SP109_refused_BAY } } AND = { country_exists = WUR NOT = { has_war_with = WUR } OR = { has_completed_focus = SP29_GER_coercion has_country_flag = SP109_refused_WUR } } AND = { country_exists = HES NOT = { has_war_with = HES } OR = { has_completed_focus = SP29_GER_coercion has_country_flag = SP109_refused_HES } } AND = { country_exists = HAN NOT = { has_war_with = HAN } OR = { has_completed_focus = SP29_GER_coercion has_country_flag = SP109_refused_HAN } } AND = { country_exists = THU NOT = { has_war_with = THU } OR = { has_completed_focus = SP29_GER_coercion has_country_flag = SP109_refused_THU } } } } cancel_if_invalid = yes
   
   ai_will_do = { factor = 10000 modifier = { factor = 0 NOT = { SP109_GER_claims_pending = yes } } }
-  completion_reward = { if = { limit = { country_exists = BAY has_country_flag = SP109_refused_BAY NOT = { has_war_with = BAY } } create_wargoal = { type = annex_everything target = BAY expiry = 3650 } } if = { limit = { country_exists = WUR has_country_flag = SP109_refused_WUR NOT = { has_war_with = WUR } } create_wargoal = { type = annex_everything target = WUR expiry = 3650 } } if = { limit = { country_exists = HES has_country_flag = SP109_refused_HES NOT = { has_war_with = HES } } create_wargoal = { type = annex_everything target = HES expiry = 3650 } } if = { limit = { country_exists = HAN has_country_flag = SP109_refused_HAN NOT = { has_war_with = HAN } } create_wargoal = { type = annex_everything target = HAN expiry = 3650 } } if = { limit = { country_exists = THU has_country_flag = SP109_refused_THU NOT = { has_war_with = THU } } create_wargoal = { type = annex_everything target = THU expiry = 3650 } } }
+  completion_reward = { if = { limit = { country_exists = BAY NOT = { has_war_with = BAY } NOT = { has_wargoal_against = BAY } OR = { has_completed_focus = SP29_GER_coercion has_country_flag = SP109_refused_BAY } } create_wargoal = { type = annex_everything target = BAY expire = 3650 } } if = { limit = { country_exists = WUR NOT = { has_war_with = WUR } NOT = { has_wargoal_against = WUR } OR = { has_completed_focus = SP29_GER_coercion has_country_flag = SP109_refused_WUR } } create_wargoal = { type = annex_everything target = WUR expire = 3650 } } if = { limit = { country_exists = HES NOT = { has_war_with = HES } NOT = { has_wargoal_against = HES } OR = { has_completed_focus = SP29_GER_coercion has_country_flag = SP109_refused_HES } } create_wargoal = { type = annex_everything target = HES expire = 3650 } } if = { limit = { country_exists = HAN NOT = { has_war_with = HAN } NOT = { has_wargoal_against = HAN } OR = { has_completed_focus = SP29_GER_coercion has_country_flag = SP109_refused_HAN } } create_wargoal = { type = annex_everything target = HAN expire = 3650 } } if = { limit = { country_exists = THU NOT = { has_war_with = THU } NOT = { has_wargoal_against = THU } OR = { has_completed_focus = SP29_GER_coercion has_country_flag = SP109_refused_THU } } create_wargoal = { type = annex_everything target = THU expire = 3650 } } }
  }
- focus = {
-  id = SP53_GER_thuringia
-  icon = GFX_SP55_goal_7c0da28eb8d7a1
-  x = 27 y = 9 cost = 5
-  prerequisite = { focus = SP29_GER_coercion }
-  
-  available = { has_global_flag = SP29_rhine_collapsed has_government = fascism has_country_flag = SP29_nationalists_win } cancel_if_invalid = yes
-  bypass = { controls_state = 60 }
-  ai_will_do = { factor = 50 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { if = { limit = { country_exists = THU } create_wargoal = { type = annex_everything target = THU  expiry = 3650} } if = { limit = { controls_state = 60 } add_state_core = 60 } }
- }
+ 
  focus = {
   id = SP29_GER_union
   icon = GFX_SP55_goal_debf682bc91612
@@ -233,7 +223,7 @@ focus_tree = {
   available = { NOT = { country_exists = WGR } owns_state = 50 controls_state = 50 owns_state = 52 controls_state = 52 owns_state = 53 controls_state = 53 owns_state = 54 controls_state = 54 owns_state = 55 controls_state = 55 owns_state = 56 controls_state = 56 owns_state = 57 controls_state = 57 owns_state = 59 controls_state = 59 owns_state = 60 controls_state = 60 owns_state = 978 controls_state = 978 } cancel_if_invalid = yes
   
   ai_will_do = { factor = 180 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { set_cosmetic_tag = SP29_GERMAN_UNION add_state_core = 86 add_state_core = 807 add_stability = 0.08 add_state_core = 50 add_state_core = 52 add_state_core = 53 add_state_core = 54 add_state_core = 55 add_state_core = 56 add_state_core = 57 add_state_core = 59 add_state_core = 60 add_state_core = 978 if = { limit = { owns_state = 42 } add_state_core = 42 } if = { limit = { owns_state = 51 } add_state_core = 51 } remove_ideas = GM_rhenish_question SP61_news_prussian_union = yes }
+  completion_reward = { set_cosmetic_tag = SP29_GERMAN_UNION add_stability = 0.08 remove_ideas = GM_rhenish_question SP61_news_prussian_union = yes }
  }
  focus = {
   id = SP29_GER_budget
@@ -497,7 +487,7 @@ focus_tree = {
   available = { has_government = neutrality has_country_flag = SP29_junta_confirmed } cancel_if_invalid = yes
   
   ai_will_do = { factor = 120 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { promote_character = SP26_GER_crown_leader add_ideas = SP122_GER_imperial_constitution add_political_power = 60 }
+  completion_reward = { add_ideas = SP122_GER_imperial_constitution add_political_power = 60 }
  }
  focus = {
   id = SP122_GER_repudiate_sixtus
@@ -541,19 +531,9 @@ focus_tree = {
   available = { has_government = neutrality has_country_flag = SP29_junta_confirmed country_exists = FRA NOT = { is_in_faction_with = FRA } } cancel_if_invalid = yes
   
   ai_will_do = { factor = 90 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { if = { limit = { country_exists = FRA NOT = { has_war_with = FRA } NOT = { is_in_faction_with = FRA } } create_wargoal = { type = annex_everything target = FRA expiry = 3650 } } }
+  completion_reward = { add_war_support = 0.03 custom_effect_tooltip = SP123_campaign_tt }
  }
- focus = {
-  id = SP122_GER_imperial_rhine
-  icon = GFX_SP55_goal_20e86d230a97d5
-  x = 6 y = 15 cost = 5
-  prerequisite = { focus = SP122_GER_western_claims }
-  
-  available = { has_government = neutrality has_country_flag = SP29_junta_confirmed has_global_flag = SP122_successor_pact_collapsed } cancel_if_invalid = yes
-  
-  ai_will_do = { factor = 0 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { if = { limit = { country_exists = RHI NOT = { is_subject_of = RHI } NOT = { is_in_faction_with = RHI } NOT = { has_war_with = RHI } } create_wargoal = { type = annex_everything target = RHI expiry = 3650 } } }
- }
+ 
  focus = {
   id = SP122_GER_greater_german_state
   icon = GFX_SP55_goal_a7afa1b3412eac
@@ -618,7 +598,7 @@ focus_tree = {
   available = { country_exists = AUS NOT = { is_in_faction_with = AUS } has_government = fascism has_country_flag = SP29_nationalists_win } cancel_if_invalid = yes
   
   ai_will_do = { factor = 100 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { if = { limit = { NOT = { has_war_with = AUS } } create_wargoal = { type = annex_everything target = AUS  expiry = 3650} if = { limit = { is_ai = yes has_war = no NOT = { has_truce_with = AUS } } declare_war_on = { target = AUS type = annex_everything } } } }
+  completion_reward = { if = { limit = { NOT = { has_war_with = AUS } } create_wargoal = { type = annex_everything target = AUS  expire = 3650} if = { limit = { is_ai = yes has_war = no NOT = { has_truce_with = AUS } } declare_war_on = { target = AUS type = annex_everything } } } }
  }
  focus = {
   id = SP39_GER_jointwar
@@ -703,22 +683,12 @@ focus_tree = {
   x = 32 y = 18 cost = 5
   prerequisite = { focus = SP39_GER_settlement }
   
-  available = { has_government = fascism has_country_flag = SP29_nationalists_win OR = { owns_state = 69 owns_state = 74 owns_state = 972 } } cancel_if_invalid = yes
+  available = { has_government = fascism has_country_flag = SP29_nationalists_win OR = { owns_state = 69 owns_state = 74 owns_state = 972 owns_state = 72 } } cancel_if_invalid = yes
   
   ai_will_do = { factor = 50 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { if = { limit = { owns_state = 69 } add_state_core = 69 } if = { limit = { owns_state = 74 } add_state_core = 74 } if = { limit = { owns_state = 972 } add_state_core = 972 } }
+  completion_reward = { add_state_core = 72  if = { limit = { owns_state = 69 } add_state_core = 69 } if = { limit = { owns_state = 74 } add_state_core = 74 } if = { limit = { owns_state = 972 } add_state_core = 972 } }
  }
- focus = {
-  id = SP122_GER_pan_rhine
-  icon = GFX_SP55_goal_20e86d230a97d5
-  x = 28 y = 18 cost = 5
-  prerequisite = { focus = SP39_GER_settlement }
-  
-  available = { has_government = fascism has_country_flag = SP29_nationalists_win has_global_flag = SP122_successor_pact_collapsed country_exists = RHI } cancel_if_invalid = yes
-  
-  ai_will_do = { factor = 20 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { if = { limit = { country_exists = RHI NOT = { is_in_faction_with = RHI } NOT = { has_war_with = RHI } } create_wargoal = { type = annex_everything target = RHI expiry = 3650 } } }
- }
+ 
  focus = {
   id = SP53_GER_continental_victory
   icon = GFX_SP55_goal_109bd3c11f30d4
@@ -761,7 +731,7 @@ focus_tree = {
   
   
   ai_will_do = { factor = 35 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { add_state_core = 86 add_state_core = 807 add_political_power = 40 }
+  completion_reward = { add_political_power = 40 army_experience = 10 }
  }
  focus = {
   id = SP53_GER_campaign_POL
@@ -772,7 +742,7 @@ focus_tree = {
   available = { SP84_germany_united = yes country_exists = POL NOT = { is_in_faction_with = POL } } cancel_if_invalid = yes
   bypass = { NOT = { country_exists = POL } }
   ai_will_do = { factor = 25 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { create_wargoal = { type = annex_everything target = POL  expiry = 3650} }
+  completion_reward = { add_war_support = 0.03 }
  }
  focus = {
   id = SP53_GER_campaign_SOV
@@ -783,7 +753,7 @@ focus_tree = {
   available = { country_exists = SOV NOT = { is_in_faction_with = SOV } has_government = fascism has_country_flag = SP29_nationalists_win } cancel_if_invalid = yes
   bypass = { NOT = { country_exists = SOV } }
   ai_will_do = { factor = 10 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { create_wargoal = { type = annex_everything target = SOV  expiry = 3650} }
+  completion_reward = { add_war_support = 0.03 custom_effect_tooltip = SP123_campaign_tt }
  }
  focus = {
   id = SP53_GER_eastern_logistics
@@ -805,7 +775,7 @@ focus_tree = {
   available = { country_exists = ENG NOT = { is_in_faction_with = ENG } has_government = neutrality has_country_flag = SP29_junta_confirmed } cancel_if_invalid = yes
   bypass = { NOT = { country_exists = ENG } }
   ai_will_do = { factor = 45 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { create_wargoal = { type = annex_everything target = ENG  expiry = 3650} }
+  completion_reward = { add_war_support = 0.03 custom_effect_tooltip = SP123_campaign_tt }
  }
  focus = {
   id = SP53_GER_channel
