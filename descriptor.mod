@@ -1,9 +1,9 @@
-version="1.13.0"
+version="1.13.1"
 tags={
  "Alternative History"
  "Gameplay"
 }
-name="The Sixtus Peace: 1936 (v1.13.0 German Settlement and Runtime Repair)"
+name="The Sixtus Peace: 1936 (v1.13.1 German Balance)"
 supported_version="1.20.*"
 replace_path="common/national_focus"
 replace_path="common/ideas"
