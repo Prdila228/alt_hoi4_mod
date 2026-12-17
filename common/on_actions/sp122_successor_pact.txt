@@ -6,5 +6,5 @@ on_actions = {
  on_daily_HES = { effect = { SP123_repair_successor_pact = yes } }
  on_daily_HAN = { effect = { SP123_repair_successor_pact = yes } }
  on_daily_THU = { effect = { SP123_repair_successor_pact = yes } }
- on_daily_RHI = { effect = { SP123_repair_successor_pact = yes } }
+ on_daily_RHI = { effect = { if = { limit = { country_exists = FRA } FRA = { SP122_impose_rhenish_protectorate = yes } } if = { limit = { NOT = { has_country_flag = SP1210_RHI_withdrawal_pending } NOT = { has_country_flag = SP122_RHI_protectorate_created } } SP123_repair_successor_pact = yes } } }
 }

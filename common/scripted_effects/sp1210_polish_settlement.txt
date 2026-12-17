@@ -1,0 +1,16 @@
+SP1210_GER_polish_settlement = {
+ if = { limit = { has_government = fascism has_country_flag = SP29_nationalists_win has_completed_focus = SP29_GER_union NOT = { has_war_with = POL } OR = { owns_state = 10 GEN = { owns_state = 10 } } }
+  if = { limit = { owns_state = 10 controls_state = 10 } 10 = { remove_core_of = GER remove_core_of = PRE add_core_of = GEN } if = { limit = { NOT = { country_exists = GEN } } release = GEN } if = { limit = { owns_state = 10 } GEN = { transfer_state = 10 } } }
+  if = { limit = { owns_state = 87 controls_state = 87 } 87 = { remove_core_of = GER remove_core_of = PRE add_core_of = GEN } GEN = { transfer_state = 87 } }
+  if = { limit = { owns_state = 88 controls_state = 88 } 88 = { remove_core_of = GER remove_core_of = PRE add_core_of = GEN } GEN = { transfer_state = 88 } }
+  if = { limit = { owns_state = 90 controls_state = 90 } 90 = { remove_core_of = GER remove_core_of = PRE add_core_of = GEN } GEN = { transfer_state = 90 } }
+  if = { limit = { owns_state = 92 controls_state = 92 } 92 = { remove_core_of = GER remove_core_of = PRE add_core_of = GEN } GEN = { transfer_state = 92 } }
+  if = { limit = { owns_state = 97 controls_state = 97 } 97 = { remove_core_of = GER remove_core_of = PRE add_core_of = GEN } GEN = { transfer_state = 97 } }
+  if = { limit = { owns_state = 98 controls_state = 98 } 98 = { remove_core_of = GER remove_core_of = PRE add_core_of = GEN } GEN = { transfer_state = 98 } }
+  if = { limit = { owns_state = 814 controls_state = 814 } 814 = { remove_core_of = GER remove_core_of = PRE add_core_of = GEN } GEN = { transfer_state = 814 } }
+  if = { limit = { owns_state = 1089 controls_state = 1089 } 1089 = { remove_core_of = GER remove_core_of = PRE add_core_of = GEN } GEN = { transfer_state = 1089 } }
+  if = { limit = { owns_state = 1090 controls_state = 1090 } 1090 = { remove_core_of = GER remove_core_of = PRE add_core_of = GEN } GEN = { transfer_state = 1090 } }
+  if = { limit = { country_exists = GEN NOT = { has_country_flag = SP1210_GEN_initialized } } set_country_flag = SP1210_GEN_initialized GEN = { set_capital = 10 set_politics = { ruling_party = neutrality elections_allowed = no } add_manpower = 25000 add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3000 } } }
+  if = { limit = { country_exists = GEN GEN = { is_subject_of = GER } } set_autonomy = { target = GEN autonomy_state = autonomy_free end_wars = no } }
+ }
+}

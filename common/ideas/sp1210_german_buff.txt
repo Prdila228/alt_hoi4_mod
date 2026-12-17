@@ -1,0 +1,6 @@
+ideas = { country = {
+ SP1210_GER_industrial_acceleration = { picture = SP31_WGR_factory_idea allowed = { always = no } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.35 industrial_capacity_factory = 0.25 production_factory_max_efficiency_factor = 0.15 } }
+ SP1210_GER_mobilised_industry = { picture = SP36_idea_39d39d17f677c8 allowed = { always = no } removal_cost = -1 modifier = { industrial_capacity_factory = 0.75 production_speed_arms_factory_factor = 0.75 production_speed_industrial_complex_factor = 0.50 production_factory_efficiency_gain_factor = 0.50 production_factory_max_efficiency_factor = 0.30 consumer_goods_factor = -0.15 } }
+ SP1210_GER_military_expansion = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { army_attack_factor = 0.50 army_defence_factor = 0.40 army_org_factor = 0.30 planning_speed = 0.50 army_speed_factor = 0.20 supply_consumption_factor = -0.20 training_time_army_factor = -0.30 } }
+ SP1210_GER_combined_arms = { picture = SP36_idea_3877287aeb4a80 allowed = { always = no } removal_cost = -1 modifier = { army_attack_factor = 0.25 army_defence_factor = 0.25 max_planning = 0.25 land_reinforce_rate = 0.05 } }
+} }

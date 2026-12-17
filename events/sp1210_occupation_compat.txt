@@ -1,0 +1,2 @@
+add_namespace = occupied_countries
+country_event = { id = occupied_countries.1 hidden = yes is_triggered_only = yes immediate = { } }

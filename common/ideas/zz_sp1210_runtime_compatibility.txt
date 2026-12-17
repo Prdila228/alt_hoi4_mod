@@ -1,0 +1,37 @@
+ideas = { country = {
+ ENG_dominion_fascist_propaganda = { allowed = { always = no } removal_cost = -1 }
+ SPR_political_violence = { allowed = { always = no } removal_cost = -1 }
+ NOR_anti_communist_sentiment_ns = { allowed = { always = no } removal_cost = -1 }
+ fascist_influence = { allowed = { always = no } removal_cost = -1 }
+ american_influence_drift_fascism = { allowed = { always = no } removal_cost = -1 }
+ GER_align_hungary = { allowed = { always = no } removal_cost = -1 }
+ GER_align_romania = { allowed = { always = no } removal_cost = -1 }
+ democratic_influence = { allowed = { always = no } removal_cost = -1 }
+ communist_pressure = { allowed = { always = no } removal_cost = -1 }
+ american_influence_drift_communism = { allowed = { always = no } removal_cost = -1 }
+ comintern_influence = { allowed = { always = no } removal_cost = -1 }
+ pan_slavic_propaganda = { allowed = { always = no } removal_cost = -1 }
+ agitated_peasants = { allowed = { always = no } removal_cost = -1 }
+ armed_communist_militants = { allowed = { always = no } removal_cost = -1 }
+ BALTIC_communist_propaganda = { allowed = { always = no } removal_cost = -1 }
+ BALTIC_communist_militancy = { allowed = { always = no } removal_cost = -1 }
+ SWE_foreign_communist_influence = { allowed = { always = no } removal_cost = -1 }
+ ITA_papal_state_catholic_dominion_no_lar = { allowed = { always = no } removal_cost = -1 }
+ ITA_papal_state_catholic_dominion = { allowed = { always = no } removal_cost = -1 }
+ AST_monarchist_intervention_spirit = { allowed = { always = no } removal_cost = -1 }
+ national_defense_state = { allowed = { always = no } removal_cost = -1 }
+ ROM_treaty_of_moscow = { allowed = { always = no } removal_cost = -1 }
+ HUN_treaty_of_triannon = { allowed = { always = no } removal_cost = -1 }
+ HUN_treaty_of_triannon_aat = { allowed = { always = no } removal_cost = -1 }
+ HUN_treaty_of_triannon_wuw = { allowed = { always = no } removal_cost = -1 }
+ HUN_treaty_of_triannon_aat_wuw = { allowed = { always = no } removal_cost = -1 }
+ HUN_treaty_of_triannon_2 = { allowed = { always = no } removal_cost = -1 }
+ HUN_treaty_of_triannon_3 = { allowed = { always = no } removal_cost = -1 }
+ HUN_treaty_of_triannon_wuw_no_army_exp_debuff = { allowed = { always = no } removal_cost = -1 }
+ HUN_treaty_of_triannon_aat_wuw_no_army_exp_debuff = { allowed = { always = no } removal_cost = -1 }
+ HUN_treaty_of_triannon_wuw_no_air_debuff = { allowed = { always = no } removal_cost = -1 }
+ HUN_treaty_of_triannon_aat_wuw_no_air_debuff = { allowed = { always = no } removal_cost = -1 }
+ HUN_treaty_of_triannon_wuw_no_air_or_army_debuff = { allowed = { always = no } removal_cost = -1 }
+ HUN_treaty_of_triannon_aat_wuw_no_air_or_army_debuff = { allowed = { always = no } removal_cost = -1 }
+ SAU_refining_the_national_identity_idea = { allowed = { always = no } removal_cost = -1 }
+} }

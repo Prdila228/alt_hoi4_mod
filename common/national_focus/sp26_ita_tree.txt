@@ -1,6 +1,6 @@
 focus_tree = {
 continuous_focus_position = { x = 0 y = 2400 }
- id = sp26_ita_tree country = { factor = 0 modifier = { add = 1000000 tag = ITA } } default = no reset_on_civilwar = no
+ id = italian_focus country = { factor = 0 modifier = { add = 1000000 tag = ITA } } default = no reset_on_civilwar = no
 focus = { id = SP50_ITA_opening icon = GFX_SP51_goal_0df5ee42b7cdfe x = 9 y = 0 cost = 5  ai_will_do = { factor = 120 } completion_reward = { add_political_power = 75 } }
 focus = { id = SP50_ITA_dem icon = GFX_SP51_goal_9809f698dae31b x = 3 y = 1 cost = 5  prerequisite = { focus = SP50_ITA_opening } mutually_exclusive = { focus = SP50_ITA_mon focus = SP50_ITA_fas focus = SP50_ITA_com } ai_will_do = { factor = 30 } completion_reward = { set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 neutrality = 10 fascism = 10 communism = 10 } promote_character = SP26_ITA_crown_leader remove_ideas = SP26_ITA_crisis add_stability = 0.04  SP61_news_ita_dem = yes } }
 focus = { id = SP50_ITA_dem1 icon = GFX_SP51_goal_fd5f5d668f0961 x = 3 y = 2 cost = 5  prerequisite = { focus = SP50_ITA_dem } ai_will_do = { factor = 54 } completion_reward = { add_political_power = 100 } }

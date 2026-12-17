@@ -112,7 +112,7 @@ focus_tree = {
   available = { has_government = fascism has_country_flag = SP29_nationalists_win } cancel_if_invalid = yes
   
   ai_will_do = { factor = 100 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { add_ideas = SP122_GER_centralised_state add_war_support = 0.05 }
+  completion_reward = { add_ideas = SP1210_GER_mobilised_industry add_offsite_building = { type = arms_factory level = 8 }  add_ideas = SP122_GER_centralised_state add_war_support = 0.05 }
  }
  focus = {
   id = SP122_GER_pan_german_congress
@@ -123,7 +123,7 @@ focus_tree = {
   available = { has_government = fascism has_country_flag = SP29_nationalists_win } cancel_if_invalid = yes
   
   ai_will_do = { factor = 100 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { add_political_power = 60 add_manpower = 20000  add_war_support = 0.04 }
+  completion_reward = { add_ideas = SP1210_GER_military_expansion add_manpower = 100000  add_political_power = 60 add_manpower = 20000  add_war_support = 0.04 }
  }
  focus = {
   id = SP29_GER_western
@@ -234,7 +234,7 @@ focus_tree = {
   
   
   ai_will_do = { factor = 12 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { add_political_power = 55 add_ideas = SP126_GER_financial_reform }
+  completion_reward = { add_offsite_building = { type = industrial_complex level = 3 }  add_political_power = 55 add_ideas = SP126_GER_financial_reform }
  }
  focus = {
   id = SP29_GER_rail
@@ -245,7 +245,7 @@ focus_tree = {
   
   
   ai_will_do = { factor = 12 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { add_ideas = SP126_GER_railway_network 64 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } }
+  completion_reward = { add_offsite_building = { type = industrial_complex level = 3 }  add_ideas = SP126_GER_railway_network 64 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } } }
  }
  focus = {
   id = SP29_GER_mills
@@ -256,7 +256,7 @@ focus_tree = {
   
   
   ai_will_do = { factor = 12 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { add_ideas = SP126_GER_steel_cartel add_tech_bonus = { name = SP29_GER_mills bonus = 0.5 uses = 1 category = industry } }
+  completion_reward = { add_offsite_building = { type = arms_factory level = 4 }  add_ideas = SP126_GER_steel_cartel add_tech_bonus = { name = SP29_GER_mills bonus = 0.5 uses = 1 category = industry } }
  }
  focus = {
   id = SP29_GER_science
@@ -333,7 +333,7 @@ focus_tree = {
   
   
   ai_will_do = { factor = 20 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { if = { limit = { owns_state = 64 } 64 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }  add_tech_bonus = { name = SP122_GER_berlin_industry bonus = 0.5 uses = 1 category = industry } }
+  completion_reward = { add_offsite_building = { type = industrial_complex level = 5 }  if = { limit = { owns_state = 64 } 64 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } }  add_tech_bonus = { name = SP122_GER_berlin_industry bonus = 0.5 uses = 1 category = industry } }
  }
  focus = {
   id = SP122_GER_ordnance
@@ -344,7 +344,7 @@ focus_tree = {
   
   
   ai_will_do = { factor = 20 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { if = { limit = { owns_state = 64 } 64 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } }  add_equipment_to_stockpile = { type = artillery_equipment amount = 400 producer = GER } }
+  completion_reward = { add_offsite_building = { type = arms_factory level = 5 }  if = { limit = { owns_state = 64 } 64 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } }  add_equipment_to_stockpile = { type = artillery_equipment amount = 400 producer = GER } }
  }
  focus = {
   id = SP122_GER_national_grid
@@ -355,7 +355,7 @@ focus_tree = {
   
   
   ai_will_do = { factor = 20 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { add_ideas = SP122_GER_industrial_recovery  add_tech_bonus = { name = SP122_GER_national_grid bonus = 0.5 uses = 1 category = industry } }
+  completion_reward = { add_ideas = SP1210_GER_industrial_acceleration  add_ideas = SP122_GER_industrial_recovery  add_tech_bonus = { name = SP122_GER_national_grid bonus = 0.5 uses = 1 category = industry } }
  }
  focus = {
   id = SP122_GER_reunited_industry
@@ -366,7 +366,7 @@ focus_tree = {
   
   
   ai_will_do = { factor = 20 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { if = { limit = { owns_state = 55 } 55 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 53 } 53 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } }
+  completion_reward = { add_offsite_building = { type = industrial_complex level = 6 } add_offsite_building = { type = arms_factory level = 6 }  if = { limit = { owns_state = 55 } 55 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } } } if = { limit = { owns_state = 53 } 53 = { add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } } } }
  }
  focus = {
   id = SP122_GER_officer_schools
@@ -543,7 +543,7 @@ focus_tree = {
   available = { has_government = fascism has_country_flag = SP29_nationalists_win } cancel_if_invalid = yes
   
   ai_will_do = { factor = 120 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { add_ideas = SP122_GER_pan_german_state add_political_power = 60 }
+  completion_reward = { add_offsite_building = { type = industrial_complex level = 8 }  add_ideas = SP122_GER_pan_german_state add_political_power = 60 }
  }
  focus = {
   id = SP122_GER_danubian_question
@@ -565,7 +565,7 @@ focus_tree = {
   available = { has_government = fascism has_country_flag = SP29_nationalists_win } cancel_if_invalid = yes
   
   ai_will_do = { factor = 40 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { add_ideas = SP126_GER_domestic_arms add_offsite_building = { type = arms_factory level = 2 } }
+  completion_reward = { add_offsite_building = { type = arms_factory level = 8 }  add_ideas = SP126_GER_domestic_arms add_offsite_building = { type = arms_factory level = 2 } }
  }
  focus = {
   id = SP39_GER_pact
@@ -576,7 +576,7 @@ focus_tree = {
   available = { has_government = fascism has_country_flag = SP29_nationalists_win } cancel_if_invalid = yes
   
   ai_will_do = { factor = 40 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { add_ideas = SP126_GER_alpine_planning army_experience = 30 }
+  completion_reward = { add_ideas = SP1210_GER_combined_arms  add_ideas = SP126_GER_alpine_planning army_experience = 30 }
  }
  focus = {
   id = SP39_GER_indictment
@@ -743,7 +743,7 @@ focus_tree = {
   available = { SP84_germany_united = yes country_exists = POL NOT = { is_in_faction_with = POL } } cancel_if_invalid = yes
   bypass = { NOT = { country_exists = POL } }
   ai_will_do = { factor = 25 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
-  completion_reward = { add_war_support = 0.03  army_experience = 20 add_command_power = 20 }
+  completion_reward = { if = { limit = { has_government = fascism } custom_effect_tooltip = SP1210_polish_settlement_tt }  add_war_support = 0.03  army_experience = 20 add_command_power = 20 }
  }
  focus = {
   id = SP53_GER_campaign_SOV

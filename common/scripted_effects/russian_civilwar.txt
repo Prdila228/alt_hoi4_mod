@@ -310,35 +310,35 @@ russian_civilwar = {
 		remove_ideas = { SP66_UKR_administration }
 		198 = {
 			create_unit = {
-				division = "name = \"Ukrainian Infantry Division\" division_template = \"Ukrainian Infantry Division\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				division = "name = SP_Ukrainian_Infantry division_template = SP_Ukrainian_Infantry start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
 				owner = UKR
 				count = 2
 			}
 		}
 		203 = {
 			create_unit = {
-				division = "name = \"Ukrainian Infantry Division\" division_template = \"Ukrainian Infantry Division\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				division = "name = SP_Ukrainian_Infantry division_template = SP_Ukrainian_Infantry start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
 				owner = UKR
 				count = 2
 			}
 		}
 		259 = {
 			create_unit = {
-				division = "name = \"Ukrainian Infantry Division\" division_template = \"Ukrainian Infantry Division\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				division = "name = SP_Ukrainian_Infantry division_template = SP_Ukrainian_Infantry start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
 				owner = UKR
 				count = 2
 			}
 		}
 		225 = {
 			create_unit = {
-				division = "name = \"Ukrainian Infantry Division\" division_template = \"Ukrainian Infantry Division\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				division = "name = SP_Ukrainian_Infantry division_template = SP_Ukrainian_Infantry start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
 				owner = UKR
 				count = 2
 			}
 		}
 		199 = {
 			create_unit = {
-				division = "name = \"Ukrainian Infantry Division\" division_template = \"Ukrainian Infantry Division\" start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
+				division = "name = SP_Ukrainian_Infantry division_template = SP_Ukrainian_Infantry start_manpower_factor = 0.6 start_experience_factor = 0.2 start_equipment_factor = 0.75"
 				owner = UKR
 				count = 2
 			}
@@ -1346,6 +1346,7 @@ russian_civilwar = {
 	}
 	
 	KUB = {
+		set_technology = { gw_artillery = 1 }
 		division_template = {
 			name = "Officery"
 			division_names_group = SOV_INF_01
@@ -1401,6 +1402,7 @@ russian_civilwar = {
 		}
 	}
 	DON = {
+		set_technology = { gw_artillery = 1 }
 		division_template = {
 			name = "Officery"
 			division_names_group = SOV_INF_01

@@ -865,7 +865,7 @@ focus_tree = {
   completion_reward = {
    add_stability = 0.06
    every_owned_state = {
-    limit = { OR = { state = 343 state = 346 state = 347 state = 348 state = 355 } }
+    limit = { NOT = { is_core_of = ROOT } OR = { state = 343 state = 346 state = 347 state = 348 state = 355 } }
     add_compliance = 25
     add_resistance = -15
    }

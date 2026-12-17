@@ -1,0 +1,4 @@
+on_actions = {
+ on_daily_GER = { effect = { SP1210_GER_polish_settlement = yes if = { limit = { NOT = { has_government = fascism } } if = { limit = { has_idea = SP1210_GER_mobilised_industry } remove_ideas = SP1210_GER_mobilised_industry } if = { limit = { has_idea = SP1210_GER_military_expansion } remove_ideas = SP1210_GER_military_expansion } if = { limit = { has_idea = SP1210_GER_combined_arms } remove_ideas = SP1210_GER_combined_arms } } 97 = { if = { limit = { is_core_of = GER } remove_core_of = GER } } 814 = { if = { limit = { is_core_of = GER } remove_core_of = GER } } } }
+ on_daily_PRE = { effect = { 97 = { if = { limit = { is_core_of = PRE } remove_core_of = PRE } } 814 = { if = { limit = { is_core_of = PRE } remove_core_of = PRE } } } }
+}

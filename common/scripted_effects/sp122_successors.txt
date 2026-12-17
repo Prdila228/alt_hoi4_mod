@@ -59,17 +59,24 @@ SP122_end_successor_pact = {
  }
 }
 SP122_impose_rhenish_protectorate = {
- if = { limit = { tag = FRA has_capitulated = no country_exists = RHI country_exists = GER NOT = { has_war_with = GER } NOT = { has_war_with = RHI } RHI = { is_subject = no has_war_with = GER has_capitulated = no surrender_progress > 0.79 surrender_progress < 1 NOT = { has_country_flag = SP122_RHI_protectorate_created } } }
+ if = { limit = { tag = FRA has_capitulated = no country_exists = RHI country_exists = GER NOT = { has_war_with = GER } NOT = { has_war_with = RHI } RHI = { is_subject = no has_war_with = GER has_capitulated = no surrender_progress < 1 NOT = { has_country_flag = SP122_RHI_protectorate_created } } }
   RHI = {
+   set_country_flag = SP1210_RHI_withdrawal_pending
    SP122_successor_handover = yes
    if = { limit = { is_faction_leader = yes } dismantle_faction = yes }
    else_if = { limit = { is_in_faction = yes } leave_faction = yes }
-   white_peace = { tag = GER }
-   set_truce = { target = GER days = 365 }
+   GER = { if = { limit = { has_war_with = RHI } white_peace = { tag = RHI } } }
   }
-  if = { limit = { RHI = { NOT = { has_war_with = GER } } } RHI = { set_country_flag = SP122_RHI_protectorate_created set_country_flag = { flag = SP123_protectorate_lock days = 365 } } set_autonomy = { target = RHI autonomy_state = autonomy_sp122_rhenish_protectorate end_wars = no } RHI = { add_ideas = FRA_rhine_france_presence country_event = { id = sp122.2 } } }
+ }
+ if = { limit = { tag = FRA has_capitulated = no country_exists = RHI NOT = { has_war_with = GER } NOT = { has_war_with = RHI } RHI = { has_country_flag = SP1210_RHI_withdrawal_pending is_subject = no has_capitulated = no NOT = { has_war_with = GER } } }
+  RHI = { set_country_flag = SP122_RHI_protectorate_created set_country_flag = { flag = SP123_protectorate_lock days = 365 } }
+  set_autonomy = { target = RHI autonomy_state = autonomy_sp122_rhenish_protectorate freedom_level = 0.65 end_wars = no }
+  if = { limit = { RHI = { NOT = { is_subject_of = FRA } } } puppet = RHI set_autonomy = { target = RHI autonomy_state = autonomy_sp122_rhenish_protectorate freedom_level = 0.65 end_wars = no } }
+  if = { limit = { RHI = { is_subject_of = FRA } } RHI = { clr_country_flag = SP1210_RHI_withdrawal_pending add_ideas = FRA_rhine_france_presence set_truce = { target = GER days = 365 } country_event = { id = sp122.2 } } }
+  else = { RHI = { clr_country_flag = SP122_RHI_protectorate_created } }
  }
 }
+
 
 SP122_successor_handover = {
  if = { limit = { is_faction_leader = yes has_faction_template = faction_template_sp122_successor_pact }
@@ -89,6 +96,6 @@ SP123_repair_successor_pact = {
   if = { limit = { country_exists = HES NOT = { tag = HES } HES = { is_subject = no has_capitulated = no is_in_faction = no NOT = { has_country_flag = SP122_RHI_protectorate_created } } NOT = { has_war_with = HES } } HES = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } add_to_faction = HES }
   if = { limit = { country_exists = HAN NOT = { tag = HAN } HAN = { is_subject = no has_capitulated = no is_in_faction = no NOT = { has_country_flag = SP122_RHI_protectorate_created } } NOT = { has_war_with = HAN } } HAN = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } add_to_faction = HAN }
   if = { limit = { country_exists = THU NOT = { tag = THU } THU = { is_subject = no has_capitulated = no is_in_faction = no NOT = { has_country_flag = SP122_RHI_protectorate_created } } NOT = { has_war_with = THU } } THU = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } add_to_faction = THU }
-  if = { limit = { country_exists = RHI NOT = { tag = RHI } RHI = { is_subject = no has_capitulated = no is_in_faction = no NOT = { has_country_flag = SP122_RHI_protectorate_created } } NOT = { has_war_with = RHI } } RHI = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } add_to_faction = RHI }
+  if = { limit = { country_exists = RHI NOT = { tag = RHI } RHI = { is_subject = no has_capitulated = no is_in_faction = no NOT = { has_country_flag = SP122_RHI_protectorate_created } NOT = { has_country_flag = SP1210_RHI_withdrawal_pending } } NOT = { has_war_with = RHI } } RHI = { set_rule = { can_join_factions = yes can_join_opposite_factions = yes } } add_to_faction = RHI }
  }
 }

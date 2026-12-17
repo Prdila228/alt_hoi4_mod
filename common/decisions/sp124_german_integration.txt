@@ -4,12 +4,12 @@ SP124_GER_territorial_integration = {
   cost = 75
   days_remove = 90
   fire_only_once = no
-  visible = { owns_state = 98 NOT = { 98 = { is_core_of = ROOT } } }
-  available = { owns_state = 98 controls_state = 98 NOT = { 98 = { is_core_of = ROOT } } }
-  cancel_trigger = { NOT = { AND = { owns_state = 98 controls_state = 98 } } }
+  visible = { NOT = { has_government = fascism } owns_state = 98 NOT = { 98 = { is_core_of = ROOT } } }
+  available = { NOT = { has_government = fascism } owns_state = 98 controls_state = 98 NOT = { 98 = { is_core_of = ROOT } } }
+  cancel_trigger = { NOT = { AND = { NOT = { has_government = fascism } owns_state = 98 controls_state = 98 } } }
   ai_will_do = { factor = 15 }
   remove_effect = {
-   if = { limit = { owns_state = 98 controls_state = 98 NOT = { 98 = { is_core_of = ROOT } } } add_state_core = 98 }
+   if = { limit = { NOT = { has_government = fascism } owns_state = 98 controls_state = 98 NOT = { 98 = { is_core_of = ROOT } } } add_state_core = 98 }
   }
  }
  SP124_GER_integrate_87 = {
@@ -17,12 +17,12 @@ SP124_GER_territorial_integration = {
   cost = 75
   days_remove = 90
   fire_only_once = no
-  visible = { owns_state = 87 NOT = { 87 = { is_core_of = ROOT } } }
-  available = { owns_state = 87 controls_state = 87 NOT = { 87 = { is_core_of = ROOT } } }
-  cancel_trigger = { NOT = { AND = { owns_state = 87 controls_state = 87 } } }
+  visible = { NOT = { has_government = fascism } owns_state = 87 NOT = { 87 = { is_core_of = ROOT } } }
+  available = { NOT = { has_government = fascism } owns_state = 87 controls_state = 87 NOT = { 87 = { is_core_of = ROOT } } }
+  cancel_trigger = { NOT = { AND = { NOT = { has_government = fascism } owns_state = 87 controls_state = 87 } } }
   ai_will_do = { factor = 15 }
   remove_effect = {
-   if = { limit = { owns_state = 87 controls_state = 87 NOT = { 87 = { is_core_of = ROOT } } } add_state_core = 87 }
+   if = { limit = { NOT = { has_government = fascism } owns_state = 87 controls_state = 87 NOT = { 87 = { is_core_of = ROOT } } } add_state_core = 87 }
   }
  }
  SP124_GER_integrate_28 = {
