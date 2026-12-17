@@ -3,7 +3,7 @@ ideas = { country = {
  SP100_ENG_credit = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_factory_efficiency_gain_factor = 0.08 production_speed_industrial_complex_factor = 0.10 } }
  SP100_ENG_sterling = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { trade_opinion_factor = 0.10 consumer_goods_factor = -0.02 } }
  SP100_ENG_food = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.03 } }
- SP100_ENG_workshop = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.12 production_factory_efficiency_cap_factor = 0.05 } }
+ SP100_ENG_workshop = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.12 production_factory_max_efficiency_factor = 0.05 } }
  SP100_ENG_prosperity = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.08 } }
  SP100_ENG_professional = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { army_org_factor = 0.08 army_morale_factor = 0.08 } }
  SP100_ENG_reserve = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { training_time_army_factor = -0.10 } }
@@ -25,7 +25,7 @@ ideas = { country = {
  SP100_USA_recovery = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { consumer_goods_factor = -0.03 } }
  SP100_USA_banking = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_factory_efficiency_gain_factor = 0.08 } }
  SP100_USA_employment = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.12 } }
- SP100_USA_conversion = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_factory_efficiency_cap_factor = 0.10 industrial_capacity_factory = 0.06 } }
+ SP100_USA_conversion = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_factory_max_efficiency_factor = 0.10 industrial_capacity_factory = 0.06 } }
  SP100_USA_newdeal = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { consumer_goods_factor = -0.05 production_speed_industrial_complex_factor = 0.10 } }
  SP100_USA_miracle = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.12 production_factory_efficiency_gain_factor = 0.08 } }
  SP100_USA_selective = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { training_time_army_factor = -0.08 } }
@@ -42,11 +42,11 @@ ideas = { country = {
  SP100_USA_railroads = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = -0.05 } }
  SP100_USA_councils = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.10 } }
  SP100_USA_continuity = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.08 } }
- SP100_USA_selfreliance = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_factory_efficiency_cap_factor = 0.08 } }
+ SP100_USA_selfreliance = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_factory_max_efficiency_factor = 0.08 } }
  SP100_USA_corporate = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.12 } }
  SP100_JAP_review = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { consumer_goods_factor = -0.02 production_factory_efficiency_gain_factor = 0.04 } }
  SP100_JAP_zaibatsu = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.08 } }
- SP100_JAP_industrialboard = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_factory_efficiency_cap_factor = 0.08 } }
+ SP100_JAP_industrialboard = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_factory_max_efficiency_factor = 0.08 } }
  SP100_JAP_rice = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.04 consumer_goods_factor = -0.02 } }
  SP100_JAP_self = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.07 } }
  SP100_JAP_system = { picture = SP95_ef747f3c3dc8 allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.12 production_factory_efficiency_gain_factor = 0.05 } }

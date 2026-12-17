@@ -1,4 +1,4 @@
-﻿capital = 361 # Washington DC
+capital = 361 # Washington DC
 
 oob = "USA_1936"
 
@@ -1113,3 +1113,9 @@ recruit_character = SP1110_USA_06
 recruit_character = SP1110_USA_08
 recruit_character = SP1110_USA_09
 recruit_character = SP1110_USA_10
+# SP128 additional staff
+recruit_character = SP128_USA_01
+recruit_character = SP128_USA_02
+recruit_character = SP128_USA_03
+recruit_character = SP128_USA_04
+recruit_character = SP128_USA_05

@@ -1,4 +1,4 @@
-﻿capital = 463 #Anchorage
+capital = 463 #Anchorage
 
 oob = "CHL_1936"
 
@@ -97,3 +97,9 @@ recruit_character = SP1110_INU_07
 recruit_character = SP1110_INU_08
 recruit_character = SP1110_INU_09
 recruit_character = SP1110_INU_10
+# SP128 additional staff
+recruit_character = SP128_INU_01
+recruit_character = SP128_INU_02
+recruit_character = SP128_INU_03
+recruit_character = SP128_INU_04
+recruit_character = SP128_INU_05

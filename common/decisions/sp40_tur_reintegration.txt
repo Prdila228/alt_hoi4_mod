@@ -53,7 +53,7 @@ SP40_TUR_imperial_reintegration = {
    every_owned_state = {
     limit = {
      OR = { state = 553 state = 554 state = 677 state = 680 state = 1083 state = 454 state = 455 }
-     controls_state = PREV
+     is_controlled_by = TUR
     }
     add_core_of = TUR
    }
@@ -78,7 +78,7 @@ SP40_TUR_imperial_reintegration = {
    every_owned_state = {
     limit = {
      OR = { state = 291 state = 675 state = 676 state = 1010 state = 1011 state = 656 state = 679 state = 855 state = 856 state = 293 }
-     controls_state = PREV
+     is_controlled_by = TUR
     }
     add_core_of = TUR
    }
@@ -103,7 +103,7 @@ SP40_TUR_imperial_reintegration = {
    every_owned_state = {
     limit = {
      OR = { state = 453 state = 446 state = 447 state = 448 state = 450 state = 451 }
-     controls_state = PREV
+     is_controlled_by = TUR
     }
     add_core_of = TUR
    }
@@ -128,7 +128,7 @@ SP40_TUR_imperial_reintegration = {
    every_owned_state = {
     limit = {
      OR = { state = 731 state = 47 state = 212 }
-     controls_state = PREV
+     is_controlled_by = TUR
     }
     add_core_of = TUR
    }

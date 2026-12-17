@@ -1,4 +1,4 @@
-﻿capital = 546 # Dar-es-salam
+capital = 546 # Dar-es-salam
 
 set_stability = 0.4
 set_war_support = 0.7
@@ -127,3 +127,9 @@ recruit_character = SP1110_RKA_07
 recruit_character = SP1110_RKA_08
 recruit_character = SP1110_RKA_09
 recruit_character = SP1110_RKA_10
+# SP128 additional staff
+recruit_character = SP128_RKA_01
+recruit_character = SP128_RKA_02
+recruit_character = SP128_RKA_03
+recruit_character = SP128_RKA_04
+recruit_character = SP128_RKA_05

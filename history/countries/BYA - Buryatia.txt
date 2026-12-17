@@ -1,4 +1,4 @@
-﻿capital = 564 #Ulan Ude in Buryatia
+capital = 564 #Ulan Ude in Buryatia
 
 #oob = "BYA_1936"
 
@@ -120,3 +120,9 @@ recruit_character = SP1110_BYA_07
 recruit_character = SP1110_BYA_08
 recruit_character = SP1110_BYA_09
 recruit_character = SP1110_BYA_10
+# SP128 additional staff
+recruit_character = SP128_BYA_01
+recruit_character = SP128_BYA_02
+recruit_character = SP128_BYA_03
+recruit_character = SP128_BYA_04
+recruit_character = SP128_BYA_05

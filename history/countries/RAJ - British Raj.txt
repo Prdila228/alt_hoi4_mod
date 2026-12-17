@@ -1,4 +1,4 @@
-﻿capital = 439
+capital = 439
 if = {
 	limit = {
 		has_dlc = "Graveyard of Empires"
@@ -415,3 +415,9 @@ recruit_character = SP1110_RAJ_07
 recruit_character = SP1110_RAJ_08
 recruit_character = SP1110_RAJ_09
 recruit_character = SP1110_RAJ_10
+# SP128 additional staff
+recruit_character = SP128_RAJ_01
+recruit_character = SP128_RAJ_02
+recruit_character = SP128_RAJ_03
+recruit_character = SP128_RAJ_04
+recruit_character = SP128_RAJ_05

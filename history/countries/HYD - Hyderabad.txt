@@ -1,4 +1,4 @@
-﻿capital = 427 #East Bengal
+capital = 427 #East Bengal
 
 
 set_research_slots = 3
@@ -108,3 +108,9 @@ recruit_character = SP1110_HYD_07
 recruit_character = SP1110_HYD_08
 recruit_character = SP1110_HYD_09
 recruit_character = SP1110_HYD_10
+# SP128 additional staff
+recruit_character = SP128_HYD_01
+recruit_character = SP128_HYD_02
+recruit_character = SP128_HYD_03
+recruit_character = SP128_HYD_04
+recruit_character = SP128_HYD_05

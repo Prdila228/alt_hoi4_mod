@@ -1,4 +1,4 @@
-﻿capital = 757 # Lhasa
+capital = 757 # Lhasa
 
 oob = "TIB_1936"
 
@@ -62,3 +62,9 @@ recruit_character = SP1110_TIB_07
 recruit_character = SP1110_TIB_08
 recruit_character = SP1110_TIB_09
 recruit_character = SP1110_TIB_10
+# SP128 additional staff
+recruit_character = SP128_TIB_01
+recruit_character = SP128_TIB_02
+recruit_character = SP128_TIB_03
+recruit_character = SP128_TIB_04
+recruit_character = SP128_TIB_05

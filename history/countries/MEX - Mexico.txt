@@ -1,4 +1,4 @@
-﻿capital = 277
+capital = 277
 
 oob = "MEX_1936"
 
@@ -235,3 +235,9 @@ recruit_character = SP1110_MEX_06
 recruit_character = SP1110_MEX_08
 recruit_character = SP1110_MEX_09
 recruit_character = SP1110_MEX_10
+# SP128 additional staff
+recruit_character = SP128_MEX_01
+recruit_character = SP128_MEX_02
+recruit_character = SP128_MEX_03
+recruit_character = SP128_MEX_04
+recruit_character = SP128_MEX_05

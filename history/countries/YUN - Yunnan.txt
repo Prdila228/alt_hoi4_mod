@@ -1,4 +1,4 @@
-﻿capital = 325
+capital = 325
 
 
 
@@ -95,3 +95,9 @@ recruit_character = SP1110_YUN_07
 recruit_character = SP1110_YUN_08
 recruit_character = SP1110_YUN_09
 recruit_character = SP1110_YUN_10
+# SP128 additional staff
+recruit_character = SP128_YUN_01
+recruit_character = SP128_YUN_02
+recruit_character = SP128_YUN_03
+recruit_character = SP128_YUN_04
+recruit_character = SP128_YUN_05

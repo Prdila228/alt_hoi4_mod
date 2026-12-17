@@ -1,4 +1,4 @@
-﻿capital = 1023 #Brunei Town
+capital = 1023 #Brunei Town
 
 # Starting tech
 set_technology = {
@@ -33,3 +33,9 @@ recruit_character = SP1110_BRN_07
 recruit_character = SP1110_BRN_08
 recruit_character = SP1110_BRN_09
 recruit_character = SP1110_BRN_10
+# SP128 additional staff
+recruit_character = SP128_BRN_01
+recruit_character = SP128_BRN_02
+recruit_character = SP128_BRN_03
+recruit_character = SP128_BRN_04
+recruit_character = SP128_BRN_05

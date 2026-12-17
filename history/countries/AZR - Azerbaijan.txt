@@ -1,4 +1,4 @@
-﻿capital = 229
+capital = 229
 
 oob = "AZR_1936"
 
@@ -146,3 +146,9 @@ recruit_character = SP1110_AZR_06
 recruit_character = SP1110_AZR_08
 recruit_character = SP1110_AZR_09
 recruit_character = SP1110_AZR_10
+# SP128 additional staff
+recruit_character = SP128_AZR_01
+recruit_character = SP128_AZR_02
+recruit_character = SP128_AZR_03
+recruit_character = SP128_AZR_04
+recruit_character = SP128_AZR_05

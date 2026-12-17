@@ -1,4 +1,4 @@
-﻿capital = 333 #Kuching
+capital = 333 #Kuching
 
 # Starting tech
 set_technology = {
@@ -33,3 +33,9 @@ recruit_character = SP1110_SAR_07
 recruit_character = SP1110_SAR_08
 recruit_character = SP1110_SAR_09
 recruit_character = SP1110_SAR_10
+# SP128 additional staff
+recruit_character = SP128_SAR_01
+recruit_character = SP128_SAR_02
+recruit_character = SP128_SAR_03
+recruit_character = SP128_SAR_04
+recruit_character = SP128_SAR_05

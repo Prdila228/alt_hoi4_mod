@@ -1,4 +1,4 @@
-﻿capital = 673 #Sulawesi
+capital = 673 #Sulawesi
 
 recruit_character = INS_sultan_muhibuddin
 
@@ -66,3 +66,9 @@ recruit_character = SP1110_GOW_07
 recruit_character = SP1110_GOW_08
 recruit_character = SP1110_GOW_09
 recruit_character = SP1110_GOW_10
+# SP128 additional staff
+recruit_character = SP128_GOW_01
+recruit_character = SP128_GOW_02
+recruit_character = SP128_GOW_03
+recruit_character = SP128_GOW_04
+recruit_character = SP128_GOW_05

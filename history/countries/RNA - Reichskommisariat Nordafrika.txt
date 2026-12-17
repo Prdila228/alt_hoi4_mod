@@ -1,4 +1,4 @@
-﻿capital = 458 # Tunis
+capital = 458 # Tunis
 
 set_stability = 0.4
 set_war_support = 0.7
@@ -127,3 +127,9 @@ recruit_character = SP1110_RNA_07
 recruit_character = SP1110_RNA_08
 recruit_character = SP1110_RNA_09
 recruit_character = SP1110_RNA_10
+# SP128 additional staff
+recruit_character = SP128_RNA_01
+recruit_character = SP128_RNA_02
+recruit_character = SP128_RNA_03
+recruit_character = SP128_RNA_04
+recruit_character = SP128_RNA_05

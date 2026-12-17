@@ -1,4 +1,4 @@
-﻿capital = 1071 # New Hebrides  
+capital = 1071 # New Hebrides  
 
 #oob = "LAO_1936"
 
@@ -122,3 +122,9 @@ recruit_character = SP1110_VAN_07
 recruit_character = SP1110_VAN_08
 recruit_character = SP1110_VAN_09
 recruit_character = SP1110_VAN_10
+# SP128 additional staff
+recruit_character = SP128_VAN_01
+recruit_character = SP128_VAN_02
+recruit_character = SP128_VAN_03
+recruit_character = SP128_VAN_04
+recruit_character = SP128_VAN_05

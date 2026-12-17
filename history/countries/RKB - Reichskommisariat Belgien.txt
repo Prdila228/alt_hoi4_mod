@@ -1,4 +1,4 @@
-﻿capital = 6 # Brussels
+capital = 6 # Brussels
 
 set_stability = 0.4
 set_war_support = 0.7
@@ -127,3 +127,9 @@ recruit_character = SP1110_RKB_07
 recruit_character = SP1110_RKB_08
 recruit_character = SP1110_RKB_09
 recruit_character = SP1110_RKB_10
+# SP128 additional staff
+recruit_character = SP128_RKB_01
+recruit_character = SP128_RKB_02
+recruit_character = SP128_RKB_03
+recruit_character = SP128_RKB_04
+recruit_character = SP128_RKB_05

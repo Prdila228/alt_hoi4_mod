@@ -1,4 +1,4 @@
-﻿capital = 232 #Machakala
+capital = 232 #Machakala
 
 #oob = "DAG_1936"
 
@@ -120,3 +120,9 @@ recruit_character = SP1110_DAG_07
 recruit_character = SP1110_DAG_08
 recruit_character = SP1110_DAG_09
 recruit_character = SP1110_DAG_10
+# SP128 additional staff
+recruit_character = SP128_DAG_01
+recruit_character = SP128_DAG_02
+recruit_character = SP128_DAG_03
+recruit_character = SP128_DAG_04
+recruit_character = SP128_DAG_05

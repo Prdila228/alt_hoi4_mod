@@ -1,4 +1,4 @@
-﻿capital = 524 #Taipei
+capital = 524 #Taipei
 
 # Starting tech
 set_technology = {
@@ -33,3 +33,9 @@ recruit_character = SP1110_FOR_07
 recruit_character = SP1110_FOR_08
 recruit_character = SP1110_FOR_09
 recruit_character = SP1110_FOR_10
+# SP128 additional staff
+recruit_character = SP128_FOR_01
+recruit_character = SP128_FOR_02
+recruit_character = SP128_FOR_03
+recruit_character = SP128_FOR_04
+recruit_character = SP128_FOR_05

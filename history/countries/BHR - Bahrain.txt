@@ -1,4 +1,4 @@
-﻿capital = 1014 # Manama
+capital = 1014 # Manama
 
 #oob = ""
 
@@ -42,3 +42,9 @@ recruit_character = SP1110_BHR_07
 recruit_character = SP1110_BHR_08
 recruit_character = SP1110_BHR_09
 recruit_character = SP1110_BHR_10
+# SP128 additional staff
+recruit_character = SP128_BHR_01
+recruit_character = SP128_BHR_02
+recruit_character = SP128_BHR_03
+recruit_character = SP128_BHR_04
+recruit_character = SP128_BHR_05

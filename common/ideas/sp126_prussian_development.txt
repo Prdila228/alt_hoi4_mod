@@ -8,7 +8,7 @@ ideas = { country = {
  SP126_GER_imperial_diplomatic_service = { picture = SP31_GEN_assembly_idea allowed = { always = no } removal_cost = -1 modifier = { political_power_gain = 0.08 stability_factor = 0.03 } }
  SP126_GER_domestic_arms = { picture = SP36_idea_39d39d17f677c8 allowed = { always = no } removal_cost = -1 modifier = { production_speed_arms_factory_factor = 0.12 production_factory_max_efficiency_factor = 0.05 } }
  SP126_GER_alpine_planning = { picture = SP36_idea_4b2043dcc38bf9 allowed = { always = no } removal_cost = -1 modifier = { planning_speed = 0.10 supply_consumption_factor = -0.05 } }
- SP126_GER_southern_defence = { picture = SP36_idea_3877287aeb4a80 allowed = { always = no } removal_cost = -1 modifier = { army_defence_factor = 0.04 reinforce_rate = 0.02 } }
+ SP126_GER_southern_defence = { picture = SP36_idea_3877287aeb4a80 allowed = { always = no } removal_cost = -1 modifier = { army_defence_factor = 0.04 land_reinforce_rate = 0.02 } }
  SP126_GER_imperial_federal_service = { picture = SP31_GEN_assembly_idea allowed = { always = no } removal_cost = -1 modifier = { stability_factor = 0.05 political_power_gain = 0.05 } }
  SP126_GER_research_council = { picture = SP31_GEN_book_idea allowed = { always = no } removal_cost = -1 modifier = { research_speed_factor = 0.04 } }
  SP126_GER_eastern_railway = { picture = SP31_GEN_rail_idea allowed = { always = no } removal_cost = -1 modifier = { supply_consumption_factor = -0.04 production_speed_infrastructure_factor = 0.15 } }

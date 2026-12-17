@@ -1,4 +1,4 @@
-﻿capital = 314 #San Salvador
+capital = 314 #San Salvador
 
 oob = "CHL_1936"
 
@@ -97,3 +97,9 @@ recruit_character = SP1110_NAH_07
 recruit_character = SP1110_NAH_08
 recruit_character = SP1110_NAH_09
 recruit_character = SP1110_NAH_10
+# SP128 additional staff
+recruit_character = SP128_NAH_01
+recruit_character = SP128_NAH_02
+recruit_character = SP128_NAH_03
+recruit_character = SP128_NAH_04
+recruit_character = SP128_NAH_05

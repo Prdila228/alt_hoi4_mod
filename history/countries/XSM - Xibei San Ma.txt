@@ -1,4 +1,4 @@
-﻿capital = 754 #Was 604, but should be Xining
+capital = 754 #Was 604, but should be Xining
 
 
 
@@ -126,3 +126,9 @@ recruit_character = SP1110_XSM_06
 recruit_character = SP1110_XSM_08
 recruit_character = SP1110_XSM_09
 recruit_character = SP1110_XSM_10
+# SP128 additional staff
+recruit_character = SP128_XSM_01
+recruit_character = SP128_XSM_02
+recruit_character = SP128_XSM_03
+recruit_character = SP128_XSM_04
+recruit_character = SP128_XSM_05

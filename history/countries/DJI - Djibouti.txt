@@ -1,4 +1,4 @@
-﻿capital = 268
+capital = 268
 
 # Starting tech
 set_technology = {
@@ -55,3 +55,9 @@ recruit_character = SP1110_DJI_07
 recruit_character = SP1110_DJI_08
 recruit_character = SP1110_DJI_09
 recruit_character = SP1110_DJI_10
+# SP128 additional staff
+recruit_character = SP128_DJI_01
+recruit_character = SP128_DJI_02
+recruit_character = SP128_DJI_03
+recruit_character = SP128_DJI_04
+recruit_character = SP128_DJI_05

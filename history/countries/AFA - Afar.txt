@@ -1,4 +1,4 @@
-﻿capital = 908
+capital = 908
 
 OOB = "AFA_1936"
 
@@ -49,3 +49,9 @@ recruit_character = SP1110_AFA_07
 recruit_character = SP1110_AFA_08
 recruit_character = SP1110_AFA_09
 recruit_character = SP1110_AFA_10
+# SP128 additional staff
+recruit_character = SP128_AFA_01
+recruit_character = SP128_AFA_02
+recruit_character = SP128_AFA_03
+recruit_character = SP128_AFA_04
+recruit_character = SP128_AFA_05

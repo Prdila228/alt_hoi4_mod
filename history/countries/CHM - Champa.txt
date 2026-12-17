@@ -1,4 +1,4 @@
-﻿capital = 286 #Saigon
+capital = 286 #Saigon
 
 # Starting tech
 set_technology = {
@@ -33,3 +33,9 @@ recruit_character = SP1110_CHM_07
 recruit_character = SP1110_CHM_08
 recruit_character = SP1110_CHM_09
 recruit_character = SP1110_CHM_10
+# SP128 additional staff
+recruit_character = SP128_CHM_01
+recruit_character = SP128_CHM_02
+recruit_character = SP128_CHM_03
+recruit_character = SP128_CHM_04
+recruit_character = SP128_CHM_05

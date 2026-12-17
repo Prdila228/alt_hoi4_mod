@@ -1,4 +1,4 @@
-﻿capital = 69
+capital = 69
 
 set_research_slots = 3
 # TODO_logan revisit page after final pass
@@ -138,3 +138,9 @@ recruit_character = SP1110_SDL_07
 recruit_character = SP1110_SDL_08
 recruit_character = SP1110_SDL_09
 recruit_character = SP1110_SDL_10
+# SP128 additional staff
+recruit_character = SP128_SDL_01
+recruit_character = SP128_SDL_02
+recruit_character = SP128_SDL_03
+recruit_character = SP128_SDL_04
+recruit_character = SP128_SDL_05

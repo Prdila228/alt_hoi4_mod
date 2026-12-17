@@ -1,4 +1,4 @@
-﻿capital = 808
+capital = 808
 
 # No starting OOB: country has no territory in 1936.
 
@@ -138,3 +138,9 @@ recruit_character = SP1110_LAT_06
 recruit_character = SP1110_LAT_08
 recruit_character = SP1110_LAT_09
 recruit_character = SP1110_LAT_10
+# SP128 additional staff
+recruit_character = SP128_LAT_01
+recruit_character = SP128_LAT_02
+recruit_character = SP128_LAT_03
+recruit_character = SP128_LAT_04
+recruit_character = SP128_LAT_05

@@ -1,4 +1,4 @@
-﻿capital = 256 #Cheboksary
+capital = 256 #Cheboksary
 
 #oob = "CHU_1936"
 
@@ -113,3 +113,9 @@ recruit_character = SP1110_CHU_07
 recruit_character = SP1110_CHU_08
 recruit_character = SP1110_CHU_09
 recruit_character = SP1110_CHU_10
+# SP128 additional staff
+recruit_character = SP128_CHU_01
+recruit_character = SP128_CHU_02
+recruit_character = SP128_CHU_03
+recruit_character = SP128_CHU_04
+recruit_character = SP128_CHU_05

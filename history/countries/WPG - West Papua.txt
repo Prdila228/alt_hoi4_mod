@@ -1,4 +1,4 @@
-﻿capital = 669 #Hollandia
+capital = 669 #Hollandia
 
 # Starting tech
 set_technology = {
@@ -33,3 +33,9 @@ recruit_character = SP1110_WPG_07
 recruit_character = SP1110_WPG_08
 recruit_character = SP1110_WPG_09
 recruit_character = SP1110_WPG_10
+# SP128 additional staff
+recruit_character = SP128_WPG_01
+recruit_character = SP128_WPG_02
+recruit_character = SP128_WPG_03
+recruit_character = SP128_WPG_04
+recruit_character = SP128_WPG_05

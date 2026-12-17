@@ -1,0 +1,6 @@
+opinion_modifiers = {
+ FRA_support_for_rhineland = { value = 35 months = 36 }
+ FRA_diplomatic_guarantees = { value = 35 months = 36 }
+ FRA_central_europe_agreement = { value = 35 months = 36 }
+ FRA_dynastic_rapprochement = { value = 35 months = 36 }
+}

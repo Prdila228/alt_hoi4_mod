@@ -1,4 +1,4 @@
-﻿capital = 329
+capital = 329
 
 oob = "TAN_1936"
 
@@ -62,3 +62,9 @@ recruit_character = SP1110_TAN_07
 recruit_character = SP1110_TAN_08
 recruit_character = SP1110_TAN_09
 recruit_character = SP1110_TAN_10
+# SP128 additional staff
+recruit_character = SP128_TAN_01
+recruit_character = SP128_TAN_02
+recruit_character = SP128_TAN_03
+recruit_character = SP128_TAN_04
+recruit_character = SP128_TAN_05

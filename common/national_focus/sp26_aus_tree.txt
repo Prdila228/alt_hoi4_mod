@@ -290,7 +290,7 @@ focus_tree = {
     }
 
     focus = {
-        id = GM_imperial_restoration icon = GFX_SP36_goal_70a8bc8c293b71 x = 34 y = 12 cost = 7.429   ai_will_do = { factor = 30 } prerequisite = { focus = SP26_AUS_authority_3 } prerequisite = { focus = SP38_AUS_claims } completion_reward = { create_wargoal = { type = annex_everything target = YUG  expiry = 3650} }
+        id = GM_imperial_restoration icon = GFX_SP36_goal_70a8bc8c293b71 x = 34 y = 12 cost = 7.429   ai_will_do = { factor = 30 } prerequisite = { focus = SP26_AUS_authority_3 } prerequisite = { focus = SP38_AUS_claims } completion_reward = { create_wargoal = { type = annex_everything target = YUG  expire = 3650} }
     }
 
     focus = {

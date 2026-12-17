@@ -1,4 +1,4 @@
-﻿capital = 122
+capital = 122
 
 #oob = ""
 
@@ -67,3 +67,9 @@ recruit_character = SP1110_WLS_07
 recruit_character = SP1110_WLS_08
 recruit_character = SP1110_WLS_09
 recruit_character = SP1110_WLS_10
+# SP128 additional staff
+recruit_character = SP128_WLS_01
+recruit_character = SP128_WLS_02
+recruit_character = SP128_WLS_03
+recruit_character = SP128_WLS_04
+recruit_character = SP128_WLS_05

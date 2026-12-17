@@ -1,4 +1,4 @@
-﻿capital = 48
+capital = 48
 
 #TROOPS
 oob = "BUL_1936" #VANILLA & DLC
@@ -321,3 +321,9 @@ recruit_character = SP1110_BUL_06
 recruit_character = SP1110_BUL_08
 recruit_character = SP1110_BUL_09
 recruit_character = SP1110_BUL_10
+# SP128 additional staff
+recruit_character = SP128_BUL_01
+recruit_character = SP128_BUL_02
+recruit_character = SP128_BUL_03
+recruit_character = SP128_BUL_04
+recruit_character = SP128_BUL_05

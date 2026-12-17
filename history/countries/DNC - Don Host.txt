@@ -1,4 +1,4 @@
-﻿capital = 218
+capital = 218
 set_research_slots = 3
 set_technology = { infantry_weapons = 1 infantry_weapons1 = 1 gw_artillery = 1 }
 set_politics = { ruling_party = neutrality elections_allowed = no }
@@ -22,3 +22,9 @@ recruit_character = SP1110_DNC_07
 recruit_character = SP1110_DNC_08
 recruit_character = SP1110_DNC_09
 recruit_character = SP1110_DNC_10
+# SP128 additional staff
+recruit_character = SP128_DNC_01
+recruit_character = SP128_DNC_02
+recruit_character = SP128_DNC_03
+recruit_character = SP128_DNC_04
+recruit_character = SP128_DNC_05

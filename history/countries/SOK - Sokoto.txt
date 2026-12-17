@@ -1,4 +1,4 @@
-﻿capital = 902 # Sokoto
+capital = 902 # Sokoto
 
 # Starting tech
 set_technology = {
@@ -35,3 +35,9 @@ recruit_character = SP1110_SOK_07
 recruit_character = SP1110_SOK_08
 recruit_character = SP1110_SOK_09
 recruit_character = SP1110_SOK_10
+# SP128 additional staff
+recruit_character = SP128_SOK_01
+recruit_character = SP128_SOK_02
+recruit_character = SP128_SOK_03
+recruit_character = SP128_SOK_04
+recruit_character = SP128_SOK_05

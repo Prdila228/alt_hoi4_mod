@@ -1,4 +1,4 @@
-﻿capital = 525 # Seoul/Keijō/Gyeongseong
+capital = 525 # Seoul/Keijō/Gyeongseong
 
 oob = "KOR_1936"
 
@@ -49,3 +49,9 @@ recruit_character = SP1110_KOR_07
 recruit_character = SP1110_KOR_08
 recruit_character = SP1110_KOR_09
 recruit_character = SP1110_KOR_10
+# SP128 additional staff
+recruit_character = SP128_KOR_01
+recruit_character = SP128_KOR_02
+recruit_character = SP128_KOR_03
+recruit_character = SP128_KOR_04
+recruit_character = SP128_KOR_05

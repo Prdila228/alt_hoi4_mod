@@ -855,7 +855,7 @@ focus = {
  prerequisite = { focus = SP26_POL_marshal_5 }
  available = { country_exists = LIT }
  ai_will_do = {factor = 45}
- completion_reward = { if = { limit = { country_exists = LIT NOT = { has_war_with = LIT } NOT = { is_in_faction_with = LIT } LIT = { is_subject = no } } create_wargoal = { type = annex_everything target = LIT  expiry = 3650} } }
+ completion_reward = { if = { limit = { country_exists = LIT NOT = { has_war_with = LIT } NOT = { is_in_faction_with = LIT } LIT = { is_subject = no } } create_wargoal = { type = annex_everything target = LIT  expire = 3650} } }
 }
 
 focus = {

@@ -1,4 +1,4 @@
-﻿capital = 826 #Sukhumi
+capital = 826 #Sukhumi
 
 #oob = "ABK_1936"
 
@@ -115,3 +115,9 @@ recruit_character = SP1110_ABK_07
 recruit_character = SP1110_ABK_08
 recruit_character = SP1110_ABK_09
 recruit_character = SP1110_ABK_10
+# SP128 additional staff
+recruit_character = SP128_ABK_01
+recruit_character = SP128_ABK_02
+recruit_character = SP128_ABK_03
+recruit_character = SP128_ABK_04
+recruit_character = SP128_ABK_05

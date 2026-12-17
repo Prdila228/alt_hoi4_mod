@@ -1,4 +1,4 @@
-﻿capital = 821 #Grozny
+capital = 821 #Grozny
 
 #oob = "CIN_1936"
 
@@ -113,3 +113,9 @@ recruit_character = SP1110_CIN_07
 recruit_character = SP1110_CIN_08
 recruit_character = SP1110_CIN_09
 recruit_character = SP1110_CIN_10
+# SP128 additional staff
+recruit_character = SP128_CIN_01
+recruit_character = SP128_CIN_02
+recruit_character = SP128_CIN_03
+recruit_character = SP128_CIN_04
+recruit_character = SP128_CIN_05

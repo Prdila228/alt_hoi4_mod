@@ -1,4 +1,4 @@
-﻿capital = 981 #Mongu
+capital = 981 #Mongu
 
 # Starting tech
 set_technology = {
@@ -35,3 +35,9 @@ recruit_character = SP1110_BAR_07
 recruit_character = SP1110_BAR_08
 recruit_character = SP1110_BAR_09
 recruit_character = SP1110_BAR_10
+# SP128 additional staff
+recruit_character = SP128_BAR_01
+recruit_character = SP128_BAR_02
+recruit_character = SP128_BAR_03
+recruit_character = SP128_BAR_04
+recruit_character = SP128_BAR_05

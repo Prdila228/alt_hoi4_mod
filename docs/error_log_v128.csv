@@ -1,0 +1,430 @@
+﻿path,original log mentions,action
+common/decisions/categories/SOV_decision_categories.txt,19232,country-specific vanilla override
+common/decisions/stability_war_support.txt,8142,not directly repaired
+common/scripted_triggers/00_scripted_triggers.txt,5546,not directly repaired
+common/scripted_localisation/FR_SCRIPTING_FULL_AUTOMATED.txt,2666,not directly repaired
+common/decisions/categories/SWE_decision_categories.txt,1580,country-specific vanilla override
+common/decisions/SPR.txt,1574,country-specific vanilla override
+common/decisions/SOV.txt,1460,country-specific vanilla override
+common/scripted_effects/JAP_scripted_effects.txt,1256,not directly repaired
+common/scripted_effects/SOV_scripted_effects.txt,1016,not directly repaired
+common/scripted_triggers/laws_war_support.txt,852,not directly repaired
+common/characters/CHL.txt,520,not directly repaired
+common/decisions/CHI_decisions.txt,512,country-specific vanilla override
+common/decisions/categories/African_Union_decision_categories.txt,455,country-specific vanilla override
+common/units/equipment/ship_hull_cruiser.txt,453,not directly repaired
+common/units/equipment/ship_hull_light.txt,440,not directly repaired
+common/decisions/CHL.txt,415,country-specific vanilla override
+common/characters/JAP.txt,404,not directly repaired
+common/decisions/JAP.txt,400,country-specific vanilla override
+common/decisions/TUR.txt,384,country-specific vanilla override
+common/units/equipment/plane_airframes.txt,365,not directly repaired
+common/characters/SPR.txt,364,not directly repaired
+history/general/spain_shared_advisors.txt,360,not directly repaired
+common/decisions/GRE.txt,352,country-specific vanilla override
+common/decisions/PRC.txt,341,country-specific vanilla override
+common/decisions/HUN.txt,317,country-specific vanilla override
+common/scripted_effects/ITA_scripted_effects.txt,300,not directly repaired
+common/units/equipment/ship_hull_submarine.txt,300,not directly repaired
+common/characters/GER.txt,288,not directly repaired
+events/sp39_tur_ultimata_events.txt,265,modified locally
+common/decisions/ENG.txt,261,country-specific vanilla override
+common/units/equipment/tank_chassis.txt,253,not directly repaired
+common/decisions/MAN_decisions.txt,246,country-specific vanilla override
+common/scripted_effects/GER_scripted_effects.txt,246,not directly repaired
+common/decisions/DEN.txt,243,country-specific vanilla override
+common/decisions/SWI.txt,235,country-specific vanilla override
+common/units/names_ships/GER_ship_name.txt,234,not directly repaired
+common/characters/CZE.txt,230,not directly repaired
+common/decisions/BUL.txt,220,country-specific vanilla override
+common/characters/RAJ.txt,214,not directly repaired
+common/scripted_effects/SIA_scripted_effects.txt,208,not directly repaired
+common/characters/HUN.txt,196,not directly repaired
+common/decisions/ICE.txt,194,country-specific vanilla override
+common/scripted_triggers/00_scripted_triggers_FR_loc.txt,184,not directly repaired
+common/decisions/SAF.txt,180,country-specific vanilla override
+common/decisions/ITA.txt,173,country-specific vanilla override
+common/military_industrial_organization/organizations/SOV_organization.txt,170,not directly repaired
+common/decisions/ROM.txt,167,country-specific vanilla override
+common/decisions/MEX.txt,164,country-specific vanilla override
+common/units/equipment/ship_hull_heavy.txt,162,not directly repaired
+common/decisions/RAJ_GOE.txt,160,country-specific vanilla override
+common/scripted_effects/SPR_scripted_effects.txt,160,not directly repaired
+common/characters/CHI.txt,158,not directly repaired
+common/characters/ITA.txt,152,not directly repaired
+common/decisions/CZE.txt,151,country-specific vanilla override
+common/characters/FIN.txt,146,not directly repaired
+common/decisions/AST.txt,144,country-specific vanilla override
+common/decisions/formable_nation_decisions.txt,144,country-specific vanilla override
+common/characters/INS.txt,142,not directly repaired
+common/characters/SOV.txt,142,not directly repaired
+common/decisions/ARG.txt,138,country-specific vanilla override
+events/sp40_ottoman_restoration.txt,135,modified locally
+common/characters/AUS.txt,134,not directly repaired
+common/military_industrial_organization/organizations/CZE_organization.txt,130,not directly repaired
+common/decisions/FIN.txt,120,country-specific vanilla override
+common/decisions/SIA.txt,120,country-specific vanilla override
+common/scripted_effects/TOA_scripted_effects.txt,118,not directly repaired
+common/decisions/aat_mio_decisions.txt,116,country-specific vanilla override
+common/achievements.txt,116,not directly repaired
+common/decisions/SWE.txt,111,country-specific vanilla override
+common/decisions/POL.txt,108,country-specific vanilla override
+common/scripted_effects/CHI_scripted_effects.txt,108,not directly repaired
+common/scripted_effects/PRC_scripted_effects.txt,108,not directly repaired
+common/decisions/INS.txt,104,country-specific vanilla override
+common/decisions/USA.txt,104,country-specific vanilla override
+common/characters/ROM.txt,102,not directly repaired
+common/characters/AST.txt,100,not directly repaired
+common/decisions/COG.txt,96,country-specific vanilla override
+common/decisions/sp57_russian_claims.txt,94,modified locally
+events/sp57_russian_claims.txt,94,modified locally
+common/military_industrial_organization/organizations/ITA_organization.txt,94,not directly repaired
+common/decisions/BRA.txt,94,country-specific vanilla override
+common/decisions/NOR.txt,91,country-specific vanilla override
+common/scripted_triggers/diplomacy_scripted_triggers.txt,90,not directly repaired
+common/military_industrial_organization/organizations/JAP_organization.txt,88,not directly repaired
+common/military_industrial_organization/organizations/GER_organization.txt,84,not directly repaired
+common/decisions/AFG.txt,82,country-specific vanilla override
+common/decisions/TOA_shared_decisions.txt,82,country-specific vanilla override
+common/characters/AFG.txt,80,not directly repaired
+common/scripted_effects/BUL_scripted_effects.txt,80,not directly repaired
+common/decisions/categories/GER_decision_categories.txt,78,country-specific vanilla override
+common/units/equipment/ship_hull_carrier.txt,77,not directly repaired
+common/military_industrial_organization/organizations/USA_organization.txt,76,not directly repaired
+common/characters/SIA.txt,76,not directly repaired
+common/decisions/HOL.txt,76,country-specific vanilla override
+common/scripted_effects/ENG_scripted_effects.txt,76,not directly repaired
+common/decisions/POR.txt,74,country-specific vanilla override
+common/decisions/PER.txt,72,country-specific vanilla override
+common/characters/POL.txt,70,not directly repaired
+common/decisions/categories/CHI_decision_categories.txt,70,country-specific vanilla override
+common/characters/IRQ.txt,68,not directly repaired
+common/scripted_effects/CZE_scripted_effects.txt,68,not directly repaired
+common/scripted_effects/BLT_scripted_effects.txt,68,not directly repaired
+common/characters/PHI.txt,66,not directly repaired
+common/decisions/political_decisions.txt,65,not directly repaired
+common/scripted_effects/RAJ_GOE_scripted_effects.txt,64,not directly repaired
+common/scripted_localisation/BBA_italy_scripted_loc.txt,62,not directly repaired
+common/decisions/FRA.txt,61,country-specific vanilla override
+common/characters/PRC.txt,60,not directly repaired
+common/scripted_effects/WTT_warlord_scripted_effects.txt,60,not directly repaired
+common/scripted_effects/POL_scripted_effects.txt,60,not directly repaired
+common/scripted_effects/SWI_scripted_effects.txt,60,not directly repaired
+common/scripted_effects/AST_scripted_effects.txt,56,not directly repaired
+common/scripted_localisation/NSB_soviet_scripted_loc.txt,52,not directly repaired
+common/decisions/ETH.txt,51,country-specific vanilla override
+common/autonomous_states/dominion.txt,50,not directly repaired
+common/scripted_triggers/NORDIC_scripted_triggers.txt,50,not directly repaired
+events/sp39_expansion.txt,49,modified locally
+common/characters/COG.txt,48,not directly repaired
+common/decisions/categories/DEN_decision_categories.txt,48,country-specific vanilla override
+common/decisions/YUG.txt,48,country-specific vanilla override
+common/peace_conference/cost_modifiers/RK_peace.txt,48,not directly repaired
+common/scripted_effects/ROM_scripted_effects.txt,48,not directly repaired
+common/characters/DEN.txt,46,not directly repaired
+common/scripted_localisation/AAT_finland_scripted_loc.txt,46,not directly repaired
+common/decisions/PHI.txt,45,country-specific vanilla override
+common/characters/NOR.txt,44,not directly repaired
+common/decisions/categories/BALTIC_decision_categories.txt,44,country-specific vanilla override
+common/characters/ENG.txt,42,not directly repaired
+common/military_industrial_organization/organizations/ENG_organization.txt,42,not directly repaired
+common/military_industrial_organization/organizations/FIN_organization.txt,42,not directly repaired
+common/technologies/NSB_armor.txt,42,not directly repaired
+common/scripted_triggers/SOV_scripted_triggers.txt,42,not directly repaired
+common/raids/air_raids_custom.txt,41,not directly repaired
+common/decisions/AUS.txt,41,country-specific vanilla override
+common/characters/BUL.txt,40,not directly repaired
+common/characters/PER.txt,40,not directly repaired
+common/characters/POR.txt,40,not directly repaired
+common/unit_medals/00_default.txt,40,not directly repaired
+common/bop/CZE.txt,40,not directly repaired
+common/bop/FIN.txt,40,not directly repaired
+common/military_industrial_organization/organizations/AST_organization.txt,38,not directly repaired
+common/decisions/categories/RAJ_GOE_decision_categories.txt,38,country-specific vanilla override
+common/scripted_localisation/00_scripted_localisation.txt,38,not directly repaired
+common/scripted_effects/FIN_scripted_effects.txt,38,not directly repaired
+common/military_industrial_organization/organizations/CHI_organization.txt,36,not directly repaired
+common/decisions/CHI_warlord_decisions.txt,36,country-specific vanilla override
+common/decisions/resource_prospecting.txt,36,not directly repaired
+common/scripted_triggers/INS_scripted_triggers.txt,36,not directly repaired
+common/scripted_effects/HOL_scripted_effects.txt,36,not directly repaired
+common/decisions/_generic_decisions.txt,34,not directly repaired
+common/characters/SWI.txt,34,not directly repaired
+common/scripted_localisation/WUW_AUS_scripted_loc.txt,34,not directly repaired
+common/scripted_triggers/ITA_scripted_triggers.txt,34,not directly repaired
+common/bop/PRC.txt,34,not directly repaired
+common/scripted_effects/TUR_scripted_effects.txt,34,not directly repaired
+common/national_focus/sp26_generic_tree.txt,32,modified locally
+common/characters/SWE.txt,32,not directly repaired
+common/decisions/categories/HOL_decision_categories.txt,32,country-specific vanilla override
+common/decisions/categories/POL_decision_categories.txt,32,country-specific vanilla override
+common/decisions/BALTIC.txt,32,country-specific vanilla override
+common/scripted_localisation/TTBE_scripted_localisation.txt,32,not directly repaired
+common/scripted_triggers/POL_scripted_triggers.txt,32,not directly repaired
+common/scripted_effects/NOR_scripted_effects.txt,32,not directly repaired
+common/scripted_effects/MAN_scripted_effects.txt,32,not directly repaired
+common/decisions/sp106_baltic.txt,30,modified locally
+common/military_industrial_organization/organizations/HUN_organization.txt,30,not directly repaired
+common/characters/BEL.txt,30,not directly repaired
+common/characters/FRA.txt,30,not directly repaired
+common/decisions/categories/INS_decision_categories.txt,30,country-specific vanilla override
+common/scripted_triggers/AUS_scripted_triggers.txt,30,not directly repaired
+common/decisions/BEL.txt,29,country-specific vanilla override
+common/military_industrial_organization/organizations/ROM_organization.txt,28,not directly repaired
+common/military_industrial_organization/organizations/SWE_organization.txt,28,not directly repaired
+common/characters/BRA.txt,28,not directly repaired
+common/characters/USA.txt,28,not directly repaired
+common/decisions/categories/JAP_decision_categories.txt,28,country-specific vanilla override
+common/decisions/categories/PRC_decision_categories.txt,28,country-specific vanilla override
+common/decisions/categories/ROM_decision_categories.txt,28,country-specific vanilla override
+common/decisions/categories/SIA_decision_categories.txt,28,country-specific vanilla override
+common/occupation_laws/occupation_laws.txt,28,not directly repaired
+common/scripted_effects/COG_scripted_effects.txt,28,not directly repaired
+common/military_industrial_organization/organizations/DEN_organization.txt,26,not directly repaired
+common/characters/LIT.txt,26,not directly repaired
+common/characters/MEX.txt,26,not directly repaired
+common/unit_leader/00_traits.txt,26,not directly repaired
+common/decisions/categories/NOR_decision_categories.txt,26,country-specific vanilla override
+common/decisions/EST.txt,26,country-specific vanilla override
+common/scripted_localisation/SEA_CHI_scripted_loc.txt,26,not directly repaired
+common/characters/ETH.txt,24,not directly repaired
+common/decisions/LIT.txt,24,country-specific vanilla override
+common/decisions/WTT_border_conflicts.txt,24,country-specific vanilla override
+common/scripted_localisation/bftb_scripted_localisation.txt,24,not directly repaired
+common/scripted_effects/IRQ_scripted_effects.txt,24,not directly repaired
+common/abilities/generic_leader_abilities.txt,24,not directly repaired
+common/scripted_effects/FRA_scripted_effects.txt,24,not directly repaired
+common/military_industrial_organization/organizations/AUS_organization.txt,22,not directly repaired
+common/military_industrial_organization/organizations/BEL_organization.txt,22,not directly repaired
+common/intelligence_agencies/00_intelligence_agencies.txt,22,not directly repaired
+common/decisions/categories/AST_decision_categories.txt,22,country-specific vanilla override
+common/decisions/categories/FIN_decision_categories.txt,22,country-specific vanilla override
+common/decisions/categories/MAN_decision_categories.txt,22,country-specific vanilla override
+common/national_focus/sp29_wgr_tree.txt,21,modified locally
+common/decisions/sp39_aus_ultimata.txt,20,modified locally
+common/military_industrial_organization/organizations/BUL_organization.txt,20,not directly repaired
+common/units/names_divisions/GER_names_divisions.txt,20,not directly repaired
+common/characters/LAT.txt,20,not directly repaired
+common/decisions/categories/ETH_decision_categories.txt,20,country-specific vanilla override
+common/decisions/categories/SWI_decision_categories.txt,20,country-specific vanilla override
+common/decisions/GUAY_decisions.txt,20,country-specific vanilla override
+common/decisions/LAT.txt,20,country-specific vanilla override
+common/scripted_effects/DEN_scripted_effects.txt,20,not directly repaired
+common/scripted_effects/NORDIC_scripted_effects.txt,20,not directly repaired
+common/national_focus/sp26_ita_tree.txt,19,modified locally
+common/national_focus/sp26_fra_tree.txt,18,modified locally
+common/characters/EST.txt,18,not directly repaired
+common/characters/ICE.txt,18,not directly repaired
+common/characters/MAN.txt,18,not directly repaired
+common/decisions/categories/BEL_decision_categories.txt,18,country-specific vanilla override
+common/characters/HOL.txt,16,not directly repaired
+common/factions/goals/faction_goals_medium_term.txt,16,not directly repaired
+common/decisions/categories/AUS_decision_categories.txt,16,country-specific vanilla override
+common/decisions/categories/POR_decision_categories.txt,16,country-specific vanilla override
+common/decisions/foreign_influence.txt,16,not directly repaired
+common/scripted_localisation/NSB_poland_scripted_loc.txt,16,not directly repaired
+common/scripted_localisation/TOA_Chile_scripted_loc.txt,16,not directly repaired
+common/scripted_triggers/RAJ_GOE_scripted_triggers.txt,16,not directly repaired
+common/scripted_effects/USA_scripted_effects.txt,16,not directly repaired
+common/military_industrial_organization/organizations/FRA_organization.txt,14,not directly repaired
+common/military_industrial_organization/organizations/PRC_organization.txt,14,not directly repaired
+common/units/names_ships/USA_ship_names.txt,14,not directly repaired
+common/operations/LaR_FRA_operations.txt,14,not directly repaired
+common/decisions/categories/CZE_decision_categories.txt,14,country-specific vanilla override
+common/decisions/categories/USA_decision_categories.txt,14,country-specific vanilla override
+common/decisions/IRQ.txt,14,country-specific vanilla override
+common/bop/ITA.txt,14,not directly repaired
+common/scripted_localisation/SEA_PHI_scripted_loc.txt,14,not directly repaired
+common/scripted_localisation/WUW_GER_scripted_loc.txt,14,not directly repaired
+common/military_industrial_organization/organizations/IRQ_organization.txt,12,not directly repaired
+common/military_industrial_organization/organizations/MAN_organization.txt,12,not directly repaired
+common/characters/CAN.txt,12,not directly repaired
+common/decisions/categories/ITA_decision_categories.txt,12,country-specific vanilla override
+common/decisions/categories/PHI_decision_categories.txt,12,country-specific vanilla override
+common/decisions/MEN.txt,12,country-specific vanilla override
+common/decisions/MTG_congress.txt,12,country-specific vanilla override
+common/continuous_focus/generic.txt,12,not directly repaired
+common/peace_conference/cost_modifiers/GER_peace.txt,12,not directly repaired
+common/peace_conference/cost_modifiers/JAP_peace.txt,12,not directly repaired
+common/dynamic_modifiers/wuw_dynamic_modifiers.txt,12,not directly repaired
+common/scripted_localisation/AAT_Norway_scripted_loc.txt,12,not directly repaired
+common/scripted_effects/YUG_scripted_effects.txt,12,not directly repaired
+common/decisions/MTG_naval_treaty.txt,12,country-specific vanilla override
+common/national_focus/sp99_chi_tree.txt,11,modified locally
+common/military_industrial_organization/organizations/BRA_organization.txt,10,not directly repaired
+common/raids/paratrooper_raids_custom.txt,10,not directly repaired
+common/characters/ARG.txt,10,not directly repaired
+common/characters/IA.txt,10,not directly repaired
+common/factions/goals/faction_goals_short_term.txt,10,not directly repaired
+common/decisions/categories/BUL_decision_categories.txt,10,country-specific vanilla override
+common/decisions/RAJ.txt,10,country-specific vanilla override
+common/scripted_localisation/SEA_PRC_scripted_loc.txt,10,not directly repaired
+common/scripted_triggers/ETH_scripted_triggers.txt,10,not directly repaired
+common/scripted_effects/INS_scripted_effects.txt,10,not directly repaired
+common/abilities/CHI_abilities.txt,10,not directly repaired
+common/abilities/JAP_abilities.txt,10,not directly repaired
+common/national_focus/sp26_usa_tree.txt,8,modified locally
+common/military_industrial_organization/organizations/MEX_organization.txt,8,not directly repaired
+common/military_industrial_organization/organizations/NOR_organization.txt,8,not directly repaired
+common/technologies/MTG_naval_Support.txt,8,not directly repaired
+common/autonomous_states/wuw_european_union_puppet.txt,8,not directly repaired
+common/decisions/categories/ENG_decision_categories.txt,8,country-specific vanilla override
+common/decisions/categories/YUG_decision_categories.txt,8,country-specific vanilla override
+common/peace_conference/cost_modifiers/DEN_peace.txt,8,not directly repaired
+common/scripted_localisation/TOA_Brazil_scripted_loc.txt,8,not directly repaired
+common/scripted_triggers/GER_scripted_triggers.txt,8,not directly repaired
+common/scripted_triggers/NOR_scripted_triggers.txt,8,not directly repaired
+common/scripted_effects/SP_scripted_effects.txt,8,not directly repaired
+common/scripted_effects/GRE_scripted_effects.txt,8,not directly repaired
+common/national_focus/sp26_jap_tree.txt,7,modified locally
+events/sp29_german_question.txt,7,modified locally
+common/ideas/sp62_france.txt,6,modified locally
+common/national_focus/sp26_rom_tree.txt,6,modified locally
+common/military_industrial_organization/organizations/AFG_organization.txt,6,not directly repaired
+common/military_industrial_organization/organizations/COG_organization.txt,6,not directly repaired
+common/military_industrial_organization/organizations/GRE_organization.txt,6,not directly repaired
+common/military_industrial_organization/organizations/POR_organization.txt,6,not directly repaired
+common/military_industrial_organization/organizations/SIA_organization.txt,6,not directly repaired
+common/military_industrial_organization/organizations/YUG_organization.txt,6,not directly repaired
+common/raids/land_infiltration_custom.txt,6,not directly repaired
+common/units/names_divisions/SOV_names_divisions.txt,6,not directly repaired
+common/technologies/support.txt,6,not directly repaired
+common/autonomous_states/satellite.txt,6,not directly repaired
+common/autonomous_states/wtt_imperial_associate.txt,6,not directly repaired
+common/autonomous_states/wuw_austro_hungarian_subject.txt,6,not directly repaired
+common/operations/00_operations.txt,6,not directly repaired
+common/operations/NSB_historical_operations.txt,6,not directly repaired
+common/characters/SAF.txt,6,not directly repaired
+common/country_leader/00_traits.txt,6,not directly repaired
+common/decisions/categories/00_decision_categories.txt,6,not directly repaired
+common/decisions/categories/COG_decision_categories.txt,6,country-specific vanilla override
+common/decisions/categories/FRA_decision_categories.txt,6,country-specific vanilla override
+common/decisions/DOD_hungary.txt,6,country-specific vanilla override
+common/focus_inlay_windows/ast_right_vs_left_campaign_empty_inlay_window.txt,6,not directly repaired
+common/focus_inlay_windows/ast_right_vs_left_campaign_inlay_window.txt,6,not directly repaired
+common/scripted_localisation/AAT_Nordics_scripted_loc.txt,6,not directly repaired
+common/scripted_localisation/BBA_Switzerland_scripted_loc.txt,6,not directly repaired
+common/scripted_localisation/BBA_ethiopia_scripted_loc.txt,6,not directly repaired
+common/scripted_localisation/SEA_JAP_scripted_loc.txt,6,not directly repaired
+common/scripted_triggers/BUL_scripted_triggers.txt,6,not directly repaired
+common/scripted_triggers/HUN_scripted_triggers.txt,6,not directly repaired
+common/scripted_triggers/PHI_scripted_triggers.txt,6,not directly repaired
+common/scripted_effects/AFG_scripted_effects.txt,6,not directly repaired
+common/national_focus/sp26_eng_tree.txt,5,modified locally
+common/ideas/sp100_programmes.txt,4,modified locally
+common/decisions/sp40_tur_reintegration.txt,4,modified locally
+common/national_focus/sp29_rhi_tree.txt,4,modified locally
+common/military_industrial_organization/organizations/CAN_organization.txt,4,not directly repaired
+common/military_industrial_organization/organizations/ETH_organization.txt,4,not directly repaired
+common/military_industrial_organization/organizations/PER_organization.txt,4,not directly repaired
+common/military_industrial_organization/organizations/POL_organization.txt,4,not directly repaired
+common/military_industrial_organization/policies/_general_policies.txt,4,not directly repaired
+common/raids/naval_commando_raids.txt,4,not directly repaired
+common/units/names_divisions/AST_names_divisions.txt,4,not directly repaired
+common/units/names_divisions/ENG_names_divisions.txt,4,not directly repaired
+common/units/names_divisions/MEX_names_divisions.txt,4,not directly repaired
+common/technologies/MTG_naval.txt,4,not directly repaired
+common/technologies/infantry.txt,4,not directly repaired
+common/autonomous_states/integrated_puppet.txt,4,not directly repaired
+common/autonomous_states/taog_associated_dominion_puppet.txt,4,not directly repaired
+common/autonomous_states/wtt_imperial_protectorate.txt,4,not directly repaired
+common/autonomous_states/wtt_imperial_subject.txt,4,not directly repaired
+common/technology_sharing/12_wuw_tech_sharing_groups.txt,4,not directly repaired
+common/operations/POL_historical_operations.txt,4,not directly repaired
+common/characters/GRE.txt,4,not directly repaired
+common/characters/PAR.txt,4,not directly repaired
+common/characters/URG.txt,4,not directly repaired
+common/characters/Warlords_China.txt,4,not directly repaired
+common/factions/goals/faction_goals_long_term.txt,4,not directly repaired
+common/decisions/categories/00_formable_categories.txt,4,country-specific vanilla override
+common/decisions/categories/BRA_decision_categories.txt,4,country-specific vanilla override
+common/decisions/categories/CHL_decision_categories.txt,4,country-specific vanilla override
+common/decisions/categories/GUAY_decision_categories.txt,4,country-specific vanilla override
+common/decisions/categories/HUN_decision_categories.txt,4,country-specific vanilla override
+common/decisions/categories/ICE_decision_categories.txt,4,country-specific vanilla override
+common/decisions/categories/RAJ_decision_categories.txt,4,country-specific vanilla override
+common/decisions/NZL.txt,4,country-specific vanilla override
+common/decisions/SLO.txt,4,country-specific vanilla override
+common/focus_inlay_windows/ger_inner_circle_inlay_window.txt,4,not directly repaired
+common/focus_inlay_windows/jap_imperial_influence_inlay_window.txt,4,not directly repaired
+common/peace_conference/cost_modifiers/AST_peace.txt,4,not directly repaired
+common/peace_conference/cost_modifiers/ITA_peace.txt,4,not directly repaired
+common/peace_conference/ai_peace/CZE.txt,4,not directly repaired
+common/peace_conference/ai_peace/GRE.txt,4,not directly repaired
+common/dynamic_modifiers/bba_dynamic_modifiers.txt,4,not directly repaired
+common/scripted_localisation/00_scripted_localisation_SPR_loc.txt,4,not directly repaired
+common/scripted_localisation/GOE_IRQ_scripted_loc.txt,4,not directly repaired
+common/scripted_localisation/MUN_scripted_localisation.txt,4,not directly repaired
+common/scripted_localisation/NSB_baltic_scripted_loc.txt,4,not directly repaired
+common/scripted_localisation/TAOG_INS_scripted_loc.txt,4,not directly repaired
+common/scripted_localisation/TAOG_SIA_scripted_loc.txt,4,not directly repaired
+common/scripted_triggers/FRA_scripted_triggers.txt,4,not directly repaired
+common/scripted_triggers/SWE_scripted_triggers.txt,4,not directly repaired
+common/scripted_triggers/TUR_scripted_triggers.txt,4,not directly repaired
+common/scripted_effects/SWE_scripted_effects.txt,4,not directly repaired
+common/on_actions/sp53_strategy.txt,4,modified locally
+common/decisions/MAL.txt,4,country-specific vanilla override
+common/decisions/sp58_rom_campaign.txt,2,modified locally
+events/russian_civilwar_events.txt,2,modified locally
+events/sp65_german_frontiers.txt,2,modified locally
+common/military_industrial_organization/organizations/HOL_organization.txt,2,not directly repaired
+common/military_industrial_organization/organizations/PHI_organization.txt,2,not directly repaired
+common/military_industrial_organization/organizations/SWI_organization.txt,2,not directly repaired
+common/military_industrial_organization/organizations/baltic_organization.txt,2,not directly repaired
+common/doctrines/subdoctrines/land/infantry_subdoctrines.txt,2,not directly repaired
+common/special_projects/projects/land_projects.txt,2,not directly repaired
+common/units/names_divisions/SPR_names_divisions.txt,2,not directly repaired
+common/units/names_ships/SOV_ship_names.txt,2,not directly repaired
+common/technologies/electronic_mechanical_engineering.txt,2,not directly repaired
+common/technologies/industry.txt,2,not directly repaired
+common/autonomous_states/colony.txt,2,not directly repaired
+common/autonomous_states/reichskommissariat.txt,2,not directly repaired
+common/autonomous_states/wuw_volkskommissariat.txt,2,not directly repaired
+common/technology_sharing/01_dod_tech_sharing_groups.txt,2,not directly repaired
+common/operations/SIA_operations.txt,2,not directly repaired
+common/characters/NZL.txt,2,not directly repaired
+common/decisions/categories/AFG_decision_categories.txt,2,country-specific vanilla override
+common/decisions/categories/IRQ_decision_categories.txt,2,country-specific vanilla override
+common/decisions/categories/PER_decision_categories.txt,2,country-specific vanilla override
+common/decisions/categories/SS_decision_categories.txt,2,not directly repaired
+common/decisions/categories/infiltration_decision_categories.txt,2,not directly repaired
+common/decisions/categories/sp38_claims.txt,2,modified locally
+common/decisions/RNG.txt,2,country-specific vanilla override
+common/decisions/anti_japan_infiltration.txt,2,not directly repaired
+common/focus_inlay_windows/sia_khana_ratsadon_inlay_window.txt,2,not directly repaired
+common/peace_conference/cost_modifiers/FIN_peace.txt,2,not directly repaired
+common/ai_templates/generic.txt,2,not directly repaired
+common/ai_templates/templates_GER.txt,2,not directly repaired
+common/ai_templates/templates_ITA.txt,2,not directly repaired
+common/ai_equipment/FRA_tank.txt,2,not directly repaired
+common/dynamic_modifiers/SEA_dynamic_modifiers.txt,2,not directly repaired
+common/scripted_localisation/00_scripted_localisation_DE_loc.txt,2,not directly repaired
+common/scripted_triggers/CHL_scripted_triggers.txt,2,not directly repaired
+common/scripted_triggers/DEN_scripted_triggers.txt,2,not directly repaired
+common/scripted_triggers/SIA_scripted_triggers.txt,2,not directly repaired
+common/abilities/PHI_abilities.txt,2,not directly repaired
+common/abilities/SWE_abilities.txt,2,not directly repaired
+common/resistance_compliance_modifiers/resistance_modifiers.txt,2,not directly repaired
+common/special_projects/projects/rocket_projects.txt,2,not directly repaired
+common/decisions/NORDIC.txt,2,country-specific vanilla override
+common/decisions/_exiled_governments_decisions.txt,2,not directly repaired
+common/scripted_effects/URG_scripted_effects.txt,2,not directly repaired
+common/ideas/sp126_prussian_development.txt,1,modified locally
+common/ideas/zunr_ideas.txt,1,modified locally
+common/characters/sp40_kurdistan_leaders.txt,1,modified locally
+common/characters/sp96_rsf_leaders.txt,1,modified locally
+common/decisions/sp53_strategy.txt,1,modified locally
+common/decisions/sp84_crisis.txt,1,modified locally
+common/national_focus/sp26_aus_tree.txt,1,modified locally
+common/national_focus/sp26_pol_tree.txt,1,modified locally
+common/national_focus/sp26_sov_tree.txt,1,modified locally
+common/national_focus/sp29_ger_tree.txt,1,modified locally
+common/national_focus/sp26_tur_tree.txt,1,modified locally
+events/ROM_political_start.txt,1,modified locally
+events/sp100_world_diplomacy.txt,1,modified locally
+events/sp52_political_ambitions.txt,1,modified locally
+events/sp53_strategy.txt,1,modified locally
+events/sp99_world_order.txt,1,modified locally
+events/zunr_radicals.txt,1,not directly repaired
+common/special_projects/projects/nuclear_projects.txt,1,not directly repaired
+map/buildings.txt,1,modified locally

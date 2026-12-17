@@ -1,4 +1,4 @@
-﻿capital = 583
+capital = 583
 
 oob = "KAZ_1936"
 
@@ -156,3 +156,9 @@ recruit_character = SP1110_KAZ_07
 recruit_character = SP1110_KAZ_08
 recruit_character = SP1110_KAZ_09
 recruit_character = SP1110_KAZ_10
+# SP128 additional staff
+recruit_character = SP128_KAZ_01
+recruit_character = SP128_KAZ_02
+recruit_character = SP128_KAZ_03
+recruit_character = SP128_KAZ_04
+recruit_character = SP128_KAZ_05

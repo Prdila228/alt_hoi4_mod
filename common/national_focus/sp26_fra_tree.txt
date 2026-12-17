@@ -1699,15 +1699,15 @@ focus = {
             army_experience = 15
             if = {
                 limit = { BEL = { exists = yes } }
-                create_wargoal = { type = annex_everything target = BEL  expiry = 3650}
+                create_wargoal = { type = annex_everything target = BEL  expire = 3650}
             }
             if = {
                 limit = { HOL = { exists = yes } }
-                create_wargoal = { type = annex_everything target = HOL  expiry = 3650}
+                create_wargoal = { type = annex_everything target = HOL  expire = 3650}
             }
             if = {
                 limit = { LUX = { exists = yes } }
-                create_wargoal = { type = annex_everything target = LUX  expiry = 3650}
+                create_wargoal = { type = annex_everything target = LUX  expire = 3650}
             }
         }
     }
@@ -1722,7 +1722,7 @@ focus = {
             focus = FRA_european_proletariat
         }
         completion_reward = {
-                create_wargoal = { type = annex_everything target = WGR  expiry = 3650}
+                create_wargoal = { type = annex_everything target = WGR  expire = 3650}
         }
     }
 
@@ -1740,7 +1740,7 @@ focus = {
             army_experience = 20
             if = {
                 limit = { SPR = { exists = yes } }
-                create_wargoal = { type = annex_everything target = SPR  expiry = 3650}
+                create_wargoal = { type = annex_everything target = SPR  expire = 3650}
             }
         }
     }
@@ -1759,7 +1759,7 @@ focus = {
             add_command_power = 20
             if = {
                 limit = { GER = { exists = yes } }
-                create_wargoal = { type = annex_everything target = GER  expiry = 3650}
+                create_wargoal = { type = annex_everything target = GER  expire = 3650}
             }
         }
     }
@@ -1780,7 +1780,7 @@ focus = {
             add_command_power = 25
             if = {
                 limit = { ITA = { exists = yes } }
-                create_wargoal = { type = annex_everything target = ITA  expiry = 3650}
+                create_wargoal = { type = annex_everything target = ITA  expire = 3650}
             }
         }
     }
@@ -1819,7 +1819,7 @@ focus = {
             # Final revolutionary objective: Switzerland.
             if = {
                 limit = { SWI = { exists = yes } }
-                create_wargoal = { type = annex_everything target = SWI  expiry = 3650}
+                create_wargoal = { type = annex_everything target = SWI  expire = 3650}
             }
         }
     }
@@ -1846,7 +1846,7 @@ focus = {
                 create_wargoal = {
                     type = annex_everything
                     target = BEL
-                 expiry = 3650}
+                 expire = 3650}
             }
 
             if = {
@@ -1854,7 +1854,7 @@ focus = {
                 create_wargoal = {
                     type = annex_everything
                     target = LUX
-                 expiry = 3650}
+                 expire = 3650}
             }
         }
     }
@@ -1991,7 +1991,7 @@ focus = {
                 create_wargoal = {
                     type = annex_everything
                     target = ITA
-                 expiry = 3650}
+                 expire = 3650}
             }
         }
     }
@@ -2018,7 +2018,7 @@ focus = {
                 create_wargoal = {
                     type = annex_everything
                     target = SWI
-                 expiry = 3650}
+                 expire = 3650}
             }
         }
     }
@@ -2542,7 +2542,7 @@ focus = {
                 create_wargoal = {
                     type = annex_everything
                     target = GER
-                 expiry = 3650}
+                 expire = 3650}
             }
             if = {
                 limit = {
@@ -2553,7 +2553,7 @@ focus = {
                     create_wargoal = {
                         type = annex_everything
                         target = GER
-                     expiry = 3650}
+                     expire = 3650}
                 }
             }
         }

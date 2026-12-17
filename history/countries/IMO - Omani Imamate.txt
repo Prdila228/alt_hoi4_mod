@@ -1,4 +1,4 @@
-﻿capital = 1015 # Nizwa
+capital = 1015 # Nizwa
 
 # Starting tech
 set_technology = {
@@ -43,3 +43,9 @@ recruit_character = SP1110_IMO_07
 recruit_character = SP1110_IMO_08
 recruit_character = SP1110_IMO_09
 recruit_character = SP1110_IMO_10
+# SP128 additional staff
+recruit_character = SP128_IMO_01
+recruit_character = SP128_IMO_02
+recruit_character = SP128_IMO_03
+recruit_character = SP128_IMO_04
+recruit_character = SP128_IMO_05

@@ -1,4 +1,4 @@
-﻿capital = 110 # Oslo
+capital = 110 # Oslo
 
 oob = "NOR_1936"
 
@@ -257,3 +257,9 @@ recruit_character = SP1110_NOR_07
 recruit_character = SP1110_NOR_08
 recruit_character = SP1110_NOR_09
 recruit_character = SP1110_NOR_10
+# SP128 additional staff
+recruit_character = SP128_NOR_01
+recruit_character = SP128_NOR_02
+recruit_character = SP128_NOR_03
+recruit_character = SP128_NOR_04
+recruit_character = SP128_NOR_05

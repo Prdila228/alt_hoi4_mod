@@ -1,4 +1,4 @@
-﻿capital = 284
+capital = 284
 
 oob = "NZL_1936"
 if = {
@@ -200,3 +200,9 @@ recruit_character = SP1110_NZL_06
 recruit_character = SP1110_NZL_08
 recruit_character = SP1110_NZL_09
 recruit_character = SP1110_NZL_10
+# SP128 additional staff
+recruit_character = SP128_NZL_01
+recruit_character = SP128_NZL_02
+recruit_character = SP128_NZL_03
+recruit_character = SP128_NZL_04
+recruit_character = SP128_NZL_05

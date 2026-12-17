@@ -1,4 +1,4 @@
-﻿SOV = { set_autonomy = { target = FIN autonomy_state = autonomy_puppet freedom_level = 0.15 } }
+SOV = { set_autonomy = { target = FIN autonomy_state = autonomy_puppet freedom_level = 0.15 } }
 capital = 111
 
 set_oob = "FIN_1936"
@@ -472,3 +472,9 @@ recruit_character = SP1110_FIN_07
 recruit_character = SP1110_FIN_08
 recruit_character = SP1110_FIN_09
 recruit_character = SP1110_FIN_10
+# SP128 additional staff
+recruit_character = SP128_FIN_01
+recruit_character = SP128_FIN_02
+recruit_character = SP128_FIN_03
+recruit_character = SP128_FIN_04
+recruit_character = SP128_FIN_05

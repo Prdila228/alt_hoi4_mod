@@ -1,4 +1,4 @@
-﻿capital = 231 # Tbilisi
+capital = 231 # Tbilisi
 
 set_stability = 0.4
 set_war_support = 0.7
@@ -127,3 +127,9 @@ recruit_character = SP1110_RKK_07
 recruit_character = SP1110_RKK_08
 recruit_character = SP1110_RKK_09
 recruit_character = SP1110_RKK_10
+# SP128 additional staff
+recruit_character = SP128_RKK_01
+recruit_character = SP128_RKK_02
+recruit_character = SP128_RKK_03
+recruit_character = SP128_RKK_04
+recruit_character = SP128_RKK_05

@@ -1,4 +1,4 @@
-﻿capital = 328 # Hsingking
+capital = 328 # Hsingking
 
 
 
@@ -113,3 +113,9 @@ recruit_character = SP1110_MAN_06
 recruit_character = SP1110_MAN_08
 recruit_character = SP1110_MAN_09
 recruit_character = SP1110_MAN_10
+# SP128 additional staff
+recruit_character = SP128_MAN_01
+recruit_character = SP128_MAN_02
+recruit_character = SP128_MAN_03
+recruit_character = SP128_MAN_04
+recruit_character = SP128_MAN_05

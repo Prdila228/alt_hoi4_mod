@@ -1,4 +1,4 @@
-﻿capital = 721 #Dili
+capital = 721 #Dili
 
 # Starting tech
 set_technology = {
@@ -33,3 +33,9 @@ recruit_character = SP1110_TML_07
 recruit_character = SP1110_TML_08
 recruit_character = SP1110_TML_09
 recruit_character = SP1110_TML_10
+# SP128 additional staff
+recruit_character = SP128_TML_01
+recruit_character = SP128_TML_02
+recruit_character = SP128_TML_03
+recruit_character = SP128_TML_04
+recruit_character = SP128_TML_05

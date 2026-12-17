@@ -1,4 +1,4 @@
-﻿capital = 948 # Easter Island
+capital = 948 # Easter Island
 # Based on the Chilean history file
 
 oob = "CHL_1936"
@@ -249,3 +249,9 @@ recruit_character = SP1110_RAP_07
 recruit_character = SP1110_RAP_08
 recruit_character = SP1110_RAP_09
 recruit_character = SP1110_RAP_10
+# SP128 additional staff
+recruit_character = SP128_RAP_01
+recruit_character = SP128_RAP_02
+recruit_character = SP128_RAP_03
+recruit_character = SP128_RAP_04
+recruit_character = SP128_RAP_05

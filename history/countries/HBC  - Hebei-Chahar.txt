@@ -1,4 +1,4 @@
-﻿capital = 608 # Beiping
+capital = 608 # Beiping
 
 oob = "HBC_1936_sea"
 
@@ -133,3 +133,9 @@ recruit_character = SP1110_HBC_07
 recruit_character = SP1110_HBC_08
 recruit_character = SP1110_HBC_09
 recruit_character = SP1110_HBC_10
+# SP128 additional staff
+recruit_character = SP128_HBC_01
+recruit_character = SP128_HBC_02
+recruit_character = SP128_HBC_03
+recruit_character = SP128_HBC_04
+recruit_character = SP128_HBC_05

@@ -1,4 +1,4 @@
-﻿capital = 9
+capital = 9
 
 if = {
 	limit = {
@@ -1005,3 +1005,9 @@ recruit_character = SP1110_CZE_07
 recruit_character = SP1110_CZE_08
 recruit_character = SP1110_CZE_09
 recruit_character = SP1110_CZE_10
+# SP128 additional staff
+recruit_character = SP128_CZE_01
+recruit_character = SP128_CZE_02
+recruit_character = SP128_CZE_03
+recruit_character = SP128_CZE_04
+recruit_character = SP128_CZE_05

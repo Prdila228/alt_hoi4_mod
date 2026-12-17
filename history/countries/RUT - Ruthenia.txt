@@ -1,4 +1,4 @@
-﻿capital = 73
+capital = 73
 
 set_research_slots = 3
 set_technology = {
@@ -122,3 +122,9 @@ recruit_character = SP1110_RUT_07
 recruit_character = SP1110_RUT_08
 recruit_character = SP1110_RUT_09
 recruit_character = SP1110_RUT_10
+# SP128 additional staff
+recruit_character = SP128_RUT_01
+recruit_character = SP128_RUT_02
+recruit_character = SP128_RUT_03
+recruit_character = SP128_RUT_04
+recruit_character = SP128_RUT_05

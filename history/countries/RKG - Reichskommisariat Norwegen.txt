@@ -1,4 +1,4 @@
-﻿capital = 110 # Oslo
+capital = 110 # Oslo
 
 set_stability = 0.4
 set_war_support = 0.7
@@ -125,3 +125,9 @@ recruit_character = SP1110_RKG_07
 recruit_character = SP1110_RKG_08
 recruit_character = SP1110_RKG_09
 recruit_character = SP1110_RKG_10
+# SP128 additional staff
+recruit_character = SP128_RKG_01
+recruit_character = SP128_RKG_02
+recruit_character = SP128_RKG_03
+recruit_character = SP128_RKG_04
+recruit_character = SP128_RKG_05

@@ -1,4 +1,4 @@
-﻿capital = 46
+capital = 46
 
 if = {
 	limit = {
@@ -427,3 +427,9 @@ recruit_character = SP1110_ROM_06
 recruit_character = SP1110_ROM_08
 recruit_character = SP1110_ROM_09
 recruit_character = SP1110_ROM_10
+# SP128 additional staff
+recruit_character = SP128_ROM_01
+recruit_character = SP128_ROM_02
+recruit_character = SP128_ROM_03
+recruit_character = SP128_ROM_04
+recruit_character = SP128_ROM_05

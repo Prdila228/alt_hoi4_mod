@@ -19,7 +19,7 @@ ideas = {
 			picture = GAL_Partiz_idea
 			removal_cost = -1
 			modifier = {
-				resistance_growth_on_our_core = 0.25
+				resistance_growth = 0.25
 				equipment_capture_factor = 0.25
 			}
 		}

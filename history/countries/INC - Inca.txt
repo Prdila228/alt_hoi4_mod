@@ -1,4 +1,4 @@
-﻿capital = 494 #Cusco
+capital = 494 #Cusco
 
 oob = "CHL_1936"
 
@@ -97,3 +97,9 @@ recruit_character = SP1110_INC_07
 recruit_character = SP1110_INC_08
 recruit_character = SP1110_INC_09
 recruit_character = SP1110_INC_10
+# SP128 additional staff
+recruit_character = SP128_INC_01
+recruit_character = SP128_INC_02
+recruit_character = SP128_INC_03
+recruit_character = SP128_INC_04
+recruit_character = SP128_INC_05

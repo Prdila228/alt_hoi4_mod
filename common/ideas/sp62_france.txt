@@ -76,7 +76,7 @@ ideas = {
 			removal_cost = -1
 			modifier = {
 				guarantee_tension = -1.0
-				send_volunteer_tension = -1.0
+				send_volunteers_tension = -1.0
 				generate_wargoal_tension = -1.0
 				stability_factor = 0.03
 				war_support_factor = 0.05
@@ -120,7 +120,7 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				construction_speed = 0.10
+				production_speed_buildings_factor = 0.10
 				production_speed_buildings_factor = 0.08
 				industrial_capacity_factory = 0.03
 			}
@@ -192,8 +192,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				industrial_capacity_military = 0.05
-				production_speed_military_factory_factor = 0.05
+				industrial_capacity_factory = 0.05
+				production_speed_arms_factory_factor = 0.05
 			}
 		}
 
@@ -278,7 +278,7 @@ ideas = {
 			}
 			modifier = {
 				production_speed_bunker_factor = 0.10
-				defense = 0.05
+				army_defence_factor = 0.05
 			}
 		}
 
@@ -289,7 +289,7 @@ ideas = {
 			}
 			modifier = {
 				army_defence_factor = 0.05
-				land_doctrine_research_speed_factor = -0.05
+				land_doctrine_cost_factor = 0.05
 			}
 		}
 

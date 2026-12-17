@@ -1,4 +1,4 @@
-﻿capital = 317
+capital = 317
 
 oob = "NIC_1936"
 
@@ -74,3 +74,9 @@ recruit_character = SP1110_NIC_06
 recruit_character = SP1110_NIC_08
 recruit_character = SP1110_NIC_09
 recruit_character = SP1110_NIC_10
+# SP128 additional staff
+recruit_character = SP128_NIC_01
+recruit_character = SP128_NIC_02
+recruit_character = SP128_NIC_03
+recruit_character = SP128_NIC_04
+recruit_character = SP128_NIC_05

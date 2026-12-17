@@ -1,4 +1,4 @@
-﻿capital = 395 # Chicago
+capital = 395 # Chicago
 
 set_stability = 0.4
 set_war_support = 0.7
@@ -126,3 +126,9 @@ recruit_character = SP1110_RUS_07
 recruit_character = SP1110_RUS_08
 recruit_character = SP1110_RUS_09
 recruit_character = SP1110_RUS_10
+# SP128 additional staff
+recruit_character = SP128_RUS_01
+recruit_character = SP128_RUS_02
+recruit_character = SP128_RUS_03
+recruit_character = SP128_RUS_04
+recruit_character = SP128_RUS_05

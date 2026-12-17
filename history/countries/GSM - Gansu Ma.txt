@@ -1,4 +1,4 @@
-﻿capital = 1044 # Wuwei
+capital = 1044 # Wuwei
 
 
 
@@ -73,3 +73,9 @@ recruit_character = SP1110_GSM_07
 recruit_character = SP1110_GSM_08
 recruit_character = SP1110_GSM_09
 recruit_character = SP1110_GSM_10
+# SP128 additional staff
+recruit_character = SP128_GSM_01
+recruit_character = SP128_GSM_02
+recruit_character = SP128_GSM_03
+recruit_character = SP128_GSM_04
+recruit_character = SP128_GSM_05

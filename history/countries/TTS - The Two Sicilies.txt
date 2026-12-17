@@ -1,4 +1,4 @@
-﻿capital = 117
+capital = 117
 
 set_research_slots = 3
 set_stability = 0.5
@@ -585,3 +585,9 @@ recruit_character = SP1110_TTS_07
 recruit_character = SP1110_TTS_08
 recruit_character = SP1110_TTS_09
 recruit_character = SP1110_TTS_10
+# SP128 additional staff
+recruit_character = SP128_TTS_01
+recruit_character = SP128_TTS_02
+recruit_character = SP128_TTS_03
+recruit_character = SP128_TTS_04
+recruit_character = SP128_TTS_05

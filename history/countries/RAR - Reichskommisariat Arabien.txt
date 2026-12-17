@@ -1,4 +1,4 @@
-﻿capital = 291 # Baghdad
+capital = 291 # Baghdad
 
 set_stability = 0.4
 set_war_support = 0.7
@@ -126,3 +126,9 @@ recruit_character = SP1110_RAR_07
 recruit_character = SP1110_RAR_08
 recruit_character = SP1110_RAR_09
 recruit_character = SP1110_RAR_10
+# SP128 additional staff
+recruit_character = SP128_RAR_01
+recruit_character = SP128_RAR_02
+recruit_character = SP128_RAR_03
+recruit_character = SP128_RAR_04
+recruit_character = SP128_RAR_05

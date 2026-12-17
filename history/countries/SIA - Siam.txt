@@ -1,4 +1,4 @@
-﻿capital = 1076
+capital = 1076
 
 oob = "SIA_1936"
 if = {
@@ -351,3 +351,9 @@ recruit_character = SP1110_SIA_07
 recruit_character = SP1110_SIA_08
 recruit_character = SP1110_SIA_09
 recruit_character = SP1110_SIA_10
+# SP128 additional staff
+recruit_character = SP128_SIA_01
+recruit_character = SP128_SIA_02
+recruit_character = SP128_SIA_03
+recruit_character = SP128_SIA_04
+recruit_character = SP128_SIA_05

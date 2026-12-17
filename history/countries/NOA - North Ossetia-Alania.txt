@@ -1,4 +1,4 @@
-﻿capital = 828 #Ordzhonikidze
+capital = 828 #Ordzhonikidze
 
 #oob = "NOA_1936"
 
@@ -113,3 +113,9 @@ recruit_character = SP1110_NOA_07
 recruit_character = SP1110_NOA_08
 recruit_character = SP1110_NOA_09
 recruit_character = SP1110_NOA_10
+# SP128 additional staff
+recruit_character = SP128_NOA_01
+recruit_character = SP128_NOA_02
+recruit_character = SP128_NOA_03
+recruit_character = SP128_NOA_04
+recruit_character = SP128_NOA_05

@@ -1,4 +1,4 @@
-﻿capital = 489 # Venezuela
+capital = 489 # Venezuela
 
 set_stability = 0.4
 set_war_support = 0.7
@@ -126,3 +126,9 @@ recruit_character = SP1110_RKV_07
 recruit_character = SP1110_RKV_08
 recruit_character = SP1110_RKV_09
 recruit_character = SP1110_RKV_10
+# SP128 additional staff
+recruit_character = SP128_RKV_01
+recruit_character = SP128_RKV_02
+recruit_character = SP128_RKV_03
+recruit_character = SP128_RKV_04
+recruit_character = SP128_RKV_05

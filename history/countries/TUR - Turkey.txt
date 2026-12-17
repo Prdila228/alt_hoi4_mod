@@ -1,4 +1,4 @@
-﻿capital = 49
+capital = 49
 if = {
 	limit = {
 		NOT = {
@@ -435,3 +435,8 @@ recruit_character = SP1110_TUR_06
 recruit_character = SP1110_TUR_08
 recruit_character = SP1110_TUR_09
 recruit_character = SP1110_TUR_10
+# SP128 additional staff
+recruit_character = SP128_TUR_01
+recruit_character = SP128_TUR_02
+recruit_character = SP128_TUR_03
+recruit_character = SP128_TUR_05

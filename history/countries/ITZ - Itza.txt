@@ -1,4 +1,4 @@
-﻿capital = 311 #Belize
+capital = 311 #Belize
 
 oob = "CHL_1936"
 
@@ -97,3 +97,9 @@ recruit_character = SP1110_ITZ_07
 recruit_character = SP1110_ITZ_08
 recruit_character = SP1110_ITZ_09
 recruit_character = SP1110_ITZ_10
+# SP128 additional staff
+recruit_character = SP128_ITZ_01
+recruit_character = SP128_ITZ_02
+recruit_character = SP128_ITZ_03
+recruit_character = SP128_ITZ_04
+recruit_character = SP128_ITZ_05

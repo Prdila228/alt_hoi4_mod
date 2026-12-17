@@ -1,4 +1,4 @@
-﻿capital = 361
+capital = 361
 
 oob = "USA_1936"
 
@@ -118,3 +118,9 @@ recruit_character = SP1110_USB_07
 recruit_character = SP1110_USB_08
 recruit_character = SP1110_USB_09
 recruit_character = SP1110_USB_10
+# SP128 additional staff
+recruit_character = SP128_USB_01
+recruit_character = SP128_USB_02
+recruit_character = SP128_USB_03
+recruit_character = SP128_USB_04
+recruit_character = SP128_USB_05

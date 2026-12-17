@@ -1,4 +1,4 @@
-﻿capital = 160
+capital = 160
 
 set_research_slots = 3
 set_stability = 0.5
@@ -585,3 +585,9 @@ recruit_character = SP1110_LBV_07
 recruit_character = SP1110_LBV_08
 recruit_character = SP1110_LBV_09
 recruit_character = SP1110_LBV_10
+# SP128 additional staff
+recruit_character = SP128_LBV_01
+recruit_character = SP128_LBV_02
+recruit_character = SP128_LBV_03
+recruit_character = SP128_LBV_04
+recruit_character = SP128_LBV_05

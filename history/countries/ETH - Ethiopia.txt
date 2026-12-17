@@ -1,4 +1,4 @@
-﻿capital = 271
+capital = 271
 
 IF = {
 	limit = {
@@ -238,3 +238,9 @@ recruit_character = SP1110_ETH_07
 recruit_character = SP1110_ETH_08
 recruit_character = SP1110_ETH_09
 recruit_character = SP1110_ETH_10
+# SP128 additional staff
+recruit_character = SP128_ETH_01
+recruit_character = SP128_ETH_02
+recruit_character = SP128_ETH_03
+recruit_character = SP128_ETH_04
+recruit_character = SP128_ETH_05

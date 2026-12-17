@@ -1,4 +1,4 @@
-﻿capital = 8 # Luxembourg City
+capital = 8 # Luxembourg City
 
 oob = "LUX_1936"
 
@@ -81,3 +81,9 @@ recruit_character = SP1110_LUX_07
 recruit_character = SP1110_LUX_08
 recruit_character = SP1110_LUX_09
 recruit_character = SP1110_LUX_10
+# SP128 additional staff
+recruit_character = SP128_LUX_01
+recruit_character = SP128_LUX_02
+recruit_character = SP128_LUX_03
+recruit_character = SP128_LUX_04
+recruit_character = SP128_LUX_05

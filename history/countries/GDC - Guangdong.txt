@@ -1,4 +1,4 @@
-﻿capital = 592 # Guangdong province, Guangzhou city
+capital = 592 # Guangdong province, Guangzhou city
 
 
 
@@ -170,3 +170,9 @@ recruit_character = SP1110_GDC_07
 recruit_character = SP1110_GDC_08
 recruit_character = SP1110_GDC_09
 recruit_character = SP1110_GDC_10
+# SP128 additional staff
+recruit_character = SP128_GDC_01
+recruit_character = SP128_GDC_02
+recruit_character = SP128_GDC_03
+recruit_character = SP128_GDC_04
+recruit_character = SP128_GDC_05

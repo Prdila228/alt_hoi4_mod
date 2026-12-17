@@ -73,8 +73,8 @@ country_event = {
   name = sp40.70.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 291 add_state_core = 291 clr_country_flag = SP39_TUR_pending_291 add_political_power = 15 }
  }
@@ -82,7 +82,7 @@ country_event = {
   name = sp40.70.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 291 add_state_core = 291 } } }
-  else = { set_country_flag = SP43_TUR_rejector_291 TUR = { set_country_flag = SP43_TUR_refused_291 clr_country_flag = SP39_TUR_pending_291 create_wargoal = { type = take_state_focus target = ROOT generator = { 291 } expiry = 1460 } } }
+  else = { set_country_flag = SP43_TUR_rejector_291 TUR = { set_country_flag = SP43_TUR_refused_291 clr_country_flag = SP39_TUR_pending_291 create_wargoal = { type = take_state_focus target = ROOT generator = { 291 } expire = 1460 } } }
 }
 }
 
@@ -95,8 +95,8 @@ country_event = {
   name = sp40.71.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 675 add_state_core = 675 clr_country_flag = SP39_TUR_pending_675 add_political_power = 15 }
  }
@@ -104,7 +104,7 @@ country_event = {
   name = sp40.71.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 675 add_state_core = 675 } } }
-  else = { set_country_flag = SP43_TUR_rejector_675 TUR = { set_country_flag = SP43_TUR_refused_675 clr_country_flag = SP39_TUR_pending_675 create_wargoal = { type = take_state_focus target = ROOT generator = { 675 } expiry = 1460 } } }
+  else = { set_country_flag = SP43_TUR_rejector_675 TUR = { set_country_flag = SP43_TUR_refused_675 clr_country_flag = SP39_TUR_pending_675 create_wargoal = { type = take_state_focus target = ROOT generator = { 675 } expire = 1460 } } }
 }
 }
 
@@ -117,8 +117,8 @@ country_event = {
   name = sp40.72.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 676 add_state_core = 676 clr_country_flag = SP39_TUR_pending_676 add_political_power = 15 }
  }
@@ -126,7 +126,7 @@ country_event = {
   name = sp40.72.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 676 add_state_core = 676 } } }
-  else = { set_country_flag = SP43_TUR_rejector_676 TUR = { set_country_flag = SP43_TUR_refused_676 clr_country_flag = SP39_TUR_pending_676 create_wargoal = { type = take_state_focus target = ROOT generator = { 676 } expiry = 1460 } } }
+  else = { set_country_flag = SP43_TUR_rejector_676 TUR = { set_country_flag = SP43_TUR_refused_676 clr_country_flag = SP39_TUR_pending_676 create_wargoal = { type = take_state_focus target = ROOT generator = { 676 } expire = 1460 } } }
 }
 }
 
@@ -139,8 +139,8 @@ country_event = {
   name = sp40.73.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 1010 add_state_core = 1010 clr_country_flag = SP39_TUR_pending_1010 add_political_power = 15 }
  }
@@ -148,7 +148,7 @@ country_event = {
   name = sp40.73.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 1010 add_state_core = 1010 } } }
-  else = { set_country_flag = SP43_TUR_rejector_1010 TUR = { set_country_flag = SP43_TUR_refused_1010 clr_country_flag = SP39_TUR_pending_1010 create_wargoal = { type = take_state_focus target = ROOT generator = { 1010 } expiry = 1460 } } }
+  else = { set_country_flag = SP43_TUR_rejector_1010 TUR = { set_country_flag = SP43_TUR_refused_1010 clr_country_flag = SP39_TUR_pending_1010 create_wargoal = { type = take_state_focus target = ROOT generator = { 1010 } expire = 1460 } } }
 }
 }
 
@@ -161,8 +161,8 @@ country_event = {
   name = sp40.74.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 1011 add_state_core = 1011 clr_country_flag = SP39_TUR_pending_1011 add_political_power = 15 }
  }
@@ -170,7 +170,7 @@ country_event = {
   name = sp40.74.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 1011 add_state_core = 1011 } } }
-  else = { set_country_flag = SP43_TUR_rejector_1011 TUR = { set_country_flag = SP43_TUR_refused_1011 clr_country_flag = SP39_TUR_pending_1011 create_wargoal = { type = take_state_focus target = ROOT generator = { 1011 } expiry = 1460 } } }
+  else = { set_country_flag = SP43_TUR_rejector_1011 TUR = { set_country_flag = SP43_TUR_refused_1011 clr_country_flag = SP39_TUR_pending_1011 create_wargoal = { type = take_state_focus target = ROOT generator = { 1011 } expire = 1460 } } }
 }
 }
 
@@ -258,8 +258,8 @@ country_event = {
   name = sp40.58.a
   ai_chance = { base = 15
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   every_owned_state = {
    limit = { OR = { state = 291 state = 675 state = 676 state = 1010 state = 1011 } }
@@ -271,7 +271,7 @@ country_event = {
   name = sp40.58.b
   ai_chance = { factor = 85 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 291 transfer_state = 675 transfer_state = 676 transfer_state = 1010 transfer_state = 1011 } } }
-  else = { TUR = { create_wargoal = { type = annex_everything target = ROOT expiry = 1460 } } }
+  else = { TUR = { create_wargoal = { type = annex_everything target = ROOT expire = 1460 } } }
  }
 }
 
@@ -284,8 +284,8 @@ country_event = {
   name = sp40.59.a
   ai_chance = { base = 25
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
     }
   TUR = { transfer_state = 656 add_state_core = 656 add_political_power = 25 }
  }
@@ -293,7 +293,7 @@ country_event = {
   name = sp40.59.b
   ai_chance = { factor = 75 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 656 } } }
-  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 656 }  expiry = 1460 } } }
+  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 656 }  expire = 1460 } } }
  }
 }
 
@@ -306,8 +306,8 @@ country_event = {
   name = sp40.60.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 454 add_state_core = 454 add_political_power = 25 }
  }
@@ -315,7 +315,7 @@ country_event = {
   name = sp40.60.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 454 } } }
-  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 454 }  expiry = 1460 } } }
+  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 454 }  expire = 1460 } } }
  }
 }
 
@@ -328,8 +328,8 @@ country_event = {
   name = sp40.61.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 455 add_state_core = 455 add_political_power = 25 }
  }
@@ -337,7 +337,7 @@ country_event = {
   name = sp40.61.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 455 } } }
-  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 455 }  expiry = 1460 } } }
+  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 455 }  expire = 1460 } } }
  }
 }
 
@@ -350,8 +350,8 @@ country_event = {
   name = sp40.62.a
   ai_chance = { base = 15
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   every_owned_state = {
    limit = { OR = { state = 453 state = 446 state = 447 } }
@@ -363,7 +363,7 @@ country_event = {
   name = sp40.62.b
   ai_chance = { factor = 85 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 453 transfer_state = 446 transfer_state = 447 } } }
-  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 453 446 447 } expiry = 1460 } } }
+  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 453 446 447 } expire = 1460 } } }
  }
 }
 
@@ -376,8 +376,8 @@ country_event = {
   name = sp40.63.a
   ai_chance = { base = 15
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   every_owned_state = {
    limit = { OR = { state = 448 state = 450 state = 451 } }
@@ -389,7 +389,7 @@ country_event = {
   name = sp40.63.b
   ai_chance = { factor = 85 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 448 transfer_state = 450 transfer_state = 451 } } }
-  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 448 450 451 } expiry = 1460 } } }
+  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 448 450 451 } expire = 1460 } } }
  }
 }
 
@@ -402,8 +402,8 @@ country_event = {
   name = sp40.64.a
   ai_chance = { base = 15
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   every_owned_state = {
    limit = { OR = { state = 731 state = 212 state = 184 } }
@@ -415,7 +415,7 @@ country_event = {
   name = sp40.64.b
   ai_chance = { factor = 85 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 731 transfer_state = 212 transfer_state = 184 } } }
-  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 731 212 184 } expiry = 1460 } } }
+  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 731 212 184 } expire = 1460 } } }
  }
 }
 
@@ -430,8 +430,8 @@ country_event = {
   name = sp40.90.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 453 add_state_core = 453 clr_country_flag = SP39_TUR_pending_453 add_political_power = 15 }
  }
@@ -439,7 +439,7 @@ country_event = {
   name = sp40.90.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 453 add_state_core = 453 } } }
-  else = { set_country_flag = SP43_TUR_rejector_453 TUR = { set_country_flag = SP43_TUR_refused_453 clr_country_flag = SP39_TUR_pending_453 create_wargoal = { type = take_state_focus target = ROOT generator = { 453 } expiry = 1460 } } }
+  else = { set_country_flag = SP43_TUR_rejector_453 TUR = { set_country_flag = SP43_TUR_refused_453 clr_country_flag = SP39_TUR_pending_453 create_wargoal = { type = take_state_focus target = ROOT generator = { 453 } expire = 1460 } } }
 }
 }
 
@@ -452,8 +452,8 @@ country_event = {
   name = sp40.91.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 446 add_state_core = 446 clr_country_flag = SP39_TUR_pending_446 add_political_power = 15 }
  }
@@ -461,7 +461,7 @@ country_event = {
   name = sp40.91.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 446 add_state_core = 446 } } }
-  else = { set_country_flag = SP43_TUR_rejector_446 TUR = { set_country_flag = SP43_TUR_refused_446 clr_country_flag = SP39_TUR_pending_446 create_wargoal = { type = take_state_focus target = ROOT generator = { 446 } expiry = 1460 } } }
+  else = { set_country_flag = SP43_TUR_rejector_446 TUR = { set_country_flag = SP43_TUR_refused_446 clr_country_flag = SP39_TUR_pending_446 create_wargoal = { type = take_state_focus target = ROOT generator = { 446 } expire = 1460 } } }
 }
 }
 
@@ -474,8 +474,8 @@ country_event = {
   name = sp40.92.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 447 add_state_core = 447 clr_country_flag = SP39_TUR_pending_447 add_political_power = 15 }
  }
@@ -483,7 +483,7 @@ country_event = {
   name = sp40.92.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 447 add_state_core = 447 } } }
-  else = { set_country_flag = SP43_TUR_rejector_447 TUR = { set_country_flag = SP43_TUR_refused_447 clr_country_flag = SP39_TUR_pending_447 create_wargoal = { type = take_state_focus target = ROOT generator = { 447 } expiry = 1460 } } }
+  else = { set_country_flag = SP43_TUR_rejector_447 TUR = { set_country_flag = SP43_TUR_refused_447 clr_country_flag = SP39_TUR_pending_447 create_wargoal = { type = take_state_focus target = ROOT generator = { 447 } expire = 1460 } } }
 }
 }
 
@@ -496,8 +496,8 @@ country_event = {
   name = sp40.93.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 448 add_state_core = 448 clr_country_flag = SP39_TUR_pending_448 add_political_power = 15 }
  }
@@ -505,7 +505,7 @@ country_event = {
   name = sp40.93.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 448 add_state_core = 448 } } }
-  else = { set_country_flag = SP43_TUR_rejector_448 TUR = { set_country_flag = SP43_TUR_refused_448 clr_country_flag = SP39_TUR_pending_448 create_wargoal = { type = take_state_focus target = ROOT generator = { 448 } expiry = 1460 } } }
+  else = { set_country_flag = SP43_TUR_rejector_448 TUR = { set_country_flag = SP43_TUR_refused_448 clr_country_flag = SP39_TUR_pending_448 create_wargoal = { type = take_state_focus target = ROOT generator = { 448 } expire = 1460 } } }
 }
 }
 
@@ -518,8 +518,8 @@ country_event = {
   name = sp40.94.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 450 add_state_core = 450 clr_country_flag = SP39_TUR_pending_450 add_political_power = 15 }
  }
@@ -527,7 +527,7 @@ country_event = {
   name = sp40.94.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 450 add_state_core = 450 } } }
-  else = { set_country_flag = SP43_TUR_rejector_450 TUR = { set_country_flag = SP43_TUR_refused_450 clr_country_flag = SP39_TUR_pending_450 create_wargoal = { type = take_state_focus target = ROOT generator = { 450 } expiry = 1460 } } }
+  else = { set_country_flag = SP43_TUR_rejector_450 TUR = { set_country_flag = SP43_TUR_refused_450 clr_country_flag = SP39_TUR_pending_450 create_wargoal = { type = take_state_focus target = ROOT generator = { 450 } expire = 1460 } } }
 }
 }
 
@@ -540,8 +540,8 @@ country_event = {
   name = sp40.95.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 451 add_state_core = 451 clr_country_flag = SP39_TUR_pending_451 add_political_power = 15 }
  }
@@ -549,7 +549,7 @@ country_event = {
   name = sp40.95.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 451 add_state_core = 451 } } }
-  else = { set_country_flag = SP43_TUR_rejector_451 TUR = { set_country_flag = SP43_TUR_refused_451 clr_country_flag = SP39_TUR_pending_451 create_wargoal = { type = take_state_focus target = ROOT generator = { 451 } expiry = 1460 } } }
+  else = { set_country_flag = SP43_TUR_rejector_451 TUR = { set_country_flag = SP43_TUR_refused_451 clr_country_flag = SP39_TUR_pending_451 create_wargoal = { type = take_state_focus target = ROOT generator = { 451 } expire = 1460 } } }
 }
 }
 
@@ -562,8 +562,8 @@ country_event = {
   name = sp40.96.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 731 add_state_core = 731 clr_country_flag = SP39_TUR_pending_731 add_political_power = 15 }
  }
@@ -571,7 +571,7 @@ country_event = {
   name = sp40.96.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 731 add_state_core = 731 } } }
-  else = { set_country_flag = SP43_TUR_rejector_731 TUR = { set_country_flag = SP43_TUR_refused_731 clr_country_flag = SP39_TUR_pending_731 create_wargoal = { type = take_state_focus target = ROOT generator = { 731 } expiry = 1460 } } }
+  else = { set_country_flag = SP43_TUR_rejector_731 TUR = { set_country_flag = SP43_TUR_refused_731 clr_country_flag = SP39_TUR_pending_731 create_wargoal = { type = take_state_focus target = ROOT generator = { 731 } expire = 1460 } } }
 }
 }
 
@@ -584,8 +584,8 @@ country_event = {
   name = sp40.98.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { transfer_state = 212 add_state_core = 212 clr_country_flag = SP39_TUR_pending_212 add_political_power = 15 }
  }
@@ -593,7 +593,7 @@ country_event = {
   name = sp40.98.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 212 add_state_core = 212 } } }
-  else = { set_country_flag = SP43_TUR_rejector_212 TUR = { set_country_flag = SP43_TUR_refused_212 clr_country_flag = SP39_TUR_pending_212 create_wargoal = { type = take_state_focus target = ROOT generator = { 212 } expiry = 1460 } } }
+  else = { set_country_flag = SP43_TUR_rejector_212 TUR = { set_country_flag = SP43_TUR_refused_212 clr_country_flag = SP39_TUR_pending_212 create_wargoal = { type = take_state_focus target = ROOT generator = { 212 } expire = 1460 } } }
 }
 }
 country_event = {
@@ -605,8 +605,8 @@ country_event = {
   name = sp40.65.a
   ai_chance = { base = 15
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   every_owned_state = {
    limit = { OR = { state = 554 state = 677 state = 680 state = 553 state = 1083 } }
@@ -618,7 +618,7 @@ country_event = {
   name = sp40.65.b
   ai_chance = { factor = 85 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 554 transfer_state = 677 transfer_state = 680 transfer_state = 553 transfer_state = 1083 } } }
-  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 554 677 680 553 1083 }  expiry = 1460 } } }
+  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 554 677 680 553 1083 }  expire = 1460 } } }
  }
 }
 
@@ -631,8 +631,8 @@ country_event = {
   name = sp40.66.a
   ai_chance = { base = 20
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   every_owned_state = {
    limit = { OR = { state = 679 state = 855 state = 856 state = 293 } }
@@ -644,7 +644,7 @@ country_event = {
   name = sp40.66.b
   ai_chance = { factor = 80 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 679 transfer_state = 855 transfer_state = 856 transfer_state = 293 } } }
-  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 679 855 856 293 }  expiry = 1460 } } }
+  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 679 855 856 293 }  expire = 1460 } } }
  }
 }
 
@@ -657,8 +657,8 @@ country_event = {
   name = sp40.67.a
   ai_chance = { base = 15
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   every_owned_state = {
    limit = { OR = { state = 183 state = 164 } }
@@ -670,7 +670,7 @@ country_event = {
   name = sp40.67.b
   ai_chance = { factor = 85 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 183 transfer_state = 164 } } }
-  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 183 164 }  expiry = 1460 } } }
+  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 183 164 }  expire = 1460 } } }
  }
 }
 
@@ -695,8 +695,8 @@ country_event = {
   name = sp40.99.a
   ai_chance = { base = 30
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
     }
   every_owned_state = {
    limit = { OR = { state = 797 state = 341 state = 340 state = 339 state = 342 state = 347 } }
@@ -707,7 +707,7 @@ country_event = {
   name = sp40.99.b
   ai_chance = { factor = 70 modifier = { factor = 0 tag = BSM } }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 797 transfer_state = 341 transfer_state = 340 transfer_state = 339 transfer_state = 342 transfer_state = 347 } } }
-  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 797 341 340 339 342 347 }  expiry = 1460 } } }
+  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 797 341 340 339 342 347 }  expire = 1460 } } }
  }
 }
 
@@ -720,8 +720,8 @@ country_event = {
   name = sp40.100.a
   ai_chance = { base = 30
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
     }
   every_owned_state = {
    limit = { OR = { state = 49 state = 343 state = 344 state = 345 state = 346 state = 348 state = 349 state = 355 state = 356 state = 798 state = 799 } }
@@ -732,7 +732,7 @@ country_event = {
   name = sp40.100.b
   ai_chance = { factor = 70 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 49 transfer_state = 343 transfer_state = 344 transfer_state = 345 transfer_state = 346 transfer_state = 348 transfer_state = 349 transfer_state = 355 transfer_state = 356 transfer_state = 798 transfer_state = 799 } } }
-  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 49 343 344 345 346 348 349 355 356 798 799 }  expiry = 1460 } } }
+  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 49 343 344 345 346 348 349 355 356 798 799 }  expire = 1460 } } }
  }
 }
 
@@ -745,8 +745,8 @@ country_event = {
   name = sp40.101.a
   ai_chance = { base = 30
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
     }
   every_owned_state = {
    limit = { OR = { state = 350 state = 352 state = 353 state = 354 state = 800 state = 1082 state = 1084 } }
@@ -757,7 +757,7 @@ country_event = {
   name = sp40.101.b
   ai_chance = { factor = 70 }
   if = { limit = { is_subject = yes } OVERLORD = { TUR = { transfer_state = 350 transfer_state = 352 transfer_state = 353 transfer_state = 354 transfer_state = 800 transfer_state = 1082 transfer_state = 1084 } } }
-  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 350 352 353 354 800 1082 1084 }  expiry = 1460 } } }
+  else = { TUR = { create_wargoal = { type = take_state_focus target = ROOT generator = { 350 352 353 354 800 1082 1084 }  expire = 1460 } } }
  }
 }
 
@@ -789,8 +789,8 @@ country_event = {
   name = sp40_tur.2.b
   ai_chance = { base = 15
     modifier = { factor = 3.0 is_subject = yes }
-    modifier = { factor = 2.0 FROM = { has_more_divisions_than = ROOT } }
-    modifier = { factor = 1.5 FROM = { has_more_men_than = ROOT } }
+    modifier = { factor = 2.0 FROM = { strength_ratio = { tag = ROOT ratio > 1.0 } } }
+    modifier = { factor = 1.5 FROM = { strength_ratio = { tag = ROOT ratio > 1.5 } } }
    }
   TUR = { add_political_power = 50 }
  }
@@ -847,7 +847,7 @@ country_event = {
  option = {
   name = sp40_tur.11.b
   ai_chance = { factor = 65 }
-  TUR = { create_wargoal = { type = puppet_wargoal_focus target = ROOT  expiry = 1460 } }
+  TUR = { create_wargoal = { type = puppet_wargoal_focus target = ROOT  expire = 1460 } }
  }
 }
 

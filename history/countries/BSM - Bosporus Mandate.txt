@@ -1,4 +1,4 @@
-﻿capital = 797
+capital = 797
 set_research_slots = 2
 set_stability = 0.55
 set_war_support = 0.15
@@ -23,3 +23,9 @@ recruit_character = SP1110_BSM_07
 recruit_character = SP1110_BSM_08
 recruit_character = SP1110_BSM_09
 recruit_character = SP1110_BSM_10
+# SP128 additional staff
+recruit_character = SP128_BSM_01
+recruit_character = SP128_BSM_02
+recruit_character = SP128_BSM_03
+recruit_character = SP128_BSM_04
+recruit_character = SP128_BSM_05

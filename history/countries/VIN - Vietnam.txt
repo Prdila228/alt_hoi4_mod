@@ -1,4 +1,4 @@
-﻿capital = 671 #Hanoi
+capital = 671 #Hanoi
 
 oob = "VIN_1936"
 
@@ -139,3 +139,9 @@ recruit_character = SP1110_VIN_07
 recruit_character = SP1110_VIN_08
 recruit_character = SP1110_VIN_09
 recruit_character = SP1110_VIN_10
+# SP128 additional staff
+recruit_character = SP128_VIN_01
+recruit_character = SP128_VIN_02
+recruit_character = SP128_VIN_03
+recruit_character = SP128_VIN_04
+recruit_character = SP128_VIN_05

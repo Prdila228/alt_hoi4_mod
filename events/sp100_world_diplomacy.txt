@@ -408,7 +408,7 @@ country_event = { id = sp100.73 title = sp100.73.t desc = sp100.73.d is_triggere
 
 country_event = { id = sp100.74 title = sp100.74.t desc = sp100.74.d is_triggered_only = yes
  option = { name = sp100.74.a ai_chance = { factor = 85 modifier = { factor = 0 has_war_with = CHI } } if = { limit = { country_exists = CHI NOT = { has_war_with = CHI } } if = { limit = { is_subject = no has_war = no CHI = { has_war = no } } if = { limit = { is_faction_leader = yes } dismantle_faction = yes } else_if = { limit = { is_in_faction = yes } leave_faction = yes } every_owned_state = { add_core_of = CHI } CHI = { annex_country = { target = PRC transfer_troops = yes } } } } }
- option = { name = sp100.74.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = PRC  expiry = 3650} } }
+ option = { name = sp100.74.b ai_chance = { factor = 15 } CHI = { create_wargoal = { type = annex_everything target = PRC  expire = 3650} } }
 }
 
 country_event = { id = sp100.75 title = sp100.75.t desc = sp100.75.d is_triggered_only = yes

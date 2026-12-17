@@ -1,4 +1,4 @@
-﻿capital = 7 # Amsterdam
+capital = 7 # Amsterdam
 
 set_stability = 0.4
 set_war_support = 0.7
@@ -125,3 +125,9 @@ recruit_character = SP1110_RKN_07
 recruit_character = SP1110_RKN_08
 recruit_character = SP1110_RKN_09
 recruit_character = SP1110_RKN_10
+# SP128 additional staff
+recruit_character = SP128_RKN_01
+recruit_character = SP128_RKN_02
+recruit_character = SP128_RKN_03
+recruit_character = SP128_RKN_04
+recruit_character = SP128_RKN_05

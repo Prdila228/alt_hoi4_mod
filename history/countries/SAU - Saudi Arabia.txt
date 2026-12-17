@@ -1,4 +1,4 @@
-﻿capital = 292
+capital = 292
 
 oob = "SAU_1936"
 
@@ -66,3 +66,9 @@ recruit_character = SP1110_SAU_07
 recruit_character = SP1110_SAU_08
 recruit_character = SP1110_SAU_09
 recruit_character = SP1110_SAU_10
+# SP128 additional staff
+recruit_character = SP128_SAU_01
+recruit_character = SP128_SAU_02
+recruit_character = SP128_SAU_03
+recruit_character = SP128_SAU_04
+recruit_character = SP128_SAU_05

@@ -1,4 +1,4 @@
-﻿capital = 493 #Cartagena
+capital = 493 #Cartagena
 
 oob = "CHL_1936"
 
@@ -98,3 +98,9 @@ recruit_character = SP1110_IAS_07
 recruit_character = SP1110_IAS_08
 recruit_character = SP1110_IAS_09
 recruit_character = SP1110_IAS_10
+# SP128 additional staff
+recruit_character = SP128_IAS_01
+recruit_character = SP128_IAS_02
+recruit_character = SP128_IAS_03
+recruit_character = SP128_IAS_04
+recruit_character = SP128_IAS_05

@@ -122,3 +122,9 @@ recruit_character = SP1110_PRE_10
 # Starting historical cores; ownership remains unchanged.
 add_state_core = 86
 add_state_core = 807
+# SP128 additional staff
+recruit_character = SP128_PRE_01
+recruit_character = SP128_PRE_02
+recruit_character = SP128_PRE_03
+recruit_character = SP128_PRE_04
+recruit_character = SP128_PRE_05

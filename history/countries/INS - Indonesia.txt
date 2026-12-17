@@ -1,4 +1,4 @@
-﻿capital = 1058 #Jakarta
+capital = 1058 #Jakarta
 
 oob = "INS_1936"
 
@@ -409,3 +409,9 @@ recruit_character = SP1110_INS_07
 recruit_character = SP1110_INS_08
 recruit_character = SP1110_INS_09
 recruit_character = SP1110_INS_10
+# SP128 additional staff
+recruit_character = SP128_INS_01
+recruit_character = SP128_INS_02
+recruit_character = SP128_INS_03
+recruit_character = SP128_INS_04
+recruit_character = SP128_INS_05

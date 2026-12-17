@@ -39,7 +39,7 @@ country_event = {
 }
 
 country_event = {
- id = sp26_gen.com_fork
+ id = sp26_gen.101
  title = sp26_gen.com_fork.t
  desc = sp26_gen.com_fork.d
  is_triggered_only = yes
@@ -115,7 +115,7 @@ country_event = {
 }
 
 country_event = {
- id = sp26_gen.com_path
+ id = sp26_gen.102
  title = sp26_gen.com_path.t
  desc = sp26_gen.com_path.d
  is_triggered_only = yes
@@ -205,7 +205,7 @@ country_event = {
 }
 
 country_event = {
- id = sp26_gen.com_finale
+ id = sp26_gen.103
  title = sp26_gen.com_finale.t
  desc = sp26_gen.com_finale.d
  is_triggered_only = yes

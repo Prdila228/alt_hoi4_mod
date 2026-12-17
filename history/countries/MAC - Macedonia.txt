@@ -1,4 +1,4 @@
-﻿capital = 106
+capital = 106
 
 set_research_slots = 3
 
@@ -92,3 +92,9 @@ recruit_character = SP1110_MAC_07
 recruit_character = SP1110_MAC_08
 recruit_character = SP1110_MAC_09
 recruit_character = SP1110_MAC_10
+# SP128 additional staff
+recruit_character = SP128_MAC_01
+recruit_character = SP128_MAC_02
+recruit_character = SP128_MAC_03
+recruit_character = SP128_MAC_04
+recruit_character = SP128_MAC_05

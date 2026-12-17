@@ -1,4 +1,4 @@
-﻿capital = 158
+capital = 158
 
 
 
@@ -585,3 +585,9 @@ recruit_character = SP1110_SPM_07
 recruit_character = SP1110_SPM_08
 recruit_character = SP1110_SPM_09
 recruit_character = SP1110_SPM_10
+# SP128 additional staff
+recruit_character = SP128_SPM_01
+recruit_character = SP128_SPM_02
+recruit_character = SP128_SPM_03
+recruit_character = SP128_SPM_04
+recruit_character = SP128_SPM_05

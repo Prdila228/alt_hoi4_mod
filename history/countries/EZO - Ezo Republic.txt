@@ -1,4 +1,4 @@
-﻿capital = 536 #Sapporo
+capital = 536 #Sapporo
 
 # Starting tech
 set_technology = {
@@ -33,3 +33,9 @@ recruit_character = SP1110_EZO_07
 recruit_character = SP1110_EZO_08
 recruit_character = SP1110_EZO_09
 recruit_character = SP1110_EZO_10
+# SP128 additional staff
+recruit_character = SP128_EZO_01
+recruit_character = SP128_EZO_02
+recruit_character = SP128_EZO_03
+recruit_character = SP128_EZO_04
+recruit_character = SP128_EZO_05

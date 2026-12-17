@@ -1,4 +1,4 @@
-﻿capital = 13
+capital = 13
 
 # No starting OOB: country has no territory in 1936.
 if = {
@@ -127,3 +127,9 @@ recruit_character = SP1110_EST_06
 recruit_character = SP1110_EST_08
 recruit_character = SP1110_EST_09
 recruit_character = SP1110_EST_10
+# SP128 additional staff
+recruit_character = SP128_EST_01
+recruit_character = SP128_EST_02
+recruit_character = SP128_EST_03
+recruit_character = SP128_EST_04
+recruit_character = SP128_EST_05

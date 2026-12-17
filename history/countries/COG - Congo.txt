@@ -1,4 +1,4 @@
-﻿capital = 295 # Leopoldville/Kinshaasa
+capital = 295 # Leopoldville/Kinshaasa
 
 set_oob = "COG_1936"
 
@@ -190,3 +190,9 @@ recruit_character = SP1110_COG_07
 recruit_character = SP1110_COG_08
 recruit_character = SP1110_COG_09
 recruit_character = SP1110_COG_10
+# SP128 additional staff
+recruit_character = SP128_COG_01
+recruit_character = SP128_COG_02
+recruit_character = SP128_COG_03
+recruit_character = SP128_COG_04
+recruit_character = SP128_COG_05

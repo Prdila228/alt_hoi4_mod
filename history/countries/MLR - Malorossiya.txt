@@ -1,4 +1,4 @@
-﻿capital = 227
+capital = 227
 
 set_research_slots = 3
 
@@ -49,3 +49,9 @@ recruit_character = SP1110_MLR_06
 recruit_character = SP1110_MLR_08
 recruit_character = SP1110_MLR_09
 recruit_character = SP1110_MLR_10
+# SP128 additional staff
+recruit_character = SP128_MLR_01
+recruit_character = SP128_MLR_02
+recruit_character = SP128_MLR_03
+recruit_character = SP128_MLR_04
+recruit_character = SP128_MLR_05

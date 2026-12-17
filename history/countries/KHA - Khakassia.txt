@@ -1,4 +1,4 @@
-﻿capital = 569 #Abakan in Kemerovo
+capital = 569 #Abakan in Kemerovo
 
 #oob = "BYA_1936"
 
@@ -113,3 +113,9 @@ recruit_character = SP1110_KHA_07
 recruit_character = SP1110_KHA_08
 recruit_character = SP1110_KHA_09
 recruit_character = SP1110_KHA_10
+# SP128 additional staff
+recruit_character = SP128_KHA_01
+recruit_character = SP128_KHA_02
+recruit_character = SP128_KHA_03
+recruit_character = SP128_KHA_04
+recruit_character = SP128_KHA_05

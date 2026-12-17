@@ -1,4 +1,4 @@
-﻿capital = 468 # Montreal (Saint Lawrence)
+capital = 468 # Montreal (Saint Lawrence)
 
 if = {
 	limit = {
@@ -166,3 +166,9 @@ recruit_character = SP1110_QUE_07
 recruit_character = SP1110_QUE_08
 recruit_character = SP1110_QUE_09
 recruit_character = SP1110_QUE_10
+# SP128 additional staff
+recruit_character = SP128_QUE_01
+recruit_character = SP128_QUE_02
+recruit_character = SP128_QUE_03
+recruit_character = SP128_QUE_04
+recruit_character = SP128_QUE_05

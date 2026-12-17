@@ -1,4 +1,4 @@
-﻿capital = 88 # Krakow
+capital = 88 # Krakow
 
 set_stability = 0.4
 set_war_support = 0.7
@@ -128,3 +128,9 @@ recruit_character = SP1110_GEN_07
 recruit_character = SP1110_GEN_08
 recruit_character = SP1110_GEN_09
 recruit_character = SP1110_GEN_10
+# SP128 additional staff
+recruit_character = SP128_GEN_01
+recruit_character = SP128_GEN_02
+recruit_character = SP128_GEN_03
+recruit_character = SP128_GEN_04
+recruit_character = SP128_GEN_05

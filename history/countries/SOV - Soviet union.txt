@@ -1,4 +1,4 @@
-﻿set_party_name = {
+set_party_name = {
 	ideology = communism
 	long_name = SOV_communism_party_russian_long
 	name = SOV_communism_party_russian
@@ -894,3 +894,7 @@ recruit_character = SP1106_SOV_vyacheslav_tkachev
 recruit_character = SP1110_SOV_03
 recruit_character = SP1110_SOV_09
 recruit_character = SP1110_SOV_10
+# SP128 additional staff
+recruit_character = SP128_SOV_02
+recruit_character = SP128_SOV_03
+recruit_character = SP128_SOV_05

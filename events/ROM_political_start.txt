@@ -20,7 +20,7 @@ country_event = {
  }
  option = { name = ROM_italy.1.b
   ai_chance = { factor = 50 modifier = { factor = 2 strength_ratio = { tag = ROM ratio > 1.5 } } }
-  if = { limit = { country_exists = ROM NOT = { is_in_faction_with = ROM } NOT = { has_war_with = ROM } } ROM = { create_wargoal = { type = annex_everything target = ITA  expiry = 3650} country_event = { id = ROM_italy.3 } } }
+  if = { limit = { country_exists = ROM NOT = { is_in_faction_with = ROM } NOT = { has_war_with = ROM } } ROM = { create_wargoal = { type = annex_everything target = ITA  expire = 3650} country_event = { id = ROM_italy.3 } } }
  }
 }
 country_event = {

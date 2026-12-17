@@ -1,4 +1,4 @@
-﻿capital = 271
+capital = 271
 
 
 
@@ -591,3 +591,9 @@ recruit_character = SP1110_AOI_07
 recruit_character = SP1110_AOI_08
 recruit_character = SP1110_AOI_09
 recruit_character = SP1110_AOI_10
+# SP128 additional staff
+recruit_character = SP128_AOI_01
+recruit_character = SP128_AOI_02
+recruit_character = SP128_AOI_03
+recruit_character = SP128_AOI_04
+recruit_character = SP128_AOI_05

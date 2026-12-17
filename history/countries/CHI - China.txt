@@ -656,3 +656,9 @@ recruit_character = SP1110_CHI_10
 
 # SP115: institutional legacy of the former warlord cliques
 add_ideas = { SP115_CHI_army_1 SP115_CHI_industry_1 SP115_CHI_administration_1 SP115_CHI_logistics_1 }
+# SP128 additional staff
+recruit_character = SP128_CHI_01
+recruit_character = SP128_CHI_02
+recruit_character = SP128_CHI_03
+recruit_character = SP128_CHI_04
+recruit_character = SP128_CHI_05

@@ -1,4 +1,4 @@
-﻿capital = 16 # Paris/Ile de France
+capital = 16 # Paris/Ile de France
 
 if = {
 	limit = {
@@ -955,3 +955,9 @@ recruit_character = SP1110_FRA_04
 recruit_character = SP1110_FRA_08
 recruit_character = SP1110_FRA_09
 recruit_character = SP1110_FRA_10
+# SP128 additional staff
+recruit_character = SP128_FRA_01
+recruit_character = SP128_FRA_02
+recruit_character = SP128_FRA_03
+recruit_character = SP128_FRA_04
+recruit_character = SP128_FRA_05

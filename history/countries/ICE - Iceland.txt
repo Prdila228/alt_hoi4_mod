@@ -1,4 +1,4 @@
-﻿capital = 100 #Iceland
+capital = 100 #Iceland
 
 set_oob = "ICE_1936"
 
@@ -189,3 +189,9 @@ recruit_character = SP1110_ICE_07
 recruit_character = SP1110_ICE_08
 recruit_character = SP1110_ICE_09
 recruit_character = SP1110_ICE_10
+# SP128 additional staff
+recruit_character = SP128_ICE_01
+recruit_character = SP128_ICE_02
+recruit_character = SP128_ICE_03
+recruit_character = SP128_ICE_04
+recruit_character = SP128_ICE_05

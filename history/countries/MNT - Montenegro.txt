@@ -1,4 +1,4 @@
-﻿capital = 105 # Montenegro
+capital = 105 # Montenegro
 
 oob = "MNT_1936"
 
@@ -104,3 +104,9 @@ recruit_character = SP1110_MNT_07
 recruit_character = SP1110_MNT_08
 recruit_character = SP1110_MNT_09
 recruit_character = SP1110_MNT_10
+# SP128 additional staff
+recruit_character = SP128_MNT_01
+recruit_character = SP128_MNT_02
+recruit_character = SP128_MNT_03
+recruit_character = SP128_MNT_04
+recruit_character = SP128_MNT_05

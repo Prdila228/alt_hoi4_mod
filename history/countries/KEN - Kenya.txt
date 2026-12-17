@@ -1,4 +1,4 @@
-﻿capital = 547
+capital = 547
 
 oob = "KEN_1936"
 
@@ -71,3 +71,9 @@ recruit_character = SP1110_KEN_07
 recruit_character = SP1110_KEN_08
 recruit_character = SP1110_KEN_09
 recruit_character = SP1110_KEN_10
+# SP128 additional staff
+recruit_character = SP128_KEN_01
+recruit_character = SP128_KEN_02
+recruit_character = SP128_KEN_03
+recruit_character = SP128_KEN_04
+recruit_character = SP128_KEN_05

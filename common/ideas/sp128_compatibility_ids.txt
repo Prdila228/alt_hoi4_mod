@@ -1,0 +1,5 @@
+ideas = { hidden_ideas = {
+ BUL_army_restrictions_aat = { allowed = { always = no } removal_cost = -1 }
+ HOL_aloof_neutrality = { allowed = { always = no } removal_cost = -1 }
+ totaler_krieg_economy = { allowed = { always = no } removal_cost = -1 }
+} }

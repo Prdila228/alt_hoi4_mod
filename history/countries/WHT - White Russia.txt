@@ -1,4 +1,4 @@
-﻿# Dormant country history. No state ownership, release, war, or player switch.
+# Dormant country history. No state ownership, release, war, or player switch.
 capital = 570
 set_research_slots = 3
 set_stability = 0.55
@@ -38,3 +38,7 @@ recruit_character = SP1106_WHT_aleksandr_kazakov
 recruit_character = SP1110_WHT_03
 recruit_character = SP1110_WHT_09
 recruit_character = SP1110_WHT_10
+# SP128 additional staff
+recruit_character = SP128_WHT_02
+recruit_character = SP128_WHT_03
+recruit_character = SP128_WHT_05

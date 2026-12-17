@@ -1,4 +1,4 @@
-﻿capital = 70
+capital = 70
 
 set_technology = {
 	tech_trucks = 1
@@ -155,3 +155,9 @@ recruit_character = SP1110_SLO_07
 recruit_character = SP1110_SLO_08
 recruit_character = SP1110_SLO_09
 recruit_character = SP1110_SLO_10
+# SP128 additional staff
+recruit_character = SP128_SLO_01
+recruit_character = SP128_SLO_02
+recruit_character = SP128_SLO_03
+recruit_character = SP128_SLO_04
+recruit_character = SP128_SLO_05

@@ -1,4 +1,4 @@
-﻿capital = 907
+capital = 907
 
 # Starting tech
 set_technology = {
@@ -97,3 +97,9 @@ recruit_character = SP1110_EGY_07
 recruit_character = SP1110_EGY_08
 recruit_character = SP1110_EGY_09
 recruit_character = SP1110_EGY_10
+# SP128 additional staff
+recruit_character = SP128_EGY_01
+recruit_character = SP128_EGY_02
+recruit_character = SP128_EGY_03
+recruit_character = SP128_EGY_04
+recruit_character = SP128_EGY_05

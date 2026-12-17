@@ -1,4 +1,4 @@
-﻿capital = 231
+capital = 231
 
 oob = "GEO_1936"
 
@@ -121,3 +121,9 @@ recruit_character = SP1110_GEO_07
 recruit_character = SP1110_GEO_08
 recruit_character = SP1110_GEO_09
 recruit_character = SP1110_GEO_10
+# SP128 additional staff
+recruit_character = SP128_GEO_01
+recruit_character = SP128_GEO_02
+recruit_character = SP128_GEO_03
+recruit_character = SP128_GEO_04
+recruit_character = SP128_GEO_05

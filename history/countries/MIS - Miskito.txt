@@ -1,4 +1,4 @@
-﻿capital = 317 #Nicaragua
+capital = 317 #Nicaragua
 
 oob = "CHL_1936"
 
@@ -97,3 +97,9 @@ recruit_character = SP1110_MIS_07
 recruit_character = SP1110_MIS_08
 recruit_character = SP1110_MIS_09
 recruit_character = SP1110_MIS_10
+# SP128 additional staff
+recruit_character = SP128_MIS_01
+recruit_character = SP128_MIS_02
+recruit_character = SP128_MIS_03
+recruit_character = SP128_MIS_04
+recruit_character = SP128_MIS_05

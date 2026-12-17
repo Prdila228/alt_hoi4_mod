@@ -1,4 +1,4 @@
-﻿# Dormant country history. No state ownership, release, war, or player switch.
+# Dormant country history. No state ownership, release, war, or player switch.
 capital = 219
 set_research_slots = 3
 set_stability = 0.55
@@ -45,3 +45,8 @@ recruit_character = SP1106_RSF_vasily_khripin
 
 # v1.11.0 verified government and military staff
 recruit_character = SP1110_RSF_10
+# SP128 additional staff
+recruit_character = SP128_RSF_01
+recruit_character = SP128_RSF_02
+recruit_character = SP128_RSF_03
+recruit_character = SP128_RSF_05

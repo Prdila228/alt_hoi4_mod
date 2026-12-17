@@ -1,4 +1,4 @@
-﻿capital = 290
+capital = 290
 
 IF = {
 	limit = {has_dlc = "By Blood Alone"}
@@ -40,3 +40,9 @@ recruit_character = SP1110_RIF_07
 recruit_character = SP1110_RIF_08
 recruit_character = SP1110_RIF_09
 recruit_character = SP1110_RIF_10
+# SP128 additional staff
+recruit_character = SP128_RIF_01
+recruit_character = SP128_RIF_02
+recruit_character = SP128_RIF_03
+recruit_character = SP128_RIF_04
+recruit_character = SP128_RIF_05

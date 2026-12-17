@@ -251,7 +251,7 @@ country_event = {
 			ideology = fascism
 			popularity = 0.40
 		}
-		if = { limit = { NOT = { has_character = ZUN_melnyk } } recruit_character = ZUN_melnyk }
+		
 		promote_character = ZUN_melnyk
 		add_stability = -0.10
 		add_war_support = 0.10

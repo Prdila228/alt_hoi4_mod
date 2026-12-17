@@ -1,4 +1,4 @@
-﻿capital = 516 #Taymyr
+capital = 516 #Taymyr
 
 #oob = "TAY_1936"
 
@@ -117,3 +117,9 @@ recruit_character = SP1110_TAY_07
 recruit_character = SP1110_TAY_08
 recruit_character = SP1110_TAY_09
 recruit_character = SP1110_TAY_10
+# SP128 additional staff
+recruit_character = SP128_TAY_01
+recruit_character = SP128_TAY_02
+recruit_character = SP128_TAY_03
+recruit_character = SP128_TAY_04
+recruit_character = SP128_TAY_05

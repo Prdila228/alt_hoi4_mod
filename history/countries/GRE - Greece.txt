@@ -1,4 +1,4 @@
-﻿capital = 47
+capital = 47
 
 oob = "GRE_1936"
 if = {
@@ -366,3 +366,9 @@ recruit_character = SP1110_GRE_06
 recruit_character = SP1110_GRE_08
 recruit_character = SP1110_GRE_09
 recruit_character = SP1110_GRE_10
+# SP128 additional staff
+recruit_character = SP128_GRE_01
+recruit_character = SP128_GRE_02
+recruit_character = SP128_GRE_03
+recruit_character = SP128_GRE_04
+recruit_character = SP128_GRE_05

@@ -1,4 +1,4 @@
-﻿capital = 430 #East Bengal
+capital = 430 #East Bengal
 
 set_research_slots = 2
 # Starting tech
@@ -81,3 +81,9 @@ recruit_character = SP1110_DIP_07
 recruit_character = SP1110_DIP_08
 recruit_character = SP1110_DIP_09
 recruit_character = SP1110_DIP_10
+# SP128 additional staff
+recruit_character = SP128_DIP_01
+recruit_character = SP128_DIP_02
+recruit_character = SP128_DIP_03
+recruit_character = SP128_DIP_04
+recruit_character = SP128_DIP_05

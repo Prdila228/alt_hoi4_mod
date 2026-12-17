@@ -1,4 +1,4 @@
-﻿capital = 651 #Ufa
+capital = 651 #Ufa
 
 #oob = "BSK_1936"
 
@@ -113,3 +113,9 @@ recruit_character = SP1110_BSK_07
 recruit_character = SP1110_BSK_08
 recruit_character = SP1110_BSK_09
 recruit_character = SP1110_BSK_10
+# SP128 additional staff
+recruit_character = SP128_BSK_01
+recruit_character = SP128_BSK_02
+recruit_character = SP128_BSK_03
+recruit_character = SP128_BSK_04
+recruit_character = SP128_BSK_05

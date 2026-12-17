@@ -1,4 +1,4 @@
-﻿capital = 303
+capital = 303
 
 oob = "PRU_1936"
 if = {
@@ -166,3 +166,9 @@ recruit_character = SP1110_PRU_06
 recruit_character = SP1110_PRU_08
 recruit_character = SP1110_PRU_09
 recruit_character = SP1110_PRU_10
+# SP128 additional staff
+recruit_character = SP128_PRU_01
+recruit_character = SP128_PRU_02
+recruit_character = SP128_PRU_03
+recruit_character = SP128_PRU_04
+recruit_character = SP128_PRU_05

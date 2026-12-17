@@ -1,4 +1,4 @@
-﻿capital = 914
+capital = 914
 
 if = {
 	limit = { has_aat = yes }
@@ -41,3 +41,9 @@ recruit_character = SP1110_JAN_07
 recruit_character = SP1110_JAN_08
 recruit_character = SP1110_JAN_09
 recruit_character = SP1110_JAN_10
+# SP128 additional staff
+recruit_character = SP128_JAN_01
+recruit_character = SP128_JAN_02
+recruit_character = SP128_JAN_03
+recruit_character = SP128_JAN_04
+recruit_character = SP128_JAN_05

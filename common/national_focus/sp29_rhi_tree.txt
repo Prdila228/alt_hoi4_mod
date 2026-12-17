@@ -384,7 +384,7 @@ focus_tree = {
             NOT = { country_exists = LUX }
         }
         ai_will_do = { factor = 60 }
-        completion_reward = { if = { limit = { country_exists = LUX NOT = { is_in_faction_with = LUX } 8 = { is_owned_by = LUX } } add_state_claim = 8 create_wargoal = { type = take_state_focus target = LUX generator = { 8 } expiry = 3650 } } }
+        completion_reward = { if = { limit = { country_exists = LUX NOT = { is_in_faction_with = LUX } 8 = { is_owned_by = LUX } } add_state_claim = 8 create_wargoal = { type = take_state_focus target = LUX generator = { 8 } expire = 3650 } } }
     }
     focus = {
         id = RHI_alsace_lorraine_request
@@ -400,7 +400,7 @@ focus_tree = {
             NOT = { country_exists = FRA }
         }
         ai_will_do = { factor = 60 }
-        completion_reward = { if = { limit = { country_exists = FRA NOT = { is_in_faction_with = FRA } 28 = { is_owned_by = FRA } } add_state_claim = 28 create_wargoal = { type = take_state_focus target = FRA generator = { 28 } expiry = 3650 } } }
+        completion_reward = { if = { limit = { country_exists = FRA NOT = { is_in_faction_with = FRA } 28 = { is_owned_by = FRA } } add_state_claim = 28 create_wargoal = { type = take_state_focus target = FRA generator = { 28 } expire = 3650 } } }
     }
     focus = {
         id = RHI_citizen_mobilization
@@ -611,7 +611,7 @@ focus_tree = {
 		ai_will_do = { factor = 60 }
 		completion_reward = {
 			set_cosmetic_tag = RHI_GDR
-            if = { limit = { country_exists = GER NOT = { has_war_with = GER } } create_wargoal = { type = annex_everything target = GER expiry = 3650 } }
+            if = { limit = { country_exists = GER NOT = { has_war_with = GER } } create_wargoal = { type = annex_everything target = GER expire = 3650 } }
 			every_state = {
 				limit = { is_core_of = GER }
 				add_core_of = RHI
@@ -621,7 +621,7 @@ focus_tree = {
 				create_wargoal = {
 					type = annex_everything
 					target = WGR
-                    expiry = 3650
+                    expire = 3650
 				}
 			}
 		}

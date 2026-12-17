@@ -1,4 +1,4 @@
-﻿capital = 760 #Hami in Dabancheng
+capital = 760 #Hami in Dabancheng
 
 
 
@@ -135,3 +135,9 @@ recruit_character = SP1110_KUM_07
 recruit_character = SP1110_KUM_08
 recruit_character = SP1110_KUM_09
 recruit_character = SP1110_KUM_10
+# SP128 additional staff
+recruit_character = SP128_KUM_01
+recruit_character = SP128_KUM_02
+recruit_character = SP128_KUM_03
+recruit_character = SP128_KUM_04
+recruit_character = SP128_KUM_05

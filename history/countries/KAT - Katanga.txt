@@ -1,4 +1,4 @@
-﻿capital = 889 # Elisabethville
+capital = 889 # Elisabethville
 
 oob = "COG_1936"
 
@@ -81,3 +81,9 @@ recruit_character = SP1110_KAT_07
 recruit_character = SP1110_KAT_08
 recruit_character = SP1110_KAT_09
 recruit_character = SP1110_KAT_10
+# SP128 additional staff
+recruit_character = SP128_KAT_01
+recruit_character = SP128_KAT_02
+recruit_character = SP128_KAT_03
+recruit_character = SP128_KAT_04
+recruit_character = SP128_KAT_05

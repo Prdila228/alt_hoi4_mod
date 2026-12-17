@@ -1,4 +1,4 @@
-﻿capital = 1043 # Pailingmiao
+capital = 1043 # Pailingmiao
 
 oob = "MEN_1936"
 
@@ -99,3 +99,9 @@ recruit_character = SP1110_MEN_07
 recruit_character = SP1110_MEN_08
 recruit_character = SP1110_MEN_09
 recruit_character = SP1110_MEN_10
+# SP128 additional staff
+recruit_character = SP128_MEN_01
+recruit_character = SP128_MEN_02
+recruit_character = SP128_MEN_03
+recruit_character = SP128_MEN_04
+recruit_character = SP128_MEN_05

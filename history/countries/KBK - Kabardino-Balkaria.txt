@@ -1,4 +1,4 @@
-﻿capital = 827 #Nalchik
+capital = 827 #Nalchik
 
 #oob = "KBK_1936"
 
@@ -113,3 +113,9 @@ recruit_character = SP1110_KBK_07
 recruit_character = SP1110_KBK_08
 recruit_character = SP1110_KBK_09
 recruit_character = SP1110_KBK_10
+# SP128 additional staff
+recruit_character = SP128_KBK_01
+recruit_character = SP128_KBK_02
+recruit_character = SP128_KBK_03
+recruit_character = SP128_KBK_04
+recruit_character = SP128_KBK_05

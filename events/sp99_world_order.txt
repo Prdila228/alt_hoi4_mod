@@ -66,5 +66,5 @@ country_event = { id = sp99.8 title = sp99.8.t desc = sp99.8.d picture = GFX_rep
   every_owned_state = { add_core_of = CHI }
   CHI = { annex_country = { target = ROOT transfer_troops = yes } }
  }
- option = { name = sp99.8.b ai_chance = { factor = 25 } if = { limit = { country_exists = CHI is_subject = no NOT = { is_in_faction_with = CHI } } CHI = { create_wargoal = { type = annex_everything target = ROOT  expiry = 3650} } } }
+ option = { name = sp99.8.b ai_chance = { factor = 25 } if = { limit = { country_exists = CHI is_subject = no NOT = { is_in_faction_with = CHI } } CHI = { create_wargoal = { type = annex_everything target = ROOT  expire = 3650} } } }
 }

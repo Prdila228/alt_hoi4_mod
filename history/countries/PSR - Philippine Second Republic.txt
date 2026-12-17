@@ -1,4 +1,4 @@
-﻿capital = 327 # Manila
+capital = 327 # Manila
 
 set_stability = 0.4
 set_war_support = 0.4
@@ -75,3 +75,9 @@ recruit_character = SP1110_PSR_07
 recruit_character = SP1110_PSR_08
 recruit_character = SP1110_PSR_09
 recruit_character = SP1110_PSR_10
+# SP128 additional staff
+recruit_character = SP128_PSR_01
+recruit_character = SP128_PSR_02
+recruit_character = SP128_PSR_03
+recruit_character = SP128_PSR_04
+recruit_character = SP128_PSR_05

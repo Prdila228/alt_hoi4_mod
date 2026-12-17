@@ -1,4 +1,4 @@
-﻿capital = 202 # Kiev
+capital = 202 # Kiev
 
 set_stability = 0.4
 set_war_support = 0.7
@@ -127,3 +127,9 @@ recruit_character = SP1110_RKU_07
 recruit_character = SP1110_RKU_08
 recruit_character = SP1110_RKU_09
 recruit_character = SP1110_RKU_10
+# SP128 additional staff
+recruit_character = SP128_RKU_01
+recruit_character = SP128_RKU_02
+recruit_character = SP128_RKU_03
+recruit_character = SP128_RKU_04
+recruit_character = SP128_RKU_05

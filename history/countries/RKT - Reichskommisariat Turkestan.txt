@@ -1,4 +1,4 @@
-﻿capital = 405 # Tashkent
+capital = 405 # Tashkent
 
 set_stability = 0.4
 set_war_support = 0.7
@@ -127,3 +127,9 @@ recruit_character = SP1110_RKT_07
 recruit_character = SP1110_RKT_08
 recruit_character = SP1110_RKT_09
 recruit_character = SP1110_RKT_10
+# SP128 additional staff
+recruit_character = SP128_RKT_01
+recruit_character = SP128_RKT_02
+recruit_character = SP128_RKT_03
+recruit_character = SP128_RKT_04
+recruit_character = SP128_RKT_05

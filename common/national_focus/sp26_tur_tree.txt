@@ -619,6 +619,7 @@ focus_tree = {
   # ЗАВЕРШЕНИЕ ЭКОНОМИКИ: ЭТАТИЗМ
   focus = {
    id = TUR_istanbul_ankara_universities
+   mutually_exclusive = { focus = TUR_liberal_universities }
    icon = GFX_SP40_goal_TUR_istanbul_ankara_universities
    x = 16
    y = 5

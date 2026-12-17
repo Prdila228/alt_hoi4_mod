@@ -1,4 +1,4 @@
-﻿capital = 995 # Rangoon
+capital = 995 # Rangoon
 
 oob = "BRM_1936"
 
@@ -71,3 +71,9 @@ recruit_character = SP1110_BRM_07
 recruit_character = SP1110_BRM_08
 recruit_character = SP1110_BRM_09
 recruit_character = SP1110_BRM_10
+# SP128 additional staff
+recruit_character = SP128_BRM_01
+recruit_character = SP128_BRM_02
+recruit_character = SP128_BRM_03
+recruit_character = SP128_BRM_04
+recruit_character = SP128_BRM_05

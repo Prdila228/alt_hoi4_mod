@@ -1,4 +1,4 @@
-﻿capital = 41 # Madrid
+capital = 41 # Madrid
 
 set_stability = 0.4
 set_war_support = 0.7
@@ -127,3 +127,9 @@ recruit_character = SP1110_RKI_07
 recruit_character = SP1110_RKI_08
 recruit_character = SP1110_RKI_09
 recruit_character = SP1110_RKI_10
+# SP128 additional staff
+recruit_character = SP128_RKI_01
+recruit_character = SP128_RKI_02
+recruit_character = SP128_RKI_03
+recruit_character = SP128_RKI_04
+recruit_character = SP128_RKI_05

@@ -1,4 +1,4 @@
-﻿capital = 829 #Engels
+capital = 829 #Engels
 
 #oob = "VGE_1936"
 
@@ -120,3 +120,9 @@ recruit_character = SP1110_VGE_07
 recruit_character = SP1110_VGE_08
 recruit_character = SP1110_VGE_09
 recruit_character = SP1110_VGE_10
+# SP128 additional staff
+recruit_character = SP128_VGE_01
+recruit_character = SP128_VGE_02
+recruit_character = SP128_VGE_03
+recruit_character = SP128_VGE_04
+recruit_character = SP128_VGE_05

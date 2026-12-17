@@ -1,4 +1,4 @@
-﻿capital = 350
+capital = 350
 set_research_slots = 2
 add_ideas = {
 	limited_conscription
@@ -90,3 +90,9 @@ recruit_character = SP1110_KUR_07
 recruit_character = SP1110_KUR_08
 recruit_character = SP1110_KUR_09
 recruit_character = SP1110_KUR_10
+# SP128 additional staff
+recruit_character = SP128_KUR_01
+recruit_character = SP128_KUR_02
+recruit_character = SP128_KUR_03
+recruit_character = SP128_KUR_04
+recruit_character = SP128_KUR_05

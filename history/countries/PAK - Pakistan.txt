@@ -1,4 +1,4 @@
-﻿capital = 443
+capital = 443
 
 oob = "PAK_1936"
 
@@ -151,3 +151,9 @@ recruit_character = SP1110_PAK_07
 recruit_character = SP1110_PAK_08
 recruit_character = SP1110_PAK_09
 recruit_character = SP1110_PAK_10
+# SP128 additional staff
+recruit_character = SP128_PAK_01
+recruit_character = SP128_PAK_02
+recruit_character = SP128_PAK_03
+recruit_character = SP128_PAK_04
+recruit_character = SP128_PAK_05

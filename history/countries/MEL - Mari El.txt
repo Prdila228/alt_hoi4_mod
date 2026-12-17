@@ -1,4 +1,4 @@
-﻿capital = 833 #Yoshkar-Ola
+capital = 833 #Yoshkar-Ola
 
 #oob = "MEL_1936"
 
@@ -113,3 +113,9 @@ recruit_character = SP1110_MEL_07
 recruit_character = SP1110_MEL_08
 recruit_character = SP1110_MEL_09
 recruit_character = SP1110_MEL_10
+# SP128 additional staff
+recruit_character = SP128_MEL_01
+recruit_character = SP128_MEL_02
+recruit_character = SP128_MEL_03
+recruit_character = SP128_MEL_04
+recruit_character = SP128_MEL_05

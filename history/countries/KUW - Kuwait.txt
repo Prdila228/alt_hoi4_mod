@@ -1,4 +1,4 @@
-﻿capital = 656 # Kuwait City
+capital = 656 # Kuwait City
 
 #oob = ""
 
@@ -71,3 +71,9 @@ recruit_character = SP1110_KUW_07
 recruit_character = SP1110_KUW_08
 recruit_character = SP1110_KUW_09
 recruit_character = SP1110_KUW_10
+# SP128 additional staff
+recruit_character = SP128_KUW_01
+recruit_character = SP128_KUW_02
+recruit_character = SP128_KUW_03
+recruit_character = SP128_KUW_04
+recruit_character = SP128_KUW_05

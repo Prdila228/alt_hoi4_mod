@@ -1,4 +1,4 @@
-﻿capital = 580 #Khanty-Mansiysk (Tobolsk state) 
+capital = 580 #Khanty-Mansiysk (Tobolsk state) 
 
 #oob = "OVO_1936"
 
@@ -117,3 +117,9 @@ recruit_character = SP1110_OVO_07
 recruit_character = SP1110_OVO_08
 recruit_character = SP1110_OVO_09
 recruit_character = SP1110_OVO_10
+# SP128 additional staff
+recruit_character = SP128_OVO_01
+recruit_character = SP128_OVO_02
+recruit_character = SP128_OVO_03
+recruit_character = SP128_OVO_04
+recruit_character = SP128_OVO_05

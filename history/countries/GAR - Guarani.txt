@@ -1,4 +1,4 @@
-﻿capital = 301 #Asuncion
+capital = 301 #Asuncion
 
 oob = "CHL_1936"
 
@@ -98,3 +98,9 @@ recruit_character = SP1110_GAR_07
 recruit_character = SP1110_GAR_08
 recruit_character = SP1110_GAR_09
 recruit_character = SP1110_GAR_10
+# SP128 additional staff
+recruit_character = SP128_GAR_01
+recruit_character = SP128_GAR_02
+recruit_character = SP128_GAR_03
+recruit_character = SP128_GAR_04
+recruit_character = SP128_GAR_05

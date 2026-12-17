@@ -1,4 +1,4 @@
-﻿capital = 249 #Kazan
+capital = 249 #Kazan
 
 #oob = "TAT_1936"
 
@@ -112,3 +112,9 @@ recruit_character = SP1110_TAT_07
 recruit_character = SP1110_TAT_08
 recruit_character = SP1110_TAT_09
 recruit_character = SP1110_TAT_10
+# SP128 additional staff
+recruit_character = SP128_TAT_01
+recruit_character = SP128_TAT_02
+recruit_character = SP128_TAT_03
+recruit_character = SP128_TAT_04
+recruit_character = SP128_TAT_05

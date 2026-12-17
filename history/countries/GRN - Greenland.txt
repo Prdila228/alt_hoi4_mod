@@ -1,4 +1,4 @@
-﻿capital = 101 #Nuuk
+capital = 101 #Nuuk
 
 oob = "ICE_1936"
 
@@ -65,3 +65,9 @@ recruit_character = SP1110_GRN_07
 recruit_character = SP1110_GRN_08
 recruit_character = SP1110_GRN_09
 recruit_character = SP1110_GRN_10
+# SP128 additional staff
+recruit_character = SP128_GRN_01
+recruit_character = SP128_GRN_02
+recruit_character = SP128_GRN_03
+recruit_character = SP128_GRN_04
+recruit_character = SP128_GRN_05

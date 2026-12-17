@@ -1,4 +1,4 @@
-﻿capital = 668 #Ternate 
+capital = 668 #Ternate 
 
 recruit_character = INS_iskandar_sjah
 
@@ -66,3 +66,9 @@ recruit_character = SP1110_TNE_07
 recruit_character = SP1110_TNE_08
 recruit_character = SP1110_TNE_09
 recruit_character = SP1110_TNE_10
+# SP128 additional staff
+recruit_character = SP128_TNE_01
+recruit_character = SP128_TNE_02
+recruit_character = SP128_TNE_03
+recruit_character = SP128_TNE_04
+recruit_character = SP128_TNE_05

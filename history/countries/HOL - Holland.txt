@@ -1,4 +1,4 @@
-﻿capital = 7
+capital = 7
 
 oob = "HOL_1936"
 if = {
@@ -396,3 +396,9 @@ recruit_character = SP1110_HOL_06
 recruit_character = SP1110_HOL_08
 recruit_character = SP1110_HOL_09
 recruit_character = SP1110_HOL_10
+# SP128 additional staff
+recruit_character = SP128_HOL_01
+recruit_character = SP128_HOL_02
+recruit_character = SP128_HOL_03
+recruit_character = SP128_HOL_04
+recruit_character = SP128_HOL_05

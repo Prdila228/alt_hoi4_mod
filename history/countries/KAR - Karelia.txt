@@ -1,4 +1,4 @@
-﻿capital = 216 #Olonets (Petrozavodsk)
+capital = 216 #Olonets (Petrozavodsk)
 
 #oob = "KAR_1936"
 
@@ -122,3 +122,9 @@ recruit_character = SP1110_KAR_07
 recruit_character = SP1110_KAR_08
 recruit_character = SP1110_KAR_09
 recruit_character = SP1110_KAR_10
+# SP128 additional staff
+recruit_character = SP128_KAR_01
+recruit_character = SP128_KAR_02
+recruit_character = SP128_KAR_03
+recruit_character = SP128_KAR_04
+recruit_character = SP128_KAR_05

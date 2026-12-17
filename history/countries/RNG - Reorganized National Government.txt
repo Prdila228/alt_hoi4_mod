@@ -1,4 +1,4 @@
-﻿capital = 613 # Shanghai 
+capital = 613 # Shanghai 
 
 
 
@@ -84,3 +84,9 @@ recruit_character = SP1110_RNG_07
 recruit_character = SP1110_RNG_08
 recruit_character = SP1110_RNG_09
 recruit_character = SP1110_RNG_10
+# SP128 additional staff
+recruit_character = SP128_RNG_01
+recruit_character = SP128_RNG_02
+recruit_character = SP128_RNG_03
+recruit_character = SP128_RNG_04
+recruit_character = SP128_RNG_05

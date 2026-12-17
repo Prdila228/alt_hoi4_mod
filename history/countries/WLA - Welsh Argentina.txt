@@ -1,4 +1,4 @@
-﻿capital = 955 # Rawson, Chubut
+capital = 955 # Rawson, Chubut
 
 oob = "WLA_1936"
 
@@ -90,3 +90,9 @@ recruit_character = SP1110_WLA_07
 recruit_character = SP1110_WLA_08
 recruit_character = SP1110_WLA_09
 recruit_character = SP1110_WLA_10
+# SP128 additional staff
+recruit_character = SP128_WLA_01
+recruit_character = SP128_WLA_02
+recruit_character = SP128_WLA_03
+recruit_character = SP128_WLA_04
+recruit_character = SP128_WLA_05

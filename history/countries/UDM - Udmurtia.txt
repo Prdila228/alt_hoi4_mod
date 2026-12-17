@@ -1,4 +1,4 @@
-﻿capital = 399 #Izhevsk
+capital = 399 #Izhevsk
 
 #oob = "UDM_1936"
 
@@ -113,3 +113,9 @@ recruit_character = SP1110_UDM_07
 recruit_character = SP1110_UDM_08
 recruit_character = SP1110_UDM_09
 recruit_character = SP1110_UDM_10
+# SP128 additional staff
+recruit_character = SP128_UDM_01
+recruit_character = SP128_UDM_02
+recruit_character = SP128_UDM_03
+recruit_character = SP128_UDM_04
+recruit_character = SP128_UDM_05

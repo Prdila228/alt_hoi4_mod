@@ -1,4 +1,4 @@
-﻿capital = 4
+capital = 4
 IF = {
 	limit = {
 		has_dlc = "Gotterdammerung"
@@ -129,3 +129,8 @@ recruit_character = SP1106_AUS_eduard_heinl
 recruit_character = SP1110_AUS_03
 recruit_character = SP1110_AUS_07
 recruit_character = SP1110_AUS_10
+# SP128 additional staff
+recruit_character = SP128_AUS_01
+recruit_character = SP128_AUS_02
+recruit_character = SP128_AUS_03
+recruit_character = SP128_AUS_04

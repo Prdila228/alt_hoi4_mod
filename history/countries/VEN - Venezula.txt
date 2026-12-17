@@ -1,4 +1,4 @@
-﻿capital = 307
+capital = 307
 
 oob = "VEN_1936"
 
@@ -76,3 +76,9 @@ recruit_character = SP1110_VEN_07
 recruit_character = SP1110_VEN_08
 recruit_character = SP1110_VEN_09
 recruit_character = SP1110_VEN_10
+# SP128 additional staff
+recruit_character = SP128_VEN_01
+recruit_character = SP128_VEN_02
+recruit_character = SP128_VEN_03
+recruit_character = SP128_VEN_04
+recruit_character = SP128_VEN_05

@@ -1,4 +1,4 @@
-﻿capital = 126
+capital = 126
 
 if = {
 	limit = {
@@ -1358,3 +1358,9 @@ recruit_character = SP1110_ENG_07
 recruit_character = SP1110_ENG_08
 recruit_character = SP1110_ENG_09
 recruit_character = SP1110_ENG_10
+# SP128 additional staff
+recruit_character = SP128_ENG_01
+recruit_character = SP128_ENG_02
+recruit_character = SP128_ENG_03
+recruit_character = SP128_ENG_04
+recruit_character = SP128_ENG_05

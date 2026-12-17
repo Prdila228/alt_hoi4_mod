@@ -1,4 +1,4 @@
-﻿capital = 616 # Ningxia
+capital = 616 # Ningxia
 
 
 
@@ -72,3 +72,9 @@ recruit_character = SP1110_NXM_07
 recruit_character = SP1110_NXM_08
 recruit_character = SP1110_NXM_09
 recruit_character = SP1110_NXM_10
+# SP128 additional staff
+recruit_character = SP128_NXM_01
+recruit_character = SP128_NXM_02
+recruit_character = SP128_NXM_03
+recruit_character = SP128_NXM_04
+recruit_character = SP128_NXM_05

@@ -1,4 +1,4 @@
-﻿capital = 744 # Xian
+capital = 744 # Xian
 
 
 
@@ -150,3 +150,9 @@ recruit_character = SP1110_XIC_07
 recruit_character = SP1110_XIC_08
 recruit_character = SP1110_XIC_09
 recruit_character = SP1110_XIC_10
+# SP128 additional staff
+recruit_character = SP128_XIC_01
+recruit_character = SP128_XIC_02
+recruit_character = SP128_XIC_03
+recruit_character = SP128_XIC_04
+recruit_character = SP128_XIC_05

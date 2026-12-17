@@ -1,4 +1,4 @@
-﻿capital = 900 # Benue
+capital = 900 # Benue
 
 #oob = "COG_1936"
 
@@ -81,3 +81,9 @@ recruit_character = SP1110_BIA_07
 recruit_character = SP1110_BIA_08
 recruit_character = SP1110_BIA_09
 recruit_character = SP1110_BIA_10
+# SP128 additional staff
+recruit_character = SP128_BIA_01
+recruit_character = SP128_BIA_02
+recruit_character = SP128_BIA_03
+recruit_character = SP128_BIA_04
+recruit_character = SP128_BIA_05

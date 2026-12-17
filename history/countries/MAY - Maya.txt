@@ -1,4 +1,4 @@
-﻿capital = 475 #Chiapas
+capital = 475 #Chiapas
 
 oob = "CHL_1936"
 
@@ -97,3 +97,9 @@ recruit_character = SP1110_MAY_07
 recruit_character = SP1110_MAY_08
 recruit_character = SP1110_MAY_09
 recruit_character = SP1110_MAY_10
+# SP128 additional staff
+recruit_character = SP128_MAY_01
+recruit_character = SP128_MAY_02
+recruit_character = SP128_MAY_03
+recruit_character = SP128_MAY_04
+recruit_character = SP128_MAY_05

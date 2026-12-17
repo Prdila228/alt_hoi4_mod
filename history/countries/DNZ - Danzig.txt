@@ -1,4 +1,4 @@
-﻿capital = 85 #Danzig
+capital = 85 #Danzig
 
 set_research_slots = 3
 
@@ -150,3 +150,9 @@ recruit_character = SP1110_DNZ_07
 recruit_character = SP1110_DNZ_08
 recruit_character = SP1110_DNZ_09
 recruit_character = SP1110_DNZ_10
+# SP128 additional staff
+recruit_character = SP128_DNZ_01
+recruit_character = SP128_DNZ_02
+recruit_character = SP128_DNZ_03
+recruit_character = SP128_DNZ_04
+recruit_character = SP128_DNZ_05

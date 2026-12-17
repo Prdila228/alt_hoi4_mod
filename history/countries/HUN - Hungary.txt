@@ -23,3 +23,9 @@ recruit_character = SP112_HUN_gombos
 recruit_character = SP112_HUN_voros
 recruit_character = SP112_HUN_beregfy
 promote_character = SP117_HUN_bethlen
+# SP128 additional staff
+recruit_character = SP128_HUN_01
+recruit_character = SP128_HUN_02
+recruit_character = SP128_HUN_03
+recruit_character = SP128_HUN_04
+recruit_character = SP128_HUN_05

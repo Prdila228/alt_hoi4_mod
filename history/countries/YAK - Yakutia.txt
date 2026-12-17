@@ -1,4 +1,4 @@
-﻿capital = 574 #Yakutsk
+capital = 574 #Yakutsk
 
 #oob = "YAK_1936"
 
@@ -120,3 +120,9 @@ recruit_character = SP1110_YAK_07
 recruit_character = SP1110_YAK_08
 recruit_character = SP1110_YAK_09
 recruit_character = SP1110_YAK_10
+# SP128 additional staff
+recruit_character = SP128_YAK_01
+recruit_character = SP128_YAK_02
+recruit_character = SP128_YAK_03
+recruit_character = SP128_YAK_04
+recruit_character = SP128_YAK_05

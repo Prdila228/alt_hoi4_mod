@@ -1,4 +1,4 @@
-﻿capital = 1049 #Medan and Riouw
+capital = 1049 #Medan and Riouw
 
 recruit_character = INS_syarif_kasim
 
@@ -66,3 +66,9 @@ recruit_character = SP1110_SSI_07
 recruit_character = SP1110_SSI_08
 recruit_character = SP1110_SSI_09
 recruit_character = SP1110_SSI_10
+# SP128 additional staff
+recruit_character = SP128_SSI_01
+recruit_character = SP128_SSI_02
+recruit_character = SP128_SSI_03
+recruit_character = SP128_SSI_04
+recruit_character = SP128_SSI_05

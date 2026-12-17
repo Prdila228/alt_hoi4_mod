@@ -1,4 +1,4 @@
-﻿capital = 1050 #Atjeh
+capital = 1050 #Atjeh
 
 recruit_character = INS_alauddin_syah
 
@@ -66,3 +66,9 @@ recruit_character = SP1110_ATJ_07
 recruit_character = SP1110_ATJ_08
 recruit_character = SP1110_ATJ_09
 recruit_character = SP1110_ATJ_10
+# SP128 additional staff
+recruit_character = SP128_ATJ_01
+recruit_character = SP128_ATJ_02
+recruit_character = SP128_ATJ_03
+recruit_character = SP128_ATJ_04
+recruit_character = SP128_ATJ_05

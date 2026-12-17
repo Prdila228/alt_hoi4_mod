@@ -1,4 +1,4 @@
-﻿capital = 440 
+capital = 440 
 
 set_research_slots = 2
 # Starting tech
@@ -64,3 +64,9 @@ recruit_character = SP1110_KHL_07
 recruit_character = SP1110_KHL_08
 recruit_character = SP1110_KHL_09
 recruit_character = SP1110_KHL_10
+# SP128 additional staff
+recruit_character = SP128_KHL_01
+recruit_character = SP128_KHL_02
+recruit_character = SP128_KHL_03
+recruit_character = SP128_KHL_04
+recruit_character = SP128_KHL_05

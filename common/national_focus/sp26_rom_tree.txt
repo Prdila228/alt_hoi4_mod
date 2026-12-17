@@ -976,10 +976,10 @@ id = ROM_war_with_austria_hungary
         add_war_support = 0.15
         add_political_power = 100
         if = { limit = { 76 = { is_owned_by = AUS } NOT = { has_war_with = AUS is_in_faction_with = AUS } }
-            create_wargoal = { type = take_state_focus target = AUS generator = { 76 }  expiry = 3650}
+            create_wargoal = { type = take_state_focus target = AUS generator = { 76 }  expire = 3650}
         }
         else_if = { limit = { 76 = { is_owned_by = HUN } NOT = { has_war_with = HUN is_in_faction_with = HUN } }
-            create_wargoal = { type = take_state_focus target = HUN generator = { 76 }  expiry = 3650}
+            create_wargoal = { type = take_state_focus target = HUN generator = { 76 }  expire = 3650}
         }
     }
 }
@@ -1859,7 +1859,7 @@ ai_will_do = { factor = 45 }
     prerequisite = { focus = ROM_balkan_patron }
     available = { has_government = fascism }
     completion_reward = {
-            create_wargoal = { type = annex_everything target = BUL  expiry = 3650}
+            create_wargoal = { type = annex_everything target = BUL  expire = 3650}
         }
     }
 focus = {
@@ -1887,7 +1887,7 @@ ai_will_do = { factor = 45 }
     prerequisite = { focus = ROM_claim_bulgaria }
     available = { has_government = fascism }
     completion_reward = {
-            create_wargoal = { type = annex_everything target = GRE  expiry = 3650}
+            create_wargoal = { type = annex_everything target = GRE  expire = 3650}
         }
     }
 focus = {
@@ -1899,7 +1899,7 @@ ai_will_do = { factor = 45 }
     cost = 7
     prerequisite = { focus = ROM_claim_greece }
     completion_reward = {
-                create_wargoal = { type = annex_everything target = YUG  expiry = 3650}
+                create_wargoal = { type = annex_everything target = YUG  expire = 3650}
             }
         }
 focus = {
@@ -1911,7 +1911,7 @@ ai_will_do = { factor = 45 }
     cost = 10
     prerequisite = { focus = ROM_break_yugoslav_pact }
     completion_reward = {
-        create_wargoal = { type = annex_everything target = ITA  expiry = 3650}
+        create_wargoal = { type = annex_everything target = ITA  expire = 3650}
         every_state = {
             limit = { is_owned_by = ITA }
             add_core_of = ROM

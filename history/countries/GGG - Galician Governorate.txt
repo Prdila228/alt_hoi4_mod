@@ -1,4 +1,4 @@
-﻿SOV = { set_autonomy = { target = GGG autonomy_state = autonomy_sp64_galician_governorate freedom_level = 0.15 } }
+SOV = { set_autonomy = { target = GGG autonomy_state = autonomy_sp64_galician_governorate freedom_level = 0.15 } }
 capital = 91
 set_research_slots = 2
 set_stability = 0.55
@@ -44,3 +44,10 @@ recruit_character = SP1110_GGG_07
 recruit_character = SP1110_GGG_08
 recruit_character = SP1110_GGG_09
 recruit_character = SP1110_GGG_10
+# SP128 additional staff
+recruit_character = SP128_GGG_01
+recruit_character = SP128_GGG_02
+recruit_character = SP128_GGG_03
+recruit_character = SP128_GGG_04
+recruit_character = SP128_GGG_05
+recruit_character = ZUN_melnyk

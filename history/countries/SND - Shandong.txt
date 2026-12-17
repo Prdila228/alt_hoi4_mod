@@ -1,4 +1,4 @@
-﻿capital = 1038 # Jinan
+capital = 1038 # Jinan
 
 
 
@@ -150,3 +150,9 @@ recruit_character = SP1110_SND_07
 recruit_character = SP1110_SND_08
 recruit_character = SP1110_SND_09
 recruit_character = SP1110_SND_10
+# SP128 additional staff
+recruit_character = SP128_SND_01
+recruit_character = SP128_SND_02
+recruit_character = SP128_SND_03
+recruit_character = SP128_SND_04
+recruit_character = SP128_SND_05

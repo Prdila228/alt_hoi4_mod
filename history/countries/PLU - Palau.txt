@@ -1,4 +1,4 @@
-﻿capital = 647 #Palau
+capital = 647 #Palau
 
 # Starting tech
 set_technology = {
@@ -33,3 +33,9 @@ recruit_character = SP1110_PLU_07
 recruit_character = SP1110_PLU_08
 recruit_character = SP1110_PLU_09
 recruit_character = SP1110_PLU_10
+# SP128 additional staff
+recruit_character = SP128_PLU_01
+recruit_character = SP128_PLU_02
+recruit_character = SP128_PLU_03
+recruit_character = SP128_PLU_04
+recruit_character = SP128_PLU_05

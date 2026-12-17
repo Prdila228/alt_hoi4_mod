@@ -1,9 +1,9 @@
-version="1.12.7"
+version="1.12.8"
 tags={
  "Alternative History"
  "Gameplay"
 }
-name="The Sixtus Peace: 1936 (v1.12.7 Original Law Definitions)"
+name="The Sixtus Peace: 1936 (v1.12.8 Staff and Script Repair)"
 supported_version="1.20.*"
 replace_path="common/national_focus"
 replace_path="common/ideas"

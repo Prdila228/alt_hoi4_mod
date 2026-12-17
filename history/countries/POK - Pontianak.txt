@@ -1,4 +1,4 @@
-﻿capital = 334 #Kalimantan Barat
+capital = 334 #Kalimantan Barat
 
 recruit_character = INS_syarif_muhammad_alkadrie
 
@@ -66,3 +66,9 @@ recruit_character = SP1110_POK_07
 recruit_character = SP1110_POK_08
 recruit_character = SP1110_POK_09
 recruit_character = SP1110_POK_10
+# SP128 additional staff
+recruit_character = SP128_POK_01
+recruit_character = SP128_POK_02
+recruit_character = SP128_POK_03
+recruit_character = SP128_POK_04
+recruit_character = SP128_POK_05

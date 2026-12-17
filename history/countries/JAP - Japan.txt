@@ -1,4 +1,4 @@
-﻿capital = 282 # Tokyo/Kanto
+capital = 282 # Tokyo/Kanto
 
 # Starting Stats
 set_stability = 0.2 # Was one of the countries in roughest internal shape at this point in time, coup happens not even 2 months into the game
@@ -1864,3 +1864,9 @@ recruit_character = SP1110_JAP_06
 recruit_character = SP1110_JAP_08
 recruit_character = SP1110_JAP_09
 recruit_character = SP1110_JAP_10
+# SP128 additional staff
+recruit_character = SP128_JAP_01
+recruit_character = SP128_JAP_02
+recruit_character = SP128_JAP_03
+recruit_character = SP128_JAP_04
+recruit_character = SP128_JAP_05

@@ -1,4 +1,4 @@
-﻿capital = 536 #Sapporo
+capital = 536 #Sapporo
 
 # Starting tech
 set_technology = {
@@ -33,3 +33,9 @@ recruit_character = SP1110_ANU_07
 recruit_character = SP1110_ANU_08
 recruit_character = SP1110_ANU_09
 recruit_character = SP1110_ANU_10
+# SP128 additional staff
+recruit_character = SP128_ANU_01
+recruit_character = SP128_ANU_02
+recruit_character = SP128_ANU_03
+recruit_character = SP128_ANU_04
+recruit_character = SP128_ANU_05

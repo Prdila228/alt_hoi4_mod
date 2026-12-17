@@ -1,0 +1,4 @@
+sp128_successor_rule_group = {
+ default_rule = sp128_successor_open_rule
+ rules = { sp128_successor_open_rule sp122_successor_joining_rule }
+}

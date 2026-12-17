@@ -1,4 +1,4 @@
-﻿capital = 312
+capital = 312
 
 oob = "HON_1936"
 
@@ -65,3 +65,9 @@ recruit_character = SP1110_HON_07
 recruit_character = SP1110_HON_08
 recruit_character = SP1110_HON_09
 recruit_character = SP1110_HON_10
+# SP128 additional staff
+recruit_character = SP128_HON_01
+recruit_character = SP128_HON_02
+recruit_character = SP128_HON_03
+recruit_character = SP128_HON_04
+recruit_character = SP128_HON_05

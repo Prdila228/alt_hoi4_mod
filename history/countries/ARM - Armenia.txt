@@ -1,4 +1,4 @@
-﻿capital = 354
+capital = 354
 set_research_slots = 3
 set_technology = {
 	infantry_weapons = 1
@@ -114,3 +114,9 @@ recruit_character = SP1110_ARM_07
 recruit_character = SP1110_ARM_08
 recruit_character = SP1110_ARM_09
 recruit_character = SP1110_ARM_10
+# SP128 additional staff
+recruit_character = SP128_ARM_01
+recruit_character = SP128_ARM_02
+recruit_character = SP128_ARM_03
+recruit_character = SP128_ARM_04
+recruit_character = SP128_ARM_05

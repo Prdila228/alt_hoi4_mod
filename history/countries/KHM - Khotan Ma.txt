@@ -1,4 +1,4 @@
-﻿capital = 1042 # Khotan
+capital = 1042 # Khotan
 
 
 
@@ -81,3 +81,9 @@ recruit_character = SP1110_KHM_07
 recruit_character = SP1110_KHM_08
 recruit_character = SP1110_KHM_09
 recruit_character = SP1110_KHM_10
+# SP128 additional staff
+recruit_character = SP128_KHM_01
+recruit_character = SP128_KHM_02
+recruit_character = SP128_KHM_03
+recruit_character = SP128_KHM_04
+recruit_character = SP128_KHM_05

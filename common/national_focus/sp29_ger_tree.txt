@@ -855,7 +855,7 @@ focus_tree = {
   cancel_if_invalid = yes
   ai_will_do = { factor = 75 modifier = { factor = 0 SP109_GER_claims_pending = yes } }
   completion_reward = {
-   if = { limit = { country_exists = AUS NOT = { has_war_with = AUS has_wargoal_against = AUS is_in_faction_with = AUS } } create_wargoal = { type = annex_everything target = AUS expiry = 3650 } }
+   if = { limit = { country_exists = AUS NOT = { has_war_with = AUS has_wargoal_against = AUS is_in_faction_with = AUS } } create_wargoal = { type = annex_everything target = AUS expire = 3650 } }
    add_war_support = 0.03
    army_experience = 25 add_command_power = 20 }
  }

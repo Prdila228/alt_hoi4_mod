@@ -1,4 +1,4 @@
-﻿capital = 319
+capital = 319
 
 oob = "DOM_1936"
 
@@ -65,3 +65,9 @@ recruit_character = SP1110_DOM_07
 recruit_character = SP1110_DOM_08
 recruit_character = SP1110_DOM_09
 recruit_character = SP1110_DOM_10
+# SP128 additional staff
+recruit_character = SP128_DOM_01
+recruit_character = SP128_DOM_02
+recruit_character = SP128_DOM_03
+recruit_character = SP128_DOM_04
+recruit_character = SP128_DOM_05
