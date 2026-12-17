@@ -22,29 +22,29 @@ state={
 			infrastructure = 4
 			industrial_complex = 3
 			549 = {
-				bunker = 10
+				bunker = 2
 
 			}
 			678 = {
-				bunker = 10
+				bunker = 2
 
 			}
 			3629 = {
-				bunker = 10
+				bunker = 2
 
 			}
 			6529 = {
-				bunker = 10
+				bunker = 2
 			}
 			9503 = {
-				bunker = 10
+				bunker = 2
 			}
 			9559 = {
-				bunker = 10
+				bunker = 2
 
 			}
 			11502 = {
-				bunker = 10
+				bunker = 2
 
 			}
 			anti_air_building = 5

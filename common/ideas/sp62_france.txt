@@ -120,7 +120,7 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				production_speed_buildings_factor = 0.10
+
 				production_speed_buildings_factor = 0.08
 				industrial_capacity_factory = 0.03
 			}

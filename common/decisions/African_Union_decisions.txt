@@ -1,0 +1,1 @@
+# Disabled: obsolete vanilla categories are not defined in the Sixtus scenario.

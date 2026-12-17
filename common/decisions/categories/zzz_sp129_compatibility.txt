@@ -1,0 +1,3 @@
+# Inactive categories for retired references.
+AST_vichy_out_of_africa_cat = { icon = generic_political_discourse allowed = { always = no } visible = { always = no } }
+SP129_retired_vanilla_decisions = { icon = generic_political_discourse allowed = { always = no } visible = { always = no } }
