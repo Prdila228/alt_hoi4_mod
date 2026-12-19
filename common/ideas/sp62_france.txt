@@ -351,7 +351,7 @@ ideas = {
 			picture = SP36_idea_b6e5156cdb7484
 			allowed = { original_tag = FRA }
 			modifier = {
-				army_attack_factor = 0.15
+				army_attack_factor = 0.05
 				recruitable_population_factor = 0.10
 				industrial_capacity_factory = 0.10
 			}
@@ -364,8 +364,8 @@ ideas = {
 			allowed = { original_tag = FRA }
 			modifier = {
 				political_power_factor = 0.10
-				army_attack_factor = 0.10
-				army_defence_factor = 0.10
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
 			}
 		}
 
@@ -373,8 +373,8 @@ ideas = {
 			picture = SP36_idea_3877287aeb4a80
 			allowed = { original_tag = FRA }
 			modifier = {
-				army_attack_factor = 0.15
-				army_org_factor = 0.10
+				army_attack_factor = 0.05
+				army_org_factor = 0.05
 				planning_speed = 0.10
 			}
 		}
@@ -417,8 +417,8 @@ ideas = {
 			picture = SP36_idea_a8e98dcff862cf
 			allowed = { original_tag = FRA }
 			modifier = {
-				army_attack_factor = 0.10
-				army_org_factor = 0.15
+				army_attack_factor = 0.05
+				army_org_factor = 0.05
 				industrial_capacity_factory = 0.10
 			}
 		}
@@ -506,7 +506,6 @@ ideas = {
 			allowed = { original_tag = FRA }
 			modifier = {
 				army_org_factor = 0.10
-				army_attack_factor = 0.05
 			}
 		}
 
@@ -533,9 +532,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				army_attack_factor = 0.15
-				army_defence_factor = 0.20
-				army_morale_factor = 0.10
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
 			}
 		}
 
@@ -544,9 +542,8 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				army_attack_factor = 0.15
-				army_defence_factor = 0.20
-				army_morale_factor = 0.10
+			army_attack_factor = 0.05
+			army_defence_factor = 0.05
 			}
 		}
 
