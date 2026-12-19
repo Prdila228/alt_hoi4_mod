@@ -2,9 +2,9 @@ focus_tree = {
     id = fra_tree
 
     country = {
-        factor = 0
+        factor = 20000
         modifier = {
-            add = 1000000
+            add = 10
             original_tag = FRA
         }
     }
@@ -465,7 +465,7 @@ focus_tree = {
             has_country_flag = FRA_path_popular_front
         }
         completion_reward = {
-			
+			set_cosmetic_tag = FRA_democratic
             country_event = { id = sp94_fra.2023 }
             set_politics = { ruling_party = communism elections_allowed = yes } set_popularities = { democratic = 10 fascism = 10 neutrality = 10 communism = 70 }
             promote_character = SP26_FRA_communist_leader
@@ -695,7 +695,6 @@ focus_tree = {
         }
         completion_reward = {
             country_event = { id = sp94_fra.2038 }
-            add_political_power = 75
         }
     }
 
@@ -1122,6 +1121,7 @@ focus_tree = {
                         add_ideas = FRA_franco_danubian_pact
         }
     }
+#ЭКОНОМИКА
     focus = {
         id = FRA_ECO_NEW_DIRECTION
         icon = GFX_SP36_goal_033ce3f1e1b4c7
@@ -1134,14 +1134,14 @@ focus_tree = {
                 has_country_flag = FRA_path_republican
                 has_country_flag = FRA_path_nationalist
                 has_country_flag = FRA_path_royalist
-				has_country_flag = FRA_path_laval has_country_flag = FRA_path_marin has_country_flag = FRA_path_reynaud
+				has_country_flag = FRA_path_laval
             }
         }
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
                 add_extra_state_shared_building_slots = 3
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
             }
         }
     }
@@ -1159,7 +1159,7 @@ focus_tree = {
 			}
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1174,7 +1174,7 @@ focus_tree = {
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1215,7 +1215,7 @@ focus = {
             limit = { is_core_of = FRA }
             add_building_construction = {
                 type = industrial_complex
-                level = 2
+                level = 1
                 instant_build = yes
             }
         }
@@ -1242,7 +1242,7 @@ focus = {
             limit = { is_core_of = FRA }
             add_building_construction = {
                 type = industrial_complex
-                level = 3
+                level = 1
                 instant_build = yes
             }
         }
@@ -1260,7 +1260,7 @@ focus = {
 			remove_ideas = { FRA_market_economy }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1277,7 +1277,7 @@ focus = {
 			add_ideas = { FRA_market_economy3 }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1311,7 +1311,7 @@ focus = {
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1326,7 +1326,7 @@ focus = {
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1341,7 +1341,7 @@ focus = {
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1357,7 +1357,7 @@ focus = {
 			add_ideas = { FRA_social_economy2 }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1374,7 +1374,7 @@ focus = {
 			add_ideas = { FRA_social_economy3 }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1389,7 +1389,7 @@ focus = {
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1404,7 +1404,7 @@ focus = {
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1420,7 +1420,7 @@ focus = {
 			add_ideas = { FRA_research }
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1435,7 +1435,7 @@ focus = {
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
             }
         }
     }
@@ -1449,7 +1449,7 @@ focus = {
         completion_reward = {
             random_owned_controlled_state = {
                 limit = { is_core_of = FRA }
-                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
             }
         }
     }
@@ -1473,7 +1473,7 @@ focus = {
         y = 0
         cost = 10
 		available = {
-			OR = { has_completed_focus = FRA_rep_reconciliation has_completed_focus = FRA_reynaud_revived_republic }
+			has_completed_focus = FRA_rep_reconciliation
 		}
         completion_reward = {
             add_ideas = FRA_democratic_unity
@@ -1634,6 +1634,8 @@ focus = {
             add_ideas = FRA_united_europe_spirit
         }
     }
+
+    # COMMUNIST PATH — RED EUROPE
 
     focus = {
         id = FRA_international_revolution
@@ -1819,6 +1821,8 @@ focus = {
             }
         }
     }
+
+    # FASCIST PATH — CONTINENTAL PACT
 
     focus = {
         id = FRA_continental_pact
@@ -2009,6 +2013,8 @@ focus = {
         }
     }
 
+    # MONARCHIST PATH — CROWN AND FATHERLAND
+
     focus = {
         id = FRA_crown_and_fatherland
         icon = GFX_SP36_goal_904ed3ec663c00
@@ -2157,6 +2163,7 @@ focus = {
             add_command_power = 20
         }
     }
+# MILITARY BRANCH — ARMY REFORM
 
     focus = {
         id = FRA_army_reorganization
@@ -2514,20 +2521,22 @@ focus = {
             }
         }
     }
+	# 1. Верхний фокус ветки
 	focus = {
 	    id = FRA_laval_authority_and_order
 	    icon = GFX_focus_generic_treaty
-	    x = 62
-	    y = 0
+	    x = 8
+	    y = 8
 	    cost = 5
-		available = { has_country_flag = FRA_path_laval has_government = neutrality }
- prerequisite = { focus = FRA_common_power_resolution }
+		available = {
+			always = no
+		}
 	    ai_will_do = {
          factor = 10
 	    }
-	
- completion_reward = { promote_character = SP132_FRA_pierre_laval_dictatorship }
-}
+	}
+
+	# 2. Левая колонка — 1-й ряд
 	focus = {
 		id = FRA_laval_decree_governance
 		icon = GFX_SP100_goal_5089b58698e258
@@ -2545,6 +2554,8 @@ focus = {
 					add_ideas = FRA_authority_laval
 		}
 	}
+
+	# 3. Правая колонка — 1-й ряд
 	focus = {
 		id = FRA_laval_deflationary_budget
 		icon = GFX_SP100_goal_43e3506ec1262b
@@ -2563,8 +2574,7 @@ focus = {
 			limit = {
 				is_core_of = ROOT
 			}
-			add_extra_state_shared_building_slots = 3
- add_building_construction = {
+			add_building_construction = {
 				type = industrial_complex
 				level = 3
 				instant_build = yes
@@ -2572,6 +2582,8 @@ focus = {
 			}
 		}
 	}
+
+	# 4. Левая колонка — 2-й ряд
 	focus = {
 		id = FRA_laval_taming_the_street
 		icon = GFX_NFA_relax_censor
@@ -2589,6 +2601,8 @@ focus = {
 			add_ideas = FRA_laval_media
 		}
 	}
+
+	# 5. Правая колонка — 2-й ряд
 	focus = {
 		id = FRA_laval_technocratic_cabinet
 		icon = GFX_SP51_goal_476efdf76f978b
@@ -2607,8 +2621,7 @@ focus = {
 			limit = {
 				is_core_of = ROOT
 			}
-			add_extra_state_shared_building_slots = 4
- add_building_construction = {
+			add_building_construction = {
 				type = industrial_complex
 				level = 4
 				instant_build = yes
@@ -2618,8 +2631,7 @@ focus = {
 			limit = {
 				is_core_of = ROOT
 			}
-			add_extra_state_shared_building_slots = 4
- add_building_construction = {
+			add_building_construction = {
 				type = industrial_complex
 				level = 4
 				instant_build = yes
@@ -2644,7 +2656,7 @@ focus = {
 			}
 
 			completion_reward = {
-				
+				set_cosmetic_tag = FRA_democratic
 				set_politics = {
 					ruling_party = neutrality
 					elections_allowed = yes
@@ -2665,7 +2677,8 @@ focus = {
 					long_name = FRA_democratic_alliance_long
 					name = FRA_democratic_alliance
 				}
-				promote_character = SP132_FRA_pierre_laval_dictatorship
+				promote_character = FRA_paul_reynaud
+				promote_character = FRA_pierre_laval_dictatorship
 			}
 		}
 	focus = {
@@ -2686,8 +2699,7 @@ focus = {
 			limit = {
 				is_core_of = ROOT
 			}
-			add_extra_state_shared_building_slots = 4
- add_building_construction = {
+			add_building_construction = {
 				type = industrial_complex
 				level = 4
 				instant_build = yes
@@ -2695,6 +2707,8 @@ focus = {
 			}
 		}
 	}
+
+	# 8. Правая колонка — 3-й ряд
 	focus = {
 		id = FRA_laval_trade_and_franc
 		icon = GFX_SP51_goal_ef13e0a5e949cc
@@ -2712,6 +2726,8 @@ focus = {
 			add_ideas = FRA_laval_trade_and_franc 
 		}
 	}
+
+	# 9. Левая колонка — 4-й ряд
 	focus = {
 		id = FRA_defend_the_franc
 		icon = GFX_SP100_goal_e8237ed7003b34
@@ -2729,6 +2745,8 @@ focus = {
 			add_ideas = FRA_Austerity_Measures
 		}
 	}
+
+	# 10. Правая колонка — 4-й ряд
 	focus = {
 		id = FRA_laval_subjugate_the_judiciary
 		icon = GFX_SP100_goal_b371fd26e90014
@@ -2746,6 +2764,8 @@ focus = {
 			add_ideas = FRA_protection_of_private_property
 		}
 	}
+
+	# 11. Центральный узел блока 2
 	focus = {
 		id = FRA_national_recowery
 		icon = GFX_NFA_national_recovery
@@ -2764,6 +2784,8 @@ focus = {
 			add_ideas = FRA_conservative_republic
 		}
 	}
+
+	# 12. Финальный фокус (под портрет Лаваля)
 	focus = {
 		id = FRA_laval_arbiter_of_peace
 		icon = GFX_focus_piere_laval
@@ -2782,8 +2804,7 @@ focus = {
 			limit = {
 				is_core_of = ROOT
 			}
-			add_extra_state_shared_building_slots = 2
- add_building_construction = {
+			add_building_construction = {
 				type = industrial_complex
 				level = 2
 				instant_build = yes
@@ -2791,22 +2812,26 @@ focus = {
 		}
 		}
 	}
+	##################################################
+	# 1. ВЕТКА ЛУИ МАРЭНА (Консервативный национализм)
+	##################################################
+
+	# 1.1 Лидер Республиканской федерации
 	focus = {
 	    id = FRA_marin_federation
 	    icon = GFX_NFA_Marin
-	    x = 66
-	    y = 0
+	    x = 4
+	    y = 11
 	    cost = 5
 	    ai_will_do = {
          factor = 10
 			}
 			
-		available = { has_country_flag = FRA_path_marin has_government = neutrality }
- prerequisite = { focus = FRA_common_power_resolution }
+		available = {
+			always = no
+		}
 
 	    completion_reward = {
- promote_character = SP132_FRA_louis_marin
- 
          add_stability = 0.05
          add_political_power = 75
          add_popularity = {
@@ -2816,6 +2841,8 @@ focus = {
          add_ideas = FRA_marin_federation_idea
 	    }
 	}
+
+	# 1.2 Моральный порядок и традиционная семья
 	focus = {
 		id = FRA_marin_moral_order
 		icon = GFX_SP51_goal_9809f698dae31b
@@ -2838,6 +2865,8 @@ focus = {
 			add_ideas = FRA_moral_order_idea
 		}
 	}
+
+	# 1.3 Армия превыше бюджета
 	focus = {
 	    id = FRA_marin_army_first
 	    icon = GFX_SP55_goal_22d97bdc6b71b8
@@ -2869,6 +2898,8 @@ focus = {
          add_ideas = FRA_army_first_idea
 	    }
 	}
+
+	# 1.4 Социальный патернализм
 	focus = {
 		id = FRA_marin_social_paternalism
 		icon = GFX_SP55_goal_abe7838e9ddc3d
@@ -2887,6 +2918,8 @@ focus = {
 			add_ideas = FRA_social_paternalism_idea
 		}
 	}
+
+	# 1.5 Никаких уступок врагу
 	focus = {
 		id = FRA_marin_no_appeasement
 		icon = GFX_NFA_Third_Republic_Triumphant
@@ -2905,22 +2938,28 @@ focus = {
 			add_ideas = FRA_unyielding_patriotism_idea
 		}
 	}
+
+
+	##################################################
+	# 2. ВЕТКА ПОЛЯ РЕЙНО (Либеральный реформатор)
+	##################################################
+
+	# 2.1 Пакет декретов Рейно
 	focus = {
 	    id = FRA_reynaud_decree_package
 	    icon = GFX_NFA_Reynaud
-	    x = 70
-	    y = 0
+	    x = 0
+	    y = 11
 	    cost = 5
 	    ai_will_do = {
          factor = 10
 	    }
 		
-			available = { has_country_flag = FRA_path_reynaud has_government = democratic }
- prerequisite = { focus = FRA_common_power_resolution }
+			available = {
+				always = no
+			}
 
 	    completion_reward = {
- promote_character = SP132_FRA_paul_reynaud
- 
          add_stability = -0.05
          add_political_power = 50
          add_popularity = {
@@ -2930,6 +2969,8 @@ focus = {
          add_ideas = FRA_reynaud_turnaround_idea
 	    }
 	}
+
+	# 2.2 Отказ от золотого стандарта и возврат капиталов
 	focus = {
 		id = FRA_reynaud_abandon_gold
 		icon = GFX_SP55_goal_a88f576177a682
@@ -2962,6 +3003,8 @@ focus = {
 			add_ideas = FRA_capital_return_idea
 		}
 	}
+
+	# 2.3 Подавление забастовок и гибкая неделя
 	focus = {
 		id = FRA_reynaud_flexible_workweek
 		icon = GFX_SP100_goal_0edf93275d48a1
@@ -2984,6 +3027,8 @@ focus = {
 			add_ideas = FRA_flexible_workweek_idea
 		}
 	}
+
+	# 2.4 Доктрина де Голля и танковые корпуса
 	focus = {
 		id = FRA_reynaud_armor_corps
 		icon = GFX_SP100_goal_0a2bc91a929e17
@@ -2999,7 +3044,7 @@ focus = {
 		}
 
 		completion_reward = {
-			remove_ideas = FRA_great_war_legacy
+			remove_ideas = FRA_inefficient_economy_2
 			add_tech_bonus = {
 				name = FRA_reynaud_armor_bonus
 				bonus = 1.0
@@ -3008,6 +3053,8 @@ focus = {
 			}
 		}
 	}
+
+	# 2.5 Возрождённая Республика
 	focus = {
 		id = FRA_reynaud_revived_republic
 		icon = GFX_NFA_Populist_Democracy
@@ -3022,10 +3069,11 @@ focus = {
 		}
 
 		completion_reward = {
-			remove_ideas = FRA_political_instability
+			remove_ideas = FRA_disjointed_government
 			add_ideas = FRA_revived_republic_idea
 		}
 	}
+# 1. Начальный фокус ветки
 	focus = {
 		id = FRA_support_russian_whites
 		icon = GFX_SP100_goal_13cbf81defcc88
@@ -3033,7 +3081,13 @@ focus = {
 		y = 0
 		cost = 5
 
-		available = { NOT = { has_government = communism } country_exists = WHT country_exists = RSF WHT = { has_war_with = RSF } }
+		available = {
+			NOT = { has_government = communism }
+			any_country = {
+				original_tag = SOV
+				has_civil_war = yes
+			}
+		}
 
 		ai_will_do = {
 			factor = 10
@@ -3043,6 +3097,8 @@ focus = {
 			add_ideas = NFA_volunteer_white_spirit
 		}
 	}
+
+	# 2. Взаимоисключающий выбор №1: Ставка на Белое движение
 	focus = {
 		id = FRA_back_white_army
 		icon = GFX_SP36_goal_54754bd2a59e5f
@@ -3058,13 +3114,10 @@ focus = {
 		}
 
 		completion_reward = {
- remove_ideas = NFA_volunteer_white_spirit add_ideas = FRA_white_intervention_spirit_2
- 
 			set_country_flag = FRA_russian_cw_backed_whites
 			every_country = {
 				limit = {
 					original_tag = WHT
-                    exists = yes
 					NOT = { has_government = communism }
 				}
 				FRA = {
@@ -3082,6 +3135,8 @@ focus = {
 			}
 		}
 	}
+
+	# 3. Взаимоисключающий выбор №2: Ставка на национальные движения
 	focus = {
 		id = FRA_back_national_separatists
 		icon = GFX_SP100_goal_8e659101cb3b32
@@ -3099,7 +3154,7 @@ focus = {
 		completion_reward = {
 			set_country_flag = FRA_russian_cw_backed_nationalists
 			swap_ideas = {
-				remove_idea = NFA_volunteer_white_spirit
+				remove_idea = FRA_white_intervention_spirit
 				add_idea = FRA_white_intervention_spirit_2
 			}
 			# Отправляем снаряжение региональным/национальным государствам (подставь нужные теги при необходимости)
@@ -3131,6 +3186,8 @@ focus = {
 			}
 		}
 	}
+
+	# 4. Массовые поставки вооружения (общий фокус)
 	focus = {
 		id = FRA_russian_arms_convoy
 		icon = GFX_SP100_goal_32d1f217fac501
@@ -3174,6 +3231,8 @@ focus = {
 			}
 		}
 	}
+
+	# 5. Финальный фокус: Экспедиционный корпус (ещё больше добровольцев)
 	focus = {
 		id = FRA_french_expeditionary_corps_russia
 		icon = GFX_SP100_goal_f8e1aeeede3344
@@ -3195,6 +3254,7 @@ focus = {
 			add_war_support = 0.05
 		}
 	}
+# 1. Солидарность с пролетариатом Востока
 	focus = {
 		id = FRA_support_bolsheviks
 		icon = GFX_SP100_goal_917d87eddba86b
@@ -3202,7 +3262,15 @@ focus = {
 		y = 0
 		cost = 5
 
-		available = { has_government = communism country_exists = RSF country_exists = WHT RSF = { has_war_with = WHT } }
+		available = {
+			has_government = communism
+				any_country = {
+					country_exists = RSF
+			}
+				any_country = {
+					country_exists = WHT
+			}
+		}
 
 		ai_will_do = {
 			factor = 10
@@ -3212,6 +3280,8 @@ focus = {
 			add_ideas = NFA_volunteer_red_spirit
 		}
 	}
+
+	# 2. Поставки снаряжения Красной гвардии / РККА
 	focus = {
 		id = FRA_bolshevik_arms_aid
 		icon = GFX_SP36_goal_4606cae690e527
@@ -3233,7 +3303,6 @@ focus = {
 			every_country = {
 				limit = {
 					original_tag = RSF
-                    exists = yes
 				}
 				FRA = {
 					send_equipment = {
@@ -3251,3 +3320,4 @@ focus = {
 		}
 	}
 }
+
