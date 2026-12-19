@@ -940,6 +940,11 @@ recruit_character = SP26_FRA_nationists_leader
 recruit_character = SP26_FRA_communist_leader
 recruit_character = SP26_FRA_royalist_leader
 promote_character = SP26_FRA_start_leader
+recruit_character = SP132_FRA_louis_marin
+recruit_character = SP132_FRA_maurice_pujo
+recruit_character = SP132_FRA_paul_reynaud
+recruit_character = SP132_FRA_pierre_etienne_flandin
+recruit_character = SP132_FRA_pierre_laval_dictatorship
 
 # v1.10.6: national cabinet appointments
 recruit_character = SP1106_FRA_ernest_mercier

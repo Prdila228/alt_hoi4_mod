@@ -1,0 +1,7 @@
+characters = {
+ SP132_FRA_louis_marin = { name = FRA_louis_marin portraits = { civilian = { large = "gfx/leaders/major_and_regional_political_leaders/Portrait_NFA_Louis_Marin.png" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP132_FRA_maurice_pujo = { name = FRA_maurice_pujo portraits = { civilian = { large = "gfx/leaders/major_and_regional_political_leaders/Portrait_NFA_Maurice_Pujo.png" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+ SP132_FRA_paul_reynaud = { name = FRA_paul_reynaud portraits = { civilian = { large = "gfx/leaders/major_and_regional_political_leaders/Portrait_NFA_Paul_Reynaud.png" } } country_leader = { ideology = liberalism expire = "1965.1.1" } }
+ SP132_FRA_pierre_etienne_flandin = { name = FRA_pierre_etienne_flandin portraits = { civilian = { large = "gfx/leaders/major_and_regional_political_leaders/Portrait_NFA_Pierre_Etienne_Flandin.png" } } country_leader = { ideology = conservatism expire = "1965.1.1" } }
+ SP132_FRA_pierre_laval_dictatorship = { name = FRA_pierre_laval_dictatorship portraits = { civilian = { large = "gfx/leaders/major_and_regional_political_leaders/Portrait_NFA_Pierre_Laval.png" } } country_leader = { ideology = despotism expire = "1965.1.1" } }
+}

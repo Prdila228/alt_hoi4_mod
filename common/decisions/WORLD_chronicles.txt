@@ -1,0 +1,134 @@
+WORLD_chronicles = {
+
+    WORLD_lore_2 = {
+        icon = generic_political_discourse
+        visible = { always = yes }
+        days_re_enable = 1
+        complete_effect = {
+            country_event = { id = world_lore.2 }
+            hidden_effect = { clr_country_flag = WORLD_dummy }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    WORLD_lore_3 = {
+        icon = generic_political_discourse
+        visible = { always = yes }
+        days_re_enable = 1
+        complete_effect = {
+            country_event = { id = world_lore.3 }
+            hidden_effect = { clr_country_flag = WORLD_dummy }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    WORLD_lore_4 = {
+        icon = generic_research
+        visible = { always = yes }
+        days_re_enable = 1
+        complete_effect = {
+            country_event = { id = world_lore.4 }
+            hidden_effect = { clr_country_flag = WORLD_dummy }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    WORLD_lore_5 = {
+        icon = generic_nationalism
+        visible = { always = yes }
+        days_re_enable = 1
+        complete_effect = {
+            country_event = { id = world_lore.5 }
+            hidden_effect = { clr_country_flag = WORLD_dummy }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    WORLD_lore_6 = {
+        icon = generic_prepare_civil_war
+        visible = { always = yes }
+        days_re_enable = 1
+        complete_effect = {
+            country_event = { id = world_lore.6 }
+            hidden_effect = { clr_country_flag = WORLD_dummy }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    WORLD_lore_7 = {
+        icon = generic_military
+        visible = { always = yes }
+        days_re_enable = 1
+        complete_effect = {
+            country_event = { id = world_lore.7 }
+            hidden_effect = { clr_country_flag = WORLD_dummy }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    WORLD_lore_8 = {
+        icon = generic_military
+        visible = { always = yes }
+        days_re_enable = 1
+        complete_effect = {
+            country_event = { id = world_lore.8 }
+            hidden_effect = { clr_country_flag = WORLD_dummy }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    WORLD_lore_9 = {
+        icon = generic_political_discourse
+        visible = { always = yes }
+        days_re_enable = 1
+        complete_effect = {
+            country_event = { id = world_lore.9 }
+            hidden_effect = { clr_country_flag = WORLD_dummy }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    WORLD_lore_10 = {
+        icon = generic_military
+        visible = { always = yes }
+        days_re_enable = 1
+        complete_effect = {
+            country_event = { id = world_lore.10 }
+            hidden_effect = { clr_country_flag = WORLD_dummy }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    WORLD_lore_11 = {
+        icon = generic_nationalism
+        visible = { always = yes }
+        days_re_enable = 1
+        complete_effect = {
+            country_event = { id = world_lore.11 }
+            hidden_effect = { clr_country_flag = WORLD_dummy }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    WORLD_lore_12 = {
+        icon = generic_form_nation
+        visible = { always = yes }
+        days_re_enable = 1
+        complete_effect = {
+            country_event = { id = world_lore.12 }
+            hidden_effect = { clr_country_flag = WORLD_dummy }
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    WORLD_lore_13 = {
+        icon = generic_research
+        visible = { always = yes }
+        days_re_enable = 1
+        complete_effect = {
+            country_event = { id = world_lore.13 }
+            hidden_effect = { clr_country_flag = WORLD_dummy }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

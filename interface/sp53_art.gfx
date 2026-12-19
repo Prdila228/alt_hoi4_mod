@@ -1,452 +1,182 @@
 spriteTypes = {
- spriteType = { name = "GFX_SP53_goal_49873340925f54" texturefile = "gfx/interface/goals/SP53_goal_49873340925f54.dds" }
- spriteType = { name = "GFX_SP53_goal_49873340925f54_shine" texturefile = "gfx/interface/goals/SP53_goal_49873340925f54.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_49873340925f54.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_49873340925f54.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_d1f291e925afc7" texturefile = "gfx/interface/goals/SP53_goal_d1f291e925afc7.dds" }
- spriteType = { name = "GFX_SP53_goal_d1f291e925afc7_shine" texturefile = "gfx/interface/goals/SP53_goal_d1f291e925afc7.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_d1f291e925afc7.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_d1f291e925afc7.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_8888b34eeba0dc" texturefile = "gfx/interface/goals/SP53_goal_8888b34eeba0dc.dds" }
- spriteType = { name = "GFX_SP53_goal_8888b34eeba0dc_shine" texturefile = "gfx/interface/goals/SP53_goal_8888b34eeba0dc.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_8888b34eeba0dc.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_8888b34eeba0dc.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_12c2fc4915204a" texturefile = "gfx/interface/goals/SP53_goal_12c2fc4915204a.dds" }
- spriteType = { name = "GFX_SP53_goal_12c2fc4915204a_shine" texturefile = "gfx/interface/goals/SP53_goal_12c2fc4915204a.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_12c2fc4915204a.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_12c2fc4915204a.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_87dc571304e949" texturefile = "gfx/interface/goals/SP53_goal_87dc571304e949.dds" }
- spriteType = { name = "GFX_SP53_goal_87dc571304e949_shine" texturefile = "gfx/interface/goals/SP53_goal_87dc571304e949.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_87dc571304e949.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_87dc571304e949.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_9f7d4751db4fdd" texturefile = "gfx/interface/goals/SP53_goal_9f7d4751db4fdd.dds" }
- spriteType = { name = "GFX_SP53_goal_9f7d4751db4fdd_shine" texturefile = "gfx/interface/goals/SP53_goal_9f7d4751db4fdd.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_9f7d4751db4fdd.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_9f7d4751db4fdd.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_40d079ffa247aa" texturefile = "gfx/interface/goals/SP53_goal_40d079ffa247aa.dds" }
- spriteType = { name = "GFX_SP53_goal_40d079ffa247aa_shine" texturefile = "gfx/interface/goals/SP53_goal_40d079ffa247aa.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_40d079ffa247aa.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_40d079ffa247aa.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_cab5fa9ea1ea76" texturefile = "gfx/interface/goals/SP53_goal_cab5fa9ea1ea76.dds" }
- spriteType = { name = "GFX_SP53_goal_cab5fa9ea1ea76_shine" texturefile = "gfx/interface/goals/SP53_goal_cab5fa9ea1ea76.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_cab5fa9ea1ea76.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_cab5fa9ea1ea76.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_bb964885f8f8d2" texturefile = "gfx/interface/goals/SP53_goal_bb964885f8f8d2.dds" }
- spriteType = { name = "GFX_SP53_goal_bb964885f8f8d2_shine" texturefile = "gfx/interface/goals/SP53_goal_bb964885f8f8d2.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_bb964885f8f8d2.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_bb964885f8f8d2.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_5ecd46f7943e07" texturefile = "gfx/interface/goals/SP53_goal_5ecd46f7943e07.dds" }
- spriteType = { name = "GFX_SP53_goal_5ecd46f7943e07_shine" texturefile = "gfx/interface/goals/SP53_goal_5ecd46f7943e07.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_5ecd46f7943e07.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_5ecd46f7943e07.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_b2079fada56ab3" texturefile = "gfx/interface/goals/SP53_goal_b2079fada56ab3.dds" }
- spriteType = { name = "GFX_SP53_goal_b2079fada56ab3_shine" texturefile = "gfx/interface/goals/SP53_goal_b2079fada56ab3.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_b2079fada56ab3.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_b2079fada56ab3.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_81e553cea2ab45" texturefile = "gfx/interface/goals/SP53_goal_81e553cea2ab45.dds" }
- spriteType = { name = "GFX_SP53_goal_81e553cea2ab45_shine" texturefile = "gfx/interface/goals/SP53_goal_81e553cea2ab45.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_81e553cea2ab45.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_81e553cea2ab45.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_6a5d280233968b" texturefile = "gfx/interface/goals/SP53_goal_6a5d280233968b.dds" }
- spriteType = { name = "GFX_SP53_goal_6a5d280233968b_shine" texturefile = "gfx/interface/goals/SP53_goal_6a5d280233968b.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_6a5d280233968b.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_6a5d280233968b.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_41d0d4d92fe939" texturefile = "gfx/interface/goals/SP53_goal_41d0d4d92fe939.dds" }
- spriteType = { name = "GFX_SP53_goal_41d0d4d92fe939_shine" texturefile = "gfx/interface/goals/SP53_goal_41d0d4d92fe939.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_41d0d4d92fe939.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_41d0d4d92fe939.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_7660f0db6f4026" texturefile = "gfx/interface/goals/SP53_goal_7660f0db6f4026.dds" }
- spriteType = { name = "GFX_SP53_goal_7660f0db6f4026_shine" texturefile = "gfx/interface/goals/SP53_goal_7660f0db6f4026.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_7660f0db6f4026.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_7660f0db6f4026.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_0b710c87fe2e75" texturefile = "gfx/interface/goals/SP53_goal_0b710c87fe2e75.dds" }
- spriteType = { name = "GFX_SP53_goal_0b710c87fe2e75_shine" texturefile = "gfx/interface/goals/SP53_goal_0b710c87fe2e75.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_0b710c87fe2e75.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_0b710c87fe2e75.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_2f4347695979ad" texturefile = "gfx/interface/goals/SP53_goal_2f4347695979ad.dds" }
- spriteType = { name = "GFX_SP53_goal_2f4347695979ad_shine" texturefile = "gfx/interface/goals/SP53_goal_2f4347695979ad.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_2f4347695979ad.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_2f4347695979ad.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_9ca5ffa79f0bc5" texturefile = "gfx/interface/goals/SP53_goal_9ca5ffa79f0bc5.dds" }
- spriteType = { name = "GFX_SP53_goal_9ca5ffa79f0bc5_shine" texturefile = "gfx/interface/goals/SP53_goal_9ca5ffa79f0bc5.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_9ca5ffa79f0bc5.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_9ca5ffa79f0bc5.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_5f8238a7683faf" texturefile = "gfx/interface/goals/SP53_goal_5f8238a7683faf.dds" }
- spriteType = { name = "GFX_SP53_goal_5f8238a7683faf_shine" texturefile = "gfx/interface/goals/SP53_goal_5f8238a7683faf.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_5f8238a7683faf.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_5f8238a7683faf.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_dd39561085abce" texturefile = "gfx/interface/goals/SP53_goal_dd39561085abce.dds" }
- spriteType = { name = "GFX_SP53_goal_dd39561085abce_shine" texturefile = "gfx/interface/goals/SP53_goal_dd39561085abce.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_dd39561085abce.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_dd39561085abce.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_23de512d619e22" texturefile = "gfx/interface/goals/SP53_goal_23de512d619e22.dds" }
- spriteType = { name = "GFX_SP53_goal_23de512d619e22_shine" texturefile = "gfx/interface/goals/SP53_goal_23de512d619e22.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_23de512d619e22.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_23de512d619e22.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_aca36dbe3c940b" texturefile = "gfx/interface/goals/SP53_goal_aca36dbe3c940b.dds" }
- spriteType = { name = "GFX_SP53_goal_aca36dbe3c940b_shine" texturefile = "gfx/interface/goals/SP53_goal_aca36dbe3c940b.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_aca36dbe3c940b.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_aca36dbe3c940b.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_52c963c344da93" texturefile = "gfx/interface/goals/SP53_goal_52c963c344da93.dds" }
- spriteType = { name = "GFX_SP53_goal_52c963c344da93_shine" texturefile = "gfx/interface/goals/SP53_goal_52c963c344da93.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_52c963c344da93.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_52c963c344da93.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_f462782081dbf1" texturefile = "gfx/interface/goals/SP53_goal_f462782081dbf1.dds" }
- spriteType = { name = "GFX_SP53_goal_f462782081dbf1_shine" texturefile = "gfx/interface/goals/SP53_goal_f462782081dbf1.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_f462782081dbf1.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_f462782081dbf1.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_25c6b72bc8670e" texturefile = "gfx/interface/goals/SP53_goal_25c6b72bc8670e.dds" }
- spriteType = { name = "GFX_SP53_goal_25c6b72bc8670e_shine" texturefile = "gfx/interface/goals/SP53_goal_25c6b72bc8670e.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_25c6b72bc8670e.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_25c6b72bc8670e.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_d5a3a40975a1b2" texturefile = "gfx/interface/goals/SP53_goal_d5a3a40975a1b2.dds" }
- spriteType = { name = "GFX_SP53_goal_d5a3a40975a1b2_shine" texturefile = "gfx/interface/goals/SP53_goal_d5a3a40975a1b2.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_d5a3a40975a1b2.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_d5a3a40975a1b2.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_668d1fd92e4762" texturefile = "gfx/interface/goals/SP53_goal_668d1fd92e4762.dds" }
- spriteType = { name = "GFX_SP53_goal_668d1fd92e4762_shine" texturefile = "gfx/interface/goals/SP53_goal_668d1fd92e4762.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_668d1fd92e4762.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_668d1fd92e4762.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_d822e31cda33e5" texturefile = "gfx/interface/goals/SP53_goal_d822e31cda33e5.dds" }
- spriteType = { name = "GFX_SP53_goal_d822e31cda33e5_shine" texturefile = "gfx/interface/goals/SP53_goal_d822e31cda33e5.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_d822e31cda33e5.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_d822e31cda33e5.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_4700261e91f169" texturefile = "gfx/interface/goals/SP53_goal_4700261e91f169.dds" }
- spriteType = { name = "GFX_SP53_goal_4700261e91f169_shine" texturefile = "gfx/interface/goals/SP53_goal_4700261e91f169.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_4700261e91f169.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_4700261e91f169.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_b804fa09425a54" texturefile = "gfx/interface/goals/SP53_goal_b804fa09425a54.dds" }
- spriteType = { name = "GFX_SP53_goal_b804fa09425a54_shine" texturefile = "gfx/interface/goals/SP53_goal_b804fa09425a54.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_b804fa09425a54.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_b804fa09425a54.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_663dc94b7e28f0" texturefile = "gfx/interface/goals/SP53_goal_663dc94b7e28f0.dds" }
- spriteType = { name = "GFX_SP53_goal_663dc94b7e28f0_shine" texturefile = "gfx/interface/goals/SP53_goal_663dc94b7e28f0.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_663dc94b7e28f0.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_663dc94b7e28f0.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_476efdf76f978b" texturefile = "gfx/interface/goals/SP53_goal_476efdf76f978b.dds" }
- spriteType = { name = "GFX_SP53_goal_476efdf76f978b_shine" texturefile = "gfx/interface/goals/SP53_goal_476efdf76f978b.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_476efdf76f978b.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_476efdf76f978b.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_f52d6105ccad9e" texturefile = "gfx/interface/goals/SP53_goal_f52d6105ccad9e.dds" }
- spriteType = { name = "GFX_SP53_goal_f52d6105ccad9e_shine" texturefile = "gfx/interface/goals/SP53_goal_f52d6105ccad9e.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_f52d6105ccad9e.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_f52d6105ccad9e.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_78276fffaf3ad3" texturefile = "gfx/interface/goals/SP53_goal_78276fffaf3ad3.dds" }
- spriteType = { name = "GFX_SP53_goal_78276fffaf3ad3_shine" texturefile = "gfx/interface/goals/SP53_goal_78276fffaf3ad3.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_78276fffaf3ad3.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_78276fffaf3ad3.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_685e8121e0df43" texturefile = "gfx/interface/goals/SP53_goal_685e8121e0df43.dds" }
- spriteType = { name = "GFX_SP53_goal_685e8121e0df43_shine" texturefile = "gfx/interface/goals/SP53_goal_685e8121e0df43.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_685e8121e0df43.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_685e8121e0df43.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_12367a1b2b646a" texturefile = "gfx/interface/goals/SP53_goal_12367a1b2b646a.dds" }
- spriteType = { name = "GFX_SP53_goal_12367a1b2b646a_shine" texturefile = "gfx/interface/goals/SP53_goal_12367a1b2b646a.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_12367a1b2b646a.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_12367a1b2b646a.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_a1f2727cae5c2e" texturefile = "gfx/interface/goals/SP53_goal_a1f2727cae5c2e.dds" }
- spriteType = { name = "GFX_SP53_goal_a1f2727cae5c2e_shine" texturefile = "gfx/interface/goals/SP53_goal_a1f2727cae5c2e.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_a1f2727cae5c2e.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_a1f2727cae5c2e.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_2068ce8aa8eadf" texturefile = "gfx/interface/goals/SP53_goal_2068ce8aa8eadf.dds" }
- spriteType = { name = "GFX_SP53_goal_2068ce8aa8eadf_shine" texturefile = "gfx/interface/goals/SP53_goal_2068ce8aa8eadf.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_2068ce8aa8eadf.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_2068ce8aa8eadf.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_ebe75171c9cdfd" texturefile = "gfx/interface/goals/SP53_goal_ebe75171c9cdfd.dds" }
- spriteType = { name = "GFX_SP53_goal_ebe75171c9cdfd_shine" texturefile = "gfx/interface/goals/SP53_goal_ebe75171c9cdfd.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_ebe75171c9cdfd.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_ebe75171c9cdfd.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_6d390abae57208" texturefile = "gfx/interface/goals/SP53_goal_6d390abae57208.dds" }
- spriteType = { name = "GFX_SP53_goal_6d390abae57208_shine" texturefile = "gfx/interface/goals/SP53_goal_6d390abae57208.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_6d390abae57208.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_6d390abae57208.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_eabf77c2aa3919" texturefile = "gfx/interface/goals/SP53_goal_eabf77c2aa3919.dds" }
- spriteType = { name = "GFX_SP53_goal_eabf77c2aa3919_shine" texturefile = "gfx/interface/goals/SP53_goal_eabf77c2aa3919.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_eabf77c2aa3919.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_eabf77c2aa3919.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_664e0b254b7178" texturefile = "gfx/interface/goals/SP53_goal_664e0b254b7178.dds" }
- spriteType = { name = "GFX_SP53_goal_664e0b254b7178_shine" texturefile = "gfx/interface/goals/SP53_goal_664e0b254b7178.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_664e0b254b7178.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_664e0b254b7178.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_0eb8cc1de60479" texturefile = "gfx/interface/goals/SP53_goal_0eb8cc1de60479.dds" }
- spriteType = { name = "GFX_SP53_goal_0eb8cc1de60479_shine" texturefile = "gfx/interface/goals/SP53_goal_0eb8cc1de60479.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_0eb8cc1de60479.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_0eb8cc1de60479.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_1d19d82ec0b777" texturefile = "gfx/interface/goals/SP53_goal_1d19d82ec0b777.dds" }
- spriteType = { name = "GFX_SP53_goal_1d19d82ec0b777_shine" texturefile = "gfx/interface/goals/SP53_goal_1d19d82ec0b777.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_1d19d82ec0b777.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_1d19d82ec0b777.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_d312e8ddaae497" texturefile = "gfx/interface/goals/SP53_goal_d312e8ddaae497.dds" }
- spriteType = { name = "GFX_SP53_goal_d312e8ddaae497_shine" texturefile = "gfx/interface/goals/SP53_goal_d312e8ddaae497.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_d312e8ddaae497.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_d312e8ddaae497.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_e62863bd4c721d" texturefile = "gfx/interface/goals/SP53_goal_e62863bd4c721d.dds" }
- spriteType = { name = "GFX_SP53_goal_e62863bd4c721d_shine" texturefile = "gfx/interface/goals/SP53_goal_e62863bd4c721d.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_e62863bd4c721d.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_e62863bd4c721d.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_3a8726d14b3547" texturefile = "gfx/interface/goals/SP53_goal_3a8726d14b3547.dds" }
- spriteType = { name = "GFX_SP53_goal_3a8726d14b3547_shine" texturefile = "gfx/interface/goals/SP53_goal_3a8726d14b3547.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_3a8726d14b3547.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_3a8726d14b3547.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_213ec05bcb3820" texturefile = "gfx/interface/goals/SP53_goal_213ec05bcb3820.dds" }
- spriteType = { name = "GFX_SP53_goal_213ec05bcb3820_shine" texturefile = "gfx/interface/goals/SP53_goal_213ec05bcb3820.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_213ec05bcb3820.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_213ec05bcb3820.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_66818529ff3564" texturefile = "gfx/interface/goals/SP53_goal_66818529ff3564.dds" }
- spriteType = { name = "GFX_SP53_goal_66818529ff3564_shine" texturefile = "gfx/interface/goals/SP53_goal_66818529ff3564.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_66818529ff3564.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_66818529ff3564.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_5c0606837a3ed2" texturefile = "gfx/interface/goals/SP53_goal_5c0606837a3ed2.dds" }
- spriteType = { name = "GFX_SP53_goal_5c0606837a3ed2_shine" texturefile = "gfx/interface/goals/SP53_goal_5c0606837a3ed2.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_5c0606837a3ed2.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_5c0606837a3ed2.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_b9b76f1dbb3bd6" texturefile = "gfx/interface/goals/SP53_goal_b9b76f1dbb3bd6.dds" }
- spriteType = { name = "GFX_SP53_goal_b9b76f1dbb3bd6_shine" texturefile = "gfx/interface/goals/SP53_goal_b9b76f1dbb3bd6.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_b9b76f1dbb3bd6.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_b9b76f1dbb3bd6.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_f5c12920ce3416" texturefile = "gfx/interface/goals/SP53_goal_f5c12920ce3416.dds" }
- spriteType = { name = "GFX_SP53_goal_f5c12920ce3416_shine" texturefile = "gfx/interface/goals/SP53_goal_f5c12920ce3416.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_f5c12920ce3416.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_f5c12920ce3416.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_da8ec3791673a4" texturefile = "gfx/interface/goals/SP53_goal_da8ec3791673a4.dds" }
- spriteType = { name = "GFX_SP53_goal_da8ec3791673a4_shine" texturefile = "gfx/interface/goals/SP53_goal_da8ec3791673a4.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_da8ec3791673a4.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_da8ec3791673a4.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_3531dd16edc5d7" texturefile = "gfx/interface/goals/SP53_goal_3531dd16edc5d7.dds" }
- spriteType = { name = "GFX_SP53_goal_3531dd16edc5d7_shine" texturefile = "gfx/interface/goals/SP53_goal_3531dd16edc5d7.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_3531dd16edc5d7.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_3531dd16edc5d7.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_e0f1301f486baf" texturefile = "gfx/interface/goals/SP53_goal_e0f1301f486baf.dds" }
- spriteType = { name = "GFX_SP53_goal_e0f1301f486baf_shine" texturefile = "gfx/interface/goals/SP53_goal_e0f1301f486baf.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_e0f1301f486baf.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_e0f1301f486baf.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_a5007f22217ceb" texturefile = "gfx/interface/goals/SP53_goal_a5007f22217ceb.dds" }
- spriteType = { name = "GFX_SP53_goal_a5007f22217ceb_shine" texturefile = "gfx/interface/goals/SP53_goal_a5007f22217ceb.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_a5007f22217ceb.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_a5007f22217ceb.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_b905d511d3ee52" texturefile = "gfx/interface/goals/SP53_goal_b905d511d3ee52.dds" }
- spriteType = { name = "GFX_SP53_goal_b905d511d3ee52_shine" texturefile = "gfx/interface/goals/SP53_goal_b905d511d3ee52.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_b905d511d3ee52.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_b905d511d3ee52.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_cd4dc62a260308" texturefile = "gfx/interface/goals/SP53_goal_cd4dc62a260308.dds" }
- spriteType = { name = "GFX_SP53_goal_cd4dc62a260308_shine" texturefile = "gfx/interface/goals/SP53_goal_cd4dc62a260308.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_cd4dc62a260308.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_cd4dc62a260308.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_569e6040f27d77" texturefile = "gfx/interface/goals/SP53_goal_569e6040f27d77.dds" }
- spriteType = { name = "GFX_SP53_goal_569e6040f27d77_shine" texturefile = "gfx/interface/goals/SP53_goal_569e6040f27d77.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_569e6040f27d77.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_569e6040f27d77.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_197a6c3d70f9af" texturefile = "gfx/interface/goals/SP53_goal_197a6c3d70f9af.dds" }
- spriteType = { name = "GFX_SP53_goal_197a6c3d70f9af_shine" texturefile = "gfx/interface/goals/SP53_goal_197a6c3d70f9af.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_197a6c3d70f9af.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_197a6c3d70f9af.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_c6558154bad60d" texturefile = "gfx/interface/goals/SP53_goal_c6558154bad60d.dds" }
- spriteType = { name = "GFX_SP53_goal_c6558154bad60d_shine" texturefile = "gfx/interface/goals/SP53_goal_c6558154bad60d.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_c6558154bad60d.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_c6558154bad60d.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_e5794bdca59a68" texturefile = "gfx/interface/goals/SP53_goal_e5794bdca59a68.dds" }
- spriteType = { name = "GFX_SP53_goal_e5794bdca59a68_shine" texturefile = "gfx/interface/goals/SP53_goal_e5794bdca59a68.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_e5794bdca59a68.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_e5794bdca59a68.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_41c646e800dbe7" texturefile = "gfx/interface/goals/SP53_goal_41c646e800dbe7.dds" }
- spriteType = { name = "GFX_SP53_goal_41c646e800dbe7_shine" texturefile = "gfx/interface/goals/SP53_goal_41c646e800dbe7.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_41c646e800dbe7.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_41c646e800dbe7.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_7c3fca4ab93b0d" texturefile = "gfx/interface/goals/SP53_goal_7c3fca4ab93b0d.dds" }
- spriteType = { name = "GFX_SP53_goal_7c3fca4ab93b0d_shine" texturefile = "gfx/interface/goals/SP53_goal_7c3fca4ab93b0d.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_7c3fca4ab93b0d.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_7c3fca4ab93b0d.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_2fb829b4266846" texturefile = "gfx/interface/goals/SP53_goal_2fb829b4266846.dds" }
- spriteType = { name = "GFX_SP53_goal_2fb829b4266846_shine" texturefile = "gfx/interface/goals/SP53_goal_2fb829b4266846.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_2fb829b4266846.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_2fb829b4266846.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_c88dcd1f162d02" texturefile = "gfx/interface/goals/SP53_goal_c88dcd1f162d02.dds" }
- spriteType = { name = "GFX_SP53_goal_c88dcd1f162d02_shine" texturefile = "gfx/interface/goals/SP53_goal_c88dcd1f162d02.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_c88dcd1f162d02.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_c88dcd1f162d02.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_6ce0128d0b13d2" texturefile = "gfx/interface/goals/SP53_goal_6ce0128d0b13d2.dds" }
- spriteType = { name = "GFX_SP53_goal_6ce0128d0b13d2_shine" texturefile = "gfx/interface/goals/SP53_goal_6ce0128d0b13d2.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_6ce0128d0b13d2.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_6ce0128d0b13d2.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_2a7868965a01cd" texturefile = "gfx/interface/goals/SP53_goal_2a7868965a01cd.dds" }
- spriteType = { name = "GFX_SP53_goal_2a7868965a01cd_shine" texturefile = "gfx/interface/goals/SP53_goal_2a7868965a01cd.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_2a7868965a01cd.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_2a7868965a01cd.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_b46b17eaa1a29e" texturefile = "gfx/interface/goals/SP53_goal_b46b17eaa1a29e.dds" }
- spriteType = { name = "GFX_SP53_goal_b46b17eaa1a29e_shine" texturefile = "gfx/interface/goals/SP53_goal_b46b17eaa1a29e.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_b46b17eaa1a29e.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_b46b17eaa1a29e.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_abdf9ab1f79e66" texturefile = "gfx/interface/goals/SP53_goal_abdf9ab1f79e66.dds" }
- spriteType = { name = "GFX_SP53_goal_abdf9ab1f79e66_shine" texturefile = "gfx/interface/goals/SP53_goal_abdf9ab1f79e66.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_abdf9ab1f79e66.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_abdf9ab1f79e66.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_bf0f3bd4fa2a89" texturefile = "gfx/interface/goals/SP53_goal_bf0f3bd4fa2a89.dds" }
- spriteType = { name = "GFX_SP53_goal_bf0f3bd4fa2a89_shine" texturefile = "gfx/interface/goals/SP53_goal_bf0f3bd4fa2a89.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_bf0f3bd4fa2a89.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_bf0f3bd4fa2a89.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_ea2b7233a6b04d" texturefile = "gfx/interface/goals/SP53_goal_ea2b7233a6b04d.dds" }
- spriteType = { name = "GFX_SP53_goal_ea2b7233a6b04d_shine" texturefile = "gfx/interface/goals/SP53_goal_ea2b7233a6b04d.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_ea2b7233a6b04d.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_ea2b7233a6b04d.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_1260927eb275aa" texturefile = "gfx/interface/goals/SP53_goal_1260927eb275aa.dds" }
- spriteType = { name = "GFX_SP53_goal_1260927eb275aa_shine" texturefile = "gfx/interface/goals/SP53_goal_1260927eb275aa.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_1260927eb275aa.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_1260927eb275aa.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_f6182a1c973069" texturefile = "gfx/interface/goals/SP53_goal_f6182a1c973069.dds" }
- spriteType = { name = "GFX_SP53_goal_f6182a1c973069_shine" texturefile = "gfx/interface/goals/SP53_goal_f6182a1c973069.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_f6182a1c973069.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_f6182a1c973069.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_e16eaf951cd6ba" texturefile = "gfx/interface/goals/SP53_goal_e16eaf951cd6ba.dds" }
- spriteType = { name = "GFX_SP53_goal_e16eaf951cd6ba_shine" texturefile = "gfx/interface/goals/SP53_goal_e16eaf951cd6ba.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_e16eaf951cd6ba.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_e16eaf951cd6ba.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_39d56680e905a4" texturefile = "gfx/interface/goals/SP53_goal_39d56680e905a4.dds" }
- spriteType = { name = "GFX_SP53_goal_39d56680e905a4_shine" texturefile = "gfx/interface/goals/SP53_goal_39d56680e905a4.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_39d56680e905a4.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_39d56680e905a4.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_a58926ffb7dec4" texturefile = "gfx/interface/goals/SP53_goal_a58926ffb7dec4.dds" }
- spriteType = { name = "GFX_SP53_goal_a58926ffb7dec4_shine" texturefile = "gfx/interface/goals/SP53_goal_a58926ffb7dec4.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_a58926ffb7dec4.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_a58926ffb7dec4.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_128182dd6ff02d" texturefile = "gfx/interface/goals/SP53_goal_128182dd6ff02d.dds" }
- spriteType = { name = "GFX_SP53_goal_128182dd6ff02d_shine" texturefile = "gfx/interface/goals/SP53_goal_128182dd6ff02d.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_128182dd6ff02d.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_128182dd6ff02d.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_485bff80fef453" texturefile = "gfx/interface/goals/SP53_goal_485bff80fef453.dds" }
- spriteType = { name = "GFX_SP53_goal_485bff80fef453_shine" texturefile = "gfx/interface/goals/SP53_goal_485bff80fef453.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_485bff80fef453.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_485bff80fef453.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_70ef99a29cc1a4" texturefile = "gfx/interface/goals/SP53_goal_70ef99a29cc1a4.dds" }
- spriteType = { name = "GFX_SP53_goal_70ef99a29cc1a4_shine" texturefile = "gfx/interface/goals/SP53_goal_70ef99a29cc1a4.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_70ef99a29cc1a4.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_70ef99a29cc1a4.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_1c0f4c3acd2d6a" texturefile = "gfx/interface/goals/SP53_goal_1c0f4c3acd2d6a.dds" }
- spriteType = { name = "GFX_SP53_goal_1c0f4c3acd2d6a_shine" texturefile = "gfx/interface/goals/SP53_goal_1c0f4c3acd2d6a.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_1c0f4c3acd2d6a.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_1c0f4c3acd2d6a.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_47f85bb1053efd" texturefile = "gfx/interface/goals/SP53_goal_47f85bb1053efd.dds" }
- spriteType = { name = "GFX_SP53_goal_47f85bb1053efd_shine" texturefile = "gfx/interface/goals/SP53_goal_47f85bb1053efd.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_47f85bb1053efd.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_47f85bb1053efd.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_af24ea5d927f33" texturefile = "gfx/interface/goals/SP53_goal_af24ea5d927f33.dds" }
- spriteType = { name = "GFX_SP53_goal_af24ea5d927f33_shine" texturefile = "gfx/interface/goals/SP53_goal_af24ea5d927f33.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_af24ea5d927f33.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_af24ea5d927f33.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_ea8299b8677238" texturefile = "gfx/interface/goals/SP53_goal_ea8299b8677238.dds" }
- spriteType = { name = "GFX_SP53_goal_ea8299b8677238_shine" texturefile = "gfx/interface/goals/SP53_goal_ea8299b8677238.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_ea8299b8677238.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_ea8299b8677238.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_ae7948afe2671a" texturefile = "gfx/interface/goals/SP53_goal_ae7948afe2671a.dds" }
- spriteType = { name = "GFX_SP53_goal_ae7948afe2671a_shine" texturefile = "gfx/interface/goals/SP53_goal_ae7948afe2671a.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_ae7948afe2671a.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_ae7948afe2671a.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_cb6e292f1003a6" texturefile = "gfx/interface/goals/SP53_goal_cb6e292f1003a6.dds" }
- spriteType = { name = "GFX_SP53_goal_cb6e292f1003a6_shine" texturefile = "gfx/interface/goals/SP53_goal_cb6e292f1003a6.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_cb6e292f1003a6.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_cb6e292f1003a6.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_f24cb07a12fdd1" texturefile = "gfx/interface/goals/SP53_goal_f24cb07a12fdd1.dds" }
- spriteType = { name = "GFX_SP53_goal_f24cb07a12fdd1_shine" texturefile = "gfx/interface/goals/SP53_goal_f24cb07a12fdd1.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_f24cb07a12fdd1.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_f24cb07a12fdd1.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_ae6600e5e71c30" texturefile = "gfx/interface/goals/SP53_goal_ae6600e5e71c30.dds" }
- spriteType = { name = "GFX_SP53_goal_ae6600e5e71c30_shine" texturefile = "gfx/interface/goals/SP53_goal_ae6600e5e71c30.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_ae6600e5e71c30.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_ae6600e5e71c30.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_32dd36e10dc0d0" texturefile = "gfx/interface/goals/SP53_goal_32dd36e10dc0d0.dds" }
- spriteType = { name = "GFX_SP53_goal_32dd36e10dc0d0_shine" texturefile = "gfx/interface/goals/SP53_goal_32dd36e10dc0d0.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_32dd36e10dc0d0.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_32dd36e10dc0d0.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
- spriteType = { name = "GFX_SP53_goal_6a25c82a801550" texturefile = "gfx/interface/goals/SP53_goal_6a25c82a801550.dds" }
- spriteType = { name = "GFX_SP53_goal_6a25c82a801550_shine" texturefile = "gfx/interface/goals/SP53_goal_6a25c82a801550.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_6a25c82a801550.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/SP53_goal_6a25c82a801550.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 }

@@ -1,355 +1,97 @@
 spriteTypes = {
-spriteType = {
-		name = "GFX_GAL_ACT_Zluki"
-		texturefile = "gfx/interface/goals/GAL/GAL_ACT_Zluki.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Attack_kiiv"
-		texturefile = "gfx/interface/goals/GAL/GAL_Attack_kiiv.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Avt"
-		texturefile = "gfx/interface/goals/GAL/GAL_Avt.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Borba_s_pol"
-		texturefile = "gfx/interface/goals/GAL/GAL_Borba_s_pol.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Call_Ukr"
-		texturefile = "gfx/interface/goals/GAL/GAL_Call_Ukr.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Cent_rad"
-		texturefile = "gfx/interface/goals/GAL/GAL_Cent_rad.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Cosmopolit"
-		texturefile = "gfx/interface/goals/GAL/GAL_Cosmopolit.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_CreditSoc"
-		texturefile = "gfx/interface/goals/GAL/GAL_CreditSoc.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Dopomoga_UKR"
-		texturefile = "gfx/interface/goals/GAL/GAL_Dopomoga_UKR.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Dopomoga_ant"
-		texturefile = "gfx/interface/goals/GAL/GAL_Dopomoga_ant.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Genshtab"
-		texturefile = "gfx/interface/goals/GAL/GAL_Genshtab.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Kik_auh_ger"
-		texturefile = "gfx/interface/goals/GAL/GAL_Kik_auh_ger.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Milit"
-		texturefile = "gfx/interface/goals/GAL/GAL_Milit.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Mob_Of"
-		texturefile = "gfx/interface/goals/GAL/GAL_Mob_Of.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Mobilizat"
-		texturefile = "gfx/interface/goals/GAL/GAL_Mobilizat.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Nezalesh"
-		texturefile = "gfx/interface/goals/GAL/GAL_Nezalesh.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Otchaynie_meri"
-		texturefile = "gfx/interface/goals/GAL/GAL_Otchaynie_meri.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Partizane"
-		texturefile = "gfx/interface/goals/GAL/GAL_Partizane.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Pidor_in_czhex"
-		texturefile = "gfx/interface/goals/GAL/GAL_Pidor_in_czhex.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Pidor_in_rom"
-		texturefile = "gfx/interface/goals/GAL/GAL_Pidor_in_rom.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Pismo_kiev"
-		texturefile = "gfx/interface/goals/GAL/GAL_Pismo_kiev.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Prizn_zunr"
-		texturefile = "gfx/interface/goals/GAL/GAL_Prizn_zunr.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Take_weap"
-		texturefile = "gfx/interface/goals/GAL/GAL_Take_weap.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Tima_rakov"
-		texturefile = "gfx/interface/goals/GAL/GAL_Tima_rakov.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Ukr_cult_attackr"
-		texturefile = "gfx/interface/goals/GAL/GAL_Ukr_cult_attackr.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Ukraine_exp"
-		texturefile = "gfx/interface/goals/GAL/GAL_Ukraine_exp.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Unr_bat"
-		texturefile = "gfx/interface/goals/GAL/GAL_Unr_bat.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Upravlenie"
-		texturefile = "gfx/interface/goals/GAL/GAL_Upravlenie.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Utverdit_otn"
-		texturefile = "gfx/interface/goals/GAL/GAL_Utverdit_otn.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Uvo"
-		texturefile = "gfx/interface/goals/GAL/GAL_Uvo.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_Zemel_reform"
-		texturefile = "gfx/interface/goals/GAL/GAL_Zemel_reform.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_batlle_for_mahno"
-		texturefile = "gfx/interface/goals/GAL/GAL_batlle_for_mahno.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_forward_Ukraine"
-		texturefile = "gfx/interface/goals/GAL/GAL_forward_Ukraine.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_grivna"
-		texturefile = "gfx/interface/goals/GAL/GAL_grivna.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_integrate_rads"
-		texturefile = "gfx/interface/goals/GAL/GAL_integrate_rads.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_invait_ukraine_off"
-		texturefile = "gfx/interface/goals/GAL/GAL_invait_ukraine_off.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_jude_avt"
-		texturefile = "gfx/interface/goals/GAL/GAL_jude_avt.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_oficer"
-		texturefile = "gfx/interface/goals/GAL/GAL_oficer.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_pochta"
-		texturefile = "gfx/interface/goals/GAL/GAL_pochta.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_return_ukraine_army"
-		texturefile = "gfx/interface/goals/GAL/GAL_return_ukraine_army.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_utverdit_zak"
-		texturefile = "gfx/interface/goals/GAL/GAL_utverdit_zak.dds"
-	}
-spriteType = {
-		name = "GFX_GAL_voen_ved"
-		texturefile = "gfx/interface/goals/GAL/GAL_voen_ved.dds"
-	}
-spriteType = { name = "GFX_GAL_GGG_focus" texturefile = "gfx/interface/goals/GAL/GGG_focus.dds" }
-spriteType = { name = "GFX_GAL_Utenriks_bakgrund" texturefile = "gfx/interface/goals/GAL/Utenriks bakgrund.dds" }
-spriteType = { name = "GFX_idea_GAL_Genshtab_idea" texturefile = "gfx/interface/ideas/GAL_Genshtab_idea.dds" }
-spriteType = { name = "GFX_idea_GAL_the_last_battle_idea" texturefile = "gfx/interface/ideas/GAL_the_last_battle_idea.dds" }
-spriteType = { name = "GFX_idea_GAL_Partiz_idea" texturefile = "gfx/interface/ideas/GAL_Partiz_idea.dds" }
-spriteType = { name = "GFX_idea_GAL_rada_idea" texturefile = "gfx/interface/ideas/GAL_rada_idea.dds" }
-spriteType = { name = "GFX_idea_GAL_Walc_idea" texturefile = "gfx/interface/ideas/GAL_Walc_idea.dds" }
-spriteType = { name = "GFX_idea_GAL_siln_kultur_idea" texturefile = "gfx/interface/ideas/GAL_siln_kultur_idea.dds" }
-spriteType = { name = "GFX_ZUN_melnyk" texturefile = "gfx/leaders/galician_governorate/andriy_melnyk.dds" }
-spriteType = { name = "GFX_GAL_ACT_Zluki_shine" texturefile = "gfx/interface/goals/GAL/GAL_ACT_Zluki.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_ACT_Zluki.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_ACT_Zluki.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Attack_kiiv_shine" texturefile = "gfx/interface/goals/GAL/GAL_Attack_kiiv.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Attack_kiiv.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Attack_kiiv.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Avt_shine" texturefile = "gfx/interface/goals/GAL/GAL_Avt.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Avt.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Avt.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Borba_s_pol_shine" texturefile = "gfx/interface/goals/GAL/GAL_Borba_s_pol.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Borba_s_pol.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Borba_s_pol.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Call_Ukr_shine" texturefile = "gfx/interface/goals/GAL/GAL_Call_Ukr.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Call_Ukr.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Call_Ukr.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Cent_rad_shine" texturefile = "gfx/interface/goals/GAL/GAL_Cent_rad.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Cent_rad.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Cent_rad.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Cosmopolit_shine" texturefile = "gfx/interface/goals/GAL/GAL_Cosmopolit.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Cosmopolit.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Cosmopolit.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_CreditSoc_shine" texturefile = "gfx/interface/goals/GAL/GAL_CreditSoc.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_CreditSoc.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_CreditSoc.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Dopomoga_UKR_shine" texturefile = "gfx/interface/goals/GAL/GAL_Dopomoga_UKR.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Dopomoga_UKR.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Dopomoga_UKR.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Dopomoga_ant_shine" texturefile = "gfx/interface/goals/GAL/GAL_Dopomoga_ant.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Dopomoga_ant.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Dopomoga_ant.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Genshtab_shine" texturefile = "gfx/interface/goals/GAL/GAL_Genshtab.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Genshtab.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Genshtab.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Kik_auh_ger_shine" texturefile = "gfx/interface/goals/GAL/GAL_Kik_auh_ger.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Kik_auh_ger.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Kik_auh_ger.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Milit_shine" texturefile = "gfx/interface/goals/GAL/GAL_Milit.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Milit.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Milit.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Mob_Of_shine" texturefile = "gfx/interface/goals/GAL/GAL_Mob_Of.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Mob_Of.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Mob_Of.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Mobilizat_shine" texturefile = "gfx/interface/goals/GAL/GAL_Mobilizat.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Mobilizat.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Mobilizat.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Nezalesh_shine" texturefile = "gfx/interface/goals/GAL/GAL_Nezalesh.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Nezalesh.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Nezalesh.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Otchaynie_meri_shine" texturefile = "gfx/interface/goals/GAL/GAL_Otchaynie_meri.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Otchaynie_meri.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Otchaynie_meri.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Partizane_shine" texturefile = "gfx/interface/goals/GAL/GAL_Partizane.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Partizane.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Partizane.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Pidor_in_czhex_shine" texturefile = "gfx/interface/goals/GAL/GAL_Pidor_in_czhex.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Pidor_in_czhex.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Pidor_in_czhex.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Pidor_in_rom_shine" texturefile = "gfx/interface/goals/GAL/GAL_Pidor_in_rom.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Pidor_in_rom.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Pidor_in_rom.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Pismo_kiev_shine" texturefile = "gfx/interface/goals/GAL/GAL_Pismo_kiev.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Pismo_kiev.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Pismo_kiev.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Prizn_zunr_shine" texturefile = "gfx/interface/goals/GAL/GAL_Prizn_zunr.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Prizn_zunr.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Prizn_zunr.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Take_weap_shine" texturefile = "gfx/interface/goals/GAL/GAL_Take_weap.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Take_weap.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Take_weap.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Tima_rakov_shine" texturefile = "gfx/interface/goals/GAL/GAL_Tima_rakov.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Tima_rakov.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Tima_rakov.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Ukr_cult_attackr_shine" texturefile = "gfx/interface/goals/GAL/GAL_Ukr_cult_attackr.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Ukr_cult_attackr.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Ukr_cult_attackr.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Ukraine_exp_shine" texturefile = "gfx/interface/goals/GAL/GAL_Ukraine_exp.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Ukraine_exp.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Ukraine_exp.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Unr_bat_shine" texturefile = "gfx/interface/goals/GAL/GAL_Unr_bat.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Unr_bat.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Unr_bat.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Upravlenie_shine" texturefile = "gfx/interface/goals/GAL/GAL_Upravlenie.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Upravlenie.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Upravlenie.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Utverdit_otn_shine" texturefile = "gfx/interface/goals/GAL/GAL_Utverdit_otn.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Utverdit_otn.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Utverdit_otn.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Uvo_shine" texturefile = "gfx/interface/goals/GAL/GAL_Uvo.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Uvo.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Uvo.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Zemel_reform_shine" texturefile = "gfx/interface/goals/GAL/GAL_Zemel_reform.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Zemel_reform.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_Zemel_reform.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_batlle_for_mahno_shine" texturefile = "gfx/interface/goals/GAL/GAL_batlle_for_mahno.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_batlle_for_mahno.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_batlle_for_mahno.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_forward_Ukraine_shine" texturefile = "gfx/interface/goals/GAL/GAL_forward_Ukraine.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_forward_Ukraine.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_forward_Ukraine.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_grivna_shine" texturefile = "gfx/interface/goals/GAL/GAL_grivna.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_grivna.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_grivna.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_integrate_rads_shine" texturefile = "gfx/interface/goals/GAL/GAL_integrate_rads.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_integrate_rads.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_integrate_rads.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_invait_ukraine_off_shine" texturefile = "gfx/interface/goals/GAL/GAL_invait_ukraine_off.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_invait_ukraine_off.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_invait_ukraine_off.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_jude_avt_shine" texturefile = "gfx/interface/goals/GAL/GAL_jude_avt.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_jude_avt.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_jude_avt.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_oficer_shine" texturefile = "gfx/interface/goals/GAL/GAL_oficer.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_oficer.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_oficer.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_pochta_shine" texturefile = "gfx/interface/goals/GAL/GAL_pochta.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_pochta.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_pochta.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_return_ukraine_army_shine" texturefile = "gfx/interface/goals/GAL/GAL_return_ukraine_army.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_return_ukraine_army.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_return_ukraine_army.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_utverdit_zak_shine" texturefile = "gfx/interface/goals/GAL/GAL_utverdit_zak.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_utverdit_zak.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_utverdit_zak.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_voen_ved_shine" texturefile = "gfx/interface/goals/GAL/GAL_voen_ved.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_voen_ved.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GAL_voen_ved.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_GGG_focus_shine" texturefile = "gfx/interface/goals/GAL/GGG_focus.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GGG_focus.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/GGG_focus.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
-spriteType = { name = "GFX_GAL_Utenriks_bakgrund_shine" texturefile = "gfx/interface/goals/GAL/Utenriks bakgrund.dds" effectFile = "gfx/FX/buttonstate.lua"
- animation = { animationmaskfile = "gfx/interface/goals/GAL/Utenriks bakgrund.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- animation = { animationmaskfile = "gfx/interface/goals/GAL/Utenriks bakgrund.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
- legacy_lazy_load = no }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 }

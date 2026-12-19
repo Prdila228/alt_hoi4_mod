@@ -1,0 +1,1 @@
+WORLD_chronicles = { allowed = { always = yes } visible = { always = yes } }

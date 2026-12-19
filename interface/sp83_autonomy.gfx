@@ -1,4 +1,4 @@
 spriteTypes = {
- spriteType = { name = "GFX_autonomy_sp83_soviet_republic_icon" texturefile = "gfx/interface/ideas/SP31_SOV_workers_idea.dds" }
- spriteType = { name = "GFX_autonomy_sp83_governorate_icon" texturefile = "gfx/interface/autonomy/sp64_galician.dds" }
+
+
 }

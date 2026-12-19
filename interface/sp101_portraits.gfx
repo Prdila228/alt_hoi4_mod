@@ -1,35 +1,34 @@
 spriteTypes = {
-spriteType = { name = "GFX_SP101_dybenko" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/dybenko.dds" }
-spriteType = { name = "GFX_SP101_budyonny" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/budyonny.dds" }
-spriteType = { name = "GFX_SP101_timoshenko" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/timoshenko.dds" }
-spriteType = { name = "GFX_SP101_meretskov" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/meretskov.dds" }
-spriteType = { name = "GFX_SP101_malinovsky" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/malinovsky.dds" }
-spriteType = { name = "GFX_SP101_vatutin" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/vatutin.dds" }
-spriteType = { name = "GFX_SP101_tukhachevsky" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/tukhachevsky.dds" }
-spriteType = { name = "GFX_SP101_shaposhnikov" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/shaposhnikov.dds" }
-spriteType = { name = "GFX_SP101_zhukov" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/zhukov.dds" }
-spriteType = { name = "GFX_SP101_rokossovsky" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/rokossovsky.dds" }
-spriteType = { name = "GFX_SP101_konev" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/konev.dds" }
-spriteType = { name = "GFX_SP101_vasilevsky" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/vasilevsky.dds" }
-spriteType = { name = "GFX_SP101_miller" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/miller.dds" }
-spriteType = { name = "GFX_SP101_lukomsky" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/lukomsky.dds" }
-spriteType = { name = "GFX_SP101_uborevich" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/uborevich.dds" }
-spriteType = { name = "GFX_SP101_yakir" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/yakir.dds" }
-spriteType = { name = "GFX_SP101_bredov" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/bredov.dds" }
-spriteType = { name = "GFX_SP101_abramov" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/abramov.dds" }
-spriteType = { name = "GFX_SP101_shteifon" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/shteifon.dds" }
-spriteType = { name = "GFX_SP101_vitkovsky" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/vitkovsky.dds" }
-spriteType = { name = "GFX_SP101_naumenko" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/naumenko.dds" }
-spriteType = { name = "GFX_SP101_molchanov" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/molchanov.dds" }
-spriteType = { name = "GFX_SP101_kislitsin" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/kislitsin.dds" }
-spriteType = { name = "GFX_SP101_blyukher" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/blyukher.dds" }
-spriteType = { name = "GFX_SP101_skorodumov" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/skorodumov.dds" }
-spriteType = { name = "GFX_SP101_shkuro" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/shkuro.dds" }
-spriteType = { name = "GFX_SP101_primakov" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/primakov.dds" }
-spriteType = { name = "GFX_SP101_tarkovsky" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/tarkovsky.dds" }
-spriteType = { name = "GFX_SP101_bela_kun" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/bela_kun.dds" }
 
-spriteType = { name = "GFX_SP101_stalin" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/stalin.dds" }
-spriteType = { name = "GFX_SP101_voitsehovsky" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/voitsehovsky.dds" }
-spriteType = { name = "GFX_SP101_dieterichs" texturefile = "gfx/leaders/russian_civil_war_commanders_and_leaders/dieterichs.dds" }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 }

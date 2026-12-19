@@ -1937,21 +1937,20 @@ ai_will_do = { factor = 45 }
     icon = GFX_SP36_goal_af75578ffde41b
     x = 23
     y = 11
-	available = { SOV = {
-    has_government = communism
-			}
-		}
+	available = {	
+		MOL = { exists = yes } NOT = { has_war_with = MOL }
+	}
     cost = 5
 	prerequisite = { 
 		focus = ROM_moldovian_question
 	}
     completion_reward = { 
-			country_event = {
-			id = ROM_bessarabia.1
-			days = 1
-		}
-	}	
-}
+		declare_war_on = {
+			target = MOL
+			type = annex_everything
+			}
+		}	
+	}
 focus = {
 ai_will_do = { factor = 45 }
     id = ROM_integration_moldova
@@ -1965,8 +1964,8 @@ ai_will_do = { factor = 45 }
 	}
     completion_reward = { 
 		78 = { add_core_of = ROM }
-        80 = { add_core_of = ROM }
         766 = { add_core_of = ROM }
+		1091 = { add_core_of = ROM }
 	}	
 }
 

@@ -11,7 +11,7 @@ focus_tree = {
 
     focus = {
         id = FRA_common_legacy
-        icon = GFX_SP36_goal_033ce3f1e1b4c7
+        icon = GFX_NFA_French_Market
         x = 22
         y = 0
         cost = 4
@@ -171,7 +171,7 @@ focus_tree = {
 	}
     focus = {
         id = FRA_rep_parliament
-        icon = GFX_SP36_goal_18fd942ede027f
+        icon = GFX_focus_metalborderredleaves
         x = 13
         y = 8
         cost = 5
@@ -180,9 +180,7 @@ focus_tree = {
         }
         completion_reward = {
             country_event = { id = sp94_fra.2008 }
-            set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 fascism = 10 neutrality = 10 communism = 10 }
-            promote_character = SP26_FRA_start_leader
-                        add_political_power = 75
+            add_political_power = 75
         }
     }
 
@@ -218,7 +216,7 @@ focus_tree = {
     focus = {
         id = FRA_rep_institutions
         icon = GFX_SP36_goal_1c36d64b5be46e
-        x = 11
+        x = 12
         y = 10
         cost = 10
         prerequisite = {
@@ -233,7 +231,7 @@ focus_tree = {
     focus = {
         id = FRA_rep_local
         icon = GFX_SP36_goal_1c5b02f075f3e4
-        x = 15
+        x = 14
         y = 10
         cost = 5
         prerequisite = {
@@ -322,7 +320,7 @@ focus_tree = {
     focus = {
         id = FRA_rep_guarantees
         icon = GFX_SP36_goal_330b86093ec914
-        x = 11
+        x = 12
         y = 13
         cost = 5
         prerequisite = {
@@ -338,7 +336,7 @@ focus_tree = {
     focus = {
         id = FRA_rep_talks
         icon = GFX_SP36_goal_35a0c8e678516c
-        x = 15
+        x = 14
         y = 13
         cost = 10
         prerequisite = {
@@ -467,6 +465,7 @@ focus_tree = {
             has_country_flag = FRA_path_popular_front
         }
         completion_reward = {
+			
             country_event = { id = sp94_fra.2023 }
             set_politics = { ruling_party = communism elections_allowed = yes } set_popularities = { democratic = 10 fascism = 10 neutrality = 10 communism = 70 }
             promote_character = SP26_FRA_communist_leader
@@ -507,7 +506,7 @@ focus_tree = {
     focus = {
         id = FRA_pop_social
         icon = GFX_SP36_goal_45dd77399cbb41
-        x = 16
+        x = 17
         y = 10
         cost = 10
         prerequisite = {
@@ -522,7 +521,7 @@ focus_tree = {
     focus = {
         id = FRA_pop_rights
         icon = GFX_SP36_goal_4606cae690e527
-        x = 20
+        x = 19
         y = 10
         cost = 5
         prerequisite = {
@@ -581,7 +580,7 @@ focus_tree = {
     focus = {
         id = FRA_pop_unions
         icon = GFX_SP36_goal_4cb27574dc0d72
-        x = 16
+        x = 17
         y = 13
         cost = 5
         prerequisite = {
@@ -596,7 +595,7 @@ focus_tree = {
     focus = {
         id = FRA_pop_investment
         icon = GFX_SP36_goal_54754bd2a59e5f
-        x = 20
+        x = 19
         y = 13
         cost = 10
         prerequisite = {
@@ -696,9 +695,7 @@ focus_tree = {
         }
         completion_reward = {
             country_event = { id = sp94_fra.2038 }
-            set_politics = { ruling_party = fascism elections_allowed = no } set_popularities = { democratic = 10 fascism = 70 neutrality = 10 communism = 10 }
-            promote_character = SP26_FRA_nationists_leader
-                        add_political_power = 75
+            add_political_power = 75
         }
     }
 
@@ -735,7 +732,7 @@ focus_tree = {
     focus = {
         id = FRA_nat_parliament
         icon = GFX_SP36_goal_661998f1b93e5f
-        x = 24
+        x = 25
         y = 10
         cost = 10
         prerequisite = {
@@ -750,7 +747,7 @@ focus_tree = {
     focus = {
         id = FRA_nat_nation
         icon = GFX_SP36_goal_66b6661e3d4456
-        x = 28
+        x = 27
         y = 10
         cost = 5
         prerequisite = {
@@ -810,7 +807,7 @@ focus_tree = {
     focus = {
         id = FRA_nat_rearm
         icon = GFX_SP36_goal_6c2296e4bfc9fe
-        x = 24
+        x = 25
         y = 13
         cost = 10
         prerequisite = {
@@ -825,7 +822,7 @@ focus_tree = {
     focus = {
         id = FRA_nat_motor
         icon = GFX_SP36_goal_70a8bc8c293b71
-        x = 28
+        x = 27
         y = 13
         cost = 5
         prerequisite = {
@@ -910,8 +907,6 @@ focus_tree = {
         }
         completion_reward = {
             country_event = { id = sp94_fra.2053 }
-            set_politics = { ruling_party = neutrality elections_allowed = no } set_popularities = { democratic = 10 fascism = 10 neutrality = 70 communism = 10 }
-            promote_character = SP26_FRA_royalist_leader
     }
 
         }
@@ -987,6 +982,8 @@ focus_tree = {
         }
         completion_reward = {
             country_event = { id = sp94_fra.2058 }
+            set_politics = { ruling_party = neutrality elections_allowed = no } set_popularities = { democratic = 10 fascism = 10 neutrality = 70 communism = 10 }
+            promote_character = SP26_FRA_royalist_leader
     }
 
         }
@@ -1021,7 +1018,7 @@ focus_tree = {
     focus = {
         id = FRA_roy_charter
         icon = GFX_SP36_goal_9f121fa9760b64
-        x = 29
+        x = 30
         y = 13
         cost = 10
         prerequisite = {
@@ -1036,11 +1033,12 @@ focus_tree = {
     focus = {
         id = FRA_roy_administration
         icon = GFX_SP36_goal_a36cc93e248c6f
-        x = 33
+        x = 32
         y = 13
         cost = 5
-        prerequisite = {
-            focus = FRA_roy_coronation
+        prerequisite = { focus = FRA_roy_coronation }
+        ai_will_do = {
+            factor = 1
         }
         completion_reward = {
             country_event = { id = sp94_fra.2062 }
@@ -1124,7 +1122,6 @@ focus_tree = {
                         add_ideas = FRA_franco_danubian_pact
         }
     }
-#ЭКОНОМИКА
     focus = {
         id = FRA_ECO_NEW_DIRECTION
         icon = GFX_SP36_goal_033ce3f1e1b4c7
@@ -1137,6 +1134,7 @@ focus_tree = {
                 has_country_flag = FRA_path_republican
                 has_country_flag = FRA_path_nationalist
                 has_country_flag = FRA_path_royalist
+				has_country_flag = FRA_path_laval has_country_flag = FRA_path_marin has_country_flag = FRA_path_reynaud
             }
         }
         completion_reward = {
@@ -1458,7 +1456,7 @@ focus = {
 
     focus = {
         id = FRA_ECO_SOCIAL_REPUBLIC
-        icon = GFX_SP51_goal_ce889628c68fc2
+        icon = GFX_SP100_goal_c0dbd2e9bfdf5e
         x = 0
         y = 4
         cost = 5
@@ -1475,7 +1473,7 @@ focus = {
         y = 0
         cost = 10
 		available = {
-			has_country_flag = FRA_path_republican
+			OR = { has_completed_focus = FRA_rep_reconciliation has_completed_focus = FRA_reynaud_revived_republic }
 		}
         completion_reward = {
             add_ideas = FRA_democratic_unity
@@ -1637,8 +1635,6 @@ focus = {
         }
     }
 
-    # COMMUNIST PATH — RED EUROPE
-
     focus = {
         id = FRA_international_revolution
         icon = GFX_SP51_goal_18e4f99d7167f9
@@ -1646,7 +1642,7 @@ focus = {
         y = 0
         cost = 10
 		available = {
-			has_country_flag = FRA_path_popular_front
+			has_completed_focus = FRA_pop_newrepublic
 			}
         completion_reward = {
             add_ideas = FRA_revolutionary_spirit
@@ -1824,8 +1820,6 @@ focus = {
         }
     }
 
-    # FASCIST PATH — CONTINENTAL PACT
-
     focus = {
         id = FRA_continental_pact
         icon = GFX_SP51_goal_765a2335b4da97
@@ -1833,7 +1827,7 @@ focus = {
         y = 0
         cost = 10
 		available = {
-			has_country_flag = FRA_path_nationalist
+			has_completed_focus = FRA_nat_constitution
 			}
         completion_reward = {
             create_faction = "Continental Pact"
@@ -1945,39 +1939,9 @@ focus = {
     }
 
     focus = {
-        id = FRA_benelux_question
-        icon = GFX_SP53_goal_cb6e292f1003a6
-        x = 35
-        y = 4
-        cost = 10
-        prerequisite = {
-            focus = FRA_continental_axis
-        }
-        completion_reward = {
-            army_experience = 20
-            add_command_power = 15
-        }
-    }
-
-    focus = {
-        id = FRA_spanish_question
-        icon = GFX_SP36_goal_0b7dd143b64955
-        x = 36
-        y = 4
-        cost = 10
-        prerequisite = {
-            focus = FRA_continental_axis
-        }
-        completion_reward = {
-            add_political_power = 50
-            add_war_support = 0.05
-        }
-    }
-
-    focus = {
         id = FRA_italian_question
         icon = GFX_SP36_goal_ed14b13972cd85
-        x = 37
+        x = 35
         y = 4
         cost = 10
         prerequisite = {
@@ -1999,16 +1963,17 @@ focus = {
     focus = {
         id = FRA_swiss_question
         icon = GFX_SP36_goal_fe9192e2651da3
-        x = 38
+        x = 37
         y = 4
         cost = 10
-        prerequisite = {
-            focus = FRA_continental_axis
-        }
+        prerequisite = { focus = FRA_continental_axis }
         bypass = {
             NOT = {
                 SWI = { exists = yes }
             }
+        }
+        ai_will_do = {
+            factor = 1
         }
         completion_reward = {
             add_political_power = 75
@@ -2018,11 +1983,10 @@ focus = {
                 create_wargoal = {
                     type = annex_everything
                     target = SWI
-                 expire = 3650}
+                    expire = 3650}
             }
         }
     }
-
 
     focus = {
         id = FRA_new_order_of_europe
@@ -2030,12 +1994,7 @@ focus = {
         x = 36
         y = 5
         cost = 10
-        prerequisite = {
-            focus = FRA_benelux_question
-            focus = FRA_spanish_question
-            focus = FRA_italian_question
-            focus = FRA_swiss_question
-        }
+        prerequisite = { focus = FRA_italian_question focus = FRA_swiss_question }
         completion_reward = {
             remove_ideas = {
                 FRA_continental_pact_spirit
@@ -2050,8 +2009,6 @@ focus = {
         }
     }
 
-    # MONARCHIST PATH — CROWN AND FATHERLAND
-
     focus = {
         id = FRA_crown_and_fatherland
         icon = GFX_SP36_goal_904ed3ec663c00
@@ -2059,7 +2016,7 @@ focus = {
         y = 0
         cost = 10
 		available = { 
-			has_country_flag = FRA_path_royalist
+			has_completed_focus = FRA_roy_crisis
 			}
         completion_reward = {
 			create_faction = "Sacred Union"
@@ -2200,7 +2157,6 @@ focus = {
             add_command_power = 20
         }
     }
-# MILITARY BRANCH — ARMY REFORM
 
     focus = {
         id = FRA_army_reorganization
@@ -2558,5 +2514,740 @@ focus = {
             }
         }
     }
+	focus = {
+	    id = FRA_laval_authority_and_order
+	    icon = GFX_focus_generic_treaty
+	    x = 62
+	    y = 0
+	    cost = 5
+		available = { has_country_flag = FRA_path_laval has_government = neutrality }
+ prerequisite = { focus = FRA_common_power_resolution }
+	    ai_will_do = {
+         factor = 10
+	    }
+	
+ completion_reward = { promote_character = SP132_FRA_pierre_laval_dictatorship }
+}
+	focus = {
+		id = FRA_laval_decree_governance
+		icon = GFX_SP100_goal_5089b58698e258
+		prerequisite = { focus = FRA_laval_authority_and_order }
+		relative_position_id = FRA_laval_authority_and_order
+		x = -1
+		y = 1
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+					add_ideas = FRA_authority_laval
+		}
+	}
+	focus = {
+		id = FRA_laval_deflationary_budget
+		icon = GFX_SP100_goal_43e3506ec1262b
+		prerequisite = { focus = FRA_laval_authority_and_order }
+		relative_position_id = FRA_laval_authority_and_order
+		x = 1
+		y = 1
+		cost = 5
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 3
+ add_building_construction = {
+				type = industrial_complex
+				level = 3
+				instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_laval_taming_the_street
+		icon = GFX_NFA_relax_censor
+		prerequisite = { focus = FRA_laval_decree_governance }
+		relative_position_id = FRA_laval_authority_and_order
+		x = -1
+		y = 2
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			add_ideas = FRA_laval_media
+		}
+	}
+	focus = {
+		id = FRA_laval_technocratic_cabinet
+		icon = GFX_SP51_goal_476efdf76f978b
+		prerequisite = { focus = FRA_laval_deflationary_budget }
+		relative_position_id = FRA_laval_authority_and_order
+		x = 1
+		y = 2
+		cost = 5
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 4
+ add_building_construction = {
+				type = industrial_complex
+				level = 4
+				instant_build = yes
+				}
+			}
+			random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 4
+ add_building_construction = {
+				type = industrial_complex
+				level = 4
+				instant_build = yes
+				}
+			}
+		}
+	}
+
+
+		focus = {
+			id = FRA_laval_civil_peace
+			icon = GFX_NFA_New_Old_France
+			prerequisite = { focus = FRA_laval_taming_the_street }
+			prerequisite = { focus = FRA_laval_technocratic_cabinet }
+			relative_position_id = FRA_laval_authority_and_order
+			x = 0
+			y = 3
+			cost = 10
+
+			ai_will_do = {
+				factor = 10
+			}
+
+			completion_reward = {
+				
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = yes
+				}
+				set_popularities = {
+					democratic = 30
+					fascism = 2
+					neutrality = 67
+					communism = 1
+				}
+				set_party_name = {
+					ideology = neutrality
+					long_name = FRA_laval_dictatorship_party_long
+					name = FRA_laval_dictatorship_party
+				}
+				set_party_name = {
+					ideology = democratic
+					long_name = FRA_democratic_alliance_long
+					name = FRA_democratic_alliance
+				}
+				promote_character = SP132_FRA_pierre_laval_dictatorship
+			}
+		}
+	focus = {
+		id = FRA_laval_backroom_diplomacy
+		icon = GFX_SP100_goal_d0a3a9e3242c1f
+		prerequisite = { focus = FRA_laval_civil_peace }
+		relative_position_id = FRA_laval_authority_and_order
+		x = -1
+		y = 4
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 4
+ add_building_construction = {
+				type = industrial_complex
+				level = 4
+				instant_build = yes
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_laval_trade_and_franc
+		icon = GFX_SP51_goal_ef13e0a5e949cc
+		prerequisite = { focus = FRA_laval_civil_peace }
+		relative_position_id = FRA_laval_authority_and_order
+		x = 1
+		y = 4
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			add_ideas = FRA_laval_trade_and_franc 
+		}
+	}
+	focus = {
+		id = FRA_defend_the_franc
+		icon = GFX_SP100_goal_e8237ed7003b34
+		prerequisite = { focus = FRA_laval_backroom_diplomacy }
+		relative_position_id = FRA_laval_authority_and_order
+		x = -1
+		y = 5
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			add_ideas = FRA_Austerity_Measures
+		}
+	}
+	focus = {
+		id = FRA_laval_subjugate_the_judiciary
+		icon = GFX_SP100_goal_b371fd26e90014
+		prerequisite = { focus = FRA_laval_trade_and_franc }
+		relative_position_id = FRA_laval_authority_and_order
+		x = 1
+		y = 5
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			add_ideas = FRA_protection_of_private_property
+		}
+	}
+	focus = {
+		id = FRA_national_recowery
+		icon = GFX_NFA_national_recovery
+		prerequisite = { focus = FRA_defend_the_franc }
+		prerequisite = { focus = FRA_laval_subjugate_the_judiciary }
+		relative_position_id = FRA_laval_authority_and_order
+		x = 0
+		y = 6
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			add_ideas = FRA_conservative_republic
+		}
+	}
+	focus = {
+		id = FRA_laval_arbiter_of_peace
+		icon = GFX_focus_piere_laval
+		prerequisite = { focus = FRA_national_recowery}
+		relative_position_id = FRA_laval_authority_and_order
+		x = 0
+		y = 7
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+			}
+			add_extra_state_shared_building_slots = 2
+ add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+			}
+		}
+		}
+	}
+	focus = {
+	    id = FRA_marin_federation
+	    icon = GFX_NFA_Marin
+	    x = 66
+	    y = 0
+	    cost = 5
+	    ai_will_do = {
+         factor = 10
+			}
+			
+		available = { has_country_flag = FRA_path_marin has_government = neutrality }
+ prerequisite = { focus = FRA_common_power_resolution }
+
+	    completion_reward = {
+ promote_character = SP132_FRA_louis_marin
  
+         add_stability = 0.05
+         add_political_power = 75
+         add_popularity = {
+             ideology = neutrality
+             popularity = 0.10
+         }
+         add_ideas = FRA_marin_federation_idea
+	    }
+	}
+	focus = {
+		id = FRA_marin_moral_order
+		icon = GFX_SP51_goal_9809f698dae31b
+		prerequisite = { focus = FRA_marin_federation }
+		x = -1
+		y = 1
+		relative_position_id = FRA_marin_federation
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			add_stability = 0.05
+			add_popularity = {
+				ideology = communism
+				popularity = -0.05
+			}
+			add_ideas = FRA_moral_order_idea
+		}
+	}
+	focus = {
+	    id = FRA_marin_army_first
+	    icon = GFX_SP55_goal_22d97bdc6b71b8
+	    relative_position_id = FRA_marin_federation
+	    x = 1
+	    y = 1
+	    cost = 10
+	    prerequisite = { focus = FRA_marin_federation }
+	    ai_will_do = {
+         factor = 10
+	    }
+	    completion_reward = {
+         add_war_support = 0.05
+         random_owned_controlled_state = {
+             limit = {
+                 free_building_slots = {
+                     building = arms_factory
+                     size > 0
+                     include_locked = yes
+                 }
+             }
+             add_extra_state_shared_building_slots = 1
+             add_building_construction = {
+                 type = arms_factory
+                 level = 1
+                 instant_build = yes
+             }
+         }
+         add_ideas = FRA_army_first_idea
+	    }
+	}
+	focus = {
+		id = FRA_marin_social_paternalism
+		icon = GFX_SP55_goal_abe7838e9ddc3d
+		prerequisite = { focus = FRA_marin_moral_order }
+		prerequisite = { focus = FRA_marin_army_first }
+		x = 1
+		y = 1
+		relative_position_id = FRA_marin_moral_order
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			add_ideas = FRA_social_paternalism_idea
+		}
+	}
+	focus = {
+		id = FRA_marin_no_appeasement
+		icon = GFX_NFA_Third_Republic_Triumphant
+		prerequisite = { focus = FRA_marin_social_paternalism }
+		x = 0
+		y = 1
+		relative_position_id = FRA_marin_social_paternalism
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			add_war_support = 0.10
+			add_ideas = FRA_unyielding_patriotism_idea
+		}
+	}
+	focus = {
+	    id = FRA_reynaud_decree_package
+	    icon = GFX_NFA_Reynaud
+	    x = 70
+	    y = 0
+	    cost = 5
+	    ai_will_do = {
+         factor = 10
+	    }
+		
+			available = { has_country_flag = FRA_path_reynaud has_government = democratic }
+ prerequisite = { focus = FRA_common_power_resolution }
+
+	    completion_reward = {
+ promote_character = SP132_FRA_paul_reynaud
+ 
+         add_stability = -0.05
+         add_political_power = 50
+         add_popularity = {
+             ideology = democratic
+             popularity = 0.05
+         }
+         add_ideas = FRA_reynaud_turnaround_idea
+	    }
+	}
+	focus = {
+		id = FRA_reynaud_abandon_gold
+		icon = GFX_SP55_goal_a88f576177a682
+		prerequisite = { focus = FRA_reynaud_decree_package }
+		x = -1
+		y = 1
+		relative_position_id = FRA_reynaud_decree_package
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			add_ideas = FRA_capital_return_idea
+		}
+	}
+	focus = {
+		id = FRA_reynaud_flexible_workweek
+		icon = GFX_SP100_goal_0edf93275d48a1
+		prerequisite = { focus = FRA_reynaud_decree_package }
+		x = 1
+		y = 1
+		relative_position_id = FRA_reynaud_decree_package
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			add_stability = -0.05
+			add_popularity = {
+				ideology = communism
+				popularity = -0.05
+			}
+			add_ideas = FRA_flexible_workweek_idea
+		}
+	}
+	focus = {
+		id = FRA_reynaud_armor_corps
+		icon = GFX_SP100_goal_0a2bc91a929e17
+		prerequisite = { focus = FRA_reynaud_abandon_gold }
+		prerequisite = { focus = FRA_reynaud_flexible_workweek }
+		x = 1
+		y = 1
+		relative_position_id = FRA_reynaud_abandon_gold
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			remove_ideas = FRA_great_war_legacy
+			add_tech_bonus = {
+				name = FRA_reynaud_armor_bonus
+				bonus = 1.0
+				uses = 2
+				category = armor
+			}
+		}
+	}
+	focus = {
+		id = FRA_reynaud_revived_republic
+		icon = GFX_NFA_Populist_Democracy
+		prerequisite = { focus = FRA_reynaud_armor_corps }
+		x = 0
+		y = 1
+		relative_position_id = FRA_reynaud_armor_corps
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			remove_ideas = FRA_political_instability
+			add_ideas = FRA_revived_republic_idea
+		}
+	}
+	focus = {
+		id = FRA_support_russian_whites
+		icon = GFX_SP100_goal_13cbf81defcc88
+		x = 55# подставь нужные координаты
+		y = 0
+		cost = 5
+
+		available = { NOT = { has_government = communism } country_exists = WHT country_exists = RSF WHT = { has_war_with = RSF } }
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			add_ideas = NFA_volunteer_white_spirit
+		}
+	}
+	focus = {
+		id = FRA_back_white_army
+		icon = GFX_SP36_goal_54754bd2a59e5f
+		prerequisite = { focus = FRA_support_russian_whites }
+		mutually_exclusive = { focus = FRA_back_national_separatists }
+		relative_position_id = FRA_support_russian_whites
+		x = -1
+		y = 1
+		cost = 5
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+ remove_ideas = NFA_volunteer_white_spirit add_ideas = FRA_white_intervention_spirit_2
+ 
+			set_country_flag = FRA_russian_cw_backed_whites
+			every_country = {
+				limit = {
+					original_tag = WHT
+                    exists = yes
+					NOT = { has_government = communism }
+				}
+				FRA = {
+					send_equipment = {
+						target = PREV
+						type = infantry_equipment
+						amount = 2000
+					}
+					send_equipment = {
+						target = PREV
+						type = support_equipment
+						amount = 150
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_back_national_separatists
+		icon = GFX_SP100_goal_8e659101cb3b32
+		prerequisite = { focus = FRA_support_russian_whites }
+		mutually_exclusive = { focus = FRA_back_white_army }
+		relative_position_id = FRA_support_russian_whites
+		x = 1
+		y = 1
+		cost = 5
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			set_country_flag = FRA_russian_cw_backed_nationalists
+			swap_ideas = {
+				remove_idea = NFA_volunteer_white_spirit
+				add_idea = FRA_white_intervention_spirit_2
+			}
+			# Отправляем снаряжение региональным/национальным государствам (подставь нужные теги при необходимости)
+			every_country = {
+				limit = {
+					OR = {
+						tag = UKR
+						tag = BLR
+						tag = GEO
+						tag = AZR
+						tag = ARM
+						tag = KAZ
+					}
+					exists = yes
+					NOT = { has_government = communism }
+				}
+				FRA = {
+					send_equipment = {
+						target = PREV
+						type = infantry_equipment
+						amount = 1000
+					}
+					send_equipment = {
+						target = PREV
+						type = artillery_equipment
+						amount = 50
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_russian_arms_convoy
+		icon = GFX_SP100_goal_32d1f217fac501
+		prerequisite = {
+			focus = FRA_back_white_army
+			focus = FRA_back_national_separatists
+		}
+		relative_position_id = FRA_support_russian_whites
+		x = 0
+		y = 2
+		cost = 5
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			every_country = {
+				limit = {
+					OR = {
+						tag = ZKS
+						tag = DAG
+						tag = KUB
+						tag = DON
+					}
+					exists = yes
+					NOT = { has_government = communism }
+				}
+				FRA = {
+					send_equipment = {
+						target = PREV
+						type = infantry_equipment
+						amount = 1000
+					}
+					send_equipment = {
+						target = PREV
+						type = artillery_equipment
+						amount = 50
+					}
+				}
+			}
+		}
+	}
+	focus = {
+		id = FRA_french_expeditionary_corps_russia
+		icon = GFX_SP100_goal_f8e1aeeede3344
+		prerequisite = { focus = FRA_russian_arms_convoy }
+		relative_position_id = FRA_support_russian_whites
+		x = 0
+		y = 3
+		cost = 10
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = FRA_white_intervention_spirit_2
+				add_idea = FRA_white_intervention_spirit_3
+			}
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = FRA_support_bolsheviks
+		icon = GFX_SP100_goal_917d87eddba86b
+		x = 58
+		y = 0
+		cost = 5
+
+		available = { has_government = communism country_exists = RSF country_exists = WHT RSF = { has_war_with = WHT } }
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			add_ideas = NFA_volunteer_red_spirit
+		}
+	}
+	focus = {
+		id = FRA_bolshevik_arms_aid
+		icon = GFX_SP36_goal_4606cae690e527
+		prerequisite = { focus = FRA_support_bolsheviks }
+		relative_position_id = FRA_support_bolsheviks
+		x = 0
+		y = 1
+		cost = 5
+
+		available = {
+			has_government = communism
+		}
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		completion_reward = {
+			every_country = {
+				limit = {
+					original_tag = RSF
+                    exists = yes
+				}
+				FRA = {
+					send_equipment = {
+						target = PREV
+						type = infantry_equipment
+						amount = 2500
+					}
+					send_equipment = {
+						target = PREV
+						type = support_equipment
+						amount = 150
+					}
+				}
+			}
+		}
+	}
 }

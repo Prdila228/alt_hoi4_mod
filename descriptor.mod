@@ -1,9 +1,9 @@
-version="1.13.1"
+version="1.13.2"
 tags={
  "Alternative History"
  "Gameplay"
 }
-name="The Sixtus Peace: 1936 (v1.13.1 German Balance)"
+name="The Sixtus Peace: 1936 (v1.13.2 French Rework & German Balance)"
 supported_version="1.20.*"
 replace_path="common/national_focus"
 replace_path="common/ideas"
@@ -14,3 +14,4 @@ replace_path="common/bookmarks"
 replace_path="events"
 replace_path="history/countries"
 replace_path="history/states"
+replace_path="gfx/loadingscreens"

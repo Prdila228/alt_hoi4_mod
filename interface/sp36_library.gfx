@@ -1,121 +1,121 @@
 spriteTypes = {
- spriteType = { name = "GFX_SP36_goal_bdaddb4818fda8" texturefile = "gfx/interface/goals/SP36_goal_bdaddb4818fda8.dds" }
- spriteType = { name = "GFX_SP36_goal_1c36d64b5be46e" texturefile = "gfx/interface/goals/SP36_goal_1c36d64b5be46e.dds" }
- spriteType = { name = "GFX_SP36_goal_f4296a417ac699" texturefile = "gfx/interface/goals/SP36_goal_f4296a417ac699.dds" }
- spriteType = { name = "GFX_SP36_goal_fb7e6c2b33c147" texturefile = "gfx/interface/goals/SP36_goal_fb7e6c2b33c147.dds" }
- spriteType = { name = "GFX_SP36_goal_adb2a51a9fa5b9" texturefile = "gfx/interface/goals/SP36_goal_adb2a51a9fa5b9.dds" }
- spriteType = { name = "GFX_SP36_goal_b84fb3d87b9c62" texturefile = "gfx/interface/goals/SP36_goal_b84fb3d87b9c62.dds" }
- spriteType = { name = "GFX_SP36_goal_d734649d722692" texturefile = "gfx/interface/goals/SP36_goal_d734649d722692.dds" }
- spriteType = { name = "GFX_SP36_goal_d7f64600014a50" texturefile = "gfx/interface/goals/SP36_goal_d7f64600014a50.dds" }
- spriteType = { name = "GFX_SP36_goal_cd0bdbc92d4647" texturefile = "gfx/interface/goals/SP36_goal_cd0bdbc92d4647.dds" }
- spriteType = { name = "GFX_SP36_goal_3cc959901f4811" texturefile = "gfx/interface/goals/SP36_goal_3cc959901f4811.dds" }
- spriteType = { name = "GFX_SP36_goal_55136b9c6aeffa" texturefile = "gfx/interface/goals/SP36_goal_55136b9c6aeffa.dds" }
- spriteType = { name = "GFX_SP36_goal_9dfade2a5a0911" texturefile = "gfx/interface/goals/SP36_goal_9dfade2a5a0911.dds" }
- spriteType = { name = "GFX_SP36_goal_4cb27574dc0d72" texturefile = "gfx/interface/goals/SP36_goal_4cb27574dc0d72.dds" }
- spriteType = { name = "GFX_SP36_goal_775181c056ae8c" texturefile = "gfx/interface/goals/SP36_goal_775181c056ae8c.dds" }
- spriteType = { name = "GFX_SP36_goal_57aa7874940809" texturefile = "gfx/interface/goals/SP36_goal_57aa7874940809.dds" }
- spriteType = { name = "GFX_SP36_goal_35a0c8e678516c" texturefile = "gfx/interface/goals/SP36_goal_35a0c8e678516c.dds" }
- spriteType = { name = "GFX_SP36_goal_768ef9ce1cbd71" texturefile = "gfx/interface/goals/SP36_goal_768ef9ce1cbd71.dds" }
- spriteType = { name = "GFX_SP36_goal_685dc663768d26" texturefile = "gfx/interface/goals/SP36_goal_685dc663768d26.dds" }
- spriteType = { name = "GFX_SP36_goal_5f4a9a4a9e0429" texturefile = "gfx/interface/goals/SP36_goal_5f4a9a4a9e0429.dds" }
- spriteType = { name = "GFX_SP36_goal_6c2296e4bfc9fe" texturefile = "gfx/interface/goals/SP36_goal_6c2296e4bfc9fe.dds" }
- spriteType = { name = "GFX_SP36_goal_c26eeaf79fb1b4" texturefile = "gfx/interface/goals/SP36_goal_c26eeaf79fb1b4.dds" }
- spriteType = { name = "GFX_SP36_goal_9023ebce0ffdb2" texturefile = "gfx/interface/goals/SP36_goal_9023ebce0ffdb2.dds" }
- spriteType = { name = "GFX_SP36_goal_987788b411c93b" texturefile = "gfx/interface/goals/SP36_goal_987788b411c93b.dds" }
- spriteType = { name = "GFX_SP36_goal_36ef93470dbf1c" texturefile = "gfx/interface/goals/SP36_goal_36ef93470dbf1c.dds" }
- spriteType = { name = "GFX_SP36_goal_7e0922d710563e" texturefile = "gfx/interface/goals/SP36_goal_7e0922d710563e.dds" }
- spriteType = { name = "GFX_SP36_goal_5913049c399a10" texturefile = "gfx/interface/goals/SP36_goal_5913049c399a10.dds" }
- spriteType = { name = "GFX_SP36_goal_169256ad8031d6" texturefile = "gfx/interface/goals/SP36_goal_169256ad8031d6.dds" }
- spriteType = { name = "GFX_SP36_goal_cf270eea029109" texturefile = "gfx/interface/goals/SP36_goal_cf270eea029109.dds" }
- spriteType = { name = "GFX_SP36_goal_e699a11501874e" texturefile = "gfx/interface/goals/SP36_goal_e699a11501874e.dds" }
- spriteType = { name = "GFX_SP36_goal_7c13d8b8a0627f" texturefile = "gfx/interface/goals/SP36_goal_7c13d8b8a0627f.dds" }
- spriteType = { name = "GFX_SP36_goal_a36cc93e248c6f" texturefile = "gfx/interface/goals/SP36_goal_a36cc93e248c6f.dds" }
- spriteType = { name = "GFX_SP36_goal_70a8bc8c293b71" texturefile = "gfx/interface/goals/SP36_goal_70a8bc8c293b71.dds" }
- spriteType = { name = "GFX_SP36_goal_1c5b02f075f3e4" texturefile = "gfx/interface/goals/SP36_goal_1c5b02f075f3e4.dds" }
- spriteType = { name = "GFX_SP36_goal_330b86093ec914" texturefile = "gfx/interface/goals/SP36_goal_330b86093ec914.dds" }
- spriteType = { name = "GFX_SP36_goal_c4ba8f2e2b58e5" texturefile = "gfx/interface/goals/SP36_goal_c4ba8f2e2b58e5.dds" }
- spriteType = { name = "GFX_SP36_goal_3b20e1ef69f926" texturefile = "gfx/interface/goals/SP36_goal_3b20e1ef69f926.dds" }
- spriteType = { name = "GFX_SP36_goal_57714d8fda881e" texturefile = "gfx/interface/goals/SP36_goal_57714d8fda881e.dds" }
- spriteType = { name = "GFX_SP36_goal_0b7dd143b64955" texturefile = "gfx/interface/goals/SP36_goal_0b7dd143b64955.dds" }
- spriteType = { name = "GFX_SP36_goal_2de2b477b97dc2" texturefile = "gfx/interface/goals/SP36_goal_2de2b477b97dc2.dds" }
- spriteType = { name = "GFX_SP36_goal_4c7fe46b87f492" texturefile = "gfx/interface/goals/SP36_goal_4c7fe46b87f492.dds" }
- spriteType = { name = "GFX_SP36_goal_af75578ffde41b" texturefile = "gfx/interface/goals/SP36_goal_af75578ffde41b.dds" }
- spriteType = { name = "GFX_SP36_goal_200cde94625eb8" texturefile = "gfx/interface/goals/SP36_goal_200cde94625eb8.dds" }
- spriteType = { name = "GFX_SP36_goal_1b5c0a5bc9703e" texturefile = "gfx/interface/goals/SP36_goal_1b5c0a5bc9703e.dds" }
- spriteType = { name = "GFX_SP36_goal_40375ba785ddc4" texturefile = "gfx/interface/goals/SP36_goal_40375ba785ddc4.dds" }
- spriteType = { name = "GFX_SP36_goal_24a378bf1200ba" texturefile = "gfx/interface/goals/SP36_goal_24a378bf1200ba.dds" }
- spriteType = { name = "GFX_SP36_goal_67136cb7d770d4" texturefile = "gfx/interface/goals/SP36_goal_67136cb7d770d4.dds" }
- spriteType = { name = "GFX_SP36_goal_c85cba4ade03c9" texturefile = "gfx/interface/goals/SP36_goal_c85cba4ade03c9.dds" }
- spriteType = { name = "GFX_SP36_goal_b10656762dd009" texturefile = "gfx/interface/goals/SP36_goal_b10656762dd009.dds" }
- spriteType = { name = "GFX_SP36_goal_033ce3f1e1b4c7" texturefile = "gfx/interface/goals/SP36_goal_033ce3f1e1b4c7.dds" }
- spriteType = { name = "GFX_SP36_goal_7fa92ff2a6bbaf" texturefile = "gfx/interface/goals/SP36_goal_7fa92ff2a6bbaf.dds" }
- spriteType = { name = "GFX_SP36_goal_d3ec50a725cbc9" texturefile = "gfx/interface/goals/SP36_goal_d3ec50a725cbc9.dds" }
- spriteType = { name = "GFX_SP36_goal_64b8a97d22a8c5" texturefile = "gfx/interface/goals/SP36_goal_64b8a97d22a8c5.dds" }
- spriteType = { name = "GFX_SP36_goal_7af0d025a581ac" texturefile = "gfx/interface/goals/SP36_goal_7af0d025a581ac.dds" }
- spriteType = { name = "GFX_SP36_goal_4c770e73df58e8" texturefile = "gfx/interface/goals/SP36_goal_4c770e73df58e8.dds" }
- spriteType = { name = "GFX_SP36_goal_9f121fa9760b64" texturefile = "gfx/interface/goals/SP36_goal_9f121fa9760b64.dds" }
- spriteType = { name = "GFX_SP36_goal_a8f819244bc699" texturefile = "gfx/interface/goals/SP36_goal_a8f819244bc699.dds" }
- spriteType = { name = "GFX_SP36_goal_e406d44a4925f5" texturefile = "gfx/interface/goals/SP36_goal_e406d44a4925f5.dds" }
- spriteType = { name = "GFX_SP36_goal_5d77a35159384e" texturefile = "gfx/interface/goals/SP36_goal_5d77a35159384e.dds" }
- spriteType = { name = "GFX_SP36_goal_1aa3466352444c" texturefile = "gfx/interface/goals/SP36_goal_1aa3466352444c.dds" }
- spriteType = { name = "GFX_SP36_goal_18fd942ede027f" texturefile = "gfx/interface/goals/SP36_goal_18fd942ede027f.dds" }
- spriteType = { name = "GFX_SP36_goal_45dd77399cbb41" texturefile = "gfx/interface/goals/SP36_goal_45dd77399cbb41.dds" }
- spriteType = { name = "GFX_SP36_goal_36ef6a6e864984" texturefile = "gfx/interface/goals/SP36_goal_36ef6a6e864984.dds" }
- spriteType = { name = "GFX_SP36_goal_fcb7fdb0250d01" texturefile = "gfx/interface/goals/SP36_goal_fcb7fdb0250d01.dds" }
- spriteType = { name = "GFX_SP36_goal_a99fec2b6b80c4" texturefile = "gfx/interface/goals/SP36_goal_a99fec2b6b80c4.dds" }
- spriteType = { name = "GFX_SP36_goal_5b79a111c54055" texturefile = "gfx/interface/goals/SP36_goal_5b79a111c54055.dds" }
- spriteType = { name = "GFX_SP36_goal_ec4ef18e6fc422" texturefile = "gfx/interface/goals/SP36_goal_ec4ef18e6fc422.dds" }
- spriteType = { name = "GFX_SP36_goal_e8b1349dedf257" texturefile = "gfx/interface/goals/SP36_goal_e8b1349dedf257.dds" }
- spriteType = { name = "GFX_SP36_goal_375eac59d8f94f" texturefile = "gfx/interface/goals/SP36_goal_375eac59d8f94f.dds" }
- spriteType = { name = "GFX_SP36_goal_3bdb33b01d47aa" texturefile = "gfx/interface/goals/SP36_goal_3bdb33b01d47aa.dds" }
- spriteType = { name = "GFX_SP36_goal_47f9bf3c7e4f76" texturefile = "gfx/interface/goals/SP36_goal_47f9bf3c7e4f76.dds" }
- spriteType = { name = "GFX_SP36_goal_904ed3ec663c00" texturefile = "gfx/interface/goals/SP36_goal_904ed3ec663c00.dds" }
- spriteType = { name = "GFX_SP36_goal_9608795542d112" texturefile = "gfx/interface/goals/SP36_goal_9608795542d112.dds" }
- spriteType = { name = "GFX_SP36_goal_54754bd2a59e5f" texturefile = "gfx/interface/goals/SP36_goal_54754bd2a59e5f.dds" }
- spriteType = { name = "GFX_SP36_goal_fe9192e2651da3" texturefile = "gfx/interface/goals/SP36_goal_fe9192e2651da3.dds" }
- spriteType = { name = "GFX_SP36_goal_18343c93e4561b" texturefile = "gfx/interface/goals/SP36_goal_18343c93e4561b.dds" }
- spriteType = { name = "GFX_SP36_goal_3897ac312801fd" texturefile = "gfx/interface/goals/SP36_goal_3897ac312801fd.dds" }
- spriteType = { name = "GFX_SP36_goal_4606cae690e527" texturefile = "gfx/interface/goals/SP36_goal_4606cae690e527.dds" }
- spriteType = { name = "GFX_SP36_goal_ebff1f3fcad3ef" texturefile = "gfx/interface/goals/SP36_goal_ebff1f3fcad3ef.dds" }
- spriteType = { name = "GFX_SP36_goal_18b7e66bcb7ee2" texturefile = "gfx/interface/goals/SP36_goal_18b7e66bcb7ee2.dds" }
- spriteType = { name = "GFX_SP36_goal_6a927d425fad97" texturefile = "gfx/interface/goals/SP36_goal_6a927d425fad97.dds" }
- spriteType = { name = "GFX_SP36_goal_e91b8e73356713" texturefile = "gfx/interface/goals/SP36_goal_e91b8e73356713.dds" }
- spriteType = { name = "GFX_SP36_goal_661998f1b93e5f" texturefile = "gfx/interface/goals/SP36_goal_661998f1b93e5f.dds" }
- spriteType = { name = "GFX_SP36_goal_9f0d6504180c03" texturefile = "gfx/interface/goals/SP36_goal_9f0d6504180c03.dds" }
- spriteType = { name = "GFX_SP36_goal_ed14b13972cd85" texturefile = "gfx/interface/goals/SP36_goal_ed14b13972cd85.dds" }
- spriteType = { name = "GFX_SP36_goal_66b6661e3d4456" texturefile = "gfx/interface/goals/SP36_goal_66b6661e3d4456.dds" }
- spriteType = { name = "GFX_SP36_goal_c6cec52db79ced" texturefile = "gfx/interface/goals/SP36_goal_c6cec52db79ced.dds" }
- spriteType = { name = "GFX_SP36_goal_e1e250ac7a1c1c" texturefile = "gfx/interface/goals/SP36_goal_e1e250ac7a1c1c.dds" }
- spriteType = { name = "GFX_SP36_goal_0bd0f50167e975" texturefile = "gfx/interface/goals/SP36_goal_0bd0f50167e975.dds" }
- spriteType = { name = "GFX_SP36_goal_0948b1aa2665ff" texturefile = "gfx/interface/goals/SP36_goal_0948b1aa2665ff.dds" }
- spriteType = { name = "GFX_SP36_goal_893598a73c96c9" texturefile = "gfx/interface/goals/SP36_goal_893598a73c96c9.dds" }
- spriteType = { name = "GFX_SP36_goal_09a2c5b9db37dc" texturefile = "gfx/interface/goals/SP36_goal_09a2c5b9db37dc.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_3877287aeb4a80" texturefile = "gfx/interface/ideas/SP36_idea_3877287aeb4a80.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_4b2043dcc38bf9" texturefile = "gfx/interface/ideas/SP36_idea_4b2043dcc38bf9.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_277245a7efa711" texturefile = "gfx/interface/ideas/SP36_idea_277245a7efa711.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_777bf35b66d9f7" texturefile = "gfx/interface/ideas/SP36_idea_777bf35b66d9f7.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_7f0a0e1b40cf4a" texturefile = "gfx/interface/ideas/SP36_idea_7f0a0e1b40cf4a.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_efd8479506e234" texturefile = "gfx/interface/ideas/SP36_idea_efd8479506e234.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_7bb51abf95869f" texturefile = "gfx/interface/ideas/SP36_idea_7bb51abf95869f.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_1c8c37ec21f0eb" texturefile = "gfx/interface/ideas/SP36_idea_1c8c37ec21f0eb.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_d62342cec0eaa5" texturefile = "gfx/interface/ideas/SP36_idea_d62342cec0eaa5.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_6b97e402502486" texturefile = "gfx/interface/ideas/SP36_idea_6b97e402502486.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_660a53f83b2b19" texturefile = "gfx/interface/ideas/SP36_idea_660a53f83b2b19.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_5daf4923d4aa45" texturefile = "gfx/interface/ideas/SP36_idea_5daf4923d4aa45.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_a8e98dcff862cf" texturefile = "gfx/interface/ideas/SP36_idea_a8e98dcff862cf.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_1c58e452d5765f" texturefile = "gfx/interface/ideas/SP36_idea_1c58e452d5765f.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_39d39d17f677c8" texturefile = "gfx/interface/ideas/SP36_idea_39d39d17f677c8.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_b6e5156cdb7484" texturefile = "gfx/interface/ideas/SP36_idea_b6e5156cdb7484.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_729d0033dae28b" texturefile = "gfx/interface/ideas/SP36_idea_729d0033dae28b.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_4ccd6002b36a79" texturefile = "gfx/interface/ideas/SP36_idea_4ccd6002b36a79.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_fa313f37979336" texturefile = "gfx/interface/ideas/SP36_idea_fa313f37979336.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_116c360df5f9ca" texturefile = "gfx/interface/ideas/SP36_idea_116c360df5f9ca.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_c73c0b5a1399f4" texturefile = "gfx/interface/ideas/SP36_idea_c73c0b5a1399f4.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_703b9da20f0f88" texturefile = "gfx/interface/ideas/SP36_idea_703b9da20f0f88.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_3cf8e019c11be0" texturefile = "gfx/interface/ideas/SP36_idea_3cf8e019c11be0.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_81d274720c46b2" texturefile = "gfx/interface/ideas/SP36_idea_81d274720c46b2.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_e35595fe547250" texturefile = "gfx/interface/ideas/SP36_idea_e35595fe547250.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_f7bc750339be41" texturefile = "gfx/interface/ideas/SP36_idea_f7bc750339be41.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_c27efa1f4c2c2a" texturefile = "gfx/interface/ideas/SP36_idea_c27efa1f4c2c2a.dds" }
- spriteType = { name = "GFX_idea_SP36_idea_0777ad43b480d2" texturefile = "gfx/interface/ideas/SP36_idea_0777ad43b480d2.dds" }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 }

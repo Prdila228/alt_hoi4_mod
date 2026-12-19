@@ -1,6 +1,6 @@
 spriteTypes = {
- spriteType = { name = "GFX_SP55_portrait_SP26_FRA_start_leader" texturefile = "gfx/leaders/major_and_regional_political_leaders/SP26_FRA_order_leader.png" }
- spriteType = { name = "GFX_SP55_portrait_SP26_FRA_nationists_leader" texturefile = "gfx/leaders/major_and_regional_political_leaders/SP50_FRA_nationalist2.png" }
- spriteType = { name = "GFX_SP55_portrait_SP26_FRA_communist_leader" texturefile = "gfx/leaders/major_and_regional_political_leaders/SP26_FRA_front_leader.dds" }
- spriteType = { name = "GFX_SP55_portrait_SP26_FRA_royalist_leader" texturefile = "gfx/leaders/major_and_regional_political_leaders/NFA_jean_iii.png" }
+
+
+
+
 }

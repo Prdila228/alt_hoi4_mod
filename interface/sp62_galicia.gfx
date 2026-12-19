@@ -1,6 +1,3 @@
 spriteTypes = {
- spriteType = {
-  name = "GFX_SP62_GGG_markov"
-  texturefile = "gfx/leaders/galician_governorate/GGG_markov.dds"
- }
+
 }

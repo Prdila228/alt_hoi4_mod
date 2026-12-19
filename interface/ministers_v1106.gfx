@@ -1,263 +1,263 @@
 spriteTypes = {
- spriteType = { name = "GFX_idea_sp1106_afg_afg_muhammad_aziz_khan_0970e47" texturefile = "gfx/interface/ministers/sp1106_afg_afg_muhammad_aziz_khan_0970e47.dds" }
- spriteType = { name = "GFX_idea_sp1106_alb_alb_idhomene_kosturi_e39b8ab" texturefile = "gfx/interface/ministers/sp1106_alb_alb_idhomene_kosturi_e39b8ab.dds" }
- spriteType = { name = "GFX_idea_sp1106_alo_alo_akhmet_baytursynov_664e136" texturefile = "gfx/interface/ministers/sp1106_alo_alo_akhmet_baytursynov_664e136.dds" }
- spriteType = { name = "GFX_idea_sp1106_alo_alo_mukhamedjan_tynyshpayev_6ba99bc" texturefile = "gfx/interface/ministers/sp1106_alo_alo_mukhamedjan_tynyshpayev_6ba99bc.dds" }
- spriteType = { name = "GFX_idea_sp1106_arg_arg_lisandro_de_la_torre_0d1cc7b" texturefile = "gfx/interface/ministers/sp1106_arg_arg_lisandro_de_la_torre_0d1cc7b.dds" }
- spriteType = { name = "GFX_idea_sp1106_arm_arm_simon_vratsian_1d74d36" texturefile = "gfx/interface/ministers/sp1106_arm_arm_simon_vratsian_1d74d36.dds" }
- spriteType = { name = "GFX_idea_sp1106_ast_ast_john_mcewen_51b93af" texturefile = "gfx/interface/ministers/sp1106_ast_ast_john_mcewen_51b93af.dds" }
- spriteType = { name = "GFX_idea_sp1106_aus_aus_alexander_loehr_f01c2d6" texturefile = "gfx/interface/ministers/sp1106_aus_aus_alexander_loehr_f01c2d6.dds" }
- spriteType = { name = "GFX_idea_sp1106_aus_aus_alfred_jansa_von_tannenau_ceff3aa" texturefile = "gfx/interface/ministers/sp1106_aus_aus_alfred_jansa_von_tannenau_ceff3aa.dds" }
- spriteType = { name = "GFX_idea_sp1106_aus_aus_alfred_von_hubicki_3ee0645" texturefile = "gfx/interface/ministers/sp1106_aus_aus_alfred_von_hubicki_3ee0645.dds" }
- spriteType = { name = "GFX_idea_sp1106_aus_aus_eduard_heinl_1c30f08" texturefile = "gfx/interface/ministers/sp1106_aus_aus_eduard_heinl_1c30f08.dds" }
- spriteType = { name = "GFX_idea_sp1106_aus_aus_franz_von_keil_d4985b6" texturefile = "gfx/interface/ministers/sp1106_aus_aus_franz_von_keil_d4985b6.dds" }
- spriteType = { name = "GFX_idea_sp1106_aus_aus_godwin_von_brumowski_f6aa67e" texturefile = "gfx/interface/ministers/sp1106_aus_aus_godwin_von_brumowski_f6aa67e.dds" }
- spriteType = { name = "GFX_idea_sp1106_aus_aus_lothar_rendulic_1affca1" texturefile = "gfx/interface/ministers/sp1106_aus_aus_lothar_rendulic_1affca1.dds" }
- spriteType = { name = "GFX_idea_sp1106_aus_aus_otto_bauer_635db25" texturefile = "gfx/interface/ministers/sp1106_aus_aus_otto_bauer_635db25.dds" }
- spriteType = { name = "GFX_idea_sp1106_aus_aus_wilhelm_zehner_28a2965" texturefile = "gfx/interface/ministers/sp1106_aus_aus_wilhelm_zehner_28a2965.dds" }
- spriteType = { name = "GFX_idea_sp1106_azr_azr_ali_agha_shikhlinski_57866f3" texturefile = "gfx/interface/ministers/sp1106_azr_azr_ali_agha_shikhlinski_57866f3.dds" }
- spriteType = { name = "GFX_idea_sp1106_azr_azr_mammad_amin_rasulzade_d9606f5" texturefile = "gfx/interface/ministers/sp1106_azr_azr_mammad_amin_rasulzade_d9606f5.dds" }
- spriteType = { name = "GFX_idea_sp1106_azr_azr_samed_bey_mehmandarov_6139878" texturefile = "gfx/interface/ministers/sp1106_azr_azr_samed_bey_mehmandarov_6139878.dds" }
- spriteType = { name = "GFX_idea_sp1106_bel_bel_francois_bovesse_409fa8e" texturefile = "gfx/interface/ministers/sp1106_bel_bel_francois_bovesse_409fa8e.dds" }
- spriteType = { name = "GFX_idea_sp1106_bhu_bhu_dorji_rabden_55ab4c1" texturefile = "gfx/interface/ministers/sp1106_bhu_bhu_dorji_rabden_55ab4c1.dds" }
- spriteType = { name = "GFX_idea_sp1106_bhu_bhu_zamadar_chencho_00cf443" texturefile = "gfx/interface/ministers/sp1106_bhu_bhu_zamadar_chencho_00cf443.dds" }
- spriteType = { name = "GFX_idea_sp1106_bol_bol_luis_guachalla_solares_210eb41" texturefile = "gfx/interface/ministers/sp1106_bol_bol_luis_guachalla_solares_210eb41.dds" }
- spriteType = { name = "GFX_idea_sp1106_bol_bol_moritz_hochschild_ad56952" texturefile = "gfx/interface/ministers/sp1106_bol_bol_moritz_hochschild_ad56952.dds" }
- spriteType = { name = "GFX_idea_sp1106_bra_bra_candido_rondon_a0d717a" texturefile = "gfx/interface/ministers/sp1106_bra_bra_candido_rondon_a0d717a.dds" }
- spriteType = { name = "GFX_idea_sp1106_bra_bra_flores_da_cunha_93e25ac" texturefile = "gfx/interface/ministers/sp1106_bra_bra_flores_da_cunha_93e25ac.dds" }
- spriteType = { name = "GFX_idea_sp1106_brm_brm_u_chit_hlaing_3606c25" texturefile = "gfx/interface/ministers/sp1106_brm_brm_u_chit_hlaing_3606c25.dds" }
- spriteType = { name = "GFX_idea_sp1106_bul_bul_atanas_burov_46d45f8" texturefile = "gfx/interface/ministers/sp1106_bul_bul_atanas_burov_46d45f8.dds" }
- spriteType = { name = "GFX_idea_sp1106_bul_bul_damyan_velchev_b475f99" texturefile = "gfx/interface/ministers/sp1106_bul_bul_damyan_velchev_b475f99.dds" }
- spriteType = { name = "GFX_idea_sp1106_bul_bul_konstantin_mouraviev_8a89806" texturefile = "gfx/interface/ministers/sp1106_bul_bul_konstantin_mouraviev_8a89806.dds" }
- spriteType = { name = "GFX_idea_sp1106_can_can_agnes_macphail_2bfb8a4" texturefile = "gfx/interface/ministers/sp1106_can_can_agnes_macphail_2bfb8a4.dds" }
- spriteType = { name = "GFX_idea_sp1106_cey_cey_solomon_bandaranaike_f4c5c94" texturefile = "gfx/interface/ministers/sp1106_cey_cey_solomon_bandaranaike_f4c5c94.dds" }
- spriteType = { name = "GFX_idea_sp1106_chi_chi_he_xiangning_d63c482" texturefile = "gfx/interface/ministers/sp1106_chi_chi_he_xiangning_d63c482.dds" }
- spriteType = { name = "GFX_idea_sp1106_chi_chi_li_jishen_958814c" texturefile = "gfx/interface/ministers/sp1106_chi_chi_li_jishen_958814c.dds" }
- spriteType = { name = "GFX_idea_sp1106_chi_chi_zhang_zhizhong_b77e96a" texturefile = "gfx/interface/ministers/sp1106_chi_chi_zhang_zhizhong_b77e96a.dds" }
- spriteType = { name = "GFX_idea_sp1106_chl_chl_juan_esteban_montero_bb4ee0a" texturefile = "gfx/interface/ministers/sp1106_chl_chl_juan_esteban_montero_bb4ee0a.dds" }
- spriteType = { name = "GFX_idea_sp1106_chl_chl_luis_altamirano_talavera_cc20e81" texturefile = "gfx/interface/ministers/sp1106_chl_chl_luis_altamirano_talavera_cc20e81.dds" }
- spriteType = { name = "GFX_idea_sp1106_col_col_carlos_arango_velez_79546f1" texturefile = "gfx/interface/ministers/sp1106_col_col_carlos_arango_velez_79546f1.dds" }
- spriteType = { name = "GFX_idea_sp1106_col_col_esteban_jaramillo_d8c0fc7" texturefile = "gfx/interface/ministers/sp1106_col_col_esteban_jaramillo_d8c0fc7.dds" }
- spriteType = { name = "GFX_idea_sp1106_cos_cos_otilio_ulate_blanco_4647a48" texturefile = "gfx/interface/ministers/sp1106_cos_cos_otilio_ulate_blanco_4647a48.dds" }
- spriteType = { name = "GFX_idea_sp1106_crm_crm_jafer_seidamet_742105c" texturefile = "gfx/interface/ministers/sp1106_crm_crm_jafer_seidamet_742105c.dds" }
- spriteType = { name = "GFX_idea_sp1106_crm_crm_solomon_krym_da34526" texturefile = "gfx/interface/ministers/sp1106_crm_crm_solomon_krym_da34526.dds" }
- spriteType = { name = "GFX_idea_sp1106_cub_cub_carlos_mendieta_2ffe9c5" texturefile = "gfx/interface/ministers/sp1106_cub_cub_carlos_mendieta_2ffe9c5.dds" }
- spriteType = { name = "GFX_idea_sp1106_den_den_cp_kryssing_cf13202" texturefile = "gfx/interface/ministers/sp1106_den_den_cp_kryssing_cf13202.dds" }
- spriteType = { name = "GFX_idea_sp1106_den_den_cv_bramsnaes_d1818b2" texturefile = "gfx/interface/ministers/sp1106_den_den_cv_bramsnaes_d1818b2.dds" }
- spriteType = { name = "GFX_idea_sp1106_den_den_joergen_joergensen_d07a02c" texturefile = "gfx/interface/ministers/sp1106_den_den_joergen_joergensen_d07a02c.dds" }
- spriteType = { name = "GFX_idea_sp1106_dkb_dkb_afrikan_bogaevsky_5bc88f8" texturefile = "gfx/interface/ministers/sp1106_dkb_dkb_afrikan_bogaevsky_5bc88f8.dds" }
- spriteType = { name = "GFX_idea_sp1106_dkb_dkb_aleksandr_cheryachukin_aecb490" texturefile = "gfx/interface/ministers/sp1106_dkb_dkb_aleksandr_cheryachukin_aecb490.dds" }
- spriteType = { name = "GFX_idea_sp1106_dkb_dkb_ivan_a_polyakov_bcc5472" texturefile = "gfx/interface/ministers/sp1106_dkb_dkb_ivan_a_polyakov_bcc5472.dds" }
- spriteType = { name = "GFX_idea_sp1106_dkb_dkb_nikolay_paramonov_7ef07bf" texturefile = "gfx/interface/ministers/sp1106_dkb_dkb_nikolay_paramonov_7ef07bf.dds" }
- spriteType = { name = "GFX_idea_sp1106_dkb_dkb_pyetr_k_popov_d9bea48" texturefile = "gfx/interface/ministers/sp1106_dkb_dkb_pyetr_k_popov_d9bea48.dds" }
- spriteType = { name = "GFX_idea_sp1106_dom_dom_fabio_fiallo_cabral_ee27513" texturefile = "gfx/interface/ministers/sp1106_dom_dom_fabio_fiallo_cabral_ee27513.dds" }
- spriteType = { name = "GFX_idea_sp1106_ecu_ecu_jose_maria_velasco_ibarra_6ebda1d" texturefile = "gfx/interface/ministers/sp1106_ecu_ecu_jose_maria_velasco_ibarra_6ebda1d.dds" }
- spriteType = { name = "GFX_idea_sp1106_ecu_ecu_neptali_bonifaz_ascasubi_947b616" texturefile = "gfx/interface/ministers/sp1106_ecu_ecu_neptali_bonifaz_ascasubi_947b616.dds" }
- spriteType = { name = "GFX_idea_sp1106_egy_egy_makram_ebeid_a9cda18" texturefile = "gfx/interface/ministers/sp1106_egy_egy_makram_ebeid_a9cda18.dds" }
- spriteType = { name = "GFX_idea_sp1106_egy_egy_talaat_harb_dbd486e" texturefile = "gfx/interface/ministers/sp1106_egy_egy_talaat_harb_dbd486e.dds" }
- spriteType = { name = "GFX_idea_sp1106_els_els_jose_ascencio_menendez_eb96e96" texturefile = "gfx/interface/ministers/sp1106_els_els_jose_ascencio_menendez_eb96e96.dds" }
- spriteType = { name = "GFX_idea_sp1106_est_est_ants_piip_29ba5bd" texturefile = "gfx/interface/ministers/sp1106_est_est_ants_piip_29ba5bd.dds" }
- spriteType = { name = "GFX_idea_sp1106_est_est_nikolai_reek_05a854f" texturefile = "gfx/interface/ministers/sp1106_est_est_nikolai_reek_05a854f.dds" }
- spriteType = { name = "GFX_idea_sp1106_est_est_oskar_sepre_27541f1" texturefile = "gfx/interface/ministers/sp1106_est_est_oskar_sepre_27541f1.dds" }
- spriteType = { name = "GFX_idea_sp1106_eth_eth_herouy_wolde_selassie_c59510e" texturefile = "gfx/interface/ministers/sp1106_eth_eth_herouy_wolde_selassie_c59510e.dds" }
- spriteType = { name = "GFX_idea_sp1106_eth_eth_imru_haile_selassie_052db3b" texturefile = "gfx/interface/ministers/sp1106_eth_eth_imru_haile_selassie_052db3b.dds" }
- spriteType = { name = "GFX_idea_sp1106_eth_eth_mohamed_ibrahim_liqliqato_ad8948e" texturefile = "gfx/interface/ministers/sp1106_eth_eth_mohamed_ibrahim_liqliqato_ad8948e.dds" }
- spriteType = { name = "GFX_idea_sp1106_fin_fin_juho_sunila_5e46c07" texturefile = "gfx/interface/ministers/sp1106_fin_fin_juho_sunila_5e46c07.dds" }
- spriteType = { name = "GFX_idea_sp1106_fin_fin_juho_vennola_3656de0" texturefile = "gfx/interface/ministers/sp1106_fin_fin_juho_vennola_3656de0.dds" }
- spriteType = { name = "GFX_idea_sp1106_gal_gal_adam_heydel_e3b4ef1" texturefile = "gfx/interface/ministers/sp1106_gal_gal_adam_heydel_e3b4ef1.dds" }
- spriteType = { name = "GFX_idea_sp1106_gal_gal_wladyslaw_leopold_jaworski_e7e5ecf" texturefile = "gfx/interface/ministers/sp1106_gal_gal_wladyslaw_leopold_jaworski_e7e5ecf.dds" }
- spriteType = { name = "GFX_idea_sp1106_gbr_gbr_george_lambert_95b3f05" texturefile = "gfx/interface/ministers/sp1106_gbr_gbr_george_lambert_95b3f05.dds" }
- spriteType = { name = "GFX_idea_sp1106_gbr_gbr_harold_nicolson_8588417" texturefile = "gfx/interface/ministers/sp1106_gbr_gbr_harold_nicolson_8588417.dds" }
- spriteType = { name = "GFX_idea_sp1106_gbr_gbr_hugh_trenchard_5a10d30" texturefile = "gfx/interface/ministers/sp1106_gbr_gbr_hugh_trenchard_5a10d30.dds" }
- spriteType = { name = "GFX_idea_sp1106_gbr_gbr_montagu_norman_2e9fcda" texturefile = "gfx/interface/ministers/sp1106_gbr_gbr_montagu_norman_2e9fcda.dds" }
- spriteType = { name = "GFX_idea_sp1106_gbr_gbr_roger_keyes_9a35793" texturefile = "gfx/interface/ministers/sp1106_gbr_gbr_roger_keyes_9a35793.dds" }
- spriteType = { name = "GFX_idea_sp1106_geo_geo_konstantine_kandelaki_84677d9" texturefile = "gfx/interface/ministers/sp1106_geo_geo_konstantine_kandelaki_84677d9.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_adam_stegerwald_34912f3" texturefile = "gfx/interface/ministers/sp1106_ger_ger_adam_stegerwald_34912f3.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_august_von_mackensen_7f513b6" texturefile = "gfx/interface/ministers/sp1106_ger_ger_august_von_mackensen_7f513b6.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_hans_schlange_schoningen_bc6262c" texturefile = "gfx/interface/ministers/sp1106_ger_ger_hans_schlange_schoningen_bc6262c.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_hans_von_seeckt_011fa2f" texturefile = "gfx/interface/ministers/sp1106_ger_ger_hans_von_seeckt_011fa2f.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_heinrich_class_35c9b7c" texturefile = "gfx/interface/ministers/sp1106_ger_ger_heinrich_class_35c9b7c.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_hermann_warmbold_21c5045" texturefile = "gfx/interface/ministers/sp1106_ger_ger_hermann_warmbold_21c5045.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_johann_plenge_05d0636" texturefile = "gfx/interface/ministers/sp1106_ger_ger_johann_plenge_05d0636.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_kai_uwe_von_hassel_bfe2024" texturefile = "gfx/interface/ministers/sp1106_ger_ger_kai_uwe_von_hassel_bfe2024.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_konrad_adenauer_7422549" texturefile = "gfx/interface/ministers/sp1106_ger_ger_konrad_adenauer_7422549.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_kurt_von_hammerstein_equord_550f11e" texturefile = "gfx/interface/ministers/sp1106_ger_ger_kurt_von_hammerstein_equord_550f11e.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_ludwig_von_reuter_c224102" texturefile = "gfx/interface/ministers/sp1106_ger_ger_ludwig_von_reuter_c224102.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_thomas_dehler_85e7a91" texturefile = "gfx/interface/ministers/sp1106_ger_ger_thomas_dehler_85e7a91.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_walter_von_keudell_ddd2c3f" texturefile = "gfx/interface/ministers/sp1106_ger_ger_walter_von_keudell_ddd2c3f.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_wilhelm_marx_0409886" texturefile = "gfx/interface/ministers/sp1106_ger_ger_wilhelm_marx_0409886.dds" }
- spriteType = { name = "GFX_idea_sp1106_ger_ger_wilhelm_souchon_66b7617" texturefile = "gfx/interface/ministers/sp1106_ger_ger_wilhelm_souchon_66b7617.dds" }
- spriteType = { name = "GFX_idea_sp1106_gre_gre_evripidis_bakirtzis_8649ee8" texturefile = "gfx/interface/ministers/sp1106_gre_gre_evripidis_bakirtzis_8649ee8.dds" }
- spriteType = { name = "GFX_idea_sp1106_gre_gre_ioannis_sofianopoulos_3f5ea5e" texturefile = "gfx/interface/ministers/sp1106_gre_gre_ioannis_sofianopoulos_3f5ea5e.dds" }
- spriteType = { name = "GFX_idea_sp1106_gua_gua_julio_domingo_bianchi_smout_1500cfd" texturefile = "gfx/interface/ministers/sp1106_gua_gua_julio_domingo_bianchi_smout_1500cfd.dds" }
- spriteType = { name = "GFX_idea_sp1106_gxc_gxc_chen_bingkun_284b975" texturefile = "gfx/interface/ministers/sp1106_gxc_gxc_chen_bingkun_284b975.dds" }
- spriteType = { name = "GFX_idea_sp1106_gxc_gxc_zhang_junmai_8c69788" texturefile = "gfx/interface/ministers/sp1106_gxc_gxc_zhang_junmai_8c69788.dds" }
- spriteType = { name = "GFX_idea_sp1106_hai_hai_louis_dantes_bellegarde_0867bfd" texturefile = "gfx/interface/ministers/sp1106_hai_hai_louis_dantes_bellegarde_0867bfd.dds" }
- spriteType = { name = "GFX_idea_sp1106_hol_hol_charles_guillaume_cramer_24ab341" texturefile = "gfx/interface/ministers/sp1106_hol_hol_charles_guillaume_cramer_24ab341.dds" }
- spriteType = { name = "GFX_idea_sp1106_hol_hol_herman_van_voorst_tot_voorst_69e4c92" texturefile = "gfx/interface/ministers/sp1106_hol_hol_herman_van_voorst_tot_voorst_69e4c92.dds" }
- spriteType = { name = "GFX_idea_sp1106_hol_hol_jacob_van_gelderen_24b771d" texturefile = "gfx/interface/ministers/sp1106_hol_hol_jacob_van_gelderen_24b771d.dds" }
- spriteType = { name = "GFX_idea_sp1106_hon_hon_miguel_angel_oqueli_bustillo_6d4748e" texturefile = "gfx/interface/ministers/sp1106_hon_hon_miguel_angel_oqueli_bustillo_6d4748e.dds" }
- spriteType = { name = "GFX_idea_sp1106_hun_hun_karoly_peyer_7f6e273" texturefile = "gfx/interface/ministers/sp1106_hun_hun_karoly_peyer_7f6e273.dds" }
- spriteType = { name = "GFX_idea_sp1106_hun_hun_tibor_scitovszky_1382422" texturefile = "gfx/interface/ministers/sp1106_hun_hun_tibor_scitovszky_1382422.dds" }
- spriteType = { name = "GFX_idea_sp1106_ice_ice_hedinn_valdimarsson_aed83f1" texturefile = "gfx/interface/ministers/sp1106_ice_ice_hedinn_valdimarsson_aed83f1.dds" }
- spriteType = { name = "GFX_idea_sp1106_inr_inr_rajkumari_amrit_kaur_c497037" texturefile = "gfx/interface/ministers/sp1106_inr_inr_rajkumari_amrit_kaur_c497037.dds" }
- spriteType = { name = "GFX_idea_sp1106_ins_ins_soepomo_7a12372" texturefile = "gfx/interface/ministers/sp1106_ins_ins_soepomo_7a12372.dds" }
- spriteType = { name = "GFX_idea_sp1106_ire_ire_ernest_blythe_0f1b534" texturefile = "gfx/interface/ministers/sp1106_ire_ire_ernest_blythe_0f1b534.dds" }
- spriteType = { name = "GFX_idea_sp1106_irq_irq_abdullah_al_ahmad_al_jaber_al_sabah_2b2b555" texturefile = "gfx/interface/ministers/sp1106_irq_irq_abdullah_al_ahmad_al_jaber_al_sabah_2b2b555.dds" }
- spriteType = { name = "GFX_idea_sp1106_irq_irq_husain_sirhan_12eedac" texturefile = "gfx/interface/ministers/sp1106_irq_irq_husain_sirhan_12eedac.dds" }
- spriteType = { name = "GFX_idea_sp1106_irq_irq_naji_al_suwaydi_660d8a4" texturefile = "gfx/interface/ministers/sp1106_irq_irq_naji_al_suwaydi_660d8a4.dds" }
- spriteType = { name = "GFX_idea_sp1106_irq_irq_taha_al_hashimi_a53e989" texturefile = "gfx/interface/ministers/sp1106_irq_irq_taha_al_hashimi_a53e989.dds" }
- spriteType = { name = "GFX_idea_sp1106_ita_ita_giuseppe_volpi_d5b834c" texturefile = "gfx/interface/ministers/sp1106_ita_ita_giuseppe_volpi_d5b834c.dds" }
- spriteType = { name = "GFX_idea_sp1106_ita_ita_luigi_einaudi_f22cc0e" texturefile = "gfx/interface/ministers/sp1106_ita_ita_luigi_einaudi_f22cc0e.dds" }
- spriteType = { name = "GFX_idea_sp1106_ita_ita_mario_stoppani_2072b32" texturefile = "gfx/interface/ministers/sp1106_ita_ita_mario_stoppani_2072b32.dds" }
- spriteType = { name = "GFX_idea_sp1106_jap_jap_machida_chuji_db29c1b" texturefile = "gfx/interface/ministers/sp1106_jap_jap_machida_chuji_db29c1b.dds" }
- spriteType = { name = "GFX_idea_sp1106_jap_jap_shidehara_kijuro_bfbf49c" texturefile = "gfx/interface/ministers/sp1106_jap_jap_shidehara_kijuro_bfbf49c.dds" }
- spriteType = { name = "GFX_idea_sp1106_jap_jap_suetsugu_nobumasa_bc663df" texturefile = "gfx/interface/ministers/sp1106_jap_jap_suetsugu_nobumasa_bc663df.dds" }
- spriteType = { name = "GFX_idea_sp1106_jap_jap_ugaki_kazushige_c51360d" texturefile = "gfx/interface/ministers/sp1106_jap_jap_ugaki_kazushige_c51360d.dds" }
- spriteType = { name = "GFX_idea_sp1106_ken_ken_james_gichuru_32ebe22" texturefile = "gfx/interface/ministers/sp1106_ken_ken_james_gichuru_32ebe22.dds" }
- spriteType = { name = "GFX_idea_sp1106_kor_kor_kim_gyu_sik_ffeaac3" texturefile = "gfx/interface/ministers/sp1106_kor_kor_kim_gyu_sik_ffeaac3.dds" }
- spriteType = { name = "GFX_idea_sp1106_kub_kub_andrey_shkuro_691b2e3" texturefile = "gfx/interface/ministers/sp1106_kub_kub_andrey_shkuro_691b2e3.dds" }
- spriteType = { name = "GFX_idea_sp1106_kub_kub_luka_bych_5f6aa89" texturefile = "gfx/interface/ministers/sp1106_kub_kub_luka_bych_5f6aa89.dds" }
- spriteType = { name = "GFX_idea_sp1106_kub_kub_vyacheslav_naumenko_b756289" texturefile = "gfx/interface/ministers/sp1106_kub_kub_vyacheslav_naumenko_b756289.dds" }
- spriteType = { name = "GFX_idea_sp1106_kur_kur_jaladat_ali_badirkhan_9fb058e" texturefile = "gfx/interface/ministers/sp1106_kur_kur_jaladat_ali_badirkhan_9fb058e.dds" }
- spriteType = { name = "GFX_idea_sp1106_kur_kur_mustapha_barzani_fd87f73" texturefile = "gfx/interface/ministers/sp1106_kur_kur_mustapha_barzani_fd87f73.dds" }
- spriteType = { name = "GFX_idea_sp1106_kyr_kyr_kasym_tynystanov_7875178" texturefile = "gfx/interface/ministers/sp1106_kyr_kyr_kasym_tynystanov_7875178.dds" }
- spriteType = { name = "GFX_idea_sp1106_lat_lat_alfreds_valdmanis_34b2744" texturefile = "gfx/interface/ministers/sp1106_lat_lat_alfreds_valdmanis_34b2744.dds" }
- spriteType = { name = "GFX_idea_sp1106_lat_lat_karlis_goppers_5e4fd75" texturefile = "gfx/interface/ministers/sp1106_lat_lat_karlis_goppers_5e4fd75.dds" }
- spriteType = { name = "GFX_idea_sp1106_leb_leb_ayoub_tabet_25502bc" texturefile = "gfx/interface/ministers/sp1106_leb_leb_ayoub_tabet_25502bc.dds" }
- spriteType = { name = "GFX_idea_sp1106_lib_lib_james_skivring_smith_jr_59382b3" texturefile = "gfx/interface/ministers/sp1106_lib_lib_james_skivring_smith_jr_59382b3.dds" }
- spriteType = { name = "GFX_idea_sp1106_lit_lit_juozas_tubelis_d1fddb6" texturefile = "gfx/interface/ministers/sp1106_lit_lit_juozas_tubelis_d1fddb6.dds" }
- spriteType = { name = "GFX_idea_sp1106_lit_lit_petras_klimas_eb1d4db" texturefile = "gfx/interface/ministers/sp1106_lit_lit_petras_klimas_eb1d4db.dds" }
- spriteType = { name = "GFX_idea_sp1106_lux_lux_norbert_dumont_e064775" texturefile = "gfx/interface/ministers/sp1106_lux_lux_norbert_dumont_e064775.dds" }
- spriteType = { name = "GFX_idea_sp1106_mal_mal_ishak_haji_muhammad_dff9df5" texturefile = "gfx/interface/ministers/sp1106_mal_mal_ishak_haji_muhammad_dff9df5.dds" }
- spriteType = { name = "GFX_idea_sp1106_man_man_wan_fulin_62dc03e" texturefile = "gfx/interface/ministers/sp1106_man_man_wan_fulin_62dc03e.dds" }
- spriteType = { name = "GFX_idea_sp1106_man_man_wang_yitang_047dec2" texturefile = "gfx/interface/ministers/sp1106_man_man_wang_yitang_047dec2.dds" }
- spriteType = { name = "GFX_idea_sp1106_mex_mex_alberto_j_pani_02b36fb" texturefile = "gfx/interface/ministers/sp1106_mex_mex_alberto_j_pani_02b36fb.dds" }
- spriteType = { name = "GFX_idea_sp1106_mex_mex_antonio_diaz_soto_y_gama_938cf2a" texturefile = "gfx/interface/ministers/sp1106_mex_mex_antonio_diaz_soto_y_gama_938cf2a.dds" }
- spriteType = { name = "GFX_idea_sp1106_mex_mex_jacinto_b_trevino_d031dca" texturefile = "gfx/interface/ministers/sp1106_mex_mex_jacinto_b_trevino_d031dca.dds" }
- spriteType = { name = "GFX_idea_sp1106_mon_mon_anujiin_goroncho_a8b2734" texturefile = "gfx/interface/ministers/sp1106_mon_mon_anujiin_goroncho_a8b2734.dds" }
- spriteType = { name = "GFX_idea_sp1106_mon_mon_gelegdorjiin_demid_80279cf" texturefile = "gfx/interface/ministers/sp1106_mon_mon_gelegdorjiin_demid_80279cf.dds" }
- spriteType = { name = "GFX_idea_sp1106_mon_mon_serengdongrub_f979139" texturefile = "gfx/interface/ministers/sp1106_mon_mon_serengdongrub_f979139.dds" }
- spriteType = { name = "GFX_idea_sp1106_mtr_portrait_mnt_kaplanov_9f260ce" texturefile = "gfx/interface/ministers/sp1106_mtr_portrait_mnt_kaplanov_9f260ce.dds" }
- spriteType = { name = "GFX_idea_sp1106_nep_nep_padma_shumsher_rana_8c2f631" texturefile = "gfx/interface/ministers/sp1106_nep_nep_padma_shumsher_rana_8c2f631.dds" }
- spriteType = { name = "GFX_idea_sp1106_nfa_nfa_andre_tardieu_96fd547" texturefile = "gfx/interface/ministers/sp1106_nfa_nfa_andre_tardieu_96fd547.dds" }
- spriteType = { name = "GFX_idea_sp1106_nfa_nfa_ernest_mercier_4001305" texturefile = "gfx/interface/ministers/sp1106_nfa_nfa_ernest_mercier_4001305.dds" }
- spriteType = { name = "GFX_idea_sp1106_nfa_nfa_gabriel_puaux_3c0a788" texturefile = "gfx/interface/ministers/sp1106_nfa_nfa_gabriel_puaux_3c0a788.dds" }
- spriteType = { name = "GFX_idea_sp1106_nfa_nfa_henri_dentz_13d58a3" texturefile = "gfx/interface/ministers/sp1106_nfa_nfa_henri_dentz_13d58a3.dds" }
- spriteType = { name = "GFX_idea_sp1106_nfa_nfa_marie_eugene_debeney_ef81b29" texturefile = "gfx/interface/ministers/sp1106_nfa_nfa_marie_eugene_debeney_ef81b29.dds" }
- spriteType = { name = "GFX_idea_sp1106_nfa_nfa_marie_jean_lucien_lacaze_b85faef" texturefile = "gfx/interface/ministers/sp1106_nfa_nfa_marie_jean_lucien_lacaze_b85faef.dds" }
- spriteType = { name = "GFX_idea_sp1106_nfa_nfa_rene_paul_fonck_0b18c0d" texturefile = "gfx/interface/ministers/sp1106_nfa_nfa_rene_paul_fonck_0b18c0d.dds" }
- spriteType = { name = "GFX_idea_sp1106_ngr_ngr_herbert_macaulay_47c1dae" texturefile = "gfx/interface/ministers/sp1106_ngr_ngr_herbert_macaulay_47c1dae.dds" }
- spriteType = { name = "GFX_idea_sp1106_nic_nic_leon_cabrales_fce14d2" texturefile = "gfx/interface/ministers/sp1106_nic_nic_leon_cabrales_fce14d2.dds" }
- spriteType = { name = "GFX_idea_sp1106_nic_nic_pedro_altamirano_fa334ed" texturefile = "gfx/interface/ministers/sp1106_nic_nic_pedro_altamirano_fa334ed.dds" }
- spriteType = { name = "GFX_idea_sp1106_nor_nor_odd_klingenberg_c5bb4a3" texturefile = "gfx/interface/ministers/sp1106_nor_nor_odd_klingenberg_c5bb4a3.dds" }
- spriteType = { name = "GFX_idea_sp1106_nor_nor_ragnar_frisch_7386313" texturefile = "gfx/interface/ministers/sp1106_nor_nor_ragnar_frisch_7386313.dds" }
- spriteType = { name = "GFX_idea_sp1106_nzl_nzl_lindsay_m_inglis_ea50201" texturefile = "gfx/interface/ministers/sp1106_nzl_nzl_lindsay_m_inglis_ea50201.dds" }
- spriteType = { name = "GFX_idea_sp1106_nzl_nzl_william_l_martin_3631ee8" texturefile = "gfx/interface/ministers/sp1106_nzl_nzl_william_l_martin_3631ee8.dds" }
- spriteType = { name = "GFX_idea_sp1106_oma_oma_sayyid_muhammad_bin_hamad_al_busaidi_5519baf" texturefile = "gfx/interface/ministers/sp1106_oma_oma_sayyid_muhammad_bin_hamad_al_busaidi_5519baf.dds" }
- spriteType = { name = "GFX_idea_sp1106_ott_ott_ahmet_tevfik_pasha_adebf71" texturefile = "gfx/interface/ministers/sp1106_ott_ott_ahmet_tevfik_pasha_adebf71.dds" }
- spriteType = { name = "GFX_idea_sp1106_ott_ott_hueseyin_rauf_pasa_02c8c6b" texturefile = "gfx/interface/ministers/sp1106_ott_ott_hueseyin_rauf_pasa_02c8c6b.dds" }
- spriteType = { name = "GFX_idea_sp1106_ott_ott_mehmed_vehip_pasa_2f2c3f1" texturefile = "gfx/interface/ministers/sp1106_ott_ott_mehmed_vehip_pasa_2f2c3f1.dds" }
- spriteType = { name = "GFX_idea_sp1106_ott_ott_musa_kazim_karabekir_pasa_7eaa2fc" texturefile = "gfx/interface/ministers/sp1106_ott_ott_musa_kazim_karabekir_pasa_7eaa2fc.dds" }
- spriteType = { name = "GFX_idea_sp1106_ott_ott_mustafa_abduelhalik_pasa_269c623" texturefile = "gfx/interface/ministers/sp1106_ott_ott_mustafa_abduelhalik_pasa_269c623.dds" }
- spriteType = { name = "GFX_idea_sp1106_ott_ott_sevket_sureyya_aydemir_123100e" texturefile = "gfx/interface/ministers/sp1106_ott_ott_sevket_sureyya_aydemir_123100e.dds" }
- spriteType = { name = "GFX_idea_sp1106_pal_pal_ragheed_nashasbibi_1a1cb12" texturefile = "gfx/interface/ministers/sp1106_pal_pal_ragheed_nashasbibi_1a1cb12.dds" }
- spriteType = { name = "GFX_idea_sp1106_pan_pan_horacio_alfaro_diaz_a3b67dd" texturefile = "gfx/interface/ministers/sp1106_pan_pan_horacio_alfaro_diaz_a3b67dd.dds" }
- spriteType = { name = "GFX_idea_sp1106_par_par_justo_pastor_prieto_73f2d05" texturefile = "gfx/interface/ministers/sp1106_par_par_justo_pastor_prieto_73f2d05.dds" }
- spriteType = { name = "GFX_idea_sp1106_per_per_sayyed_hasan_taqizadeh_7084319" texturefile = "gfx/interface/ministers/sp1106_per_per_sayyed_hasan_taqizadeh_7084319.dds" }
- spriteType = { name = "GFX_idea_sp1106_phi_phi_quintin_paredes_9d4da7b" texturefile = "gfx/interface/ministers/sp1106_phi_phi_quintin_paredes_9d4da7b.dds" }
- spriteType = { name = "GFX_idea_sp1106_pol_pol_adam_mohuczy_fa73cd9" texturefile = "gfx/interface/ministers/sp1106_pol_pol_adam_mohuczy_fa73cd9.dds" }
- spriteType = { name = "GFX_idea_sp1106_pol_pol_stanislaw_august_thugutt_7b43917" texturefile = "gfx/interface/ministers/sp1106_pol_pol_stanislaw_august_thugutt_7b43917.dds" }
- spriteType = { name = "GFX_idea_sp1106_pol_pol_stanislaw_stronski_29771d6" texturefile = "gfx/interface/ministers/sp1106_pol_pol_stanislaw_stronski_29771d6.dds" }
- spriteType = { name = "GFX_idea_sp1106_pol_pol_waclaw_stachiewicz_ce0c085" texturefile = "gfx/interface/ministers/sp1106_pol_pol_waclaw_stachiewicz_ce0c085.dds" }
- spriteType = { name = "GFX_idea_sp1106_pol_pol_wladyslaw_folkierski_204a258" texturefile = "gfx/interface/ministers/sp1106_pol_pol_wladyslaw_folkierski_204a258.dds" }
- spriteType = { name = "GFX_idea_sp1106_pol_pol_wladyslaw_grabski_0a779d2" texturefile = "gfx/interface/ministers/sp1106_pol_pol_wladyslaw_grabski_0a779d2.dds" }
- spriteType = { name = "GFX_idea_sp1106_por_por_francisco_cunha_leal_7fbb497" texturefile = "gfx/interface/ministers/sp1106_por_por_francisco_cunha_leal_7fbb497.dds" }
- spriteType = { name = "GFX_idea_sp1106_pru_pru_adolfo_solf_y_muro_45d1e43" texturefile = "gfx/interface/ministers/sp1106_pru_pru_adolfo_solf_y_muro_45d1e43.dds" }
- spriteType = { name = "GFX_idea_sp1106_pru_pru_ernesto_montagne_sanchez_6ffdb3c" texturefile = "gfx/interface/ministers/sp1106_pru_pru_ernesto_montagne_sanchez_6ffdb3c.dds" }
- spriteType = { name = "GFX_idea_sp1106_pue_pue_antonio_rafael_barcelo_5c8fbe1" texturefile = "gfx/interface/ministers/sp1106_pue_pue_antonio_rafael_barcelo_5c8fbe1.dds" }
- spriteType = { name = "GFX_idea_sp1106_rom_rom_constantin_angelescu_a10d2bc" texturefile = "gfx/interface/ministers/sp1106_rom_rom_constantin_angelescu_a10d2bc.dds" }
- spriteType = { name = "GFX_idea_sp1106_rom_rom_florea_tenescu_9fa1647" texturefile = "gfx/interface/ministers/sp1106_rom_rom_florea_tenescu_9fa1647.dds" }
- spriteType = { name = "GFX_idea_sp1106_rom_rom_mihail_manoilescu_1651e2f" texturefile = "gfx/interface/ministers/sp1106_rom_rom_mihail_manoilescu_1651e2f.dds" }
- spriteType = { name = "GFX_idea_sp1106_rom_rom_pantelimon_halippa_0c88cbc" texturefile = "gfx/interface/ministers/sp1106_rom_rom_pantelimon_halippa_0c88cbc.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_aleksandr_kazakov_5e78922" texturefile = "gfx/interface/ministers/sp1106_rus_rus_aleksandr_kazakov_5e78922.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_aleksandr_lukomskiy_5137c04" texturefile = "gfx/interface/ministers/sp1106_rus_rus_aleksandr_lukomskiy_5137c04.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_aleksandr_vasilevsky_6f871cc" texturefile = "gfx/interface/ministers/sp1106_rus_rus_aleksandr_vasilevsky_6f871cc.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_aleksandra_kollontai_e714de9" texturefile = "gfx/interface/ministers/sp1106_rus_rus_aleksandra_kollontai_e714de9.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_aleksey_rykov_57897e4" texturefile = "gfx/interface/ministers/sp1106_rus_rus_aleksey_rykov_57897e4.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_aleksey_von_lampe_acc7d6c" texturefile = "gfx/interface/ministers/sp1106_rus_rus_aleksey_von_lampe_acc7d6c.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_boris_shaposhnikov_92c895d" texturefile = "gfx/interface/ministers/sp1106_rus_rus_boris_shaposhnikov_92c895d.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_boris_shteyfon_508a1e5" texturefile = "gfx/interface/ministers/sp1106_rus_rus_boris_shteyfon_508a1e5.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_dmitry_verderevsky_25cbccd" texturefile = "gfx/interface/ministers/sp1106_rus_rus_dmitry_verderevsky_25cbccd.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_georgy_zhukov_7478f44" texturefile = "gfx/interface/ministers/sp1106_rus_rus_georgy_zhukov_7478f44.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_igor_sikorsky_4df8764" texturefile = "gfx/interface/ministers/sp1106_rus_rus_igor_sikorsky_4df8764.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_ivan_isakov_e4dde39" texturefile = "gfx/interface/ministers/sp1106_rus_rus_ivan_isakov_e4dde39.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_konstantin_rokossovsky_10d7c9a" texturefile = "gfx/interface/ministers/sp1106_rus_rus_konstantin_rokossovsky_10d7c9a.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_konstantin_sakharov_3fa00f2" texturefile = "gfx/interface/ministers/sp1106_rus_rus_konstantin_sakharov_3fa00f2.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_mikhail_kedrov_50f22de" texturefile = "gfx/interface/ministers/sp1106_rus_rus_mikhail_kedrov_50f22de.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_mikhail_tomsky_6655077" texturefile = "gfx/interface/ministers/sp1106_rus_rus_mikhail_tomsky_6655077.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_mikhail_tukhachevsky_a53f76e" texturefile = "gfx/interface/ministers/sp1106_rus_rus_mikhail_tukhachevsky_a53f76e.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_nikolay_bredov_3cd548e" texturefile = "gfx/interface/ministers/sp1106_rus_rus_nikolay_bredov_3cd548e.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_pavel_milyukov_9971fdf" texturefile = "gfx/interface/ministers/sp1106_rus_rus_pavel_milyukov_9971fdf.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_pavel_shatilov_c63b81f" texturefile = "gfx/interface/ministers/sp1106_rus_rus_pavel_shatilov_c63b81f.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_pyetr_struve_80345c9" texturefile = "gfx/interface/ministers/sp1106_rus_rus_pyetr_struve_80345c9.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_vasiliy_maklakov_cc26aa5" texturefile = "gfx/interface/ministers/sp1106_rus_rus_vasiliy_maklakov_cc26aa5.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_vasily_khripin_bb632d5" texturefile = "gfx/interface/ministers/sp1106_rus_rus_vasily_khripin_bb632d5.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_vasily_shulgin_dc62e9e" texturefile = "gfx/interface/ministers/sp1106_rus_rus_vasily_shulgin_dc62e9e.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_vladimir_vitkovsky_baf5123" texturefile = "gfx/interface/ministers/sp1106_rus_rus_vladimir_vitkovsky_baf5123.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_vyacheslav_tkachev_98d3ac0" texturefile = "gfx/interface/ministers/sp1106_rus_rus_vyacheslav_tkachev_98d3ac0.dds" }
- spriteType = { name = "GFX_idea_sp1106_rus_rus_yevgeny_miller_a3ce377" texturefile = "gfx/interface/ministers/sp1106_rus_rus_yevgeny_miller_a3ce377.dds" }
- spriteType = { name = "GFX_idea_sp1106_saf_saf_deneys_reitz_167e1ee" texturefile = "gfx/interface/ministers/sp1106_saf_saf_deneys_reitz_167e1ee.dds" }
- spriteType = { name = "GFX_idea_sp1106_sau_sau_abdallah_bin_abdul_rahman_al_saud_64e5330" texturefile = "gfx/interface/ministers/sp1106_sau_sau_abdallah_bin_abdul_rahman_al_saud_64e5330.dds" }
- spriteType = { name = "GFX_idea_sp1106_shx_shx_ge_jinzhang_8ae6e95" texturefile = "gfx/interface/ministers/sp1106_shx_shx_ge_jinzhang_8ae6e95.dds" }
- spriteType = { name = "GFX_idea_sp1106_shx_shx_li_shengda_0a5fd5d" texturefile = "gfx/interface/ministers/sp1106_shx_shx_li_shengda_0a5fd5d.dds" }
- spriteType = { name = "GFX_idea_sp1106_sia_sia_krachang_tularak_4cf5ce4" texturefile = "gfx/interface/ministers/sp1106_sia_sia_krachang_tularak_4cf5ce4.dds" }
- spriteType = { name = "GFX_idea_sp1106_sik_sik_liu_wenlong_aa83868" texturefile = "gfx/interface/ministers/sp1106_sik_sik_liu_wenlong_aa83868.dds" }
- spriteType = { name = "GFX_idea_sp1106_sik_sik_ma_shaowu_0dbb019" texturefile = "gfx/interface/ministers/sp1106_sik_sik_ma_shaowu_0dbb019.dds" }
- spriteType = { name = "GFX_idea_sp1106_spr_spr_domingo_batet_mestre_ae4cb9e" texturefile = "gfx/interface/ministers/sp1106_spr_spr_domingo_batet_mestre_ae4cb9e.dds" }
- spriteType = { name = "GFX_idea_sp1106_spr_spr_jose_giral_pereira_90622e4" texturefile = "gfx/interface/ministers/sp1106_spr_spr_jose_giral_pereira_90622e4.dds" }
- spriteType = { name = "GFX_idea_sp1106_sud_sud_farik_ibrahim_abboud_109fe30" texturefile = "gfx/interface/ministers/sp1106_sud_sud_farik_ibrahim_abboud_109fe30.dds" }
- spriteType = { name = "GFX_idea_sp1106_sud_sud_sayed_abd_el_rahman_el_mahdi_fcb1e2b" texturefile = "gfx/interface/ministers/sp1106_sud_sud_sayed_abd_el_rahman_el_mahdi_fcb1e2b.dds" }
- spriteType = { name = "GFX_idea_sp1106_svk_svk_imrich_karvas_3dabcbe" texturefile = "gfx/interface/ministers/sp1106_svk_svk_imrich_karvas_3dabcbe.dds" }
- spriteType = { name = "GFX_idea_sp1106_svk_svk_martin_razus_3514a90" texturefile = "gfx/interface/ministers/sp1106_svk_svk_martin_razus_3514a90.dds" }
- spriteType = { name = "GFX_idea_sp1106_swe_swe_axel_gyllenkrok_f93ec76" texturefile = "gfx/interface/ministers/sp1106_swe_swe_axel_gyllenkrok_f93ec76.dds" }
- spriteType = { name = "GFX_idea_sp1106_swe_swe_gustav_cassel_cd03d3a" texturefile = "gfx/interface/ministers/sp1106_swe_swe_gustav_cassel_cd03d3a.dds" }
- spriteType = { name = "GFX_idea_sp1106_swe_swe_richard_j_sandler_d9308db" texturefile = "gfx/interface/ministers/sp1106_swe_swe_richard_j_sandler_d9308db.dds" }
- spriteType = { name = "GFX_idea_sp1106_swi_swi_andre_oltramare_1071293" texturefile = "gfx/interface/ministers/sp1106_swi_swi_andre_oltramare_1071293.dds" }
- spriteType = { name = "GFX_idea_sp1106_swi_swi_emil_sonderegger_6f5e23f" texturefile = "gfx/interface/ministers/sp1106_swi_swi_emil_sonderegger_6f5e23f.dds" }
- spriteType = { name = "GFX_idea_sp1106_syr_syr_faris_al_khoury_a9337f7" texturefile = "gfx/interface/ministers/sp1106_syr_syr_faris_al_khoury_a9337f7.dds" }
- spriteType = { name = "GFX_idea_sp1106_tan_tan_khertek_anchimaa_toka_03c7d44" texturefile = "gfx/interface/ministers/sp1106_tan_tan_khertek_anchimaa_toka_03c7d44.dds" }
- spriteType = { name = "GFX_idea_sp1106_tib_tib_thubten_kunphela_8b27b71" texturefile = "gfx/interface/ministers/sp1106_tib_tib_thubten_kunphela_8b27b71.dds" }
- spriteType = { name = "GFX_idea_sp1106_trk_trk_abdullo_rakhimboyev_4ca78ab" texturefile = "gfx/interface/ministers/sp1106_trk_trk_abdullo_rakhimboyev_4ca78ab.dds" }
- spriteType = { name = "GFX_idea_sp1106_trk_trk_ivan_zaitsev_c4245c6" texturefile = "gfx/interface/ministers/sp1106_trk_trk_ivan_zaitsev_c4245c6.dds" }
- spriteType = { name = "GFX_idea_sp1106_trk_trk_konstantin_osipov_b63e1c1" texturefile = "gfx/interface/ministers/sp1106_trk_trk_konstantin_osipov_b63e1c1.dds" }
- spriteType = { name = "GFX_idea_sp1106_trk_trk_mustafa_shokay_8ec07ee" texturefile = "gfx/interface/ministers/sp1106_trk_trk_mustafa_shokay_8ec07ee.dds" }
- spriteType = { name = "GFX_idea_sp1106_trk_trk_pavel_nazarov_8d23891" texturefile = "gfx/interface/ministers/sp1106_trk_trk_pavel_nazarov_8d23891.dds" }
- spriteType = { name = "GFX_idea_sp1106_trm_trm_sergey_voytsekhovskiy_27cdf09" texturefile = "gfx/interface/ministers/sp1106_trm_trm_sergey_voytsekhovskiy_27cdf09.dds" }
- spriteType = { name = "GFX_idea_sp1106_trm_trm_viktorin_molchanov_7037384" texturefile = "gfx/interface/ministers/sp1106_trm_trm_viktorin_molchanov_7037384.dds" }
- spriteType = { name = "GFX_idea_sp1106_uga_uga_daudi_cwa_ii_63dc533" texturefile = "gfx/interface/ministers/sp1106_uga_uga_daudi_cwa_ii_63dc533.dds" }
- spriteType = { name = "GFX_idea_sp1106_ukr_ukr_dmitri_doroshenko_73bf1cb" texturefile = "gfx/interface/ministers/sp1106_ukr_ukr_dmitri_doroshenko_73bf1cb.dds" }
- spriteType = { name = "GFX_idea_sp1106_ukr_ukr_emelian_volokh_43a3cca" texturefile = "gfx/interface/ministers/sp1106_ukr_ukr_emelian_volokh_43a3cca.dds" }
- spriteType = { name = "GFX_idea_sp1106_ukr_ukr_mykhailo_bilynskyi_aeac5ec" texturefile = "gfx/interface/ministers/sp1106_ukr_ukr_mykhailo_bilynskyi_aeac5ec.dds" }
- spriteType = { name = "GFX_idea_sp1106_ukr_ukr_mykhailo_tymofiiv_8a71294" texturefile = "gfx/interface/ministers/sp1106_ukr_ukr_mykhailo_tymofiiv_8a71294.dds" }
- spriteType = { name = "GFX_idea_sp1106_ukr_ukr_mykola_kapustianskyi_dc5d553" texturefile = "gfx/interface/ministers/sp1106_ukr_ukr_mykola_kapustianskyi_dc5d553.dds" }
- spriteType = { name = "GFX_idea_sp1106_ukr_ukr_mykola_skrypnyk_c005a23" texturefile = "gfx/interface/ministers/sp1106_ukr_ukr_mykola_skrypnyk_c005a23.dds" }
- spriteType = { name = "GFX_idea_sp1106_ukr_ukr_oleksander_hrekiv_578fa78" texturefile = "gfx/interface/ministers/sp1106_ukr_ukr_oleksander_hrekiv_578fa78.dds" }
- spriteType = { name = "GFX_idea_sp1106_ukr_ukr_viktor_pavlenko_2fbfb46" texturefile = "gfx/interface/ministers/sp1106_ukr_ukr_viktor_pavlenko_2fbfb46.dds" }
- spriteType = { name = "GFX_idea_sp1106_ukr_ukr_vlas_chubar_d9c2264" texturefile = "gfx/interface/ministers/sp1106_ukr_ukr_vlas_chubar_d9c2264.dds" }
- spriteType = { name = "GFX_idea_sp1106_urg_urg_jose_serrato_b80c2ce" texturefile = "gfx/interface/ministers/sp1106_urg_urg_jose_serrato_b80c2ce.dds" }
- spriteType = { name = "GFX_idea_sp1106_usa_usa_fannie_coralie_perkins_238569f" texturefile = "gfx/interface/ministers/sp1106_usa_usa_fannie_coralie_perkins_238569f.dds" }
- spriteType = { name = "GFX_idea_sp1106_usa_usa_jesse_holman_jones_54a64d4" texturefile = "gfx/interface/ministers/sp1106_usa_usa_jesse_holman_jones_54a64d4.dds" }
- spriteType = { name = "GFX_idea_sp1106_usa_usa_malin_craig_08bad00" texturefile = "gfx/interface/ministers/sp1106_usa_usa_malin_craig_08bad00.dds" }
- spriteType = { name = "GFX_idea_sp1106_usa_usa_william_daniel_leahy_fbf6043" texturefile = "gfx/interface/ministers/sp1106_usa_usa_william_daniel_leahy_fbf6043.dds" }
- spriteType = { name = "GFX_idea_sp1106_uzb_uzb_fayzullah_khodjaev_5fb257f" texturefile = "gfx/interface/ministers/sp1106_uzb_uzb_fayzullah_khodjaev_5fb257f.dds" }
- spriteType = { name = "GFX_idea_sp1106_ven_ven_esteban_gil_borges_b2e2dc3" texturefile = "gfx/interface/ministers/sp1106_ven_ven_esteban_gil_borges_b2e2dc3.dds" }
- spriteType = { name = "GFX_idea_sp1106_whr_whr_raman_skirmunt_6da2ede" texturefile = "gfx/interface/ministers/sp1106_whr_whr_raman_skirmunt_6da2ede.dds" }
- spriteType = { name = "GFX_idea_sp1106_whr_whr_stanislav_bulak_balakhovich_7e7eaf7" texturefile = "gfx/interface/ministers/sp1106_whr_whr_stanislav_bulak_balakhovich_7e7eaf7.dds" }
- spriteType = { name = "GFX_idea_sp1106_xsm_xsm_ma_biao_a9ce41e" texturefile = "gfx/interface/ministers/sp1106_xsm_xsm_ma_biao_a9ce41e.dds" }
- spriteType = { name = "GFX_idea_sp1106_xsm_xsm_ma_fuxiang_4ed326d" texturefile = "gfx/interface/ministers/sp1106_xsm_xsm_ma_fuxiang_4ed326d.dds" }
- spriteType = { name = "GFX_idea_sp1106_yem_yem_sheikh_abdullah_al_hakimi_40c5b70" texturefile = "gfx/interface/ministers/sp1106_yem_yem_sheikh_abdullah_al_hakimi_40c5b70.dds" }
- spriteType = { name = "GFX_idea_sp1106_yug_yug_drogoljub_jovanovic_db35aa3" texturefile = "gfx/interface/ministers/sp1106_yug_yug_drogoljub_jovanovic_db35aa3.dds" }
- spriteType = { name = "GFX_idea_sp1106_yun_yun_miao_yuntai_e94b35a" texturefile = "gfx/interface/ministers/sp1106_yun_yun_miao_yuntai_e94b35a.dds" }
- spriteType = { name = "GFX_idea_sp1106_yun_yun_ren_kecheng_518cd7f" texturefile = "gfx/interface/ministers/sp1106_yun_yun_ren_kecheng_518cd7f.dds" }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 }

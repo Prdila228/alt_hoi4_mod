@@ -24,18 +24,27 @@ country_event = {
         clr_country_flag = FRA_path_popular_front
         clr_country_flag = FRA_path_nationalist
         clr_country_flag = FRA_path_royalist
+ clr_country_flag = FRA_path_laval
+ clr_country_flag = FRA_path_marin
+ clr_country_flag = FRA_path_reynaud
     }
     option = {
-        name = FRA_power_democracy_option
+        name = FRA_power_democracy_option ai_chance = { factor = 35 }
         set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 fascism = 10 neutrality = 10 communism = 10 }
         promote_character = SP26_FRA_start_leader
         set_country_flag = FRA_path_republican
         complete_national_focus = FRA_common_future
     }
     option = {
-        name = FRA_power_continue_conspiracy_option
+        name = FRA_power_continue_conspiracy_option ai_chance = { factor = 35 }
         country_event = { id = sp94_fra.1001 }
     }
+
+ option = { name = SP132_FRA_path_laval_option ai_chance = { factor = 15 } set_politics = { ruling_party = neutrality elections_allowed = no } set_popularities = { democratic = 20 fascism = 5 neutrality = 70 communism = 5 } promote_character = SP132_FRA_pierre_laval_dictatorship set_country_flag = FRA_path_laval }
+
+ option = { name = SP132_FRA_path_marin_option ai_chance = { factor = 15 } set_politics = { ruling_party = neutrality elections_allowed = no } set_popularities = { democratic = 20 fascism = 5 neutrality = 70 communism = 5 } promote_character = SP132_FRA_louis_marin set_country_flag = FRA_path_marin }
+
+ option = { name = SP132_FRA_path_reynaud_option ai_chance = { factor = 15 } set_politics = { ruling_party = democratic elections_allowed = yes } set_popularities = { democratic = 70 fascism = 10 neutrality = 10 communism = 10 } promote_character = SP132_FRA_paul_reynaud set_country_flag = FRA_path_reynaud }
 }
 
 country_event = {
